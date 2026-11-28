@@ -4,9 +4,9 @@
     "version": "0.2.4",
     "status": "validated",
     "date": "2026-11-28",
-    "data_latest_timestamp": "2026-11-28T11:09:52-0300",
-    "data_age_hours": 1.1,
-    "generated_at": "2026-11-28T12:16:23-0300",
+    "data_latest_timestamp": "2026-11-28T20:14:38-0300",
+    "data_age_hours": 0.2,
+    "generated_at": "2026-11-28T20:28:57-0300",
     "timezone": "America/Santiago",
     "relevance_model": "PML Relevance Score v0.3.1",
     "selector_model": "PML Top Stories Selector v0.1",
@@ -16,25 +16,180 @@
   },
   "summary": {
     "headline": "Panorama Político Diario",
-    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 40 eventos políticos rankeados. El principal evento se concentra en No identificado y pertenece al eje de Relaciones internacionales.",
-    "diversity": "La selección cubre 3 temas, 2 áreas geográficas y 3 tipos de evento político.",
+    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 42 eventos políticos rankeados. El principal evento se concentra en Internacional y pertenece al eje de Conflictos y seguridad.",
+    "diversity": "La selección cubre 4 temas, 3 áreas geográficas y 5 tipos de evento político.",
     "why_it_matters": null
   },
   "metrics": {
     "key_stories": 5,
-    "ranked_events": 40,
-    "topics": 3,
-    "geographies": 2,
+    "ranked_events": 42,
+    "topics": 4,
+    "geographies": 3,
     "representative_sources": 3,
-    "average_top5_relevance": 59.3,
-    "maximum_relevance": 64.1
+    "average_top5_relevance": 59,
+    "maximum_relevance": 65.1
   },
   "top_stories": [
     {
       "position": 1,
-      "cluster_id": "PML-EVENT-028",
-      "title": "Costa Rica desata una tormenta diplomática tras denegar la entrada de la relatora de la ONU Francesca Albanese",
-      "url": "https://elpais.com/america/2026-11-28/costa-rica-desata-una-tormenta-diplomatica-tras-denegar-la-entrada-de-la-relatora-de-la-onu-francesca-albanese.html",
+      "cluster_id": "PML-EVENT-023",
+      "title": "El ejército israelí mata a dos guardas de seguridad en un ataque a una clínica de Médicos sin Fronteras en Gaza",
+      "url": "https://elpais.com/internacional/2026-11-28/el-ejercito-israeli-mata-a-dos-guardas-de-seguridad-en-un-ataque-a-una-clinica-de-medicos-sin-fronteras-en-gaza.html",
+      "representative_source": "EL PAÍS",
+      "topic": "Conflictos y seguridad",
+      "event_type": "CONFLICT_ESCALATION",
+      "geography": {
+        "group": "Internacional",
+        "country": "No identificado / Internacional"
+      },
+      "relevance": {
+        "score": 65.1,
+        "level": "MEDIA-ALTA",
+        "editorial_utility": 65.1
+      },
+      "selection": {
+        "reason": "PML 65.1",
+        "tier": "STRICT",
+        "strict_eligible": true,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "EL PAÍS"
+      },
+      "first_seen": "2026-11-28T11:06:51-0300",
+      "last_seen": "2026-11-28T11:06:51-0300",
+      "entities": "gaza",
+      "event_terms": [
+        "ataque",
+        "medicos"
+      ],
+      "analysis": {
+        "summary": "Las Fuerzas Armadas incrementan sus bombardeos mientras el ministro de Defensa amenaza con expulsar a un millón de gazatíes y convertir la capital en un solar",
+        "why_it_matters": "Es relevante por sus implicancias para la seguridad, la acción estatal, la diplomacia y las relaciones internacionales. En esta edición, PML la clasifica dentro de Conflictos y seguridad y la sitúa en No identificado / Internacional.",
+        "watch_next": [
+          "Comunicados oficiales, decisiones diplomáticas y medidas anunciadas por los actores directamente involucrados.",
+          "Cambios verificables en la situación de seguridad o en la respuesta de organismos internacionales.",
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "elpais_america",
+          "source": "EL PAÍS",
+          "title": "El ejército israelí mata a dos guardas de seguridad en un ataque a una clínica de Médicos sin Fronteras en Gaza",
+          "description": "Las Fuerzas Armadas incrementan sus bombardeos mientras el ministro de Defensa amenaza con expulsar a un millón de gazatíes y convertir la capital en un solar",
+          "url": "https://elpais.com/internacional/2026-11-28/el-ejercito-israeli-mata-a-dos-guardas-de-seguridad-en-un-ataque-a-una-clinica-de-medicos-sin-fronteras-en-gaza.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/UIDY4RGITZPXBJIUWIHLF6UMRQ.jpg?auth=c41e41f5384dd95a672c1b0bf02e4ac0193d14ad35d0d7aecc8f5b3109240eec",
+          "published_raw": "Sat, 28 Nov 2026 14:06:51 GMT",
+          "published_at": "2026-11-28T11:06:51-0300",
+          "country": "No identificado",
+          "region": "Internacional",
+          "language": "es",
+          "score_institutional": 1,
+          "score_elections": 0,
+          "score_international": 0,
+          "score_conflict": 2,
+          "score_policy": 0,
+          "score_ideology": 0,
+          "score_actor": 1,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 4,
+          "primary_topic": "Conflictos y seguridad",
+          "secondary_topic": "Instituciones y gobierno",
+          "decision": "ACCEPT",
+          "filter_confidence": "medium",
+          "cluster_id": "PML-EVENT-023"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "cluster_id": "PML-EVENT-007",
+      "title": "Mirosevic impulsa sanciones económicas para parlamentarios por faltas a la ética",
+      "url": "https://www.cooperativa.cl/noticias/pais/politica/senado/mirosevic-impulsa-sanciones-economicas-para-parlamentarios-por-faltas-a/2026-11-28/145909.html",
+      "representative_source": "Cooperativa",
+      "topic": "Instituciones y gobierno",
+      "event_type": "DIPLOMATIC_EVENT",
+      "geography": {
+        "group": "Chile",
+        "country": "Chile"
+      },
+      "relevance": {
+        "score": 62.2,
+        "level": "MEDIA-ALTA",
+        "editorial_utility": 74.2
+      },
+      "selection": {
+        "reason": "PML 62.2; aporta diversidad temática; aporta diversidad geográfica; nuevo tipo de evento",
+        "tier": "STRICT",
+        "strict_eligible": true,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "Cooperativa"
+      },
+      "first_seen": "2026-11-28T14:59:09-0300",
+      "last_seen": "2026-11-28T14:59:09-0300",
+      "entities": [
+        "senado",
+        "congreso"
+      ],
+      "event_terms": [
+        "sanciones",
+        "oposicion"
+      ],
+      "analysis": {
+        "summary": "El senador Vlado Mirosevic (Partido Liberal) emplazó este sábado a las fuerzas de oposición a avanzar en una reforma al reglamento del Senado que aplique multas monetarias a los congresistas que falten a la ética y al respeto institucional . Para el legislador, la seguidilla de controversias internas registradas en el Congreso desvía la atención de las verdaderas urgencias ciudadanas , por lo que consideró urgente elevar los estándares de conducta de las autoridades mediante…",
+        "why_it_matters": "Es relevante porque involucra relaciones entre gobiernos o instituciones internacionales y puede derivar en nuevas decisiones diplomáticas. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
+        "watch_next": [
+          "Comunicados, reuniones o decisiones oficiales posteriores de los gobiernos e instituciones involucradas.",
+          "Acuerdos, sanciones, resoluciones o medidas diplomáticas formalmente anunciadas.",
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "cooperativa_politica",
+          "source": "Cooperativa",
+          "title": "Mirosevic impulsa sanciones económicas para parlamentarios por faltas a la ética",
+          "description": "El senador Vlado Mirosevic (Partido Liberal) emplazó este sábado a las fuerzas de oposición a avanzar en una reforma al reglamento del Senado que aplique multas monetarias a los congresistas que falten a la ética y al respeto institucional . Para el legislador, la seguidilla de controversias internas registradas en el Congreso desvía la atención de las verdaderas urgencias ciudadanas , por lo que consideró urgente elevar los estándares de conducta de las autoridades mediante sanciones pecuniarias efectivas. \" Hago un llamado bien directo a la oposición a dejar estas peleas de lado y enfocarnos en lo que importa (la ciudadanía) \", puntualizó Mirosevic, que detalló que ya comenzó la tramitación de una modificación reglamentaria en la Comisión de Constitución , diseñada para castigar monetariamente los desórdenes y transgresiones éticas en las que incurran los senadores. El legislador dijo esperar \"que dentro de la próxima semana podamos estar votando y despachando a la Sala el proyecto de reforma al reglamento, que establece por primera vez en el Senado sanciones económicas a los senadores que se comporten mal \". \" Eso espero que se vote dentro de esta semana en la comisión y ojalá también en la Sala \", enfatizó. La medida se propone en medio del escándalo por el denominado caso Firmas, en el que se acusa un presunto uso no autorizado de firmas para retirar los permisos constitucionales de viaje de los senadores Fidel Espinoza (PS) y Ximena Órdenes (PPD) durante la tramitación del Presupuesto 2027, lo que habría incidido en el cálculo del quórum mientras ambos viajaban en Asia con el Presidente José Antonio Kast.",
+          "url": "https://www.cooperativa.cl/noticias/pais/politica/senado/mirosevic-impulsa-sanciones-economicas-para-parlamentarios-por-faltas-a/2026-11-28/145909.html",
+          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261128/imag/foto_0000000220261128145909.png",
+          "published_raw": "Sat, 28 Nov 2026 14:59:09 -0300",
+          "published_at": "2026-11-28T14:59:09-0300",
+          "country": "Chile",
+          "region": "Chile",
+          "language": "es",
+          "score_institutional": 4,
+          "score_elections": 0,
+          "score_international": 1,
+          "score_conflict": 0,
+          "score_policy": 1,
+          "score_ideology": 1,
+          "score_actor": 4,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 11,
+          "primary_topic": "Instituciones y gobierno",
+          "secondary_topic": "Relaciones internacionales",
+          "decision": "ACCEPT",
+          "filter_confidence": "high",
+          "cluster_id": "PML-EVENT-007"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "cluster_id": "PML-EVENT-017",
+      "title": "Francesca Albanese, relatora de la ONU: “Acusarme de terrorista es una declaración de guerra a mi mandato y a mi reputación”",
+      "url": "https://elpais.com/america/2026-11-28/francesca-albanese-relatora-de-la-onu-acusarme-de-terrorista-es-una-declaracion-de-guerra-a-mi-mandato-y-a-mi-reputacion.html",
       "representative_source": "EL PAÍS",
       "topic": "Relaciones internacionales",
       "event_type": "GENERAL_POLITICAL_EVENT",
@@ -43,30 +198,30 @@
         "country": "No identificado / América Latina"
       },
       "relevance": {
-        "score": 64.1,
-        "level": "MEDIA-ALTA",
-        "editorial_utility": 68.1
+        "score": 58.8,
+        "level": "MEDIA",
+        "editorial_utility": 66.8
       },
       "selection": {
-        "reason": "PML 64.1; multifuente",
+        "reason": "PML 58.8; aporta diversidad temática; nuevo tipo de evento",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
       },
       "coverage": {
-        "article_count": 2,
-        "source_count": 2,
-        "sources": [
-          "France 24",
-          "EL PAÍS"
-        ]
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "EL PAÍS"
       },
-      "first_seen": "2026-11-28T06:30:00-0300",
-      "last_seen": "2026-11-28T09:54:36-0300",
+      "first_seen": "2026-11-28T20:14:38-0300",
+      "last_seen": "2026-11-28T20:14:38-0300",
       "entities": "onu",
-      "event_terms": [],
+      "event_terms": [
+        "guerra",
+        "sanciones"
+      ],
       "analysis": {
-        "summary": "Las autoridades migratorias de Costa Rica impidieron el ingreso a la relatora especial de la ONU sobre los derechos humanos en los territorios palestinos, Francesca Albanese, alegando una \"alerta internacional\" por supuestos \"vínculos con actos terroristas\". Albanese, que viajaba para recibir un doctorado honoris causa de la Universidad de Costa Rica, calificó la decisión de \"insulto\" a Naciones Unidas.",
+        "summary": "La relatora especial de la ONU sobre Palestina acusa al Gobierno costarricense de aplicar de manera automática las sanciones impuestas contra ella por EE UU. “Esperaron a que llegara para atacarme y humillarme”, denuncia",
         "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Relaciones internacionales y la sitúa en No identificado / América Latina.",
         "watch_next": [
           "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
@@ -77,139 +232,38 @@
       },
       "articles": [
         {
-          "source_id": "france24_latam",
-          "source": "France 24",
-          "title": "Costa Rica niega la entrada a la relatora de la ONU sobre los Territorios Palestinos, Francesca Albanese",
-          "description": "Las autoridades migratorias de Costa Rica impidieron el ingreso a la relatora especial de la ONU sobre los derechos humanos en los territorios palestinos, Francesca Albanese, alegando una \"alerta internacional\" por supuestos \"vínculos con actos terroristas\". Albanese, que viajaba para recibir un doctorado honoris causa de la Universidad de Costa Rica, calificó la decisión de \"insulto\" a Naciones Unidas.",
-          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261128-costa-rica-niega-la-entrada-a-la-relatora-de-la-onu-francesca-albanese",
-          "image_url": "https://s.france24.com/media/display/8b023446-ea1a-11f1-b5b6-81bc2b1dcd65/w:1024/p:16x9/53a428403f1cd2f8920a59842b92d1b413bb1c53.jpg",
-          "published_raw": "Sat, 28 Nov 2026 12:54:36 GMT",
-          "published_at": "2026-11-28T09:54:36-0300",
+          "source_id": "elpais_america",
+          "source": "EL PAÍS",
+          "title": "Francesca Albanese, relatora de la ONU: “Acusarme de terrorista es una declaración de guerra a mi mandato y a mi reputación”",
+          "description": "La relatora especial de la ONU sobre Palestina acusa al Gobierno costarricense de aplicar de manera automática las sanciones impuestas contra ella por EE UU. “Esperaron a que llegara para atacarme y humillarme”, denuncia",
+          "url": "https://elpais.com/america/2026-11-28/francesca-albanese-relatora-de-la-onu-acusarme-de-terrorista-es-una-declaracion-de-guerra-a-mi-mandato-y-a-mi-reputacion.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/Z5NEX2WRWBFWPPHUQ6PDC6XEN4.jpg?auth=a2aab3c897590946df998df81890bbab8465dc537a7abcd2ea319e9654f69571",
+          "published_raw": "Sat, 28 Nov 2026 23:14:38 GMT",
+          "published_at": "2026-11-28T20:14:38-0300",
           "country": "No identificado",
           "region": "América Latina",
           "language": "es",
-          "score_institutional": 0,
+          "score_institutional": 1,
           "score_elections": 0,
           "score_international": 2,
-          "score_conflict": 1,
+          "score_conflict": 2,
           "score_policy": 0,
           "score_ideology": 0,
           "score_actor": 0,
           "score_noise": 0,
           "score_accident": 0,
-          "political_evidence": 3,
+          "political_evidence": 5,
           "primary_topic": "Relaciones internacionales",
           "secondary_topic": "Conflictos y seguridad",
           "decision": "ACCEPT",
-          "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-028"
-        },
-        {
-          "source_id": "elpais_america",
-          "source": "EL PAÍS",
-          "title": "Costa Rica desata una tormenta diplomática tras denegar la entrada de la relatora de la ONU Francesca Albanese",
-          "description": "El veto evidencia el alineamiento de San José con Washington y erosiona décadas de prestigio costarricense en defensa del multilateralismo y los derechos humanos",
-          "url": "https://elpais.com/america/2026-11-28/costa-rica-desata-una-tormenta-diplomatica-tras-denegar-la-entrada-de-la-relatora-de-la-onu-francesca-albanese.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/OSBDPBH44JL55KGCQFGKRQ47YE.jpg?auth=2d7baf278855cf34dd28cdd6b378d11f12f94af0e55c7ce85a3ffe6bb3281dbe",
-          "published_raw": "Sat, 28 Nov 2026 09:30:00 GMT",
-          "published_at": "2026-11-28T06:30:00-0300",
-          "country": "No identificado",
-          "region": "América Latina",
-          "language": "es",
-          "score_institutional": 0,
-          "score_elections": 0,
-          "score_international": 3,
-          "score_conflict": 0,
-          "score_policy": 0,
-          "score_ideology": 0,
-          "score_actor": 0,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 3,
-          "primary_topic": "Relaciones internacionales",
-          "secondary_topic": null,
-          "decision": "ACCEPT",
-          "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-028"
+          "filter_confidence": "high",
+          "cluster_id": "PML-EVENT-017"
         }
       ]
     },
     {
-      "position": 2,
-      "cluster_id": "PML-EVENT-031",
-      "title": "La venta de tierras frente al glaciar Perito Moreno a un grupo emiratí abre una disputa judicial en Argentina",
-      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261128-e",
-      "representative_source": "France 24",
-      "topic": "Instituciones y gobierno",
-      "event_type": "INSTITUTIONAL_CRISIS",
-      "geography": {
-        "group": "América Latina",
-        "country": "Argentina / América Latina"
-      },
-      "relevance": {
-        "score": 62.9,
-        "level": "MEDIA-ALTA",
-        "editorial_utility": 74.9
-      },
-      "selection": {
-        "reason": "PML 62.9; aporta diversidad temática; aporta diversidad geográfica; nuevo tipo de evento",
-        "tier": "STRICT",
-        "strict_eligible": true,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "France 24"
-      },
-      "first_seen": "2026-11-28T01:05:42-0300",
-      "last_seen": "2026-11-28T01:05:42-0300",
-      "entities": "argentina",
-      "event_terms": "judicial",
-      "analysis": {
-        "summary": "Un decreto del gobernador de la provincia de Santa Cruz habilitó, por única vez, la venta de 21 hectáreas dentro de un área protegida frente al glaciar Perito Moreno a una empresa vinculada a un grupo inversor de Emiratos Árabes Unidos, que pretende construir un complejo de cabañas de lujo. Un juez federal frenó la inscripción de la venta y el caso llegó a la Corte Suprema de Argentina.",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Argentina / América Latina.",
-        "watch_next": [
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
-          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
-          null
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "france24_latam",
-          "source": "France 24",
-          "title": "La venta de tierras frente al glaciar Perito Moreno a un grupo emiratí abre una disputa judicial en Argentina",
-          "description": "Un decreto del gobernador de la provincia de Santa Cruz habilitó, por única vez, la venta de 21 hectáreas dentro de un área protegida frente al glaciar Perito Moreno a una empresa vinculada a un grupo inversor de Emiratos Árabes Unidos, que pretende construir un complejo de cabañas de lujo. Un juez federal frenó la inscripción de la venta y el caso llegó a la Corte Suprema de Argentina.",
-          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261128-e",
-          "image_url": "https://s.france24.com/media/display/7f6ab9f2-e044-11ed-9470-005056bf30b7/w:1024/p:16x9/de26af97be2838ce6b7edde7ff58cc3e683f1614.jpg",
-          "published_raw": "Sat, 28 Nov 2026 04:05:42 GMT",
-          "published_at": "2026-11-28T01:05:42-0300",
-          "country": "Argentina",
-          "region": "América Latina",
-          "language": "es",
-          "score_institutional": 2,
-          "score_elections": 0,
-          "score_international": 0,
-          "score_conflict": 0,
-          "score_policy": 0,
-          "score_ideology": 0,
-          "score_actor": 1,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 3,
-          "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": null,
-          "decision": "ACCEPT",
-          "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-031"
-        }
-      ]
-    },
-    {
-      "position": 3,
-      "cluster_id": "PML-EVENT-013",
+      "position": 4,
+      "cluster_id": "PML-EVENT-012",
       "title": "Ecuador vota en unas elecciones locales que medirán la fuerza de Noboa frente a un correísmo sin partido",
       "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261126-ecuador-vota-en-unas-elecciones-locales-que-medir%C3%A1n-la-fuerza-de-noboa-frente-a-un-corre%C3%ADsmo-sin-partido",
       "representative_source": "France 24",
@@ -220,12 +274,12 @@
         "country": "Ecuador / América Latina"
       },
       "relevance": {
-        "score": 53.8,
-        "level": "MEDIA",
-        "editorial_utility": 60.8
+        "score": 50,
+        "level": "BAJA",
+        "editorial_utility": 62
       },
       "selection": {
-        "reason": "PML 53.8; aporta diversidad temática; nuevo tipo de evento",
+        "reason": "PML 50; aporta diversidad temática; aporta diversidad geográfica; nuevo tipo de evento",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -279,29 +333,29 @@
           "secondary_topic": "Instituciones y gobierno",
           "decision": "ACCEPT",
           "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-013"
+          "cluster_id": "PML-EVENT-012"
         }
       ]
     },
     {
-      "position": 4,
-      "cluster_id": "PML-EVENT-003",
-      "title": "AC contra Rabat: Kast pidió \"seriedad\" y \"responsabilidad\" a los diputados",
-      "url": "https://www.cooperativa.cl/noticias/pais/presidente-kast/ac-contra-rabat-kast-pidio-seriedad-y-responsabilidad-a-los-diputados/2026-11-27/191231.html",
-      "representative_source": "Cooperativa",
+      "position": 5,
+      "cluster_id": "PML-EVENT-034",
+      "title": "La venta de tierras frente al glaciar Perito Moreno a un grupo emiratí abre una disputa judicial en Argentina",
+      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261128-e",
+      "representative_source": "France 24",
       "topic": "Instituciones y gobierno",
       "event_type": "INSTITUTIONAL_CRISIS",
       "geography": {
-        "group": "Chile",
-        "country": "Chile"
+        "group": "América Latina",
+        "country": "Argentina / América Latina"
       },
       "relevance": {
-        "score": 58.5,
+        "score": 58.9,
         "level": "MEDIA",
-        "editorial_utility": 58.5
+        "editorial_utility": 56.9
       },
       "selection": {
-        "reason": "PML 58.5; aporta diversidad geográfica",
+        "reason": "PML 58.9; nuevo tipo de evento",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -309,18 +363,15 @@
       "coverage": {
         "article_count": 1,
         "source_count": 1,
-        "sources": "Cooperativa"
+        "sources": "France 24"
       },
-      "first_seen": "2026-11-27T19:12:31-0300",
-      "last_seen": "2026-11-27T19:12:31-0300",
-      "entities": [
-        "congreso",
-        "senado"
-      ],
-      "event_terms": "oposicion",
+      "first_seen": "2026-11-28T01:05:42-0300",
+      "last_seen": "2026-11-28T01:05:42-0300",
+      "entities": "argentina",
+      "event_terms": "judicial",
       "analysis": {
-        "summary": "El Presidente José Antonio Kast  pidió este viernes a los parlamentarios a actuar con \"seriedad\" y \"responsabilidad\" y rechazar \"por una amplia mayoría\"   la acusación constitucional (AC) impulsada por la oposición contra el ministro de Justicia, Fernando Rabat , cuya votación está prevista para el próximo lunes en la Cámara de Diputadas y Diputados.",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
+        "summary": "Un decreto del gobernador de la provincia de Santa Cruz habilitó, por única vez, la venta de 21 hectáreas dentro de un área protegida frente al glaciar Perito Moreno a una empresa vinculada a un grupo inversor de Emiratos Árabes Unidos, que pretende construir un complejo de cabañas de lujo. Un juez federal frenó la inscripción de la venta y el caso llegó a la Corte Suprema de Argentina.",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Argentina / América Latina.",
         "watch_next": [
           "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
           "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
@@ -330,108 +381,32 @@
       },
       "articles": [
         {
-          "source_id": "cooperativa_politica",
-          "source": "Cooperativa",
-          "title": "AC contra Rabat: Kast pidió \"seriedad\" y \"responsabilidad\" a los diputados",
-          "description": "El Presidente José Antonio Kast  pidió este viernes a los parlamentarios a actuar con \"seriedad\" y \"responsabilidad\" y rechazar \"por una amplia mayoría\"   la acusación constitucional (AC) impulsada por la oposición contra el ministro de Justicia, Fernando Rabat , cuya votación está prevista para el próximo lunes en la Cámara de Diputadas y Diputados. En un punto de prensa realizado en Osorno, el Mandatario reiteró su respaldo al secretario de Estado —cuestionado por la autorización de rebajas de condena a condenados por delitos graves , incluidos pederastas y violadores de derechos humanos , y por la opacidad de la información entregada al Poder Legislativo sobre el tema — y descartó que haya incurrido en alguna irregularidad en el ejercicio de sus funciones. \"Estoy convencido, desde el primer día, de que el ministro Rabat no ha cometido ninguna infracción legal ni constitucional y que esto es un planteamiento más bien político de un momento dado\", dijo Kast, que cuestionó que determinadas materias relacionadas con las libertades provisionales y las rebajas de condenas hayan adquirido el carácter de \"gran planteamiento político\" , a su juicio, recién en medio de la actual controversia. \"¿Qué pasa con el seguimiento de los distintos temas en el tiempo? ¿Por qué no se abordó durante años lo que se denominó la 'ley maldita' por el mismo ministro? ¿Por qué no se evaluaron con anticipación las libertades provisionales o las rebajas de condenas que realizaron los gobiernos anteriores? Y, de un momento a otro, es la ocupación y preocupación de todos \", impugnó el Presidente.  \"Pido que actuemos con seriedad. Hasta antes de la presentación de (el escándalo en) los medios de comunicación, ¿cuál era uno de los mejores ministros evaluados transversalmente por los parlamentarios? El ministro Rabat. ¿Eso cambió de un día para otro?.. Yo creo que el ministro ha hecho una gran labor y espero que todos los parlamentarios puedan objetivamente tomar una decisión el día lunes \", añadió. En esa línea, Kast reconoció las atribuciones fiscalizadoras del Congreso, entre ellas la posibilidad de interpelar ministros, constituir comisiones investigadoras y presentar acusaciones constitucionales. Sin embargo, insistió: \"Pedimos seriedad y responsabilidad en las acciones que se realizan\". \" Espero que el lunes esto sea rechazado por una amplia mayoría de parlamentarios y volvamos a poner el foco en lo que de verdad es importante : la seguridad de los niños, la seguridad de las personas más vulnerables, seguir avanzando en los índices de seguridad que hemos logrado\", exhortó. Al respecto, mencionó proyectos relacionados con la inmigración irregular y el combate al crimen organizado que, aseguró, podrían haber avanzado mientras se desarrolla la controversia en torno al titular de Justicia. \" Podríamos haber avanzado con el tema de la inmigración irregular, podríamos haber avanzado con el combate al crimen organizado, podríamos tener otras leyes que están detenidas en alguna comisión \", reprochó el Mandatario. En términos parlamentarios, la AC requiere el voto favorable de la mayoría de los diputados presentes en la Sala para ser aprobada. Así, si asisten los 155 integrantes de la Cámara , el libelo necesitará al menos 78 votos a favor para avanzar al Senado. Sin embargo, el escenario está marcado por la incertidumbre en torno a la asistencia y definición de los parlamentarios del Partido de la Gente (PDG) , cuyos 14 diputados podrían resultar determinantes.",
-          "url": "https://www.cooperativa.cl/noticias/pais/presidente-kast/ac-contra-rabat-kast-pidio-seriedad-y-responsabilidad-a-los-diputados/2026-11-27/191231.html",
-          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261127/imag/foto_0000000220261127191231.jpg",
-          "published_raw": "Fri, 27 Nov 2026 19:12:31 -0300",
-          "published_at": "2026-11-27T19:12:31-0300",
-          "country": "Chile",
-          "region": "Chile",
-          "language": "es",
-          "score_institutional": 8,
-          "score_elections": 1,
-          "score_international": 0,
-          "score_conflict": 2,
-          "score_policy": 0,
-          "score_ideology": 0,
-          "score_actor": 5,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 16,
-          "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Conflictos y seguridad",
-          "decision": "ACCEPT",
-          "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-003"
-        }
-      ]
-    },
-    {
-      "position": 5,
-      "cluster_id": "PML-EVENT-022",
-      "title": "Los hombres de Alberto Fujimori regresan al corazón del poder en Perú",
-      "url": "https://elpais.com/america/2026-11-28/los-hombres-de-alberto-fujimori-regresan-al-corazon-del-poder-en-peru.html",
-      "representative_source": "EL PAÍS",
-      "topic": "Instituciones y gobierno",
-      "event_type": "GENERAL_POLITICAL_EVENT",
-      "geography": {
-        "group": "América Latina",
-        "country": "No identificado / América Latina"
-      },
-      "relevance": {
-        "score": 57.3,
-        "level": "MEDIA",
-        "editorial_utility": 52.3
-      },
-      "selection": {
-        "reason": "PML 57.3; fallback editorial controlado; diversidad relajada para completar el brief",
-        "tier": "FALLBACK",
-        "strict_eligible": false,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "EL PAÍS"
-      },
-      "first_seen": "2026-11-28T06:30:00-0300",
-      "last_seen": "2026-11-28T06:30:00-0300",
-      "entities": [],
-      "event_terms": [
-        "eleccion",
-        "crisis"
-      ],
-      "analysis": {
-        "summary": "La presidenta Keiko Fujimori recurre a dos exministros y al antiguo estratega electoral de su padre en momentos en que cae su popularidad y persiste la crisis de seguridad",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / América Latina.",
-        "watch_next": [
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
-          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
-          null
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "elpais_america",
-          "source": "EL PAÍS",
-          "title": "Los hombres de Alberto Fujimori regresan al corazón del poder en Perú",
-          "description": "La presidenta Keiko Fujimori recurre a dos exministros y al antiguo estratega electoral de su padre en momentos en que cae su popularidad y persiste la crisis de seguridad",
-          "url": "https://elpais.com/america/2026-11-28/los-hombres-de-alberto-fujimori-regresan-al-corazon-del-poder-en-peru.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/5GLLH2CPJ5COXKAMPOYXNZPKUM.jpg?auth=a35bf6cfc6cb3d14afc4298e0647288be8f64951b0b0bc1dbc4bfd4eda0fa8e4",
-          "published_raw": "Sat, 28 Nov 2026 09:30:00 GMT",
-          "published_at": "2026-11-28T06:30:00-0300",
-          "country": "No identificado",
+          "source_id": "france24_latam",
+          "source": "France 24",
+          "title": "La venta de tierras frente al glaciar Perito Moreno a un grupo emiratí abre una disputa judicial en Argentina",
+          "description": "Un decreto del gobernador de la provincia de Santa Cruz habilitó, por única vez, la venta de 21 hectáreas dentro de un área protegida frente al glaciar Perito Moreno a una empresa vinculada a un grupo inversor de Emiratos Árabes Unidos, que pretende construir un complejo de cabañas de lujo. Un juez federal frenó la inscripción de la venta y el caso llegó a la Corte Suprema de Argentina.",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261128-e",
+          "image_url": "https://s.france24.com/media/display/7f6ab9f2-e044-11ed-9470-005056bf30b7/w:1024/p:16x9/de26af97be2838ce6b7edde7ff58cc3e683f1614.jpg",
+          "published_raw": "Sat, 28 Nov 2026 04:05:42 GMT",
+          "published_at": "2026-11-28T01:05:42-0300",
+          "country": "Argentina",
           "region": "América Latina",
           "language": "es",
-          "score_institutional": 1,
-          "score_elections": 1,
+          "score_institutional": 2,
+          "score_elections": 0,
           "score_international": 0,
-          "score_conflict": 1,
+          "score_conflict": 0,
           "score_policy": 0,
           "score_ideology": 0,
           "score_actor": 1,
           "score_noise": 0,
           "score_accident": 0,
-          "political_evidence": 4,
+          "political_evidence": 3,
           "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Elecciones y opinión pública",
+          "secondary_topic": null,
           "decision": "ACCEPT",
           "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-022"
+          "cluster_id": "PML-EVENT-034"
         }
       ]
     }
@@ -444,25 +419,25 @@
     "stories": [
       {
         "position": 1,
-        "cluster_id": "PML-EVENT-009",
-        "title": "Diputado PDG ve en la AC contra Rabat la chance de mostrar \"que somos distintos a la política tradicional\"",
+        "cluster_id": "PML-EVENT-003",
+        "title": "UDI busca incluir a libertarios en nueva instancia de coordinación oficialista en el Congreso",
         "topic": "Instituciones y gobierno",
         "event_type": "GENERAL_POLITICAL_EVENT",
         "representative_source": "Cooperativa",
-        "url": "https://www.cooperativa.cl/noticias/pais/politica/pdg/diputado-pdg-ve-en-la-ac-contra-rabat-la-chance-de-mostrar-que-somos/2026-11-28/084805.html",
+        "url": "https://www.cooperativa.cl/noticias/pais/politica/udi/udi-busca-incluir-a-libertarios-en-nueva-instancia-de-coordinacion/2026-11-28/130906.html",
         "geography": {
           "country": "Chile",
           "region": "Chile"
         },
         "relevance": {
-          "score": 54.8,
+          "score": 53.2,
           "level": "MEDIA",
           "components": {
-            "political_impact": 50,
-            "freshness": 100,
+            "political_impact": 54,
+            "freshness": 88,
             "source_count": 30,
             "geographic_scope": 40,
-            "continuity": 28
+            "continuity": 30
           }
         },
         "coverage": {
@@ -470,18 +445,18 @@
           "source_count": 1,
           "sources": "Cooperativa"
         },
-        "first_seen": "2026-11-28T08:48:05-0300",
-        "last_seen": "2026-11-28T08:48:05-0300",
+        "first_seen": "2026-11-28T13:09:06-0300",
+        "last_seen": "2026-11-28T13:09:06-0300",
         "articles": [
           {
             "source_id": "cooperativa_politica",
             "source": "Cooperativa",
-            "title": "Diputado PDG ve en la AC contra Rabat la chance de mostrar \"que somos distintos a la política tradicional\"",
-            "description": "El diputado PDG Fabián Ossandón abordó en Cooperativa la votación que la Sala de la Cámara Baja realizará el lunes para aprobar o rechazar la acusación constitucional contra el ministro de Justicia, Fernando Rabat;   instancia que ve como \"el momento de demostrar\" que el partido \"es distinto a la política tradicional\". \"Somos la tienda que llegó a diferenciarse de las disputas políticas de izquierda y derecha. Somos el colectivo del sentido común, de la clase media y de la clase media emergente, que viene a proteger a los más vulnerables y, con mayor razón, somos el que debe marcar un antes y un después cuando se enfrentan a una AC en un tema tan sensible para la inmensa mayoría de chilenos y chilenas, que tiene relación con los abusos y violaciones que sufrieron niños, niñas y adolescentes\", reivindicó. En ese sentido, Ossandón manifestó esperar que su bancada -que este domingo a las 22:00 horas realizará su última reunión para definir su postura frente al libelo- \"vote de manera unida, coordinada, escuchando a la gente, respaldando a las víctimas y sus familias\". [Lea también]  Timonel PDG defendió certificado médico de Parisi y no descartó que vote en la AC contra Rabat \"Hemos tenido distintas discusiones y han sido, a veces, largas jornadas de análisis y de reflexión para entender tanto lo jurídico como el rol político que cumplimos al momento de representar a la gente que nos eligió (...).  La gente hoy dice que el ministro Rabat no debería seguir en su cargo (...), por lo que creo que hay varios antecedentes que deberían ir en la línea de respaldar la AC\", dijo el diputado. Por ello, hablando a título personal, \"es el momento de demostrar que somos distintos a la política tradicional y espero que eso se traduzca en la votación favorable contra el ministro Rabat el lunes en este libelo acusatorio\", señaló.",
-            "url": "https://www.cooperativa.cl/noticias/pais/politica/pdg/diputado-pdg-ve-en-la-ac-contra-rabat-la-chance-de-mostrar-que-somos/2026-11-28/084805.html",
-            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261128/imag/foto_0000000220261128084805.png",
-            "published_raw": "Sat, 28 Nov 2026 08:48:05 -0300",
-            "published_at": "2026-11-28T08:48:05-0300",
+            "title": "UDI busca incluir a libertarios en nueva instancia de coordinación oficialista en el Congreso",
+            "description": "La jefa de bancada de diputadas y diputados de la UDI, Flor Weisse , junto al diputado Eduardo Cretton , anunciaron que, tras la votación de la acusación constitucional contra el ministro de Justicia, Fernando Rabat , comenzarán a promover una nueva instancia de coordinación política y legislativa oficialista, con la intención de integrar al Partido Nacional Libertario (PNL) . Los parlamentarios calificaron de \"indispensable\" que los jefes de cada bancada se reúnan paralelamente en el Congreso, no solo con el objetivo de discutir asuntos legislativos, sino que también para actuar de manera coordinada en materia política, publicó Emol . Asimismo, ven una posibilidad de enfrentar la izquierda de manera cohesionada, especialmente en el marco del \"caso Firmas\" , que tiene al PPD y al Partido Socialista con diferencias, y la posibilidad de que se rechace el juicio político contra Rabat. \"El comité político de los lunes en La Moneda no es suficiente, no tanto porque existan fuerzas que no participan de ese espacio, sino porque las dinámicas, decisiones y desafíos que enfrentamos a diario en el Congreso son muy distintos a los del Ejecutivo y quieren un trabajo conjunto entre quienes compartimos las mismas ideas y objetivos\", sostuvieron los diputados UDI. De esa forma, plantearon que \"una vez concluida la acusación contra el ministro Rabat, vamos a promover la creación de esta instancia y esperamos que todas las bancadas del sector se adhieran \". \"Es evidente que la extrema izquierda es la que hoy está tocando la música en la oposición y que los partidos más moderados se han dejado arrastrar por ella (...) Frente a ese nivel de intransigencia y obstruccionismo , cobra aún mayor relevancia que todas las fuerzas que estuvimos detrás del Rechazo del 4 de septiembre actuemos con madurez y responsabilidad política \", aseveraron. Igualmente, repararon que el trabajo en conjunto no significa renunciar a las diferencias que existen entre las fuerzas de la derecha: \" Compartimos una responsabilidad política que está por encima de los intereses particulares de cada partido. En este momento, actuar de manera coordinada ya ni siquiera es una opción, sino una obligación si queremos enfrentar a una oposición que está empecinada a ver fracasar al país\".",
+            "url": "https://www.cooperativa.cl/noticias/pais/politica/udi/udi-busca-incluir-a-libertarios-en-nueva-instancia-de-coordinacion/2026-11-28/130906.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261128/imag/foto_0000000220261128130906.jpg",
+            "published_raw": "Sat, 28 Nov 2026 13:09:06 -0300",
+            "published_at": "2026-11-28T13:09:06-0300",
             "country": "Chile",
             "region": "Chile",
             "language": "es",
@@ -490,16 +465,16 @@
             "score_international": 0,
             "score_conflict": 0,
             "score_policy": 0,
-            "score_ideology": 2,
-            "score_actor": 3,
+            "score_ideology": 4,
+            "score_actor": 4,
             "score_noise": 0,
             "score_accident": 0,
-            "political_evidence": 10,
+            "political_evidence": 13,
             "primary_topic": "Instituciones y gobierno",
             "secondary_topic": "Ideología y competencia política",
             "decision": "ACCEPT",
             "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-009"
+            "cluster_id": "PML-EVENT-003"
           }
         ],
         "article_count": 1,
@@ -510,7 +485,7 @@
             "Estado e instituciones",
             "Congreso y proceso legislativo"
           ],
-          "chile_utility": 75.8
+          "chile_utility": 74.2
         },
         "repeated_in_general_top5": false
       },
@@ -527,11 +502,11 @@
           "region": "Chile"
         },
         "relevance": {
-          "score": 55.5,
+          "score": 52.5,
           "level": "MEDIA",
           "components": {
             "political_impact": 51,
-            "freshness": 100,
+            "freshness": 88,
             "source_count": 30,
             "geographic_scope": 40,
             "continuity": 32
@@ -579,31 +554,31 @@
         "political_science_fit": {
           "bonus": 9,
           "labels": "Economía y políticas públicas",
-          "chile_utility": 64.5
+          "chile_utility": 61.5
         },
         "repeated_in_general_top5": false
       },
       {
         "position": 3,
-        "cluster_id": "PML-EVENT-008",
-        "title": "Diputada Zandra Parisi está hospitalizada",
+        "cluster_id": "PML-EVENT-004",
+        "title": "Diputado PDG ve en la AC contra Rabat la chance de mostrar \"que somos distintos a la política tradicional\"",
         "topic": "Instituciones y gobierno",
         "event_type": "GENERAL_POLITICAL_EVENT",
         "representative_source": "Cooperativa",
-        "url": "https://www.cooperativa.cl/noticias/pais/politica/pdg/diputada-zandra-parisi-esta-hospitalizada/2026-11-27/180140.html",
+        "url": "https://www.cooperativa.cl/noticias/pais/politica/pdg/diputado-pdg-ve-en-la-ac-contra-rabat-la-chance-de-mostrar-que-somos/2026-11-28/084805.html",
         "geography": {
           "country": "Chile",
           "region": "Chile"
         },
         "relevance": {
-          "score": 51,
-          "level": "BAJA",
+          "score": 52,
+          "level": "MEDIA",
           "components": {
-            "political_impact": 52,
-            "freshness": 80,
+            "political_impact": 50,
+            "freshness": 88,
             "source_count": 30,
             "geographic_scope": 40,
-            "continuity": 34
+            "continuity": 30
           }
         },
         "coverage": {
@@ -611,36 +586,36 @@
           "source_count": 1,
           "sources": "Cooperativa"
         },
-        "first_seen": "2026-11-27T18:01:40-0300",
-        "last_seen": "2026-11-27T18:01:40-0300",
+        "first_seen": "2026-11-28T08:48:05-0300",
+        "last_seen": "2026-11-28T08:48:05-0300",
         "articles": [
           {
             "source_id": "cooperativa_politica",
             "source": "Cooperativa",
-            "title": "Diputada Zandra Parisi está hospitalizada",
-            "description": "La Clínica Santa María informó este viernes por la tarde que la diputada Zandra Parisi (Partido de la Gente) se encuentra hospitalizada en sus dependencias , donde permanece bajo evaluación y observación médica. La situación se conoce en medio de la controversia que involucra a la parlamentaria por el 12° Distrito por su licencia médica , tema que ha generado cuestionamientos y declaraciones desde su partido. \"Clínica Santa María informa que la diputada, Sra. Zandra Parisi, se encuentra hospitalizada en la institución, donde permanece en estudio y observación por parte del equipo médico \", señaló el recinto asistencial en el único párrafo de su comunicado. La hospitalización de Parisi se produce en medio de la controversia por una licencia médica de 14 días que presentó ante la Cámara de Diputadas y Diputados, justificada por una intervención odontológica de urgencia tras una infección asociada a un implante dental instalado el 30 de octubre. La noche del jueves, el odontólogo Francisco Valdés , implantólogo bucomaxilofacial, difundió una declaración en la que negó la autoría del certificado médico y denunció que su firma fue incorporada al documento sin su autorización , anunciando acciones legales ante el Ministerio Público. Ver esta publicación en Instagram Una publicación compartida por Cooperativa (@cooperativa) Frente a los cuestionamientos, la presidenta del PDG, Denisse Catalán , defendió la legitimidad del certificado y sostuvo que la atención odontológica de urgencia a la que fue sometida la diputada se realizó bajo supervisión telemática de su médico tratante. Asimismo, indicó que Parisi mantiene la disposición de asistir a la Cámara para participar en la votación de la acusación constitucional contra el ministro de Justicia, Fernando Rabat , programada para el lunes 30 de noviembre, dependiendo de su evolución médica. En el ámbito judicial, la Fiscalía Oriente abrió una investigación de oficio para esclarecer eventuales delitos relacionados con la emisión y utilización del documento, incluyendo una posible falsificación.",
-            "url": "https://www.cooperativa.cl/noticias/pais/politica/pdg/diputada-zandra-parisi-esta-hospitalizada/2026-11-27/180140.html",
-            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261127/imag/foto_0000001320261127180140.jpg",
-            "published_raw": "Fri, 27 Nov 2026 18:01:40 -0300",
-            "published_at": "2026-11-27T18:01:40-0300",
+            "title": "Diputado PDG ve en la AC contra Rabat la chance de mostrar \"que somos distintos a la política tradicional\"",
+            "description": "El diputado PDG Fabián Ossandón abordó en Cooperativa la votación que la Sala de la Cámara Baja realizará el lunes para aprobar o rechazar la acusación constitucional contra el ministro de Justicia, Fernando Rabat;   instancia que ve como \"el momento de demostrar\" que el partido \"es distinto a la política tradicional\". \"Somos la tienda que llegó a diferenciarse de las disputas políticas de izquierda y derecha. Somos el colectivo del sentido común, de la clase media y de la clase media emergente, que viene a proteger a los más vulnerables y, con mayor razón, somos el que debe marcar un antes y un después cuando se enfrentan a una AC en un tema tan sensible para la inmensa mayoría de chilenos y chilenas, que tiene relación con los abusos y violaciones que sufrieron niños, niñas y adolescentes\", reivindicó. En ese sentido, Ossandón manifestó esperar que su bancada -que este domingo a las 22:00 horas realizará su última reunión para definir su postura frente al libelo- \"vote de manera unida, coordinada, escuchando a la gente, respaldando a las víctimas y sus familias\". [Lea también]  Timonel PDG defendió certificado médico de Parisi y no descartó que vote en la AC contra Rabat \"Hemos tenido distintas discusiones y han sido, a veces, largas jornadas de análisis y de reflexión para entender tanto lo jurídico como el rol político que cumplimos al momento de representar a la gente que nos eligió (...).  La gente hoy dice que el ministro Rabat no debería seguir en su cargo (...), por lo que creo que hay varios antecedentes que deberían ir en la línea de respaldar la AC\", dijo el diputado. Por ello, hablando a título personal, \"es el momento de demostrar que somos distintos a la política tradicional y espero que eso se traduzca en la votación favorable contra el ministro Rabat el lunes en este libelo acusatorio\", señaló. UDI espera que diputados indecisos se abstengan y RN apunta a \"decisión individual\" Mientras que Libertarios también buscará votar el documento en bloque, desde Chile Vamos esperan que sus diputados indecisos opten por la abstención. \"Más que ver una disposición a aprobar o no, veo una reflexión seria en nuestro sector. Compartimos la preocupación por el fondo y la gravedad del asunto, pero también se debe acreditar infracciones constitucionales concretas\", dijo el parlamentario RN Eduardo Durán. \"Sobre abstenerse o no, es una decisión estrictamente individual. Cada diputado deberá ponderar los antecedentes en su mérito\", agregó. En una defensa más férrea, la diputada UDI Flor Weisse afirmó que desde su bancada están \"convencidos de que no hay infracción a la Constitución. Esperamos que los votos sean todos en coincidencia con lo que hoy día estamos planteando y no se apoye esta acusación constitucional\". \"Ahora, la abstención también es una de las formas en que se puede votar, pero lo que esperamos es que no haya ningún voto a favor de la acusación constitucional en la UDI\", señaló. Oposición: Abstenerse es igual a rechazar y, por ende, salvar a Rabat En tanto, desde la oposición, la  diputada y jefa de bancada del PPD, Andrea Parra,  manifestó que \"abstenerse es salvar al ministro Rabat: es igual a rechazar la acusación\". \"Como parlamentarios debemos estar a la altura de lo que nos está exigiendo la ciudadanía. Aquí hay dos caminos: quienes estamos del lado de las víctimas y de los niños, niñas y adolescentes y sus familias, y quienes están del lado de los victimarios: violadores, abusadores y pederastas. Abstenerse es salvar al ministro Rabat: es igual a rechazar la acusación\", dijo. La diputada FA Emilia Schneider coincidió en que la votación de la AC \"no se trata de una pelea entre el oficialismo y la oposición, ni tampoco solamente de interpretaciones jurídicas. Esto se trata de las víctimas y sus familias, que buscan justicia, y abstenerse o rechazar es lo mismo\".",
+            "url": "https://www.cooperativa.cl/noticias/pais/politica/pdg/diputado-pdg-ve-en-la-ac-contra-rabat-la-chance-de-mostrar-que-somos/2026-11-28/084805.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261128/imag/foto_0000000220261128084805.png",
+            "published_raw": "Sat, 28 Nov 2026 08:48:05 -0300",
+            "published_at": "2026-11-28T08:48:05-0300",
             "country": "Chile",
             "region": "Chile",
             "language": "es",
-            "score_institutional": 6,
+            "score_institutional": 4,
             "score_elections": 1,
             "score_international": 0,
             "score_conflict": 0,
             "score_policy": 0,
-            "score_ideology": 0,
-            "score_actor": 4,
+            "score_ideology": 2,
+            "score_actor": 5,
             "score_noise": 0,
             "score_accident": 0,
-            "political_evidence": 11,
+            "political_evidence": 12,
             "primary_topic": "Instituciones y gobierno",
-            "secondary_topic": "Elecciones y opinión pública",
+            "secondary_topic": "Ideología y competencia política",
             "decision": "ACCEPT",
             "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-008"
+            "cluster_id": "PML-EVENT-004"
           }
         ],
         "article_count": 1,
@@ -651,7 +626,7 @@
             "Estado e instituciones",
             "Congreso y proceso legislativo"
           ],
-          "chile_utility": 72
+          "chile_utility": 73
         },
         "repeated_in_general_top5": false
       }
@@ -659,52 +634,48 @@
   },
   "topics": [
     {
-      "topic": "Relaciones internacionales",
-      "event_count": 1,
-      "maximum_relevance": 64.1,
-      "leading_story": "Costa Rica desata una tormenta diplomática tras denegar la entrada de la relatora de la ONU Francesca Albanese"
+      "topic": "Conflictos y seguridad",
+      "event_count": 4,
+      "maximum_relevance": 65.1,
+      "leading_story": "El ejército israelí mata a dos guardas de seguridad en un ataque a una clínica de Médicos sin Fronteras en Gaza"
     },
     {
       "topic": "Instituciones y gobierno",
-      "event_count": 29,
-      "maximum_relevance": 62.9,
-      "leading_story": "La venta de tierras frente al glaciar Perito Moreno a un grupo emiratí abre una disputa judicial en Argentina"
+      "event_count": 30,
+      "maximum_relevance": 62.2,
+      "leading_story": "Mirosevic impulsa sanciones económicas para parlamentarios por faltas a la ética"
+    },
+    {
+      "topic": "Relaciones internacionales",
+      "event_count": 2,
+      "maximum_relevance": 58.8,
+      "leading_story": "Francesca Albanese, relatora de la ONU: “Acusarme de terrorista es una declaración de guerra a mi mandato y a mi reputación”"
     },
     {
       "topic": "Economía y políticas públicas",
       "event_count": 1,
-      "maximum_relevance": 55.5,
+      "maximum_relevance": 52.5,
       "leading_story": "Caso Firmas: Provoste insta a formar \"acuerdos más grandes, no tinterilladas ni triunfos precarios\""
     },
     {
       "topic": "Elecciones y opinión pública",
-      "event_count": 4,
-      "maximum_relevance": 53.9,
-      "leading_story": "De Broncano con Abascal a los zapatos de María Casado en el atril: los 13 momentos televisivos que han marcado esta campaña electoral"
+      "event_count": 3,
+      "maximum_relevance": 50,
+      "leading_story": "Ecuador vota en unas elecciones locales que medirán la fuerza de Noboa frente a un correísmo sin partido"
     },
     {
       "topic": "Ideología y competencia política",
       "event_count": 2,
-      "maximum_relevance": 42.8,
+      "maximum_relevance": 39.8,
       "leading_story": "Voto útil con todas las encuestas: Las opciones de izquierda y derecha en cada provincia"
-    },
-    {
-      "topic": "Conflictos y seguridad",
-      "event_count": 3,
-      "maximum_relevance": 36.9,
-      "leading_story": "El mundo no se pone de acuerdo sobre los robots asesinos: “Pueden acelerar una escalada de la violencia”"
     }
   ],
   "changes_since_yesterday": {
-    "status": "available",
-    "data": {
-      "entered_top5": ["PML-EVENT-028", "PML-EVENT-031", "PML-EVENT-013", "PML-EVENT-022"],
-      "exited_top5": ["PML-EVENT-010", "PML-EVENT-025", "PML-EVENT-017", "PML-EVENT-014"],
-      "retained_top5": "PML-EVENT-003"
-    }
+    "status": "not_available",
+    "data": []
   },
   "sources": {
-    "representative_sources": ["EL PAÍS", "France 24", "Cooperativa"],
+    "representative_sources": ["EL PAÍS", "Cooperativa", "France 24"],
     "source_count": 3
   },
   "system": {
