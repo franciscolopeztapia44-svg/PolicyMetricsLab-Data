@@ -4,51 +4,200 @@
     "version": "0.2.4",
     "status": "validated",
     "date": "2026-11-29",
-    "data_latest_timestamp": "2026-11-29T12:36:06-0300",
-    "data_age_hours": 1.9,
-    "generated_at": "2026-11-29T14:30:29-0300",
+    "data_latest_timestamp": "2026-11-29T20:42:17-0300",
+    "data_age_hours": 0.1,
+    "generated_at": "2026-11-29T20:49:57-0300",
     "timezone": "America/Santiago",
     "relevance_model": "PML Relevance Score v0.3.1",
     "selector_model": "PML Top Stories Selector v0.1",
     "chile_selector_model": "PML Chile Political Science Selector v0.1",
     "top_diversity_fallback": false,
-    "editorial_topic_diversity_met": true
+    "editorial_topic_diversity_met": false
   },
   "summary": {
     "headline": "Panorama Político Diario",
-    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 38 eventos políticos rankeados. El principal evento se concentra en No identificado y pertenece al eje de Relaciones internacionales.",
-    "diversity": "La selección cubre 3 temas, 2 áreas geográficas y 4 tipos de evento político.",
+    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 40 eventos políticos rankeados. El principal evento se concentra en No identificado y pertenece al eje de Instituciones y gobierno.",
+    "diversity": "La selección cubre 1 temas, 3 áreas geográficas y 4 tipos de evento político.",
     "why_it_matters": null
   },
   "metrics": {
     "key_stories": 5,
-    "ranked_events": 38,
-    "topics": 3,
-    "geographies": 2,
+    "ranked_events": 40,
+    "topics": 1,
+    "geographies": 3,
     "representative_sources": 3,
-    "average_top5_relevance": 54.6,
-    "maximum_relevance": 57.1
+    "average_top5_relevance": 58,
+    "maximum_relevance": 64.9
   },
   "top_stories": [
     {
       "position": 1,
-      "cluster_id": "PML-EVENT-019",
-      "title": "Francesca Albanese, relatora de la ONU: “Acusarme de terrorista es una declaración de guerra a mi mandato y a mi reputación”",
-      "url": "https://elpais.com/america/2026-11-28/francesca-albanese-relatora-de-la-onu-acusarme-de-terrorista-es-una-declaracion-de-guerra-a-mi-mandato-y-a-mi-reputacion.html",
+      "cluster_id": "PML-EVENT-029",
+      "title": "Resultados de las elecciones generales 29N, en directo | Feijóo: “Además de ganar las elecciones, hemos conseguido derribar el muro”",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
       "representative_source": "EL PAÍS",
-      "topic": "Relaciones internacionales",
+      "topic": "Instituciones y gobierno",
+      "event_type": "ELECTORAL_EVENT",
+      "geography": {
+        "group": "No identificado",
+        "country": "No identificado / Internacional"
+      },
+      "relevance": {
+        "score": 64.9,
+        "level": "MEDIA-ALTA",
+        "editorial_utility": 64.9
+      },
+      "selection": {
+        "reason": "PML 64.9",
+        "tier": "STRICT",
+        "strict_eligible": true,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "EL PAÍS"
+      },
+      "first_seen": "2026-11-29T20:42:17-0300",
+      "last_seen": "2026-11-29T20:42:17-0300",
+      "entities": [],
+      "event_terms": [],
+      "analysis": {
+        "summary": "Pedro Sánchez: “Cuando enciendan la motosierra, nos tendrán enfrente” | Abascal: “Misión cumplida, se va Sánchez porque lo hemos echado” | Rufián: “Es una buena noche para ERC, pero una mala noche para la democracia” | Con el 99,7% del voto escrutado, los populares obtienen 132 diputados, por 116 del PSOE, 52 de Vox, 11 de ERC y 10 de Frente Amplio",
+        "why_it_matters": "Es relevante porque forma parte de un proceso electoral y puede afectar su calendario, reglas, candidaturas, alianzas o resultados oficiales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / Internacional.",
+        "watch_next": [
+          "Anuncios oficiales sobre calendario, candidaturas, reglas o resultados del proceso electoral.",
+          "Decisiones de autoridades electorales o judiciales que modifiquen aspectos formales del proceso.",
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "elpais_america",
+          "source": "EL PAÍS",
+          "title": "Resultados de las elecciones generales 29N, en directo | Feijóo: “Además de ganar las elecciones, hemos conseguido derribar el muro”",
+          "description": "Pedro Sánchez: “Cuando enciendan la motosierra, nos tendrán enfrente” | Abascal: “Misión cumplida, se va Sánchez porque lo hemos echado” | Rufián: “Es una buena noche para ERC, pero una mala noche para la democracia” | Con el 99,7% del voto escrutado, los populares obtienen 132 diputados, por 116 del PSOE, 52 de Vox, 11 de ERC y 10 de Frente Amplio",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/7G3OCU5IUJEHVF62QA55CDS4VU.jpg?auth=c20806f96eafcf124b767f4d65aeaae13b27b27ccbac3691c630381bd1ab1003",
+          "published_raw": "Sun, 29 Nov 2026 23:42:17 GMT",
+          "published_at": "2026-11-29T20:42:17-0300",
+          "country": "No identificado",
+          "region": "Internacional",
+          "language": "es",
+          "score_institutional": 1,
+          "score_elections": 1,
+          "score_international": 0,
+          "score_conflict": 0,
+          "score_policy": 0,
+          "score_ideology": 0,
+          "score_actor": 1,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 3,
+          "primary_topic": "Instituciones y gobierno",
+          "secondary_topic": "Elecciones y opinión pública",
+          "decision": "ACCEPT",
+          "filter_confidence": "medium",
+          "cluster_id": "PML-EVENT-029"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "cluster_id": "PML-EVENT-026",
+      "title": "Trump, sobre la derrota electoral de Pedro Sánchez: “Ha hecho un trabajo terrible, merece perder. Es una gran noticia”",
+      "url": "https://elpais.com/us/2026-11-29/trump-sobre-la-derrota-electoral-de-pedro-sanchez-ha-hecho-muy-mal-trabajo-merece-perder.html",
+      "representative_source": "EL PAÍS",
+      "topic": "Instituciones y gobierno",
+      "event_type": "ELECTORAL_EVENT",
+      "geography": {
+        "group": "Estados Unidos",
+        "country": "No identificado / Internacional"
+      },
+      "relevance": {
+        "score": 63.9,
+        "level": "MEDIA-ALTA",
+        "editorial_utility": 63.9
+      },
+      "selection": {
+        "reason": "PML 63.9; aporta diversidad geográfica",
+        "tier": "STRICT",
+        "strict_eligible": true,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "EL PAÍS"
+      },
+      "first_seen": "2026-11-29T18:51:35-0300",
+      "last_seen": "2026-11-29T18:51:35-0300",
+      "entities": "trump",
+      "event_terms": [
+        "eleccion",
+        "aranceles"
+      ],
+      "analysis": {
+        "summary": "El presidente de EE UU aplaude la caída del socialista español, con el que chocó en asuntos como la inmigración, el gasto en defensa y los aranceles",
+        "why_it_matters": "Es relevante porque forma parte de un proceso electoral y puede afectar su calendario, reglas, candidaturas, alianzas o resultados oficiales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / Internacional.",
+        "watch_next": [
+          "Anuncios oficiales sobre calendario, candidaturas, reglas o resultados del proceso electoral.",
+          "Decisiones de autoridades electorales o judiciales que modifiquen aspectos formales del proceso.",
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "elpais_america",
+          "source": "EL PAÍS",
+          "title": "Trump, sobre la derrota electoral de Pedro Sánchez: “Ha hecho un trabajo terrible, merece perder. Es una gran noticia”",
+          "description": "El presidente de EE UU aplaude la caída del socialista español, con el que chocó en asuntos como la inmigración, el gasto en defensa y los aranceles",
+          "url": "https://elpais.com/us/2026-11-29/trump-sobre-la-derrota-electoral-de-pedro-sanchez-ha-hecho-muy-mal-trabajo-merece-perder.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/5RHKHVZGNZBQDDJTB7TLRAUT5Q.jpg?auth=9eb322cd377054b87cd59f29415ddbb334a71a8b7d57f2ef67b6af3db07bdbf0",
+          "published_raw": "Sun, 29 Nov 2026 21:51:35 GMT",
+          "published_at": "2026-11-29T18:51:35-0300",
+          "country": "No identificado",
+          "region": "Internacional",
+          "language": "es",
+          "score_institutional": 1,
+          "score_elections": 1,
+          "score_international": 0,
+          "score_conflict": 0,
+          "score_policy": 0,
+          "score_ideology": 1,
+          "score_actor": 1,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 4,
+          "primary_topic": "Instituciones y gobierno",
+          "secondary_topic": "Elecciones y opinión pública",
+          "decision": "ACCEPT",
+          "filter_confidence": "medium",
+          "cluster_id": "PML-EVENT-026"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "cluster_id": "PML-EVENT-030",
+      "title": "La derecha copa todas las capas de poder institucional: el Gobierno de España, 11 autonomías y 12 de las 20 ciudades más pobladas",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/la-derecha-copa-todas-las-capas-de-poder-institucional-el-gobierno-de-espana-11-autonomias-y-12-de-las-20-ciudades-mas-pobladas.html",
+      "representative_source": "EL PAÍS",
+      "topic": "Instituciones y gobierno",
       "event_type": "GENERAL_POLITICAL_EVENT",
       "geography": {
         "group": "No identificado",
-        "country": "No identificado / América Latina"
+        "country": "No identificado / Internacional"
       },
       "relevance": {
-        "score": 57.1,
+        "score": 56.5,
         "level": "MEDIA",
-        "editorial_utility": 57.1
+        "editorial_utility": 52.5
       },
       "selection": {
-        "reason": "PML 57.1; fallback editorial controlado",
+        "reason": "PML 56.5; fallback editorial controlado; diversidad relajada para completar el brief; nuevo tipo de evento",
         "tier": "FALLBACK",
         "strict_eligible": false,
         "selector": "PML Top Stories Selector v0.3"
@@ -58,19 +207,13 @@
         "source_count": 1,
         "sources": "EL PAÍS"
       },
-      "first_seen": "2026-11-28T20:14:38-0300",
-      "last_seen": "2026-11-28T20:14:38-0300",
-      "entities": [
-        "onu",
-        "mexico"
-      ],
-      "event_terms": [
-        "guerra",
-        "sanciones"
-      ],
+      "first_seen": "2026-11-29T20:07:04-0300",
+      "last_seen": "2026-11-29T20:07:04-0300",
+      "entities": [],
+      "event_terms": [],
       "analysis": {
-        "summary": "La relatora especial de la ONU sobre Palestina acusa en esta entrevista con EL PAÍS al llegar a Ciudad de México al Gobierno costarricense de aplicar de manera automática las sanciones que EEUU le impuso",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Relaciones internacionales y la sitúa en No identificado / América Latina.",
+        "summary": "El PP ha visto menguar su hegemonía en su espacio político con el auge de Vox, pero los resultados de las últimas elecciones generales, regionales y locales confirman un cambio de ciclo en su favor",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / Internacional.",
         "watch_next": [
           "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
           "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
@@ -82,36 +225,36 @@
         {
           "source_id": "elpais_america",
           "source": "EL PAÍS",
-          "title": "Francesca Albanese, relatora de la ONU: “Acusarme de terrorista es una declaración de guerra a mi mandato y a mi reputación”",
-          "description": "La relatora especial de la ONU sobre Palestina acusa en esta entrevista con EL PAÍS al llegar a Ciudad de México al Gobierno costarricense de aplicar de manera automática las sanciones que EEUU le impuso",
-          "url": "https://elpais.com/america/2026-11-28/francesca-albanese-relatora-de-la-onu-acusarme-de-terrorista-es-una-declaracion-de-guerra-a-mi-mandato-y-a-mi-reputacion.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/Z5NEX2WRWBFWPPHUQ6PDC6XEN4.jpg?auth=a2aab3c897590946df998df81890bbab8465dc537a7abcd2ea319e9654f69571",
-          "published_raw": "Sat, 28 Nov 2026 23:14:38 GMT",
-          "published_at": "2026-11-28T20:14:38-0300",
+          "title": "La derecha copa todas las capas de poder institucional: el Gobierno de España, 11 autonomías y 12 de las 20 ciudades más pobladas",
+          "description": "El PP ha visto menguar su hegemonía en su espacio político con el auge de Vox, pero los resultados de las últimas elecciones generales, regionales y locales confirman un cambio de ciclo en su favor",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/la-derecha-copa-todas-las-capas-de-poder-institucional-el-gobierno-de-espana-11-autonomias-y-12-de-las-20-ciudades-mas-pobladas.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/UV6XD7FHJRELRBAD4I32LHLTTE.jpg?auth=a2714dec12c4968b4ce8cabc133565407b1b503f0ed27f176c9ed0cbe97acd8b",
+          "published_raw": "Sun, 29 Nov 2026 23:07:04 GMT",
+          "published_at": "2026-11-29T20:07:04-0300",
           "country": "No identificado",
-          "region": "América Latina",
+          "region": "Internacional",
           "language": "es",
           "score_institutional": 1,
-          "score_elections": 0,
-          "score_international": 2,
-          "score_conflict": 2,
+          "score_elections": 1,
+          "score_international": 0,
+          "score_conflict": 0,
           "score_policy": 0,
-          "score_ideology": 0,
+          "score_ideology": 1,
           "score_actor": 0,
           "score_noise": 0,
           "score_accident": 0,
-          "political_evidence": 5,
-          "primary_topic": "Relaciones internacionales",
-          "secondary_topic": "Conflictos y seguridad",
+          "political_evidence": 3,
+          "primary_topic": "Instituciones y gobierno",
+          "secondary_topic": "Elecciones y opinión pública",
           "decision": "ACCEPT",
-          "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-019"
+          "filter_confidence": "medium",
+          "cluster_id": "PML-EVENT-030"
         }
       ]
     },
     {
-      "position": 2,
-      "cluster_id": "PML-EVENT-009",
+      "position": 4,
+      "cluster_id": "PML-EVENT-008",
       "title": "Mirosevic impulsa sanciones económicas para parlamentarios por faltas a la ética",
       "url": "https://www.cooperativa.cl/noticias/pais/politica/senado/mirosevic-impulsa-sanciones-economicas-para-parlamentarios-por-faltas-a/2026-11-28/145909.html",
       "representative_source": "Cooperativa",
@@ -122,12 +265,12 @@
         "country": "Chile"
       },
       "relevance": {
-        "score": 56.5,
+        "score": 54,
         "level": "MEDIA",
-        "editorial_utility": 68.5
+        "editorial_utility": 48
       },
       "selection": {
-        "reason": "PML 56.5; aporta diversidad temática; aporta diversidad geográfica; nuevo tipo de evento",
+        "reason": "PML 54; diversidad relajada para completar el brief; aporta diversidad geográfica; nuevo tipo de evento",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -184,89 +327,13 @@
           "secondary_topic": "Relaciones internacionales",
           "decision": "ACCEPT",
           "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-009"
+          "cluster_id": "PML-EVENT-008"
         }
       ]
     },
     {
-      "position": 3,
-      "cluster_id": "PML-EVENT-013",
-      "title": "Ecuador vota en unas elecciones locales que medirán la fuerza de Noboa frente a un correísmo sin partido",
-      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261126-ecuador-vota-en-unas-elecciones-locales-que-medir%C3%A1n-la-fuerza-de-noboa-frente-a-un-corre%C3%ADsmo-sin-partido",
-      "representative_source": "France 24",
-      "topic": "Elecciones y opinión pública",
-      "event_type": "ELECTORAL_EVENT",
-      "geography": {
-        "group": "América Latina",
-        "country": "Ecuador / América Latina"
-      },
-      "relevance": {
-        "score": 50,
-        "level": "BAJA",
-        "editorial_utility": 62
-      },
-      "selection": {
-        "reason": "PML 50; aporta diversidad temática; aporta diversidad geográfica; nuevo tipo de evento",
-        "tier": "STRICT",
-        "strict_eligible": true,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "France 24"
-      },
-      "first_seen": "2026-11-26T19:10:50-0300",
-      "last_seen": "2026-11-26T19:10:50-0300",
-      "entities": [],
-      "event_terms": [
-        "eleccion",
-        "oposicion"
-      ],
-      "analysis": {
-        "summary": "Más de 13,8 millones de ecuatorianos están llamados a las urnas el domingo 29 de noviembre para elegir alcaldes, prefectos y concejales. Las elecciones, adelantadas por el Consejo Nacional Electoral, serán un termómetro para el presidente Daniel Noboa, cuyo movimiento presenta por primera vez candidatos locales con la mira puesta en Quito y Guayaquil. Ante ello, aparece un correísmo sin partido propio y golpeado por la detención de varias figuras de la oposición.",
-        "why_it_matters": "Es relevante porque forma parte de un proceso electoral y puede afectar su calendario, reglas, candidaturas, alianzas o resultados oficiales. En esta edición, PML la clasifica dentro de Elecciones y opinión pública y la sitúa en Ecuador / América Latina.",
-        "watch_next": [
-          "Anuncios oficiales sobre calendario, candidaturas, reglas o resultados del proceso electoral.",
-          "Decisiones de autoridades electorales o judiciales que modifiquen aspectos formales del proceso.",
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "france24_latam",
-          "source": "France 24",
-          "title": "Ecuador vota en unas elecciones locales que medirán la fuerza de Noboa frente a un correísmo sin partido",
-          "description": "Más de 13,8 millones de ecuatorianos están llamados a las urnas el domingo 29 de noviembre para elegir alcaldes, prefectos y concejales. Las elecciones, adelantadas por el Consejo Nacional Electoral, serán un termómetro para el presidente Daniel Noboa, cuyo movimiento presenta por primera vez candidatos locales con la mira puesta en Quito y Guayaquil. Ante ello, aparece un correísmo sin partido propio y golpeado por la detención de varias figuras de la oposición.",
-          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261126-ecuador-vota-en-unas-elecciones-locales-que-medir%C3%A1n-la-fuerza-de-noboa-frente-a-un-corre%C3%ADsmo-sin-partido",
-          "image_url": "https://s.france24.com/media/display/75feef36-e9d8-11f1-a0a2-f9cf020caef6/w:1024/p:16x9/a7fedf7c007adbe8d01b6926a4ea77005463fcd0w.jpg",
-          "published_raw": "Thu, 26 Nov 2026 22:10:50 GMT",
-          "published_at": "2026-11-26T19:10:50-0300",
-          "country": "Ecuador",
-          "region": "América Latina",
-          "language": "es",
-          "score_institutional": 1,
-          "score_elections": 3,
-          "score_international": 0,
-          "score_conflict": 0,
-          "score_policy": 0,
-          "score_ideology": 0,
-          "score_actor": 4,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 8,
-          "primary_topic": "Elecciones y opinión pública",
-          "secondary_topic": "Instituciones y gobierno",
-          "decision": "ACCEPT",
-          "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-013"
-        }
-      ]
-    },
-    {
-      "position": 4,
-      "cluster_id": "PML-EVENT-032",
+      "position": 5,
+      "cluster_id": "PML-EVENT-036",
       "title": "La venta de tierras frente al glaciar Perito Moreno a un grupo emiratí abre una disputa judicial en Argentina",
       "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261128-e",
       "representative_source": "France 24",
@@ -277,12 +344,12 @@
         "country": "Argentina / América Latina"
       },
       "relevance": {
-        "score": 53.9,
-        "level": "MEDIA",
-        "editorial_utility": 51.9
+        "score": 50.9,
+        "level": "BAJA",
+        "editorial_utility": 42.9
       },
       "selection": {
-        "reason": "PML 53.9; nuevo tipo de evento",
+        "reason": "PML 50.9; diversidad relajada para completar el brief; aporta diversidad geográfica; nuevo tipo de evento",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -333,83 +400,7 @@
           "secondary_topic": null,
           "decision": "ACCEPT",
           "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-032"
-        }
-      ]
-    },
-    {
-      "position": 5,
-      "cluster_id": "PML-EVENT-001",
-      "title": "A un día de que se vote la AC contra Rabat, Alvarado \"tiene la convicción\" de que será un fracaso",
-      "url": "https://www.cooperativa.cl/noticias/pais/gobierno/a-un-dia-de-que-se-vote-la-ac-contra-rabat-alvarado-tiene-la/2026-11-29/113637.html",
-      "representative_source": "Cooperativa",
-      "topic": "Instituciones y gobierno",
-      "event_type": "GENERAL_POLITICAL_EVENT",
-      "geography": {
-        "group": "Chile",
-        "country": "Chile"
-      },
-      "relevance": {
-        "score": 55.5,
-        "level": "MEDIA",
-        "editorial_utility": 50.5
-      },
-      "selection": {
-        "reason": "PML 55.5; fallback editorial controlado; diversidad relajada para completar el brief",
-        "tier": "FALLBACK",
-        "strict_eligible": false,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "Cooperativa"
-      },
-      "first_seen": "2026-11-29T11:36:37-0300",
-      "last_seen": "2026-11-29T11:36:37-0300",
-      "entities": "chile",
-      "event_terms": [
-        "oposicion",
-        "sanciones"
-      ],
-      "analysis": {
-        "summary": "A un día de que la Cámara Baja vote en la Sala la acusación constitucional   contra el ministro de Justicia, Fernando Rabat, por las polémicas rebajas de condena a pedófilos y criminales de lesa humanidad, su par de Interior y de la Segegob, Claudio Alvarado, manifestó \"tener la convicción de que será fallida\".",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
-        "watch_next": [
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
-          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
-          null
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "cooperativa_politica",
-          "source": "Cooperativa",
-          "title": "A un día de que se vote la AC contra Rabat, Alvarado \"tiene la convicción\" de que será un fracaso",
-          "description": "A un día de que la Cámara Baja vote en la Sala la acusación constitucional   contra el ministro de Justicia, Fernando Rabat, por las polémicas rebajas de condena a pedófilos y criminales de lesa humanidad, su par de Interior y de la Segegob, Claudio Alvarado, manifestó \"tener la convicción de que será fallida\". En una entrevista a El Mercurio, el secretario de Estado respaldó la visión del Presidente Kast en torno a la controversia como un \"problema de Estado\" y no como responsabilidad de un solo ministro, ya que, \"primero, el Legislativo generó una ley que en su aplicación no cierra todas las posibilidades de interpretación\". \"Segundo, los tribunales han ido cambiando el criterio (de aplicación de esa ley) dependiendo de la conformación de las salas, que es legítimo; y tercero, tenemos los caminos que eligen los distintos Ejecutivos a través de sus ministros de Justicia\", agregó. Por lo tanto, \"espero que exista un análisis serio y que no se mal utilicen las normas constitucionales para vendettas políticas\"  expresó Alvarado, como \"mensaje general para todo el Parlamento\". De todos modos, en este contexto, el biministro señaló estar \"tranquilo\" al ver que, \"en el transcurso de los días, el debate ha ido evolucionando más hacia los criterios jurídico-constitucionales que hacia las diferencias políticas\". \"Si uno analiza el libelo acusatorio, se da cuenta de que en ninguno de sus tres capítulos hay infracción constitucional. (...) Entonces, bajo estas premisas, yo tengo la convicción de que va a ser una acusación fallida de la oposición\",   afirmó Alvarado. [Lea también]  Comisión revisora dio visto bueno a la AC contra Rabat: Recomendará a la Cámara que lo apruebe Caso Firmas \"es la constatación real y efectiva de que el PS abandonó el diálogo\" El titular de la Segegob también emitió cuestionamientos al PS por el caso Firmas, lamentando que la tienda \"haya abandonado los espacios de diálogo\" y que \"mañosamente\" no apoye el Gobierno, lo que termina originando \"una pérdida de confianza y de credibilidad que hace que las relaciones se afecten y generen precedentes nefastos\". \"Creo que (este caso) es la constatación real, efectiva, de que el PS ha abandonado los espacios de diálogo. Históricamente, se ha caracterizado por ser protagonista de grandes acuerdos en el país (...), pero en la discusión del Presupuesto 2027 se quedaron solos. El Gobierno terminó, a través del ministro Quiroz, negociando con senadores de la DC, el PC, el PPD, y en la Cámara, fundamentalmente con gente del PPD\", señaló. \"Creo que ahí (en el PS) hay varios problemas: de liderazgos internos, no han definido cuál es la relación que quieren tener con el Gobierno ni con sus partidos afines, la centroizquierda, y no tienen propuesta país. O sea, cuando negaron la idea de legislar de la Ley de Reconstrucción nunca nos plantearon una alternativa, ni cuando reclamaron contra los temas de presupuesto\", fustigó Alvarado. \"Como Gobierno, claramente que había más expectativas (en esta relación), porque el Socialismo Democrático se ha caracterizado por ser receptivo, por proponer y por buscar acuerdos. Nosotros intentamos en reiteradas oportunidades, junto al ministro Quiroz, buscar un acuerdo en la Ley de Reconstrucción con el PS, pero llegó un minuto en que me di cuenta que, aunque cediéramos en todo lo que nos planteaban, igual nos iban a decir que no\",  cerró el biministro. [Lea también] Mirosevic impulsa sanciones económicas para parlamentarios por faltas a la ética Diputado Olivares (PDG) votará en contra La bancada de diputados del PDG es considerada determinante para el futuro del libelo, ya que se compone de 14 escaños. El partido definirá su postura esta jornada y, si bien la timonel Denisse Catalán y el parlamentario Fabián Ossandón esperan que la colectividad vote en bloque, el legislador Javier Olivares adelantó a El Mercurio que rechazará la acusación. El diputado Roberto Arroyo, en tanto, defendió a su colega y compañera de partido Zandra Parisi, que es acusada de haber presentado un certificado médico con una firma falsificada para tratarse una complicación dental, lo que fue descartado categóricamente por Catalán, que aseguró que de igual forma se presentará a votar la AC. \"Lo que observé el día lunes en Zandra Parisi fue un tratamiento fracasado, con una infección de considerable magnitud. Cuando Zandra solicitó atención por la gran infección, su dentista tratante no estaba, (pero) se emitió un certificado con el timbre del profesional tratante desde la clínica; él no estaba presente ni acudió\", sostuvo. \"Aquí hay que investigar varias cosas: ¿la clínica tenía autorización sanitaria para estos procedimientos?, ¿contaba con pabellón habilitado y cumplía los protocolos exigidos que hubieran evitado estas infecciones? No podemos descartar ninguna hipótesis sobre el origen de la infección. Zandra era la paciente y no la responsable de las eventuales fallas clínicas, éticas o administrativas\", agregó. Pese a estos antecedentes, desde la oposición, el diputado PS Nelson Venegas manifestó tener \"la secreta esperanza que esta acusación va a prosperar, porque sobrepasa el eje político derecha-izquierda y tiene que ver con la credibilidad que va a tener Chile respecto de nuestro actuar (...). Va a haber mucha gente de derecha que entiende esto\". Por el contrario, en la UDI, el diputado Eduardo Cretton  reiteró que \"e l lunes no votamos si es que compartimos o no el criterio que utilizó el ministro Rabat para otorgar la rebaja de condena a abusadores y violadores de menores -porque claramente no lo compartimos- (...). Yo espero que ningún parlamentario del sector esté por aprobar la acusación constitucional, pues no son una simple herramienta política; tienen que tener también un sustento jurídico\".",
-          "url": "https://www.cooperativa.cl/noticias/pais/gobierno/a-un-dia-de-que-se-vote-la-ac-contra-rabat-alvarado-tiene-la/2026-11-29/113637.html",
-          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261129/imag/foto_0000000220261129113637.png",
-          "published_raw": "Sun, 29 Nov 2026 11:36:37 -0300",
-          "published_at": "2026-11-29T11:36:37-0300",
-          "country": "Chile",
-          "region": "Chile",
-          "language": "es",
-          "score_institutional": 8,
-          "score_elections": 0,
-          "score_international": 1,
-          "score_conflict": 0,
-          "score_policy": 1,
-          "score_ideology": 3,
-          "score_actor": 6,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 19,
-          "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Ideología y competencia política",
-          "decision": "ACCEPT",
-          "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-001"
+          "cluster_id": "PML-EVENT-036"
         }
       ]
     }
@@ -422,6 +413,79 @@
     "stories": [
       {
         "position": 1,
+        "cluster_id": "PML-EVENT-003",
+        "title": "Diputado Venegas aseguró que caso Firmas ha dañado la reputación del Partido Socialista",
+        "topic": "Instituciones y gobierno",
+        "event_type": "POLITICAL_STATEMENT",
+        "representative_source": "Cooperativa",
+        "url": "https://www.cooperativa.cl/noticias/pais/politica/partido-socialista/diputado-venegas-aseguro-que-caso-firmas-ha-danado-la-reputacion-del/2026-11-29/152255.html",
+        "geography": {
+          "country": "Chile",
+          "region": "Chile"
+        },
+        "relevance": {
+          "score": 54.5,
+          "level": "MEDIA",
+          "components": {
+            "political_impact": 50,
+            "freshness": 95,
+            "source_count": 30,
+            "geographic_scope": 40,
+            "continuity": 38
+          }
+        },
+        "coverage": {
+          "article_count": 1,
+          "source_count": 1,
+          "sources": "Cooperativa"
+        },
+        "first_seen": "2026-11-29T15:22:55-0300",
+        "last_seen": "2026-11-29T15:22:55-0300",
+        "articles": [
+          {
+            "source_id": "cooperativa_politica",
+            "source": "Cooperativa",
+            "title": "Diputado Venegas aseguró que caso Firmas ha dañado la reputación del Partido Socialista",
+            "description": "El diputado del Partido Socialista, Nelson Venegas, aseguró que el denominado caso firmas, por el retiro de permisos constitucionales en ausencia de los senadores Ximena Órdenes (PPD) y Fidel Espinoza (PS) mientras estaban de gira por Asia con el Presidente José Antonio Kast, ha dañado la reputación de la colectividad. El retiro de los permisos derivó en una denuncia por presunta falsificación de firmas , y la Fiscalía confirmó que la presidenta del Partido Socialista, Paulina Vodanovic, y el senador Juan Luis Castro, jefe del comité de senadores del Socialismo Democrático, tiene calidad de imputados en la investigación. Castro reconoció haber autorizado el trámite, pero lo atribuyó a un error administrativo y descartó que existiera falsificación. Asimismo, continúa como jefe del comité, pero el senador Gastón Saavedra (PS) señaló en la víspera se tomó la decisión de que salga del cargo. Por su parte, el senador Fidel Espinoza (PS)  señaló en entrevista con 24 Horas que no descarta abandonar la colectividad y anunció que evaluará su continuidad en los próximos meses. Además, criticó que los conflictos internos se hayan trasladado a la prensa, pero manifestó su respaldo a la permanencia de Castro como jefe del comité. En ese marco, el diputado Nelson Venegas aseveró que \" no es un actuar del Partido Socialista. Este es el eventual actuar de un militante del Partido Socialista que es senador. Y de ser aclarada esta situación y determinarse que hay responsabilidades, debe operarse con la firmeza que corresponde porque en términos de reputación le ha hecho mucho daño a toda la militancia \". \" Sobre todo al militante de base del lugar más recóndito de nuestro país que hace partido, se ha visto afectado por esta situación. Pero hay que ser reiterativo: es el eventual actuar de una persona. Así que me parece injusto el trato que se le ha tratado de establecer como si este fuera una política del partido propiamente tal\", enfatizó. Desde el PPD, la senadora Loreto Carvajal señaló que el desafío ahora es recomponer las confianzas dentro de la oposición y recuperar la credibilidad ante la opinión pública. Igualmente, sostuvo que se debe actuar con sentido de futuro e hizo un llamado a la unidad para no seguir profundizando las diferencias. Comités opositores llaman a la unidad El analista político Germán Silva , académico de la Universidad Andrés Bello, reflexionó que la situación \"ha afectado muchísimo. Por un lado, en el trabajo parlamentario, porque la relación entre el PS y el PPD está en un nivel de tensión máxima \". \"La misma disputa respecto del rol que debería tener el comité Juan Luis Castro demuestra que una parte importante del PPD, e incluso del PS, considera que esto debe resolverse como todas las cosas en política: con d ar un paso al costado cuando se tiene una cierta responsabilidad y esa responsabilidad afecta a otros. Estos dos partidos, que son clave dentro del Socialismo Democrático, deberían tener un trabajo muchísimo más coordinado, más fluido\", señaló. En ese contexto, desde el Comité Unido han llamado a la unidad y su líder, la senadora Yasna Provoste (DC), alertó que \"ganar por secretaría\" no le hace bien a la política. \"Son situaciones que ocurren, pero cuando se trata de hacerlo en el marco de la discusión de un proyecto, en donde una ausencia tiene un impacto mayor, creo que ganar por secretaría no le hace bien, y esto lo señalo venga de donde venga, del Gobierno o de la oposición. Creo que esto no le hace bien a la política en general. Lo que le hace bien es que seamos capaces de buscar acuerdos más grandes, que le den más estabilidad, más gobernabilidad a nuestro país\", sostuvo la parlamentaria. La diputada Tatiana Urrutia (FA) planteó que \"es un episodio lamentable y corresponde que las investigaciones aclaren lo que ocurrió. Hoy las familias están preocupadas por el desempleo, las alzas en los precios y cómo llegar a fin de mes . En La Moneda toman malas decisiones todas las semanas, y quienes nos eligieron esperan una oposición unida y concentrada en dar respuesta a sus problemas\". La última encuesta de Agenda Criteria expuso una caída en la evaluación de la ciudadanía de Juan Luis Castro y Paulina Vodanovic: El líder del comité pasó de un 68% de aprobación en julio a 36% actualmente; mientras, la timonel socialista retrocedió 19 puntos, pasando de 53% a 34% .",
+            "url": "https://www.cooperativa.cl/noticias/pais/politica/partido-socialista/diputado-venegas-aseguro-que-caso-firmas-ha-danado-la-reputacion-del/2026-11-29/152255.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261129/imag/foto_0000000220261129152255.jpg",
+            "published_raw": "Sun, 29 Nov 2026 15:22:55 -0300",
+            "published_at": "2026-11-29T15:22:55-0300",
+            "country": "Chile",
+            "region": "Chile",
+            "language": "es",
+            "score_institutional": 4,
+            "score_elections": 1,
+            "score_international": 1,
+            "score_conflict": 0,
+            "score_policy": 1,
+            "score_ideology": 1,
+            "score_actor": 6,
+            "score_noise": 0,
+            "score_accident": 0,
+            "political_evidence": 14,
+            "primary_topic": "Instituciones y gobierno",
+            "secondary_topic": "Elecciones y opinión pública",
+            "decision": "ACCEPT",
+            "filter_confidence": "high",
+            "cluster_id": "PML-EVENT-003"
+          }
+        ],
+        "article_count": 1,
+        "unique_sources": 1,
+        "political_science_fit": {
+          "bonus": 22,
+          "labels": [
+            "Estado e instituciones",
+            "Congreso y proceso legislativo",
+            "Elecciones y opinión pública"
+          ],
+          "chile_utility": 76.5
+        },
+        "repeated_in_general_top5": false
+      },
+      {
+        "position": 2,
         "cluster_id": "PML-EVENT-004",
         "title": "La última súplica de la oposición antes de la votación de la AC: \"Abstenerse significa salvar a Rabat\"",
         "topic": "Instituciones y gobierno",
@@ -433,11 +497,11 @@
           "region": "Chile"
         },
         "relevance": {
-          "score": 52.2,
-          "level": "MEDIA",
+          "score": 47.7,
+          "level": "BAJA",
           "components": {
             "political_impact": 52,
-            "freshness": 80,
+            "freshness": 62,
             "source_count": 30,
             "geographic_scope": 40,
             "continuity": 46
@@ -488,76 +552,7 @@
             "Estado e instituciones",
             "Congreso y proceso legislativo"
           ],
-          "chile_utility": 73.2
-        },
-        "repeated_in_general_top5": false
-      },
-      {
-        "position": 2,
-        "cluster_id": "PML-EVENT-012",
-        "title": "Caso Firmas: Provoste insta a formar \"acuerdos más grandes, no tinterilladas ni triunfos precarios\"",
-        "topic": "Economía y políticas públicas",
-        "event_type": "GENERAL_POLITICAL_EVENT",
-        "representative_source": "Cooperativa",
-        "url": "https://www.cooperativa.cl/noticias/pais/politica/senado/caso-firmas-provoste-insta-a-formar-acuerdos-mas-grandes-no/2026-11-28/110952.html",
-        "geography": {
-          "country": "Chile",
-          "region": "Chile"
-        },
-        "relevance": {
-          "score": 46,
-          "level": "BAJA",
-          "components": {
-            "political_impact": 51,
-            "freshness": 62,
-            "source_count": 30,
-            "geographic_scope": 40,
-            "continuity": 32
-          }
-        },
-        "coverage": {
-          "article_count": 1,
-          "source_count": 1,
-          "sources": "Cooperativa"
-        },
-        "first_seen": "2026-11-28T11:09:52-0300",
-        "last_seen": "2026-11-28T11:09:52-0300",
-        "articles": [
-          {
-            "source_id": "cooperativa_politica",
-            "source": "Cooperativa",
-            "title": "Caso Firmas: Provoste insta a formar \"acuerdos más grandes, no tinterilladas ni triunfos precarios\"",
-            "description": "La senadora DC Yasna Provoste  manifestó esperar que, \"por el bien de la Cámara Alta, se aclare\" la polémica del caso Firmas,   que implicó \"discusiones de (posibles cambios de) quórum\" durante la discusión del Presupuesto 2027, cuando \" (verdaderamente) nuestro país necesita acuerdos más grandes, no tinterilladas ni triunfos precarios de uno o dos votos\". En una entrevista a La Tercera, la también jefa del Comité Unido -una de las bancadas opositoras que reúne a parlamentarios DC, PC, FA y FRVS- defendió la política de conversaciones y acuerdos que ha liderado con el Ejecutivo,  en especial para destrabar el despacho del erario nacional del próximo año. Las negociaciones permitieron resolver las partidas de Salud, Educación, Agricultura y GORES, además del financiamiento para el Fondo Previsional y para los programas de derechos humanos. A cambio, tanto la DC como el PC dieron sus sorpresivos votos para aprobar la solicitud de endeudamiento fiscal de hasta 25.600 millones de dólares hecha por Hacienda. Si bien el costo político del acuerdo se tradujo en una serie de críticas del FA, también reforzó la figura de Provoste como una interlocutora estable con el Ejecutivo, lo que es reconocido incluso desde el propio oficialismo. \"La caricatura, el grito o el meme no le hacen bien al país\" En ese contexto, al ser consultada sobre el contraste de las presuntas estrategias del PS por el caso Firmas, la senadora DC valoró las medidas tomadas por la mesa de la Corporación, aunque también consideró que \"el país necesita acuerdos más grandes, no tinterilladas ni triunfos precarios de uno o dos votos\". \"Mientras unos discutían de firmas y de quórum, desde nuestro comité estábamos pensando en cómo mejorábamos las pensiones, cómo garantizábamos una mejor salud y cómo asegurábamos la restitución de los computadores (en la discusión de Presupuesto 2027)\", defendió. Sin embargo, consultada sobre la emergencia de dos estrategias en la oposición -una de rechazo y otra dialogante-, Provoste respondió: \"Yo respeto a quienes puedan tener un camino distinto, (pero) nosotros vamos a seguir dialogando (en caso de que los beneficios sociales se vean amenazados), incluso sabiendo que la unanimidad no va a ser posible o no va a ser un trabajo fácil\". \"Espero que quienes estamos desde el mundo progresista seamos capaces de colocar el mejor esfuerzo para reconectar con la ciudadanía (...). Colocarse en una trinchera, como lo vemos permanentemente en la extrema derecha, no le hace bien al país ni tampoco la caricatura, los memes, el grito o la incapacidad de construir más allá de lo que uno representa\", cerró. [Lea también]  Caso Firmas: Senadores PS acuerdan la salida de Castro como jefe de comité",
-            "url": "https://www.cooperativa.cl/noticias/pais/politica/senado/caso-firmas-provoste-insta-a-formar-acuerdos-mas-grandes-no/2026-11-28/110952.html",
-            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261128/imag/foto_0000000220261128110952.png",
-            "published_raw": "Sat, 28 Nov 2026 11:09:52 -0300",
-            "published_at": "2026-11-28T11:09:52-0300",
-            "country": "Chile",
-            "region": "Chile",
-            "language": "es",
-            "score_institutional": 1,
-            "score_elections": 0,
-            "score_international": 0,
-            "score_conflict": 0,
-            "score_policy": 4,
-            "score_ideology": 2,
-            "score_actor": 3,
-            "score_noise": 1,
-            "score_accident": 0,
-            "political_evidence": 9,
-            "primary_topic": "Economía y políticas públicas",
-            "secondary_topic": "Ideología y competencia política",
-            "decision": "ACCEPT",
-            "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-012"
-          }
-        ],
-        "article_count": 1,
-        "unique_sources": 1,
-        "political_science_fit": {
-          "bonus": 9,
-          "labels": "Economía y políticas públicas",
-          "chile_utility": 55
+          "chile_utility": 68.7
         },
         "repeated_in_general_top5": false
       },
@@ -574,11 +569,11 @@
           "region": "Chile"
         },
         "relevance": {
-          "score": 51.3,
+          "score": 49.3,
           "level": "BAJA",
           "components": {
             "political_impact": 53,
-            "freshness": 80,
+            "freshness": 72,
             "source_count": 30,
             "geographic_scope": 40,
             "continuity": 34
@@ -629,7 +624,7 @@
             "Estado e instituciones",
             "Elecciones y opinión pública"
           ],
-          "chile_utility": 70.3
+          "chile_utility": 68.3
         },
         "repeated_in_general_top5": false
       }
@@ -637,40 +632,40 @@
   },
   "topics": [
     {
-      "topic": "Relaciones internacionales",
-      "event_count": 2,
-      "maximum_relevance": 57.1,
-      "leading_story": "Francesca Albanese, relatora de la ONU: “Acusarme de terrorista es una declaración de guerra a mi mandato y a mi reputación”"
+      "topic": "Instituciones y gobierno",
+      "event_count": 29,
+      "maximum_relevance": 64.9,
+      "leading_story": "Resultados de las elecciones generales 29N, en directo | Feijóo: “Además de ganar las elecciones, hemos conseguido derribar el muro”"
     },
     {
-      "topic": "Instituciones y gobierno",
-      "event_count": 24,
-      "maximum_relevance": 56.5,
-      "leading_story": "Mirosevic impulsa sanciones económicas para parlamentarios por faltas a la ética"
+      "topic": "Relaciones internacionales",
+      "event_count": 2,
+      "maximum_relevance": 52.6,
+      "leading_story": "Francesca Albanese, relatora de la ONU: “Acusarme de terrorista es una declaración de guerra a mi mandato y a mi reputación”"
     },
     {
       "topic": "Conflictos y seguridad",
       "event_count": 4,
-      "maximum_relevance": 54.3,
+      "maximum_relevance": 50.3,
       "leading_story": "La escalada de violencia en Colombia refuerza las críticas a la estrategia militar de De la Espriella: “Las guerras no se ganan en los micrófonos”"
     },
     {
       "topic": "Elecciones y opinión pública",
-      "event_count": 4,
-      "maximum_relevance": 54,
-      "leading_story": "Las largas colas en los colegios electorales desde primera hora marcan la jornada de este 29-N"
-    },
-    {
-      "topic": "Ideología y competencia política",
       "event_count": 3,
-      "maximum_relevance": 52.5,
-      "leading_story": "La prioridad nacional se impone en el relato"
+      "maximum_relevance": 48.3,
+      "leading_story": "El centroderecha francés se asoma a una lucha fratricida para buscar un candidato unitario"
     },
     {
       "topic": "Economía y políticas públicas",
       "event_count": 1,
-      "maximum_relevance": 46,
+      "maximum_relevance": 43.5,
       "leading_story": "Caso Firmas: Provoste insta a formar \"acuerdos más grandes, no tinterilladas ni triunfos precarios\""
+    },
+    {
+      "topic": "Ideología y competencia política",
+      "event_count": 1,
+      "maximum_relevance": 32.3,
+      "leading_story": "El monarca que reinó desde el centro y lo destruyó: las raíces del fracaso de Macron"
     }
   ],
   "changes_since_yesterday": {
