@@ -3,36 +3,336 @@
     "product": "PML Morning Brief",
     "version": "0.2.4",
     "status": "validated",
-    "date": "2026-11-30",
-    "data_latest_timestamp": "2026-11-30T18:38:27-0300",
-    "data_age_hours": 0.5,
-    "generated_at": "2026-11-30T19:10:01-0300",
+    "date": "2026-12-01",
+    "data_latest_timestamp": "2026-12-01T11:13:42-0300",
+    "data_age_hours": 0.9,
+    "generated_at": "2026-12-01T12:08:21-0300",
     "timezone": "America/Santiago",
     "relevance_model": "PML Relevance Score v0.3.1",
     "selector_model": "PML Top Stories Selector v0.1",
     "chile_selector_model": "PML Chile Political Science Selector v0.1",
     "top_diversity_fallback": false,
-    "editorial_topic_diversity_met": true
+    "editorial_topic_diversity_met": false
   },
   "summary": {
     "headline": "Panorama Político Diario",
-    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 42 eventos políticos rankeados. El principal evento se concentra en Chile y pertenece al eje de Instituciones y gobierno.",
-    "diversity": "La selección cubre 4 temas, 2 áreas geográficas y 4 tipos de evento político.",
+    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 35 eventos políticos rankeados. El principal evento se concentra en No identificado y pertenece al eje de Instituciones y gobierno.",
+    "diversity": "La selección cubre 2 temas, 2 áreas geográficas y 5 tipos de evento político.",
     "why_it_matters": null
   },
   "metrics": {
     "key_stories": 5,
-    "ranked_events": 42,
-    "topics": 4,
+    "ranked_events": 35,
+    "topics": 2,
     "geographies": 2,
-    "representative_sources": 2,
-    "average_top5_relevance": 61.5,
-    "maximum_relevance": 65.2
+    "representative_sources": 3,
+    "average_top5_relevance": 60.7,
+    "maximum_relevance": 62.7
   },
   "top_stories": [
     {
       "position": 1,
+      "cluster_id": "PML-EVENT-021",
+      "title": "La victoria electoral de la derecha cambia alianzas de España en Latinoamérica",
+      "url": "https://elpais.com/america/2026-12-01/la-victoria-electoral-de-la-derecha-cambia-alianzas-de-espana-en-latinoamerica.html",
+      "representative_source": "EL PAÍS",
+      "topic": "Instituciones y gobierno",
+      "event_type": "ELECTORAL_EVENT",
+      "geography": {
+        "group": "No identificado",
+        "country": "No identificado / América Latina"
+      },
+      "relevance": {
+        "score": 62.7,
+        "level": "MEDIA-ALTA",
+        "editorial_utility": 62.7
+      },
+      "selection": {
+        "reason": "PML 62.7",
+        "tier": "STRICT",
+        "strict_eligible": true,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "EL PAÍS"
+      },
+      "first_seen": "2026-12-01T06:30:00-0300",
+      "last_seen": "2026-12-01T06:30:00-0300",
+      "entities": "milei",
+      "event_terms": [
+        "victoria",
+        "eleccion"
+      ],
+      "analysis": {
+        "summary": "Los ultras Milei y De la Espriella celebran la probable entrada de Vox en el Gobierno en coalición con el PP",
+        "why_it_matters": "Es relevante porque forma parte de un proceso electoral y puede afectar su calendario, reglas, candidaturas, alianzas o resultados oficiales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / América Latina.",
+        "watch_next": [
+          "Anuncios oficiales sobre calendario, candidaturas, reglas o resultados del proceso electoral.",
+          "Decisiones de autoridades electorales o judiciales que modifiquen aspectos formales del proceso.",
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "elpais_america",
+          "source": "EL PAÍS",
+          "title": "La victoria electoral de la derecha cambia alianzas de España en Latinoamérica",
+          "description": "Los ultras Milei y De la Espriella celebran la probable entrada de Vox en el Gobierno en coalición con el PP",
+          "url": "https://elpais.com/america/2026-12-01/la-victoria-electoral-de-la-derecha-cambia-alianzas-de-espana-en-latinoamerica.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/GK6675H2UFIXFMNDDMJW2AAB4I.jpg?auth=1a2b1bb6c27b7f25b3aa96cd196cb2338c17a29a0b3535ec41c007250472bcf7",
+          "published_raw": "Tue, 01 Dec 2026 09:30:00 GMT",
+          "published_at": "2026-12-01T06:30:00-0300",
+          "country": "No identificado",
+          "region": "América Latina",
+          "language": "es",
+          "score_institutional": 2,
+          "score_elections": 1,
+          "score_international": 0,
+          "score_conflict": 0,
+          "score_policy": 0,
+          "score_ideology": 1,
+          "score_actor": 0,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 4,
+          "primary_topic": "Instituciones y gobierno",
+          "secondary_topic": "Elecciones y opinión pública",
+          "decision": "ACCEPT",
+          "filter_confidence": "medium",
+          "cluster_id": "PML-EVENT-021"
+        }
+      ]
+    },
+    {
+      "position": 2,
       "cluster_id": "PML-EVENT-003",
+      "title": "Aprobación de Kast cayó 13 puntos y llegó al 21%, según encuesta CEP",
+      "url": "https://www.cooperativa.cl/noticias/pais/politica/encuestas/aprobacion-de-kast-cayo-13-puntos-y-llego-al-21-segun-encuesta-cep/2026-12-01/083820.html",
+      "representative_source": "Cooperativa",
+      "topic": "Ideología y competencia política",
+      "event_type": "POLITICAL_STATEMENT",
+      "geography": {
+        "group": "Chile",
+        "country": "Chile"
+      },
+      "relevance": {
+        "score": 56.6,
+        "level": "MEDIA",
+        "editorial_utility": 68.6
+      },
+      "selection": {
+        "reason": "PML 56.6; aporta diversidad temática; aporta diversidad geográfica; nuevo tipo de evento",
+        "tier": "STRICT",
+        "strict_eligible": true,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "Cooperativa"
+      },
+      "first_seen": "2026-12-01T08:38:20-0300",
+      "last_seen": "2026-12-01T08:38:20-0300",
+      "entities": [
+        "congreso",
+        "chile",
+        "bachelet",
+        "boric"
+      ],
+      "event_terms": [],
+      "analysis": {
+        "summary": "La aprobación del Presidente José Antonio Kast cayó 13 puntos porcentuales y llegó al 21% , según la encuesta N°97 del Centro de Estudios Públicos (CEP), correspondiente a octubre y noviembre de 2026. En la medición de abril y mayo , un 34% aprobaba la forma en que el Mandatario conducía su Gobierno. En el mismo periodo, la desaprobación subió del 52% al 69% , un alza de 17 puntos porcentuales.",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Ideología y competencia política y la sitúa en Chile.",
+        "watch_next": [
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
+          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
+          null
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "cooperativa_politica",
+          "source": "Cooperativa",
+          "title": "Aprobación de Kast cayó 13 puntos y llegó al 21%, según encuesta CEP",
+          "description": "La aprobación del Presidente José Antonio Kast cayó 13 puntos porcentuales y llegó al 21% , según la encuesta N°97 del Centro de Estudios Públicos (CEP), correspondiente a octubre y noviembre de 2026. En la medición de abril y mayo , un 34% aprobaba la forma en que el Mandatario conducía su Gobierno. En el mismo periodo, la desaprobación subió del 52% al 69% , un alza de 17 puntos porcentuales. Así, la distancia entre quienes desaprueban la gestión presidencial y quienes la respaldan pasó de 18 a 48 puntos. El CEP calificó ambas variaciones como estadísticamente significativas. La baja también se observó al preguntar por la confianza en las instituciones: un 17% dijo tener mucha o bastante confianza en el Gobierno, frente al 28% de la medición anterior . El Congreso alcanzó un 11% y los partidos políticos ocuparon el último lugar, con un 5%. Las universidades (62%), la Policía de Investigaciones (60%) y Carabineros (57%) encabezaron la lista. Muy mala situación política: 63% La proporción de quienes consideran que la situación política de Chile es mala o muy mala subió del 52% al 63% . A su vez, el porcentaje que la calificó de buena o muy buena bajó del 12% al 6%, mientras que un 28% la evaluó como \"ni buena ni mala\". Consultados por los tres problemas a los que el Gobierno debería dedicar sus mayores esfuerzos, el 55% mencionó la delincuencia, los asaltos y los robos . Le siguieron la salud, con un 38%, y el empleo, que pasó del 18% al 35% de las menciones. En cuanto a la democracia, el 54% sostuvo que es preferible a cualquier otra forma de gobierno , el mismo porcentaje que en abril y mayo. Un 29% respondió que le da lo mismo un régimen democrático que uno autoritario y un 15% consideró que, en algunas circunstancias, un régimen autoritario puede ser preferible. Vodanovic y Bachelet lideran evaluación El alcalde de Maipú, Tomás Vodanovic, mantuvo el primer lugar que obtuvo en la encuesta anterior . Su evaluación positiva entre quienes lo conocen subió seis puntos y llegó al 54%. Le siguieron los expresidentes Michelle Bachelet (52%) y Gabriel Boric (38%) . Este último también subió seis puntos. Kast registró la mayor caída en la evaluación positiva de las figuras políticas : bajó 15 puntos y llegó al 20% entre quienes lo conocen. En la misma pregunta, las opiniones negativas sobre el Presidente aumentaron 18 puntos, hasta el 56%. Jorge Quiroz obtuvo el porcentaje más alto de evaluaciones negativas (64%) , 12 puntos más que en abril y mayo. En tanto, Claudio Alvarado registró la mayor alza en las opiniones positivas, con un aumento de nueve puntos que lo situó en el 22%. Subió la identificación con la izquierda En una escala de 1 a 10, donde 1 representa a la izquierda y 10 a la derecha, el 43% se ubicó en el centro (5 o 6), la opción más frecuente. La proporción de quienes se identifican con la izquierda (1 a 4) subió del 21% al 26% , mientras que la de quienes se sitúan en la derecha (7 a 10) bajó del 22% al 17% . Ambos cambios fueron estadísticamente significativos. Al preguntarles con qué partido se identifican o simpatizan más, el 56% respondió \"ninguno\" . El Partido Socialista obtuvo el 7% de las menciones, seguido por el Frente Amplio y el Partido Comunista, con un 6% cada uno. El Partido de la Gente alcanzó un 5% y el Partido Republicano, un 4%. La encuesta se realizó entre el 9 de octubre y el 17 de noviembre de 2026 , mediante entrevistas presenciales en sus hogares a 1.495 personas de 18 años o más, en 136 comunas del país. El CEP informó un margen de error estimado de 2,8 puntos porcentuales y un nivel de confianza del 95%. Revisa la encuesta: Encuesta CEP N°97: Resultados completos de octubre y noviembre de 2026 by Cooperativa.cl",
+          "url": "https://www.cooperativa.cl/noticias/pais/politica/encuestas/aprobacion-de-kast-cayo-13-puntos-y-llego-al-21-segun-encuesta-cep/2026-12-01/083820.html",
+          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261201/imag/foto_0000001320261201083820.jpg",
+          "published_raw": "Tue, 01 Dec 2026 08:38:20 -0300",
+          "published_at": "2026-12-01T08:38:20-0300",
+          "country": "Chile",
+          "region": "Chile",
+          "language": "es",
+          "score_institutional": 3,
+          "score_elections": 1,
+          "score_international": 0,
+          "score_conflict": 1,
+          "score_policy": 2,
+          "score_ideology": 4,
+          "score_actor": 3,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 14,
+          "primary_topic": "Ideología y competencia política",
+          "secondary_topic": "Instituciones y gobierno",
+          "decision": "ACCEPT",
+          "filter_confidence": "high",
+          "cluster_id": "PML-EVENT-003"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "cluster_id": "PML-EVENT-025",
+      "title": "Caos en Bolivia: transportistas desafían el estado de excepción e inician una huelga indefinida",
+      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261201-caos-en-bolivia-transportistas-desaf%C3%ADan-el-estado-de-excepci%C3%B3n-e-inician-una-huelga-indefinida",
+      "representative_source": "France 24",
+      "topic": "Instituciones y gobierno",
+      "event_type": "POLICY_SECURITY",
+      "geography": {
+        "group": "América Latina",
+        "country": "Bolivia / América Latina"
+      },
+      "relevance": {
+        "score": 61.8,
+        "level": "MEDIA",
+        "editorial_utility": 64.8
+      },
+      "selection": {
+        "reason": "PML 61.8; aporta diversidad geográfica; nuevo tipo de evento",
+        "tier": "STRICT",
+        "strict_eligible": true,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "France 24"
+      },
+      "first_seen": "2026-11-30T23:24:33-0300",
+      "last_seen": "2026-11-30T23:24:33-0300",
+      "entities": [],
+      "event_terms": [],
+      "analysis": {
+        "summary": "A pesar de que el Gobierno de Rodrigo Paz ha dictado restricciones a las manifestaciones, los conductores de transporte público llevaron a cabo cortes de carreteras y suspendieron el servicio. De esta forma, presionan para que el Ejecutivo revoque un decreto que equipara el precio del diésel a las tarifas internacionales. Los sindicatos han rechazado los llamados al diálogo por parte de Paz.",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Bolivia / América Latina.",
+        "watch_next": [
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
+          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
+          null
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "france24_latam",
+          "source": "France 24",
+          "title": "Caos en Bolivia: transportistas desafían el estado de excepción e inician una huelga indefinida",
+          "description": "A pesar de que el Gobierno de Rodrigo Paz ha dictado restricciones a las manifestaciones, los conductores de transporte público llevaron a cabo cortes de carreteras y suspendieron el servicio. De esta forma, presionan para que el Ejecutivo revoque un decreto que equipara el precio del diésel a las tarifas internacionales. Los sindicatos han rechazado los llamados al diálogo por parte de Paz.",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261201-caos-en-bolivia-transportistas-desaf%C3%ADan-el-estado-de-excepci%C3%B3n-e-inician-una-huelga-indefinida",
+          "image_url": "https://s.france24.com/media/display/edd52478-ed2d-11f1-a4ed-f9cf020caef6/w:1024/p:16x9/95d454da85ef1c082223fb2852a553ae07063c1aw.jpg",
+          "published_raw": "Tue, 01 Dec 2026 02:24:33 GMT",
+          "published_at": "2026-11-30T23:24:33-0300",
+          "country": "Bolivia",
+          "region": "América Latina",
+          "language": "es",
+          "score_institutional": 2,
+          "score_elections": 0,
+          "score_international": 0,
+          "score_conflict": 1,
+          "score_policy": 0,
+          "score_ideology": 0,
+          "score_actor": 0,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 3,
+          "primary_topic": "Instituciones y gobierno",
+          "secondary_topic": "Conflictos y seguridad",
+          "decision": "ACCEPT",
+          "filter_confidence": "medium",
+          "cluster_id": "PML-EVENT-025"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "cluster_id": "PML-EVENT-007",
+      "title": "Bancada PS pide \"buscar la responsabilidad en las abstenciones\" tras fallida acusación contra Rabat",
+      "url": "https://www.cooperativa.cl/noticias/pais/politica/camara-baja/bancada-ps-pide-buscar-la-responsabilidad-en-las-abstenciones-tras/2026-12-01/101919.html",
+      "representative_source": "Cooperativa",
+      "topic": "Instituciones y gobierno",
+      "event_type": "INSTITUTIONAL_CRISIS",
+      "geography": {
+        "group": "Chile",
+        "country": "Chile"
+      },
+      "relevance": {
+        "score": 62,
+        "level": "MEDIA-ALTA",
+        "editorial_utility": 58
+      },
+      "selection": {
+        "reason": "PML 62; diversidad relajada para completar el brief; nuevo tipo de evento",
+        "tier": "STRICT",
+        "strict_eligible": true,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "Cooperativa"
+      },
+      "first_seen": "2026-12-01T10:19:19-0300",
+      "last_seen": "2026-12-01T10:19:19-0300",
+      "entities": "senado",
+      "event_terms": "oposicion",
+      "analysis": {
+        "summary": "El jefe de la bancada del Partido Socialista en la Cámara de Diputadas y Diputados, Raúl Leiva , afirmó este martes que las abstenciones desde el Partido de la Gente (PDG) y los descuelgues parlamentarios , como la ausencia en la votación del diputado Jaime Mulet , son los principales motivos que explican la caída de la acusación constitucional contra el ministro de Justicia .",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
+        "watch_next": [
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
+          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
+          null
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "cooperativa_politica",
+          "source": "Cooperativa",
+          "title": "Bancada PS pide \"buscar la responsabilidad en las abstenciones\" tras fallida acusación contra Rabat",
+          "description": "El jefe de la bancada del Partido Socialista en la Cámara de Diputadas y Diputados, Raúl Leiva , afirmó este martes que las abstenciones desde el Partido de la Gente (PDG) y los descuelgues parlamentarios , como la ausencia en la votación del diputado Jaime Mulet , son los principales motivos que explican la caída de la acusación constitucional contra el ministro de Justicia . En entrevista con El Diario de Cooperativa , el legislador descartó asumir un mea culpa opositor y focalizó el análisis político en las bancadas bisagra que no concurrieron con su voto a favor en la sala . \" La acusación obtuvo 74 votos a favor y solo 69 en contra , y hay que buscar la responsabilidad en las abstenciones . Uno hubiera esperado eventualmente que el Partido de la Gente (PDG) apoyara esta acusación constitucional como lo plantearon desde un principio, pero ahí hubo una decisión, una ruptura interna que dividió aguas (con parlamentarios que se abstuvieron)\", analizó Leiva. El jefe de la bancada del Partido Socialista, Raúl Leiva, remarcó que \"hay que buscar la responsabilidad en las abstenciones\" para explicar el fracaso del libelo acusatorio. (FOTO: ATON) Según advirtió el militante PS, estas posturas impidieron \"que por dos votos nosotros pudiéramos aprobar la acusación constitucional para que el Senado resolviera \", sumando a la molestia interna que generó la inasistencia de parlamentarios del su propio sector durante la decisiva jornada legislativa. \" La ausencia del diputado (Jaime) Mulet también es un tema que generó cierta controversia al interior también de la oposición . Todo lo anterior, partiendo de la base que la oposición tiene solo 64 votos en la Cámara de Diputados, y que logró remontar 10 de ellos en la sala\", cuestionó en Cooperativa Leiva, que advirtió también que \" habrá que buscar las responsabilidades y cada uno tendrá que asumirlas \". Finalmente, el diputado descartó negociaciones previas vinculantes , argumentando que el reclamo de la oposición responde a declaraciones públicas que la propia colectividad había manifestado con anterioridad.",
+          "url": "https://www.cooperativa.cl/noticias/pais/politica/camara-baja/bancada-ps-pide-buscar-la-responsabilidad-en-las-abstenciones-tras/2026-12-01/101919.html",
+          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261201/imag/foto_0000000320261201101919.png",
+          "published_raw": "Tue, 01 Dec 2026 10:19:19 -0300",
+          "published_at": "2026-12-01T10:19:19-0300",
+          "country": "Chile",
+          "region": "Chile",
+          "language": "es",
+          "score_institutional": 5,
+          "score_elections": 1,
+          "score_international": 0,
+          "score_conflict": 0,
+          "score_policy": 0,
+          "score_ideology": 1,
+          "score_actor": 4,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 11,
+          "primary_topic": "Instituciones y gobierno",
+          "secondary_topic": "Elecciones y opinión pública",
+          "decision": "ACCEPT",
+          "filter_confidence": "high",
+          "cluster_id": "PML-EVENT-007"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "cluster_id": "PML-EVENT-002",
       "title": "Cámara Baja rechazó la acusación constitucional contra el ministro Fernando Rabat",
       "url": "https://www.cooperativa.cl/noticias/pais/politica/camara-baja/camara-baja-rechazo-la-acusacion-constitucional-contra-el-ministro/2026-11-30/180011.html",
       "representative_source": "Cooperativa",
@@ -43,12 +343,12 @@
         "country": "Chile"
       },
       "relevance": {
-        "score": 65.2,
-        "level": "MEDIA-ALTA",
-        "editorial_utility": 65.2
+        "score": 60.2,
+        "level": "MEDIA",
+        "editorial_utility": 54.2
       },
       "selection": {
-        "reason": "PML 65.2",
+        "reason": "PML 60.2; diversidad relajada para completar el brief; nuevo tipo de evento",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -62,7 +362,8 @@
       "last_seen": "2026-11-30T18:00:11-0300",
       "entities": [
         "senado",
-        "chile"
+        "chile",
+        "congreso"
       ],
       "event_terms": "oposicion",
       "analysis": {
@@ -80,7 +381,7 @@
           "source_id": "cooperativa_politica",
           "source": "Cooperativa",
           "title": "Cámara Baja rechazó la acusación constitucional contra el ministro Fernando Rabat",
-          "description": "La Cámara de Diputadas y Diputados rechazó este lunes por la tarde la acusación constitucional presentada por la oposición en contra del ministro de Justicia y Derechos Humanos, Fernando Rabat . La iniciativa, que había llegado con informe positivo a la Sala —luego de que la comisión revisora acordara por mayoría recomendar que aprobara el juicio político —obtuvo 75 votos a favor, 69 en contra y nueve abstenciones . Pese a conseguir más votos favorables que contrarios, las abstenciones marcaron la diferencia y determinaron el resultado . De esta manera, el libelo quedó desechado y no continuará su tramitación en el Senado. La acusación fue presentada por 10 parlamentarios —desde el Partido Comunista (PC) hasta la Democracia Cristiana (DC)— y cuestionaba la actuación de Rabat en la aplicación de rebajas de condenas a personas sentenciadas por delitos sexuales contra menores y crímenes de lesa humanidad . Entre los fundamentos del libelo se planteaban presuntas infracciones a la ley y vulneraciones al principio de probidad. Durante la jornada, el diputado Raúl Soto , timonel del Partido por la Democracia (PPD), expuso los argumentos de la acusación y detalló casos de personas beneficiadas con rebajas de condenas, junto con los delitos por los que habían sido sentenciadas. Las abstenciones que definieron el resultado La votación estuvo marcada por un estrecho margen y la falta de los respaldos necesarios para aprobar la acusación. Entre los parlamentarios que optaron por abstenerse estuvieron tres miembros del Partido de la Gente (PDG) —el jefe de bancada, Juan Marcelo Valenzuela , así como Patricio Briones y Flor Contreras —, cinco representantes de Chile Vamos — Mauro González (Renovación Nacional),  Natalia Romero (independiente-UDI), Omar Sabat (independiente-UDI), Marco Antonio Sulantay (UDI), Hotuiti Teao (independiente-RN)— y Joanna Pérez , de Demócratas. La votación también evidenció diferencias en la UDI: la diputada independiente Ximena Naranjo , integrante de la bancada gremialista, respaldó la acusación y votó a favor de la destitución del titular de Justicia.  ⭕️Con 75 votos a favor, 69 en contra y 9 abstenciones, la Cámara rechaza la admisibilidad de la acusación constitucional contra el ministro de Justicia, Fernando Rabat. Por lo tanto, no continúa su tramitación. https://t.co/mTaMGEOGy2 — Diputadas y Diputados de Chile (@Camara_cl) November 30, 2026 Oposición cuestionó el resultado y apuntó al PDG Tras conocerse el resultado, parlamentarios de oposición realizaron un punto de prensa conjunto. En la instancia cuestionaron especialmente la falta de una postura unificada del PDG y criticaron el rol de su líder, Franco Parisi . La diputada Andrea Parra (PPD) defendió el respaldo al libelo y cuestionó la actuación del secretario de Estado. \"Creemos que tenemos que responderle a la ciudadanía, no si somos oposición o oficialismo\" , afirmó. Además, sostuvo que será difícil para Rabat mantenerse en el cargo frente a los cuestionamientos. En la misma línea, el diputado Luis Malla (Partido Liberal) expresó que el resultado \"da rabia, da impotencia , principalmente por las víctimas, porque son ellos, porque son ellas las que hoy día se ven revictimizadas\". El legislador también cuestionó a quienes rechazaron la acusación y aseguró que más de 1.800 delincuentes se encuentran en libertad producto de las rebajas de condenas cuestionadas. Con el rechazo de la Cámara Baja, la acusación constitucional no llegará al Senado y el ministro Rabat podrá continuar ejerciendo sus funciones.  ",
+          "description": "La Cámara de Diputadas y Diputados rechazó este lunes por la tarde la acusación constitucional presentada por la oposición en contra del ministro de Justicia y Derechos Humanos, Fernando Rabat . La iniciativa, que había llegado con informe positivo a la Sala —luego de que la comisión revisora acordara por mayoría recomendar que aprobara el juicio político —obtuvo 75 votos a favor, 69 en contra y nueve abstenciones . Pese a conseguir más votos favorables que contrarios, las abstenciones marcaron la diferencia y determinaron el resultado . De esta manera, el libelo quedó desechado y no continuará su tramitación en el Senado. La acusación fue presentada por 10 parlamentarios —desde el Partido Comunista (PC) hasta la Democracia Cristiana (DC)— y cuestionaba la actuación de Rabat en la aplicación de rebajas de condenas a personas sentenciadas por delitos sexuales contra menores y crímenes de lesa humanidad . Entre los fundamentos del libelo se planteaban presuntas infracciones a la ley y vulneraciones al principio de probidad. Durante la jornada, el diputado Raúl Soto , timonel del Partido por la Democracia (PPD), expuso los argumentos de la acusación y detalló casos de personas beneficiadas con rebajas de condenas, junto con los delitos por los que habían sido sentenciadas. Las abstenciones que definieron el resultado La votación estuvo marcada por un estrecho margen y la falta de los respaldos necesarios para aprobar la acusación. Entre los parlamentarios que optaron por abstenerse estuvieron tres miembros del Partido de la Gente (PDG) —el jefe de bancada, Juan Marcelo Valenzuela , así como Patricio Briones y Flor Contreras —, cinco representantes de Chile Vamos — Mauro González (Renovación Nacional),  Natalia Romero (independiente-UDI), Omar Sabat (independiente-UDI), Marco Antonio Sulantay (UDI), Hotuiti Teao (independiente-RN)— y Joanna Pérez , de Demócratas. La votación también evidenció diferencias en la UDI: la diputada independiente Ximena Naranjo , integrante de la bancada gremialista, respaldó la acusación y votó a favor de la destitución del titular de Justicia.  ⭕️Con 75 votos a favor, 69 en contra y 9 abstenciones, la Cámara rechaza la admisibilidad de la acusación constitucional contra el ministro de Justicia, Fernando Rabat. Por lo tanto, no continúa su tramitación. https://t.co/mTaMGEOGy2 — Diputadas y Diputados de Chile (@Camara_cl) November 30, 2026 Oposición cuestionó el resultado y apuntó al PDG Tras conocerse el resultado, parlamentarios de oposición realizaron un punto de prensa conjunto. En la instancia cuestionaron especialmente la falta de una postura unificada del PDG y criticaron el rol de su líder, Franco Parisi . La diputada Andrea Parra (PPD) defendió el respaldo al libelo y cuestionó la actuación del secretario de Estado. \"Creemos que tenemos que responderle a la ciudadanía, no si somos oposición o oficialismo\" , afirmó. Además, sostuvo que será difícil para Rabat mantenerse en el cargo frente a los cuestionamientos. En la misma línea, el diputado Luis Malla (Partido Liberal) expresó que el resultado \"da rabia, da impotencia , principalmente por las víctimas, porque son ellos, porque son ellas las que hoy día se ven revictimizadas\". El legislador también cuestionó a quienes rechazaron la acusación y aseguró que más de 1.800 delincuentes se encuentran en libertad producto de las rebajas de condenas cuestionadas. La diputada Emilia Schneider planteó que \" más allá de las excepciones valientes del PDG , probablemente hay alguna transa acá y veremos a quién le dan un cupo en una comisión, una presidencia. Pero lo cierto es que el PDG hoy le dio la espalda a las víctimas, y Franco Parisi le debe una explicación al país\" . Por su parte, el parlamentario Juan Santana (PS) fue un poco más duro: \"Quiero que recuerden estos nombres: Flor Contreras, Juan Marcelo Valenzuela, Patricio Briones, Javier Olivares y Jaime Mulet , quienes ya sea con su abstención o con su ausencia permitieron que esta acusación constitucional se rechazara\". \" Si los parlamentarios del oficialismo blindaron al ministro, que no digan más 'los niños primero '\", agregó la diputada Daniela Serrano . El diputado Álvaro Ortiz aseveró que \"los únicos que pierden son esas víctimas, sus familiares, pero también todo un país, sobre todo aquellos que votaron por Kast, que se dieron cuenta que nunca estuvieron del lado de los niños y niñas \". Con el rechazo de la Cámara Baja, la acusación constitucional no llegará al Senado y el ministro Rabat podrá continuar ejerciendo sus funciones. Pese a la expectación que generaba su reacción tras el fracaso del libelo, el secretario de Estado se retiró del Congreso sin realizar declaraciones a los medios de comunicación.",
           "url": "https://www.cooperativa.cl/noticias/pais/politica/camara-baja/camara-baja-rechazo-la-acusacion-constitucional-contra-el-ministro/2026-11-30/180011.html",
           "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261130/imag/foto_0000001420261130180011.jpg",
           "published_raw": "Mon, 30 Nov 2026 18:00:11 -0300",
@@ -88,7 +389,7 @@
           "country": "Chile",
           "region": "Chile",
           "language": "es",
-          "score_institutional": 6,
+          "score_institutional": 7,
           "score_elections": 1,
           "score_international": 0,
           "score_conflict": 0,
@@ -97,308 +398,9 @@
           "score_actor": 5,
           "score_noise": 0,
           "score_accident": 0,
-          "political_evidence": 14,
+          "political_evidence": 15,
           "primary_topic": "Instituciones y gobierno",
           "secondary_topic": "Ideología y competencia política",
-          "decision": "ACCEPT",
-          "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-003"
-        }
-      ]
-    },
-    {
-      "position": 2,
-      "cluster_id": "PML-EVENT-026",
-      "title": "Brasil y Venezuela pactan empezar a negociar un nuevo acuerdo comercial",
-      "url": "https://elpais.com/america/2026-11-30/brasil-inicia-un-cauteloso-acercamiento-diplomatico-a-venezuela-tutelada-por-washington.html",
-      "representative_source": "EL PAÍS",
-      "topic": "Relaciones internacionales",
-      "event_type": "GENERAL_POLITICAL_EVENT",
-      "geography": {
-        "group": "América Latina",
-        "country": "No identificado / América Latina"
-      },
-      "relevance": {
-        "score": 60.5,
-        "level": "MEDIA",
-        "editorial_utility": 72.5
-      },
-      "selection": {
-        "reason": "PML 60.5; aporta diversidad temática; aporta diversidad geográfica; nuevo tipo de evento",
-        "tier": "STRICT",
-        "strict_eligible": true,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "EL PAÍS"
-      },
-      "first_seen": "2026-11-30T18:38:27-0300",
-      "last_seen": "2026-11-30T18:38:27-0300",
-      "entities": [
-        "brasil",
-        "venezuela",
-        "lula"
-      ],
-      "event_terms": [],
-      "analysis": {
-        "summary": "Los cancilleres se reúnen en el marco del cauteloso acercamiento del Gobierno de Lula a Caracas, tutelada por Washington",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Relaciones internacionales y la sitúa en No identificado / América Latina.",
-        "watch_next": [
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
-          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
-          null
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "elpais_america",
-          "source": "EL PAÍS",
-          "title": "Brasil y Venezuela pactan empezar a negociar un nuevo acuerdo comercial",
-          "description": "Los cancilleres se reúnen en el marco del cauteloso acercamiento del Gobierno de Lula a Caracas, tutelada por Washington",
-          "url": "https://elpais.com/america/2026-11-30/brasil-inicia-un-cauteloso-acercamiento-diplomatico-a-venezuela-tutelada-por-washington.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/SCV6M7HWRJM4VMTEF3C5JUECOQ.jpg?auth=b45c201f04963d30eb13edd9677ea0ce926eb8de084ca6657b167cb114a6c8fe",
-          "published_raw": "Mon, 30 Nov 2026 21:38:27 GMT",
-          "published_at": "2026-11-30T18:38:27-0300",
-          "country": "No identificado",
-          "region": "América Latina",
-          "language": "es",
-          "score_institutional": 1,
-          "score_elections": 0,
-          "score_international": 2,
-          "score_conflict": 0,
-          "score_policy": 0,
-          "score_ideology": 0,
-          "score_actor": 0,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 3,
-          "primary_topic": "Relaciones internacionales",
-          "secondary_topic": "Instituciones y gobierno",
-          "decision": "ACCEPT",
-          "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-026"
-        }
-      ]
-    },
-    {
-      "position": 3,
-      "cluster_id": "PML-EVENT-027",
-      "title": "Los datos del PSOE de Sánchez: de ganar dos elecciones en un año a reunir a la izquierda pero perder",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/los-datos-del-psoe-de-sanchez-de-ganar-dos-elecciones-en-un-ano-a-reunir-a-la-izquierda-pero-perder.html",
-      "representative_source": "EL PAÍS",
-      "topic": "Ideología y competencia política",
-      "event_type": "ELECTORAL_EVENT",
-      "geography": {
-        "group": "No identificado",
-        "country": "No identificado / Internacional"
-      },
-      "relevance": {
-        "score": 63.7,
-        "level": "MEDIA-ALTA",
-        "editorial_utility": 71.7
-      },
-      "selection": {
-        "reason": "PML 63.7; aporta diversidad temática; nuevo tipo de evento",
-        "tier": "STRICT",
-        "strict_eligible": true,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "EL PAÍS"
-      },
-      "first_seen": "2026-11-30T14:36:00-0300",
-      "last_seen": "2026-11-30T14:36:00-0300",
-      "entities": [],
-      "event_terms": [],
-      "analysis": {
-        "summary": "El líder socialista pasó de cosechar el peor resultado del PSOE en unas generales a gobernar durante los últimos ocho años",
-        "why_it_matters": "Es relevante porque forma parte de un proceso electoral y puede afectar su calendario, reglas, candidaturas, alianzas o resultados oficiales. En esta edición, PML la clasifica dentro de Ideología y competencia política y la sitúa en No identificado / Internacional.",
-        "watch_next": [
-          "Anuncios oficiales sobre calendario, candidaturas, reglas o resultados del proceso electoral.",
-          "Decisiones de autoridades electorales o judiciales que modifiquen aspectos formales del proceso.",
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "elpais_america",
-          "source": "EL PAÍS",
-          "title": "Los datos del PSOE de Sánchez: de ganar dos elecciones en un año a reunir a la izquierda pero perder",
-          "description": "El líder socialista pasó de cosechar el peor resultado del PSOE en unas generales a gobernar durante los últimos ocho años",
-          "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/los-datos-del-psoe-de-sanchez-de-ganar-dos-elecciones-en-un-ano-a-reunir-a-la-izquierda-pero-perder.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/5HAQ3UDKKNB4XKTSCUDNC3PVPI.png?auth=ff504ac8609d86953752eb29e9cc7f32ac591eff97bc5f0a87e2ef6ee8f51b5c&width=1200",
-          "published_raw": "Mon, 30 Nov 2026 17:36:00 GMT",
-          "published_at": "2026-11-30T14:36:00-0300",
-          "country": "No identificado",
-          "region": "Internacional",
-          "language": "es",
-          "score_institutional": 0,
-          "score_elections": 1,
-          "score_international": 0,
-          "score_conflict": 0,
-          "score_policy": 0,
-          "score_ideology": 2,
-          "score_actor": 0,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 3,
-          "primary_topic": "Ideología y competencia política",
-          "secondary_topic": "Elecciones y opinión pública",
-          "decision": "ACCEPT",
-          "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-027"
-        }
-      ]
-    },
-    {
-      "position": 4,
-      "cluster_id": "PML-EVENT-034",
-      "title": "Derechización récord: las claves de las elecciones en siete gráficos",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/derechizacion-record-las-claves-de-las-elecciones-en-siete-graficos.html",
-      "representative_source": "EL PAÍS",
-      "topic": "Elecciones y opinión pública",
-      "event_type": "ELECTORAL_EVENT",
-      "geography": {
-        "group": "No identificado",
-        "country": "No identificado / Internacional"
-      },
-      "relevance": {
-        "score": 59.1,
-        "level": "MEDIA",
-        "editorial_utility": 64.1
-      },
-      "selection": {
-        "reason": "PML 59.1; aporta diversidad temática",
-        "tier": "STRICT",
-        "strict_eligible": true,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "EL PAÍS"
-      },
-      "first_seen": "2026-11-30T00:22:15-0300",
-      "last_seen": "2026-11-30T00:22:15-0300",
-      "entities": [],
-      "event_terms": [],
-      "analysis": {
-        "summary": "El giro a la derecha ocurrió en cada provincia, en todas las grandes ciudades y en la gran mayoría de pueblos. Lo impulsaron antiguos votantes del PSOE, nuevos votantes y personas que no votaron en 2023 y ahora sí",
-        "why_it_matters": "Es relevante porque forma parte de un proceso electoral y puede afectar su calendario, reglas, candidaturas, alianzas o resultados oficiales. En esta edición, PML la clasifica dentro de Elecciones y opinión pública y la sitúa en No identificado / Internacional.",
-        "watch_next": [
-          "Anuncios oficiales sobre calendario, candidaturas, reglas o resultados del proceso electoral.",
-          "Decisiones de autoridades electorales o judiciales que modifiquen aspectos formales del proceso.",
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "elpais_america",
-          "source": "EL PAÍS",
-          "title": "Derechización récord: las claves de las elecciones en siete gráficos",
-          "description": "El giro a la derecha ocurrió en cada provincia, en todas las grandes ciudades y en la gran mayoría de pueblos. Lo impulsaron antiguos votantes del PSOE, nuevos votantes y personas que no votaron en 2023 y ahora sí",
-          "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/derechizacion-record-las-claves-de-las-elecciones-en-siete-graficos.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/TMWFEJNJI5HRZGFO3MS5HR7HTI.png?auth=bbeb33cfa88718efc250ba52446ec5b5927507d5a780ddd92e2466bcf3d963e8&width=1200",
-          "published_raw": "Mon, 30 Nov 2026 03:22:15 GMT",
-          "published_at": "2026-11-30T00:22:15-0300",
-          "country": "No identificado",
-          "region": "Internacional",
-          "language": "es",
-          "score_institutional": 0,
-          "score_elections": 2,
-          "score_international": 0,
-          "score_conflict": 0,
-          "score_policy": 0,
-          "score_ideology": 1,
-          "score_actor": 0,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 3,
-          "primary_topic": "Elecciones y opinión pública",
-          "secondary_topic": "Ideología y competencia política",
-          "decision": "ACCEPT",
-          "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-034"
-        }
-      ]
-    },
-    {
-      "position": 5,
-      "cluster_id": "PML-EVENT-002",
-      "title": "[Streaming] Acusación contra Rabat en la recta final: bancadas argumentan sus votos",
-      "url": "https://www.cooperativa.cl/noticias/pais/politica/camara-baja/streaming-acusacion-contra-rabat-en-la-recta-final-bancadas/2026-11-30/092733.html",
-      "representative_source": "Cooperativa",
-      "topic": "Instituciones y gobierno",
-      "event_type": "INSTITUTIONAL_CRISIS",
-      "geography": {
-        "group": "Chile",
-        "country": "Chile"
-      },
-      "relevance": {
-        "score": 58.9,
-        "level": "MEDIA",
-        "editorial_utility": 56.9
-      },
-      "selection": {
-        "reason": "PML 58.9; nuevo tipo de evento",
-        "tier": "STRICT",
-        "strict_eligible": true,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "Cooperativa"
-      },
-      "first_seen": "2026-11-30T09:27:33-0300",
-      "last_seen": "2026-11-30T09:27:33-0300",
-      "entities": [
-        "congreso",
-        "chile"
-      ],
-      "event_terms": "oposicion",
-      "analysis": {
-        "summary": "La Cámara de Diputadas y Diputados inició este lunes la revisión de fondo de la acusación constitucional contra el titular de Justicia , Fernando Rabat , luego de que su defensa técnica decidiera no deducir la cuestión previa , en una jornada donde la concurrencia imprevista de parlamentarias opositoras terminó por estrechar los pronósticos de votación .",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
-        "watch_next": [
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
-          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
-          null
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "cooperativa_politica",
-          "source": "Cooperativa",
-          "title": "[Streaming] Acusación contra Rabat en la recta final: bancadas argumentan sus votos",
-          "description": "La Cámara de Diputadas y Diputados inició este lunes la revisión de fondo de la acusación constitucional contra el titular de Justicia , Fernando Rabat , luego de que su defensa técnica decidiera no deducir la cuestión previa , en una jornada donde la concurrencia imprevista de parlamentarias opositoras terminó por estrechar los pronósticos de votación . El debate comenzó de manera directa sobre los méritos del libelo acusatorio, luego de que el abogado defensor del secretario de Estado , Juan Ignacio Piña , declinara interponer reparos formales relativos a si la acción cumplía o no los requisitos exigidos por la Constitución. De este modo, la Corporación pasó a revisar de inmediato los tres ejes que fundamentan el juicio político impulsado por la oposición: la rebaja de penas carcelarias a condenados por abusos sexuales a menores , la reducción de condenas a violadores de derechos humanos y presuntas faltas a la probidad administrativa por haber entregado explicaciones falsas al Congreso. La Cámara de Diputadas y Diputados analiza la admisibilidad de la acusación constitucional contra el ministro de Justicia, Fernando Rabat. (FOTO: ATON) Soto apela a la empatía y advierte riesgo de reincidencia La acusación fue sostenida en Sala por el diputado y presidente del PPD , Raúl Soto , quien previamente lideró la comisión revisora encargada de emitir informe sobre el texto . Durante una exposición que se extendió por cerca de una hora, el parlamentario afirmó que el proceso no constituye únicamente una discusión técnica y emplazó a los legisladores a ponerse en el lugar de las familias afectadas , señalando que quienes no se estremezcan ante esta situación no merecen ocupar un escaño en el Parlamento. [Lea también] Los argumentos de la acusación constitucional al ministro Fernando Rabat \"Cuando uno de estos delincuentes que hoy están en la calle vuelva a violar o abusar de un niño o de una niña, nos vamos a acordar de cómo actúan hoy en la Cámara de Diputadas y Diputados \", afirmó el parlamentario, que advirtió también que \" la ciudadanía se va a acordar de cómo ejerzan hoy día su voto \". En otro pasaje de su intervención, el legislador acusó que Rabat, \"bajo su criterio, lo que sostiene el ministro Rabat, ninguna ley que acá aprobemos para cambiar absolutamente nada va a poder aplicar retroactivamente \". El diputado acusador Raúl Soto (PPD) advirtió que ante un eventual nuevo delito \"nos vamos a acordar de cómo actúan hoy\". (FOTO: ATON) \"Porque el mismo criterio que se le quiere aplicar ahora a la ley del 2003, modificada el 2022, ¿aplicaría para una eventual derogación de la ley de rebaja de condenas? \", arremetió. El parlamentario agregó que \"no resisten análisis los argumentos de los juristas invitados por la defensa. En tanto y en cuanto: primero, en relación al profesor Avilés —quien además fue mi profesor de Derecho Constitucional y le tengo un alto aprecio—, él cuando fue interrogado en la comisión revisora terminó reconociendo que el ministro no es un buzón. Que el indulto presidencial es una facultad \". El abogado defensor de Rabat, Juan Ignacio Piña , busca desmentir las \"falacias argumentativas\" de la acusación y hacer caer los tres capítulos, descartando una falta a la probidad, ya que Rabat no dijo que existía una \"jurisprudencia unánime\" en la Corte Suprema en su previa participación en la Cámara. \"Con el resultado de esta acusación no se cercena ninguna atribución del Congreso, por el contrario, se reafirman las facultades y la capacidad de diseñar la política criminal a través de la ley en este país\", detalló el abogado. Gobierno descarta ilegalidades y se ajustan los votos en Sala El titular de Justicia se presentó en el hemiciclo acompañado por integrantes del gabinete, entre ellos el ministro de la Segpres, José García Ruminot , y el biministro Claudio Alvarado , quien asumió la vocería de La Moneda antes del arranque formal de la sesión. \"Como Ejecutivo comparecemos con la convicción de que no existe ninguna infracción jurídica ni constitucional en el actuar del ministro Rabat, y esperamos que esas consideraciones sean tenidas en cuenta en la votación que han de emitir hoy día las señoras y señores diputados \", señaló el secretario de Estado. En esta línea, afirmó que \" cada vez que se genera una votación en el Congreso existen tres opciones, que ustedes las conocen de memoria , y cada opción tiene una consecuencia en el resultado final. Por lo tanto, nosotros no hacemos interpretaciones de las abstenciones o los votos a favor o los votos en contra\". Bajo las normas reglamentarias que rigen la admisibilidad del libelo, el escrito requiere reunir más sufragios a favor que la sumatoria de las preferencias en contra y las abstenciones, por lo que abstenerse opera fácticamente como un voto de rechazo a la acusación . La llegada de parlamentarios Pese a que en las filas oficialistas existía un optimismo inicial respecto de un rechazo holgado, el escenario parlamentario se tornó incierto tras confirmarse la llegada a Valparaíso de cinco diputadas cuya asistencia estaba en duda . Se trata de las representantes del Frente Amplio Javiera Morales (en tratamiento oncológico), Francisca Bello (en la misma situación) y Ericka Ñanco (en permiso postnatal), junto a Zandra Parisi y Pamela Jiles, quienes contaban con licencias médicas vigentes. La diputada Zandra Parisi denunció presiones y amenazas públicas, remarcando que \"mi voto será conocido en la sala\". (FOTO: ATON) En el caso de Parisi, legisladora del Partido de la Gente (PDG) -bancada que determinó otorgar libertad de acción a sus integrantes-, acudió a la sede legislativa aquejada por una dolencia dental y denunció un clima de hostigamiento previo a su definición . \"Decir que yo estoy apoyando a los pedófilos, recibir amenazas, ver a toda mi familia afectada por una historia que nunca se contó... ¿Esta es la política que queremos en Chile? Yo le digo que no . Mi voto será conocido en la sala \", arremetió la parlamentaria. Tras la exposición inicial del diputado acusador y la contestación del abogado defensor Juan Ignacio Piña, se esperan  las réplicas y dúplicas entre las partes , y la intervención de los jefes de las bancadas antes de dar paso a la votación definitiva en el pleno.",
-          "url": "https://www.cooperativa.cl/noticias/pais/politica/camara-baja/streaming-acusacion-contra-rabat-en-la-recta-final-bancadas/2026-11-30/092733.html",
-          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261130/imag/foto_0000002820261130092733.jpg",
-          "published_raw": "Mon, 30 Nov 2026 09:27:33 -0300",
-          "published_at": "2026-11-30T09:27:33-0300",
-          "country": "Chile",
-          "region": "Chile",
-          "language": "es",
-          "score_institutional": 11,
-          "score_elections": 1,
-          "score_international": 0,
-          "score_conflict": 0,
-          "score_policy": 0,
-          "score_ideology": 0,
-          "score_actor": 5,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 17,
-          "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Elecciones y opinión pública",
           "decision": "ACCEPT",
           "filter_confidence": "high",
           "cluster_id": "PML-EVENT-002"
@@ -414,25 +416,25 @@
     "stories": [
       {
         "position": 1,
-        "cluster_id": "PML-EVENT-009",
-        "title": "Congreso Futuro 2027 tendrá más de 130 expositores",
+        "cluster_id": "PML-EVENT-011",
+        "title": "Mulet denunció amenazas de muerte tras críticas por su ausencia en votación contra Rabat",
         "topic": "Instituciones y gobierno",
         "event_type": "GENERAL_POLITICAL_EVENT",
         "representative_source": "Cooperativa",
-        "url": "https://www.cooperativa.cl/noticias/pais/politica/senado/congreso-futuro-2027-tendra-mas-de-130-expositores/2026-11-30/145314.html",
+        "url": "https://www.cooperativa.cl/noticias/pais/politica/camara-baja/mulet-denuncio-amenazas-de-muerte-tras-criticas-por-su-ausencia-en/2026-12-01/110101.html",
         "geography": {
           "country": "Chile",
           "region": "Chile"
         },
         "relevance": {
-          "score": 54.8,
+          "score": 55.5,
           "level": "MEDIA",
           "components": {
-            "political_impact": 54,
-            "freshness": 95,
+            "political_impact": 51,
+            "freshness": 100,
             "source_count": 30,
             "geographic_scope": 40,
-            "continuity": 28
+            "continuity": 32
           }
         },
         "coverage": {
@@ -440,36 +442,36 @@
           "source_count": 1,
           "sources": "Cooperativa"
         },
-        "first_seen": "2026-11-30T14:53:14-0300",
-        "last_seen": "2026-11-30T14:53:14-0300",
+        "first_seen": "2026-12-01T11:01:01-0300",
+        "last_seen": "2026-12-01T11:01:01-0300",
         "articles": [
           {
             "source_id": "cooperativa_politica",
             "source": "Cooperativa",
-            "title": "Congreso Futuro 2027 tendrá más de 130 expositores",
-            "description": "Congreso Futuro realizará su 16ª edición entre el 11 y el 16 de enero bajo el lema: \"El desafío de ser humanos\" ,una pregunta sobre lo qué nos define como especie en un escenario marcado por el desarrollo acelerado de la inteligencia artificial . El encuentro tendrá su sede principal en el Centro Cultural Estación Mapocho , en la Región Metropolitana, donde durante seis días se desarrollarán conferencias, conversaciones interdisciplinarias, actividades de divulgación y experiencias vinculadas a la ciencia,la tecnología y la innovación, con más de 130 expositores. El evento contará con invitados internacionales como el italiano Paolo Benanti , sacerdote franciscano, teólogo y referente internacional en ética de la IA; Su Xiaohui , investigadora china especializada en relaciones internacionales, y Iona Marinescu , economista estadounidense especializada en empleo y mercados laborales. La presidenta de la Cámara Alta, Paulina Núñez  destacó que \"lo que nos compete a nosotros, dado que el Congreso Futuro nace del Parlamento, del Senado, es tener un debate legislativo que esté a la altura de aquellas reflexiones , de aquellos conversatorios que se van produciendo en esta semana de enero ya tan tradicional. Esperamos que entonces lleguemos a un 30 o un 40 % más de visitas que las que hemos tenido en los otros años\". Ver esta publicación en Instagram Una publicación compartida por Congreso Futuro (@congresofuturo) El evento contempla tres encuentros temáticos : la cumbre de la Filosofí a, programada para el 12 de enero, donde se abordará la conciencia, la autonomía y el lugar del humano frente al avance tecnológico; seguida por la cumbre  de Geopolítica y Democracia , que será el 13 de enero y abordará la configuración del nuevo orden global y los desafíos que enfrenta la democracia. Finalmente, tendrá una cumbre del Futuro del Trabajo , fijada para el 15 de enero, donde se analizará la automatización, los derechos laborales y la distribución de beneficios derivados de la IA. El senador Rojo Edwards , presidente de la Comisión de Desafíos del Futuro, agregó que esta última abordará la situación de \"este mundo que está cruzado por la inteligencia artificial, que muchos creemos que efectivamente tiene algunos desafíos , por ejemplo, los puestos de trabajo profesionales, como lo hemos visto de reemplazo, pero también oportunidades \". \" La pregunta es cómo Chile puede, y el mundo en general, subirse a esta revolución de manera quizás habilitante \", planteó. Guido Girardi, presidente ejecutivo de la Fundación Encuentros del Futuro, sostuvo que la instancia ha logrado \" convocar a los que tienen capacidad de pensar a hacerlo junto con aquellos que tienen capacidad de decidir. Y eso es lo valioso en un espacio transversal, de confianza, que repone la conversación como bien público gratuito al servicio del país\". \"El desafío de la Estación Mapocho es un desafío apasionante, donde queremos democratizar Congreso Futuro: que cualquier persona de Santiago sienta que puede estar en Congreso Futuro del 11 al 16, y los que no puedan estar o no puedan venir de regiones, tienen Congreso Futuro en su región\", complementó. El Congreso Futuro contará con actividades en todas las capitales regionales del país y quienes busquen participar se deben inscribir en: www.congresofuturo.cl.",
-            "url": "https://www.cooperativa.cl/noticias/pais/politica/senado/congreso-futuro-2027-tendra-mas-de-130-expositores/2026-11-30/145314.html",
-            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261130/imag/foto_0000000220261130145314.png",
-            "published_raw": "Mon, 30 Nov 2026 14:53:14 -0300",
-            "published_at": "2026-11-30T14:53:14-0300",
+            "title": "Mulet denunció amenazas de muerte tras críticas por su ausencia en votación contra Rabat",
+            "description": "El diputado Jaime Mulet (FRVS) denunció haber recibido amenazas de muerte que vinculó con las críticas por su ausencia en la votación de la acusación constitucional contra el ministro de Justicia, Fernando Rabat . La Cámara rechazó el libelo este lunes. El parlamentario pidió a los diputados Raúl Soto (PS) y Daniel Manouchehri (PPD) y a la alcaldesa Karina Delfino (PS) que se retracten de lo que calificó como \"acusaciones falsas\" sobre su responsabilidad en el resultado. \"Estas declaraciones violentas, irresponsables, están generando odiosidades que pueden provocar desgracias en el país. A mí me han amenazado a raíz de esas declaraciones y la verdad me han amenazado de muerte \", sostuvo Mulet, quien responsabilizó a los tres dirigentes \"de cualquier situación que me pase\". Mulet acusó que se busca un \"chivo expiatorio\" El diputado explicó que se encuentra en el extranjero, que avisó de su viaje con anticipación y que acordó un pareo para la votación . Por ello, sostuvo, su inasistencia \"no produjo ningún efecto, ningún efecto contrario a la posición de la oposición\". A su juicio, atribuirle el rechazo de la acusación \"no es más que buscar una especie de chivo expiatorio ante una acusación constitucional que era previsible que fracasaría \". Mulet llamó a sus pares a buscar acuerdos para impulsar la inversión y el empleo. \"El millón de personas no puede seguir esperando\", afirmó en referencia a quienes buscan trabajo. También pidió atender a las comunidades afectadas por los deshielos en Coquimbo y Atacama y adoptar medidas para prevenir incendios ante las altas temperaturas.",
+            "url": "https://www.cooperativa.cl/noticias/pais/politica/camara-baja/mulet-denuncio-amenazas-de-muerte-tras-criticas-por-su-ausencia-en/2026-12-01/110101.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261201/imag/foto_0000000420261201110101.png",
+            "published_raw": "Tue, 01 Dec 2026 11:01:01 -0300",
+            "published_at": "2026-12-01T11:01:01-0300",
             "country": "Chile",
             "region": "Chile",
             "language": "es",
-            "score_institutional": 6,
-            "score_elections": 0,
-            "score_international": 1,
+            "score_institutional": 4,
+            "score_elections": 1,
+            "score_international": 0,
             "score_conflict": 0,
             "score_policy": 1,
             "score_ideology": 0,
             "score_actor": 3,
             "score_noise": 0,
             "score_accident": 0,
-            "political_evidence": 11,
+            "political_evidence": 9,
             "primary_topic": "Instituciones y gobierno",
-            "secondary_topic": "Relaciones internacionales",
+            "secondary_topic": "Elecciones y opinión pública",
             "decision": "ACCEPT",
             "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-009"
+            "cluster_id": "PML-EVENT-011"
           }
         ],
         "article_count": 1,
@@ -480,13 +482,82 @@
             "Estado e instituciones",
             "Congreso y proceso legislativo"
           ],
-          "chile_utility": 75.8
+          "chile_utility": 76.5
         },
         "repeated_in_general_top5": false
       },
       {
         "position": 2,
-        "cluster_id": "PML-EVENT-011",
+        "cluster_id": "PML-EVENT-005",
+        "title": "Karla Rubilar: \"La paciencia de la ciudadanía se está llevando a un límite\"",
+        "topic": "Elecciones y opinión pública",
+        "event_type": "GENERAL_POLITICAL_EVENT",
+        "representative_source": "Cooperativa",
+        "url": "https://www.cooperativa.cl/noticias/pais/politica/karla-rubilar-la-paciencia-de-la-ciudadania-se-esta-llevando-a-un/2026-12-01/104329.html",
+        "geography": {
+          "country": "Chile",
+          "region": "Chile"
+        },
+        "relevance": {
+          "score": 56.2,
+          "level": "MEDIA",
+          "components": {
+            "political_impact": 52,
+            "freshness": 100,
+            "source_count": 30,
+            "geographic_scope": 40,
+            "continuity": 36
+          }
+        },
+        "coverage": {
+          "article_count": 1,
+          "source_count": 1,
+          "sources": "Cooperativa"
+        },
+        "first_seen": "2026-12-01T10:43:29-0300",
+        "last_seen": "2026-12-01T10:43:29-0300",
+        "articles": [
+          {
+            "source_id": "cooperativa_politica",
+            "source": "Cooperativa",
+            "title": "Karla Rubilar: \"La paciencia de la ciudadanía se está llevando a un límite\"",
+            "description": "Karla Rubilar , exministra vocera y de Desarrollo Social en el segundo Gobierno de Sebastián Piñera, hizo en El Primer Café un enfático llamado a que la Administración Kast adopte medidas urgentes para abordar la recesión económica y el alto desempleo. La hoy académica de la Universidad Autónoma comentó este martes en Cooperativa la nueva contracción mensual de la actividad ( - 1,7  por ciento en octubre, cuarta consecutiva ), que coincidió con la publicación de la última encuesta del Centro de Estudios Públicos , donde el 62 por ciento considera \"mala o muy mala\" la situación económica , sin visos de mejora, y la aprobación al Presidente José Antonio Kast cayó a 21 puntos , con una desaprobación de 69 por ciento. \" Las cifras no son buenas , y no es que la ciudadanía no está 'comprendiendo buenos resultados': la gente lo está pasando mal acorde a esas malas cifras , y eso está llevando a una mala evaluación del Gobierno. Hemos visto bajar al Presidente Kast de números muy buenos —ganó (la elección) con el 58 por ciento— a números muy complejos que nos recuerdan a malas evaluaciones cercanas al estallido social \", analizó Rubilar. \"Nosotros -y yo, en particular, que estuve en esos momentos (críticos de 2019)-, creo que tenemos que mirar esto con detención, para que de algo sirva lo que vivimos\", advirtió. \"Hay que ser cuidadosos\" \" Yo creo que a la ciudadanía no le calza el eslogan de 'todo va a estar bien' con lo que hoy día está viviendo\", ejemplificó la también exintendenta. \"Una frase que puede haber sido muy útil durante la campaña, hoy puede generar una suerte de desafección (en la población), y hay que ser muy cuidadosos (a la hora de plantearla) . No tengo la menor duda de que el Gobierno está confiado en su megarreforma para tener buenos resultados el segundo semestre (del próximo año), y (habrá) algún 'rinde cuenta' en 100 días , que es la meta que se puso el mismo Presidente hace unos días. Pero creo que la paciencia de la ciudadanía está llevándose  a un límite\" , enfatizó la exmilitante RN. Vea también Jorge Alessandri: El \"crecimiento mágico\" se está moviendo al segundo semestre de 2027, y no sé si la paciencia aguanta \"Las familias lo están pasando mal hoy , y requieren un plan contundente y claro de cuál es el camino que se va a recorrer de parte del Gobierno. (...) Creo que falta algo que no sea solamente una frase de esperanza , sino un plan detrás robusto que pueda realmente entregar esperanza a las personas\", remarcó Rubilar. \"Anhelo de protección social\" La exdiputada también comentó en El Primer Café  los resultados de aprobación de personajes políticos, donde el alcalde Tomás Vodanovic (54 por ciento) , la expresidenta Michelle Bachelet   (52 por ciento) y el expresidente Gabriel Boric  (38 por ciento) figuran como los mejor evaluados . \"Ver a Tomás Vodanovic, Michelle Bachelet y Gabriel Boric liderando -y los dos primeros por amplio margen- implica, probablemente, que hay  un anhelo (ciudadano) de tener un Estado, un Gobierno que genere mayor  protección social \", opinó. \"Eso es, a mi juicio, lo que se está traspasando en esta evaluación positiva a referentes (de la centroizquierda): expresidentes, o un alcalde que ha tenido una impronta gestora, pero también una impronta que busca ser más transversal, quizás más dialogante , incluso a pesar de que uno lo asocie a un partido que quizás no lo es tanto, como el Frente Amplio\", sostuvo. \"Creo que eso lo tiene que mirar con detención el Gobierno del Presidente Kast . Yo no tengo la menor duda de que él está tomando todas las medidas económicas para tratar de mejorarles la calidad de vida a los chilenos, pero la ciudadanía está percibiendo, lamentablemente, que le están pidiendo demasiada paciencia; que lo que se prometió para este año ya es para el próximo , y eso le está pasando la cuenta al Gobierno del Presidente José Antonio Kast, que no tengo duda de que el sí quiere que los chilenos puedan encontrar protección \", concluyó. \"Una burla\" \"Me parece interesante el análisis que ha hecho Karla y, por cierto, lo considero\", intervino el presidente del Partido Comunista, Lautaro Carmona , para quien, según muestra la CEP, \" se empiezan a valorar las políticas que estaban más cerca de la gente:  una mirada más integradora, un camino no tan abiertamente a favor del gran capital , del gran empresario ; de una élite en que nunca aparece el diálogo con los trabajadores para construir soluciones que no sean mecanismos de obligación y de presión\". A la vez, \" yo creo que hay que mirar de cara al sol: estamos  viviendo una situación casi de crisis, muy profunda desde el punto de vista económico, que incluye no solo los indicadores de producción, sino dramáticamente los indicadores de empleo. Y cuando hay una crisis se requieren (...) derechamente medidas extraordinarias\", señaló. Reiteró, en esta línea, su planteamiento a favor de \"un IFE de emergencia por tres meses\", junto con \"un salario mínimo subsidiado en todo lo que haga falta; y medidas similares para mujeres y jóvenes\". El líder comunista alegó que la promesa de \"crecimiento futuro y chorreo hacia los que no tienen ingresos es un ejercicio de mediano plazo a lo menos: de dos años; nunca antes. (Por ende), pedirle a la gente que tenga confianza y esté tranquila parece, si no una burla, una frivolidad \". La situación empeora si el exhorto es formulado \"desde el sillón en que se toman un café cortado y tienen todas las posibilidades de adquirir tal o cual cosa, (dirigido) a alguien que está pasando hambre, angustiado de cómo resuelve parar la olla ese día, (porque supone) no hacer ninguna empatía con la vida real\".",
+            "url": "https://www.cooperativa.cl/noticias/pais/politica/karla-rubilar-la-paciencia-de-la-ciudadania-se-esta-llevando-a-un/2026-12-01/104329.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261201/imag/foto_0000000220261201104329.jpg",
+            "published_raw": "Tue, 01 Dec 2026 10:43:29 -0300",
+            "published_at": "2026-12-01T10:43:29-0300",
+            "country": "Chile",
+            "region": "Chile",
+            "language": "es",
+            "score_institutional": 2,
+            "score_elections": 3,
+            "score_international": 0,
+            "score_conflict": 0,
+            "score_policy": 3,
+            "score_ideology": 2,
+            "score_actor": 3,
+            "score_noise": 0,
+            "score_accident": 0,
+            "political_evidence": 13,
+            "primary_topic": "Elecciones y opinión pública",
+            "secondary_topic": "Economía y políticas públicas",
+            "decision": "ACCEPT",
+            "filter_confidence": "high",
+            "cluster_id": "PML-EVENT-005"
+          }
+        ],
+        "article_count": 1,
+        "unique_sources": 1,
+        "political_science_fit": {
+          "bonus": 10,
+          "labels": "Elecciones y opinión pública",
+          "chile_utility": 66.2
+        },
+        "repeated_in_general_top5": false
+      },
+      {
+        "position": 3,
+        "cluster_id": "PML-EVENT-012",
         "title": "David Bravo advierte que cada punto de crecimiento económico genera menos empleo",
         "topic": "Economía y políticas públicas",
         "event_type": "POLITICAL_STATEMENT",
@@ -497,11 +568,11 @@
           "region": "Chile"
         },
         "relevance": {
-          "score": 52.2,
-          "level": "MEDIA",
+          "score": 45.7,
+          "level": "BAJA",
           "components": {
             "political_impact": 50,
-            "freshness": 88,
+            "freshness": 62,
             "source_count": 30,
             "geographic_scope": 40,
             "continuity": 32
@@ -541,7 +612,7 @@
             "secondary_topic": "Instituciones y gobierno",
             "decision": "ACCEPT",
             "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-011"
+            "cluster_id": "PML-EVENT-012"
           }
         ],
         "article_count": 1,
@@ -549,80 +620,7 @@
         "political_science_fit": {
           "bonus": 9,
           "labels": "Economía y políticas públicas",
-          "chile_utility": 61.2
-        },
-        "repeated_in_general_top5": false
-      },
-      {
-        "position": 3,
-        "cluster_id": "PML-EVENT-004",
-        "title": "Diputado Venegas aseguró que caso Firmas ha dañado la reputación del Partido Socialista",
-        "topic": "Instituciones y gobierno",
-        "event_type": "POLITICAL_STATEMENT",
-        "representative_source": "Cooperativa",
-        "url": "https://www.cooperativa.cl/noticias/pais/politica/partido-socialista/diputado-venegas-aseguro-que-caso-firmas-ha-danado-la-reputacion-del/2026-11-29/152255.html",
-        "geography": {
-          "country": "Chile",
-          "region": "Chile"
-        },
-        "relevance": {
-          "score": 46.3,
-          "level": "BAJA",
-          "components": {
-            "political_impact": 50,
-            "freshness": 62,
-            "source_count": 30,
-            "geographic_scope": 40,
-            "continuity": 38
-          }
-        },
-        "coverage": {
-          "article_count": 1,
-          "source_count": 1,
-          "sources": "Cooperativa"
-        },
-        "first_seen": "2026-11-29T15:22:55-0300",
-        "last_seen": "2026-11-29T15:22:55-0300",
-        "articles": [
-          {
-            "source_id": "cooperativa_politica",
-            "source": "Cooperativa",
-            "title": "Diputado Venegas aseguró que caso Firmas ha dañado la reputación del Partido Socialista",
-            "description": "El diputado del Partido Socialista, Nelson Venegas, aseguró que el denominado caso firmas, por el retiro de permisos constitucionales en ausencia de los senadores Ximena Órdenes (PPD) y Fidel Espinoza (PS) mientras estaban de gira por Asia con el Presidente José Antonio Kast, ha dañado la reputación de la colectividad. El retiro de los permisos derivó en una denuncia por presunta falsificación de firmas , y la Fiscalía confirmó que la presidenta del Partido Socialista, Paulina Vodanovic, y el senador Juan Luis Castro, jefe del comité de senadores del Socialismo Democrático, tiene calidad de imputados en la investigación. Castro reconoció haber autorizado el trámite, pero lo atribuyó a un error administrativo y descartó que existiera falsificación. Asimismo, continúa como jefe del comité, pero el senador Gastón Saavedra (PS) señaló en la víspera se tomó la decisión de que salga del cargo. Por su parte, el senador Fidel Espinoza (PS)  señaló en entrevista con 24 Horas que no descarta abandonar la colectividad y anunció que evaluará su continuidad en los próximos meses. Además, criticó que los conflictos internos se hayan trasladado a la prensa, pero manifestó su respaldo a la permanencia de Castro como jefe del comité. En ese marco, el diputado Nelson Venegas aseveró que \" no es un actuar del Partido Socialista. Este es el eventual actuar de un militante del Partido Socialista que es senador. Y de ser aclarada esta situación y determinarse que hay responsabilidades, debe operarse con la firmeza que corresponde porque en términos de reputación le ha hecho mucho daño a toda la militancia \". \" Sobre todo al militante de base del lugar más recóndito de nuestro país que hace partido, se ha visto afectado por esta situación. Pero hay que ser reiterativo: es el eventual actuar de una persona. Así que me parece injusto el trato que se le ha tratado de establecer como si este fuera una política del partido propiamente tal\", enfatizó. Desde el PPD, la senadora Loreto Carvajal señaló que el desafío ahora es recomponer las confianzas dentro de la oposición y recuperar la credibilidad ante la opinión pública. Igualmente, sostuvo que se debe actuar con sentido de futuro e hizo un llamado a la unidad para no seguir profundizando las diferencias. Comités opositores llaman a la unidad El analista político Germán Silva , académico de la Universidad Andrés Bello, reflexionó que la situación \"ha afectado muchísimo. Por un lado, en el trabajo parlamentario, porque la relación entre el PS y el PPD está en un nivel de tensión máxima \". \"La misma disputa respecto del rol que debería tener el comité Juan Luis Castro demuestra que una parte importante del PPD, e incluso del PS, considera que esto debe resolverse como todas las cosas en política: con d ar un paso al costado cuando se tiene una cierta responsabilidad y esa responsabilidad afecta a otros. Estos dos partidos, que son clave dentro del Socialismo Democrático, deberían tener un trabajo muchísimo más coordinado, más fluido\", señaló. En ese contexto, desde el Comité Unido han llamado a la unidad y su líder, la senadora Yasna Provoste (DC), alertó que \"ganar por secretaría\" no le hace bien a la política. \"Son situaciones que ocurren, pero cuando se trata de hacerlo en el marco de la discusión de un proyecto, en donde una ausencia tiene un impacto mayor, creo que ganar por secretaría no le hace bien, y esto lo señalo venga de donde venga, del Gobierno o de la oposición. Creo que esto no le hace bien a la política en general. Lo que le hace bien es que seamos capaces de buscar acuerdos más grandes, que le den más estabilidad, más gobernabilidad a nuestro país\", sostuvo la parlamentaria. La diputada Tatiana Urrutia (FA) planteó que \"es un episodio lamentable y corresponde que las investigaciones aclaren lo que ocurrió. Hoy las familias están preocupadas por el desempleo, las alzas en los precios y cómo llegar a fin de mes . En La Moneda toman malas decisiones todas las semanas, y quienes nos eligieron esperan una oposición unida y concentrada en dar respuesta a sus problemas\". La última encuesta de Agenda Criteria expuso una caída en la evaluación de la ciudadanía de Juan Luis Castro y Paulina Vodanovic: El líder del comité pasó de un 68% de aprobación en julio a 36% actualmente; mientras, la timonel socialista retrocedió 19 puntos, pasando de 53% a 34% .",
-            "url": "https://www.cooperativa.cl/noticias/pais/politica/partido-socialista/diputado-venegas-aseguro-que-caso-firmas-ha-danado-la-reputacion-del/2026-11-29/152255.html",
-            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261129/imag/foto_0000000220261129152255.jpg",
-            "published_raw": "Sun, 29 Nov 2026 15:22:55 -0300",
-            "published_at": "2026-11-29T15:22:55-0300",
-            "country": "Chile",
-            "region": "Chile",
-            "language": "es",
-            "score_institutional": 4,
-            "score_elections": 1,
-            "score_international": 1,
-            "score_conflict": 0,
-            "score_policy": 1,
-            "score_ideology": 1,
-            "score_actor": 6,
-            "score_noise": 0,
-            "score_accident": 0,
-            "political_evidence": 14,
-            "primary_topic": "Instituciones y gobierno",
-            "secondary_topic": "Elecciones y opinión pública",
-            "decision": "ACCEPT",
-            "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-004"
-          }
-        ],
-        "article_count": 1,
-        "unique_sources": 1,
-        "political_science_fit": {
-          "bonus": 22,
-          "labels": [
-            "Estado e instituciones",
-            "Congreso y proceso legislativo",
-            "Elecciones y opinión pública"
-          ],
-          "chile_utility": 68.3
+          "chile_utility": 54.7
         },
         "repeated_in_general_top5": false
       }
@@ -632,46 +630,50 @@
     {
       "topic": "Instituciones y gobierno",
       "event_count": 27,
-      "maximum_relevance": 65.2,
-      "leading_story": "Cámara Baja rechazó la acusación constitucional contra el ministro Fernando Rabat"
+      "maximum_relevance": 62.7,
+      "leading_story": "La victoria electoral de la derecha cambia alianzas de España en Latinoamérica"
     },
     {
       "topic": "Ideología y competencia política",
       "event_count": 1,
-      "maximum_relevance": 63.7,
-      "leading_story": "Los datos del PSOE de Sánchez: de ganar dos elecciones en un año a reunir a la izquierda pero perder"
-    },
-    {
-      "topic": "Relaciones internacionales",
-      "event_count": 2,
-      "maximum_relevance": 60.5,
-      "leading_story": "Brasil y Venezuela pactan empezar a negociar un nuevo acuerdo comercial"
+      "maximum_relevance": 56.6,
+      "leading_story": "Aprobación de Kast cayó 13 puntos y llegó al 21%, según encuesta CEP"
     },
     {
       "topic": "Elecciones y opinión pública",
-      "event_count": 5,
-      "maximum_relevance": 59.1,
-      "leading_story": "Derechización récord: las claves de las elecciones en siete gráficos"
-    },
-    {
-      "topic": "Conflictos y seguridad",
-      "event_count": 5,
-      "maximum_relevance": 52.9,
-      "leading_story": "Se buscan soldados: Alemania intenta captar a nuevos militares a través de ‘influencers’, ferias de videojuegos y redes sociales"
+      "event_count": 4,
+      "maximum_relevance": 56.2,
+      "leading_story": "Karla Rubilar: \"La paciencia de la ciudadanía se está llevando a un límite\""
     },
     {
       "topic": "Economía y políticas públicas",
-      "event_count": 2,
-      "maximum_relevance": 52.2,
+      "event_count": 1,
+      "maximum_relevance": 45.7,
       "leading_story": "David Bravo advierte que cada punto de crecimiento económico genera menos empleo"
+    },
+    {
+      "topic": "Conflictos y seguridad",
+      "event_count": 1,
+      "maximum_relevance": 34.8,
+      "leading_story": "Colombia: rescatan a todos los rehenes tras más de 16 horas de toma en un supermercado de Cartagena"
+    },
+    {
+      "topic": "Relaciones internacionales",
+      "event_count": 1,
+      "maximum_relevance": 32,
+      "leading_story": "Costa Rica niega la entrada a la relatora de la ONU sobre los Territorios Palestinos, Francesca Albanese"
     }
   ],
   "changes_since_yesterday": {
-    "status": "not_available",
-    "data": []
+    "status": "available",
+    "data": {
+      "entered_top5": ["PML-EVENT-021", "PML-EVENT-025", "PML-EVENT-007"],
+      "exited_top5": ["PML-EVENT-026", "PML-EVENT-027", "PML-EVENT-034"],
+      "retained_top5": ["PML-EVENT-003", "PML-EVENT-002"]
+    }
   },
   "sources": {
-    "representative_sources": ["Cooperativa", "EL PAÍS", "France 24"],
+    "representative_sources": ["EL PAÍS", "Cooperativa", "France 24"],
     "source_count": 3
   },
   "system": {
