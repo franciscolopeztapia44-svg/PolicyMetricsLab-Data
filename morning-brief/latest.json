@@ -3,10 +3,10 @@
     "product": "PML Morning Brief",
     "version": "0.2.4",
     "status": "validated",
-    "date": "2026-12-02",
-    "data_latest_timestamp": "2026-12-02T11:55:51-0300",
-    "data_age_hours": 0.1,
-    "generated_at": "2026-12-02T11:58:54-0300",
+    "date": "2026-12-03",
+    "data_latest_timestamp": "2026-12-03T12:35:39-0300",
+    "data_age_hours": 1.8,
+    "generated_at": "2026-12-03T14:22:29-0300",
     "timezone": "America/Santiago",
     "relevance_model": "PML Relevance Score v0.3.1",
     "selector_model": "PML Top Stories Selector v0.1",
@@ -16,117 +16,39 @@
   },
   "summary": {
     "headline": "Panorama Político Diario",
-    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 38 eventos políticos rankeados. El principal evento se concentra en Estados Unidos y pertenece al eje de Relaciones internacionales.",
-    "diversity": "La selección cubre 2 temas, 3 áreas geográficas y 3 tipos de evento político.",
+    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 19 eventos políticos rankeados. El principal evento se concentra en Chile y pertenece al eje de Elecciones y opinión pública.",
+    "diversity": "La selección cubre 2 temas, 2 áreas geográficas y 4 tipos de evento político.",
     "why_it_matters": null
   },
   "metrics": {
     "key_stories": 5,
-    "ranked_events": 38,
+    "ranked_events": 19,
     "topics": 2,
-    "geographies": 3,
-    "representative_sources": 3,
-    "average_top5_relevance": 56.9,
-    "maximum_relevance": 61.2
+    "geographies": 2,
+    "representative_sources": 2,
+    "average_top5_relevance": 60.5,
+    "maximum_relevance": 70.2
   },
   "top_stories": [
     {
       "position": 1,
-      "cluster_id": "PML-EVENT-025",
-      "title": "Marco Rubio alerta de la posibilidad de que la guerra en Ucrania se extienda a otros países",
-      "url": "https://elpais.com/internacional/2026-12-02/marco-rubio-alerta-de-la-posibilidad-de-que-la-guerra-en-ucrania-se-extienda-a-otros-paises.html",
-      "representative_source": "EL PAÍS",
-      "topic": "Relaciones internacionales",
-      "event_type": "GENERAL_POLITICAL_EVENT",
-      "geography": {
-        "group": "Estados Unidos",
-        "country": "No identificado / Internacional"
-      },
-      "relevance": {
-        "score": 61.2,
-        "level": "MEDIA",
-        "editorial_utility": 61.2
-      },
-      "selection": {
-        "reason": "PML 61.2",
-        "tier": "STRICT",
-        "strict_eligible": true,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "EL PAÍS"
-      },
-      "first_seen": "2026-12-02T08:21:13-0300",
-      "last_seen": "2026-12-02T08:21:13-0300",
-      "entities": [
-        "rubio",
-        "ucrania",
-        "otan",
-        "rusia"
-      ],
-      "event_terms": "guerra",
-      "analysis": {
-        "summary": "El secretario de Estado de EE UU se muestra “preocupado” por el impacto de misiles, drones y ataques en países de la OTAN. Rutte afirma durante una reunión de la Alianza Atlántica en Bruselas que Rusia conoce las “líneas rojas”",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Relaciones internacionales y la sitúa en No identificado / Internacional.",
-        "watch_next": [
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
-          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
-          null
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "elpais_america",
-          "source": "EL PAÍS",
-          "title": "Marco Rubio alerta de la posibilidad de que la guerra en Ucrania se extienda a otros países",
-          "description": "El secretario de Estado de EE UU se muestra “preocupado” por el impacto de misiles, drones y ataques en países de la OTAN. Rutte afirma durante una reunión de la Alianza Atlántica en Bruselas que Rusia conoce las “líneas rojas”",
-          "url": "https://elpais.com/internacional/2026-12-02/marco-rubio-alerta-de-la-posibilidad-de-que-la-guerra-en-ucrania-se-extienda-a-otros-paises.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/TD7TZBILHZCZPCRJAR5PDJBLCI.jpg?auth=e239c2c78c8be81a5885c507fc594897f00005620154d35ae8b7a8f7aebcc0a5",
-          "published_raw": "Wed, 02 Dec 2026 11:21:13 GMT",
-          "published_at": "2026-12-02T08:21:13-0300",
-          "country": "No identificado",
-          "region": "Internacional",
-          "language": "es",
-          "score_institutional": 0,
-          "score_elections": 0,
-          "score_international": 2,
-          "score_conflict": 1,
-          "score_policy": 0,
-          "score_ideology": 0,
-          "score_actor": 0,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 3,
-          "primary_topic": "Relaciones internacionales",
-          "secondary_topic": "Conflictos y seguridad",
-          "decision": "ACCEPT",
-          "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-025"
-        }
-      ]
-    },
-    {
-      "position": 2,
-      "cluster_id": "PML-EVENT-011",
-      "title": "Kast acusó a Mirosevic de \"obstruir\" la agenda de seguridad en el Senado",
-      "url": "https://www.cooperativa.cl/noticias/pais/presidente-kast/kast-acuso-a-mirosevic-de-obstruir-la-agenda-de-seguridad-en-el-senado/2026-12-02/102820.html",
+      "cluster_id": "PML-EVENT-010",
+      "title": "Presidenciales 2029: Boric y Parisi lideran menciones espontáneas",
+      "url": "https://www.cooperativa.cl/noticias/pais/politica/presidenciales/presidenciales-2029-boric-y-parisi-lideran-menciones-espontaneas/2026-12-03/115434.html",
       "representative_source": "Cooperativa",
-      "topic": "Instituciones y gobierno",
-      "event_type": "GENERAL_POLITICAL_EVENT",
+      "topic": "Elecciones y opinión pública",
+      "event_type": "ELECTORAL_EVENT",
       "geography": {
         "group": "Chile",
         "country": "Chile"
       },
       "relevance": {
-        "score": 58.5,
-        "level": "MEDIA",
-        "editorial_utility": 67.5
+        "score": 70.2,
+        "level": "MEDIA-ALTA",
+        "editorial_utility": 70.2
       },
       "selection": {
-        "reason": "PML 58.5; aporta diversidad temática; aporta diversidad geográfica",
+        "reason": "PML 70.2",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -136,89 +58,16 @@
         "source_count": 1,
         "sources": "Cooperativa"
       },
-      "first_seen": "2026-12-02T10:28:20-0300",
-      "last_seen": "2026-12-02T10:28:20-0300",
-      "entities": "senado",
-      "event_terms": [],
-      "analysis": {
-        "summary": "J osé Antonio Kast acusó este miércoles al presidente de la Comisión de Constitución del Senado, Vlado Mirosevic (Partido Liberal) , de estar \"obstruyendo\" el avance de la agenda de seguridad del Gobierno. \"La discusión de proyectos de ley en materias de seguridad e inmigración están detenidos (sic) en la Comisión de Constitución del Senado . La obstrucción política no puede anteponerse a las urgencias de la ciudadanía.",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
-        "watch_next": [
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
-          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
-          null
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "cooperativa_politica",
-          "source": "Cooperativa",
-          "title": "Kast acusó a Mirosevic de \"obstruir\" la agenda de seguridad en el Senado",
-          "description": "J osé Antonio Kast acusó este miércoles al presidente de la Comisión de Constitución del Senado, Vlado Mirosevic (Partido Liberal) , de estar \"obstruyendo\" el avance de la agenda de seguridad del Gobierno. \"La discusión de proyectos de ley en materias de seguridad e inmigración están detenidos (sic) en la Comisión de Constitución del Senado . La obstrucción política no puede anteponerse a las urgencias de la ciudadanía. Le pido al presidente de la Comisión de Constitución que saquemos adelante estos proyectos con la rapidez que los chilenos demandan\", escribió esta mañana en X el Mandatario. La discusión de proyectos de ley en materias de seguridad e inmigración están detenidos en la Comisión de Constitución del Senado. La obstrucción política no puede anteponerse a las urgencias de la ciudadanía. Le pido al Presidente de la Comisión de Constitución que saquemos adelante estos proyectos con la rapidez que los chilenos demandan. — José Antonio Kast Rist (@PresidenteKast) December 2, 2026 Más tarde, en una actividad en Quilicura, Kast volvió a apuntar contra el parlamentario de la Región de Arica : \"Aquí no caben 'movimientos administrativos' -como dicen algunos en el Senado- para impedir impedir el avance de leyes que son absolutamente necesarias. Le hago una solicitud al senador Vlado Mirosevic: que convoque a la Comisión de Constitución para sesionar de manera extraordinaria. Solo le puedo hacer una invitación, él es el presidente de la Comisión\", puntualizó. \"Necesitamos que se acelere el trámite de la ley de derogación de rebajas de condena. Necesitamos que se aceleren la ley antibarricadas y más normas que están ahí.  ¿De quién depende? De la voluntad del presidente de la Comisión de Constitución del Senado , el senador Vlado Mirosevic... Senador, usted representa a esas regiones; por favor, emita ese informe para que la Sala (de la Cámara Alta) pueda votar ese proyecto\", arremetió. En paralelo, el Presidente anunció un nuevo proyecto de ley para gestionar y disponer de vehículos en aparcaderos municipales. Según explicó, cada vehículo va a tener 60 días de plazo para que su dueño pueda ir a retirarlo; si no, será rematado o convertido en chatarra. La decisión tiene como finalidad descomprimir los corrales municipales.",
-          "url": "https://www.cooperativa.cl/noticias/pais/presidente-kast/kast-acuso-a-mirosevic-de-obstruir-la-agenda-de-seguridad-en-el-senado/2026-12-02/102820.html",
-          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261202/imag/foto_0000000220261202102820.jpeg",
-          "published_raw": "Wed, 02 Dec 2026 10:28:20 -0300",
-          "published_at": "2026-12-02T10:28:20-0300",
-          "country": "Chile",
-          "region": "Chile",
-          "language": "es",
-          "score_institutional": 5,
-          "score_elections": 0,
-          "score_international": 0,
-          "score_conflict": 1,
-          "score_policy": 0,
-          "score_ideology": 1,
-          "score_actor": 3,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 10,
-          "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Conflictos y seguridad",
-          "decision": "ACCEPT",
-          "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-011"
-        }
-      ]
-    },
-    {
-      "position": 3,
-      "cluster_id": "PML-EVENT-024",
-      "title": "La victoria electoral de la derecha cambia las alianzas de España en Latinoamérica",
-      "url": "https://elpais.com/america/2026-12-01/la-victoria-electoral-de-la-derecha-cambia-alianzas-de-espana-en-latinoamerica.html",
-      "representative_source": "EL PAÍS",
-      "topic": "Instituciones y gobierno",
-      "event_type": "ELECTORAL_EVENT",
-      "geography": {
-        "group": "No identificado",
-        "country": "No identificado / América Latina"
-      },
-      "relevance": {
-        "score": 54.4,
-        "level": "MEDIA",
-        "editorial_utility": 53.4
-      },
-      "selection": {
-        "reason": "PML 54.4; nuevo tipo de evento",
-        "tier": "STRICT",
-        "strict_eligible": true,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "EL PAÍS"
-      },
-      "first_seen": "2026-12-01T06:30:00-0300",
-      "last_seen": "2026-12-01T06:30:00-0300",
-      "entities": "milei",
-      "event_terms": [
-        "victoria",
-        "eleccion"
+      "first_seen": "2026-12-03T11:54:34-0300",
+      "last_seen": "2026-12-03T11:54:34-0300",
+      "entities": [
+        "boric",
+        "bachelet"
       ],
+      "event_terms": "eleccion",
       "analysis": {
-        "summary": "Los ultras Milei y De la Espriella celebran la probable entrada de Vox en el Gobierno en coalición con el PP",
-        "why_it_matters": "Es relevante porque forma parte de un proceso electoral y puede afectar su calendario, reglas, candidaturas, alianzas o resultados oficiales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / América Latina.",
+        "summary": "Si las elecciones presidenciales de 2029 fueran este domingo , Franco Parisi lideraría -con 16 por ciento- las preferencias en una lista cerrada de candidatos ; en empate técnico con Johannes Kaiser (15%) y Evelyn Matthei (14%), según la medición más reciente del Panel Ciudadano UDD .",
+        "why_it_matters": "Es relevante porque forma parte de un proceso electoral y puede afectar su calendario, reglas, candidaturas, alianzas o resultados oficiales. En esta edición, PML la clasifica dentro de Elecciones y opinión pública y la sitúa en Chile.",
         "watch_next": [
           "Anuncios oficiales sobre calendario, candidaturas, reglas o resultados del proceso electoral.",
           "Decisiones de autoridades electorales o judiciales que modifiquen aspectos formales del proceso.",
@@ -228,54 +77,54 @@
       },
       "articles": [
         {
-          "source_id": "elpais_america",
-          "source": "EL PAÍS",
-          "title": "La victoria electoral de la derecha cambia las alianzas de España en Latinoamérica",
-          "description": "Los ultras Milei y De la Espriella celebran la probable entrada de Vox en el Gobierno en coalición con el PP",
-          "url": "https://elpais.com/america/2026-12-01/la-victoria-electoral-de-la-derecha-cambia-alianzas-de-espana-en-latinoamerica.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/GK6675H2UFIXFMNDDMJW2AAB4I.jpg?auth=1a2b1bb6c27b7f25b3aa96cd196cb2338c17a29a0b3535ec41c007250472bcf7",
-          "published_raw": "Tue, 01 Dec 2026 09:30:00 GMT",
-          "published_at": "2026-12-01T06:30:00-0300",
-          "country": "No identificado",
-          "region": "América Latina",
+          "source_id": "cooperativa_politica",
+          "source": "Cooperativa",
+          "title": "Presidenciales 2029: Boric y Parisi lideran menciones espontáneas",
+          "description": "Si las elecciones presidenciales de 2029 fueran este domingo , Franco Parisi lideraría -con 16 por ciento- las preferencias en una lista cerrada de candidatos ; en empate técnico con Johannes Kaiser (15%) y Evelyn Matthei (14%), según la medición más reciente del Panel Ciudadano UDD . El estudio, aplicado entre el 28 y el 30 de noviembre a 1.146 personas, sitúa a Gabriel Boric (13%) y Michelle Bachelet (12%) en cuatro y quinto lugar, al cierre de un grupo de cinco figuras separadas por apenas cuatro puntos porcentuales. Más atrás quedaron Jeannette Jara (5%), Tomás Vodanovic (3%) e Iván Poduje (3%). En tanto, un 10 por ciento de los consultados manifestó no saber por quién votaría, y un 6 por ciento señaló que no elegiría a ninguno o no sufragaría.  Según la encuesta Panel Ciudadano UDD, Franco Parisi encabeza hoy las preferencias dentro de una lista cerrada de candidatos. Boric encabeza las menciones espontáneas El escenario cambia cuando se pregunta por las preferencias presidenciales sin presentar una lista de nombres. En esta modalidad, Gabriel Boric obtiene el primer lugar, con 12 por ciento , en empate técnico con Franco Parisi (11%) y Johannes Kaiser (10%). Les siguen Michelle Bachelet (7%), Evelyn Matthei (6%) y Jeannette Jara (3%). Sin embargo, el 30 por ciento de los encuestados no supo indicar por quién votaría , mientras que otro 13 por ciento respondió que no elegiría a ninguno o no participaría en la elección. La medición también mostró diferencias según el comportamiento electoral. Entre quienes votaban antes de la obligatoriedad del sufragio, Boric lideró con un 16 por ciento, seguido por Bachelet (15%) en la lista cerrada. En cambio, Parisi obtuvo un 22 por ciento entre quienes comenzaron a votar desde que el sufragio es obligatorio , seguido por Kaiser (16%) y Matthei (15%).   Gabriel Boric lideró las menciones espontáneas con un 12%. Bachelet registra la única alza Al comparar los resultados con una medición anterior, realizada en octubre, Michelle Bachelet fue la única figura que aumentó sus preferencias: pasó de 8 a 12 por ciento en la consulta con lista de candidatos, y en las menciones espontáneas avanzó de 4 a 7 por ciento. Según el informe, el crecimiento de Bachelet provino principalmente de personas que anteriormente manifestaban su preferencia por Jeannette Jara , quien pasó del 7% al 5% en la lista cerrada. La medición también analizó las posiciones ideológicas de los encuestados y concluyó que las principales diferencias entre los electorados son valóricas, en lugar de económicas.",
+          "url": "https://www.cooperativa.cl/noticias/pais/politica/presidenciales/presidenciales-2029-boric-y-parisi-lideran-menciones-espontaneas/2026-12-03/115434.html",
+          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261203/imag/foto_0000001720261203115434.png",
+          "published_raw": "Thu, 03 Dec 2026 11:54:34 -0300",
+          "published_at": "2026-12-03T11:54:34-0300",
+          "country": "Chile",
+          "region": "Chile",
           "language": "es",
-          "score_institutional": 2,
-          "score_elections": 1,
+          "score_institutional": 0,
+          "score_elections": 4,
           "score_international": 0,
           "score_conflict": 0,
           "score_policy": 0,
-          "score_ideology": 1,
-          "score_actor": 0,
+          "score_ideology": 0,
+          "score_actor": 1,
           "score_noise": 0,
           "score_accident": 0,
-          "political_evidence": 4,
-          "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Elecciones y opinión pública",
+          "political_evidence": 5,
+          "primary_topic": "Elecciones y opinión pública",
+          "secondary_topic": null,
           "decision": "ACCEPT",
-          "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-024"
+          "filter_confidence": "high",
+          "cluster_id": "PML-EVENT-010"
         }
       ]
     },
     {
-      "position": 4,
-      "cluster_id": "PML-EVENT-019",
-      "title": "Ecuador vota dividido en las locales: ¿pierde impulso político Daniel Noboa?",
-      "url": "https://www.france24.com/es/programas/el-debate/20261202-ecuador-vota-dividido-en-las-locales-pierde-impulso-pol%C3%ADtico-daniel-noboa",
-      "representative_source": "France 24",
+      "position": 2,
+      "cluster_id": "PML-EVENT-016",
+      "title": "Noruega destituye al presidente del Comité del Nobel de la Paz tras tres años en el cargo",
+      "url": "https://elpais.com/internacional/2026-12-03/noruega-destituye-al-presidente-del-comite-del-nobel-de-la-paz-tras-tres-anos-en-el-cargo.html",
+      "representative_source": "EL PAÍS",
       "topic": "Instituciones y gobierno",
-      "event_type": "GENERAL_POLITICAL_EVENT",
+      "event_type": "INSTITUTIONAL_DECISION",
       "geography": {
-        "group": "América Latina",
-        "country": "Ecuador / América Latina"
+        "group": "No identificado",
+        "country": "No identificado / Internacional"
       },
       "relevance": {
-        "score": 58.1,
+        "score": 61.7,
         "level": "MEDIA",
-        "editorial_utility": 52.1
+        "editorial_utility": 69.7
       },
       "selection": {
-        "reason": "PML 58.1; diversidad relajada para completar el brief; aporta diversidad geográfica",
+        "reason": "PML 61.7; aporta diversidad temática; nuevo tipo de evento",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -283,15 +132,88 @@
       "coverage": {
         "article_count": 1,
         "source_count": 1,
-        "sources": "France 24"
+        "sources": "EL PAÍS"
       },
-      "first_seen": "2026-12-02T11:55:51-0300",
-      "last_seen": "2026-12-02T11:55:51-0300",
+      "first_seen": "2026-12-03T06:09:12-0300",
+      "last_seen": "2026-12-03T06:09:12-0300",
       "entities": [],
       "event_terms": [],
       "analysis": {
-        "summary": "Más de 13 millones de ecuatorianos acudieron a las urnas el domingo en unas elecciones locales que dejaron un mapa político fragmentado. Los resultados ponen a prueba el alcance real del poder del presidente Daniel Noboa frente a un correísmo que, pese a competir sin las siglas de Revolución Ciudadana por una suspensión vinculada a una investigación por presunto lavado de activos, conserva plazas clave. ¿Salen fortalecidos o debilitados Noboa y el oficialismo?",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Ecuador / América Latina.",
+        "summary": "El Partido Laborista se oponía a la continuidad de Jorgen Watne Frydnes por su polémico papel al frente de la sociedad que controla la isla de Utoya, según la prensa local",
+        "why_it_matters": "Es relevante porque involucra una decisión institucional que puede modificar reglas, prioridades o el desarrollo de la agenda pública. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / Internacional.",
+        "watch_next": [
+          "Las siguientes etapas formales de la decisión y su implementación por las instituciones involucradas.",
+          "Nuevas resoluciones, actos administrativos o pronunciamientos oficiales vinculados al proceso.",
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "elpais_america",
+          "source": "EL PAÍS",
+          "title": "Noruega destituye al presidente del Comité del Nobel de la Paz tras tres años en el cargo",
+          "description": "El Partido Laborista se oponía a la continuidad de Jorgen Watne Frydnes por su polémico papel al frente de la sociedad que controla la isla de Utoya, según la prensa local",
+          "url": "https://elpais.com/internacional/2026-12-03/noruega-destituye-al-presidente-del-comite-del-nobel-de-la-paz-tras-tres-anos-en-el-cargo.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/A7UUS5JWWVJLPEUTXNL5WI6USU.jpg?auth=8c987c3cbf5248c4bc0b336abb73301b3070070b9dc86ca0fd7a87f2cab8791d",
+          "published_raw": "Thu, 03 Dec 2026 09:09:12 GMT",
+          "published_at": "2026-12-03T06:09:12-0300",
+          "country": "No identificado",
+          "region": "Internacional",
+          "language": "es",
+          "score_institutional": 1,
+          "score_elections": 0,
+          "score_international": 0,
+          "score_conflict": 0,
+          "score_policy": 0,
+          "score_ideology": 0,
+          "score_actor": 2,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 3,
+          "primary_topic": "Instituciones y gobierno",
+          "secondary_topic": null,
+          "decision": "ACCEPT",
+          "filter_confidence": "medium",
+          "cluster_id": "PML-EVENT-016"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "cluster_id": "PML-EVENT-012",
+      "title": "Eisenkot ultima el apoyo de los ultraortodoxos para formar Gobierno en Israel",
+      "url": "https://elpais.com/internacional/2026-12-03/una-rebelion-interna-de-seis-diputados-israelies-deja-solo-a-bennett-tras-poner-trabas-a-un-gobierno-de-eisenkot.html",
+      "representative_source": "EL PAÍS",
+      "topic": "Instituciones y gobierno",
+      "event_type": "GENERAL_POLITICAL_EVENT",
+      "geography": {
+        "group": "Internacional",
+        "country": "No identificado / Internacional"
+      },
+      "relevance": {
+        "score": 55.8,
+        "level": "MEDIA",
+        "editorial_utility": 58.8
+      },
+      "selection": {
+        "reason": "PML 55.8; fallback editorial controlado; aporta diversidad geográfica; nuevo tipo de evento",
+        "tier": "FALLBACK",
+        "strict_eligible": false,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "EL PAÍS"
+      },
+      "first_seen": "2026-12-03T06:17:45-0300",
+      "last_seen": "2026-12-03T06:17:45-0300",
+      "entities": "israel",
+      "event_terms": [],
+      "analysis": {
+        "summary": "El candidato a primer ministro espera a que los líderes rabínicos den el visto bueno a un acuerdo y piensa ya en el lunes para la investidura",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / Internacional.",
         "watch_next": [
           "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
           "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
@@ -301,18 +223,18 @@
       },
       "articles": [
         {
-          "source_id": "france24_latam",
-          "source": "France 24",
-          "title": "Ecuador vota dividido en las locales: ¿pierde impulso político Daniel Noboa?",
-          "description": "Más de 13 millones de ecuatorianos acudieron a las urnas el domingo en unas elecciones locales que dejaron un mapa político fragmentado. Los resultados ponen a prueba el alcance real del poder del presidente Daniel Noboa frente a un correísmo que, pese a competir sin las siglas de Revolución Ciudadana por una suspensión vinculada a una investigación por presunto lavado de activos, conserva plazas clave. ¿Salen fortalecidos o debilitados Noboa y el oficialismo? ¿Tiene sustento la denuncia del correísmo de haber competido con las reglas en contra?. Lo analizamos en El Debate de France 24.",
-          "url": "https://www.france24.com/es/programas/el-debate/20261202-ecuador-vota-dividido-en-las-locales-pierde-impulso-pol%C3%ADtico-daniel-noboa",
-          "image_url": "https://s.france24.com/media/display/2f9350f2-c2f4-11f0-8ec1-005056bf30b7/w:1024/p:16x9/2025-11-16T134239Z-945287986-RC2OXHAJO469-RTRMADP-3-ECUADOR-REFERENDUM.jpg",
-          "published_raw": "Wed, 02 Dec 2026 14:55:51 GMT",
-          "published_at": "2026-12-02T11:55:51-0300",
-          "country": "Ecuador",
-          "region": "América Latina",
+          "source_id": "elpais_america",
+          "source": "EL PAÍS",
+          "title": "Eisenkot ultima el apoyo de los ultraortodoxos para formar Gobierno en Israel",
+          "description": "El candidato a primer ministro espera a que los líderes rabínicos den el visto bueno a un acuerdo y piensa ya en el lunes para la investidura",
+          "url": "https://elpais.com/internacional/2026-12-03/una-rebelion-interna-de-seis-diputados-israelies-deja-solo-a-bennett-tras-poner-trabas-a-un-gobierno-de-eisenkot.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/ZPYZAGBB4BK6ZDRTMRX75YHISM.jpg?auth=8abcbe3b9bf6ae4686a9c153fb3b47d8ae6b29f728452962057f6e6e11266877",
+          "published_raw": "Thu, 03 Dec 2026 09:17:45 GMT",
+          "published_at": "2026-12-03T06:17:45-0300",
+          "country": "No identificado",
+          "region": "Internacional",
           "language": "es",
-          "score_institutional": 1,
+          "score_institutional": 2,
           "score_elections": 1,
           "score_international": 0,
           "score_conflict": 0,
@@ -321,34 +243,34 @@
           "score_actor": 2,
           "score_noise": 0,
           "score_accident": 0,
-          "political_evidence": 4,
+          "political_evidence": 5,
           "primary_topic": "Instituciones y gobierno",
           "secondary_topic": "Elecciones y opinión pública",
           "decision": "ACCEPT",
-          "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-019"
+          "filter_confidence": "high",
+          "cluster_id": "PML-EVENT-012"
         }
       ]
     },
     {
-      "position": 5,
-      "cluster_id": "PML-EVENT-009",
-      "title": "Bancada PS pide \"buscar la responsabilidad en las abstenciones\" tras fallida acusación contra Rabat",
-      "url": "https://www.cooperativa.cl/noticias/pais/politica/camara-baja/bancada-ps-pide-buscar-la-responsabilidad-en-las-abstenciones-tras/2026-12-01/101919.html",
+      "position": 4,
+      "cluster_id": "PML-EVENT-002",
+      "title": "Frente Amplio rechazó acusación a Mirosevic: \"Kast sigue creyendo que está en la oposición\"",
+      "url": "https://www.cooperativa.cl/noticias/pais/presidente-kast/frente-amplio-rechazo-acusacion-a-mirosevic-kast-sigue-creyendo-que/2026-12-02/120007.html",
       "representative_source": "Cooperativa",
       "topic": "Instituciones y gobierno",
-      "event_type": "INSTITUTIONAL_CRISIS",
+      "event_type": "INSTITUTIONAL_DECISION",
       "geography": {
         "group": "Chile",
         "country": "Chile"
       },
       "relevance": {
-        "score": 52.5,
+        "score": 59.1,
         "level": "MEDIA",
-        "editorial_utility": 46.5
+        "editorial_utility": 54.1
       },
       "selection": {
-        "reason": "PML 52.5; diversidad relajada para completar el brief; nuevo tipo de evento",
+        "reason": "PML 59.1; diversidad relajada para completar el brief",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -358,13 +280,89 @@
         "source_count": 1,
         "sources": "Cooperativa"
       },
-      "first_seen": "2026-12-01T10:19:19-0300",
-      "last_seen": "2026-12-01T10:19:19-0300",
+      "first_seen": "2026-12-02T12:00:07-0300",
+      "last_seen": "2026-12-02T12:00:07-0300",
       "entities": "senado",
-      "event_terms": "oposicion",
+      "event_terms": [
+        "oposicion",
+        "crisis"
+      ],
       "analysis": {
-        "summary": "El jefe de la bancada del Partido Socialista en la Cámara de Diputadas y Diputados, Raúl Leiva , afirmó este martes que las abstenciones desde el Partido de la Gente (PDG) y los descuelgues parlamentarios , como la ausencia en la votación del diputado Jaime Mulet , son los principales motivos que explican la caída de la acusación constitucional contra el ministro de Justicia .",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
+        "summary": "La secretaria general del Frente Amplio, Constanza Martínez , afirmó en Cooperativa que el Presidente José Antonio Kast \"sigue creyendo que está en la oposición\" , como lo muestra su  acusación al titular de la Comisión de Constitución del Senado, Vlado Mirosevic (Partido Liberal), de \"obstruir\" la agenda de seguridad .",
+        "why_it_matters": "Es relevante porque involucra una decisión institucional que puede modificar reglas, prioridades o el desarrollo de la agenda pública. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
+        "watch_next": [
+          "Las siguientes etapas formales de la decisión y su implementación por las instituciones involucradas.",
+          "Nuevas resoluciones, actos administrativos o pronunciamientos oficiales vinculados al proceso.",
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "cooperativa_politica",
+          "source": "Cooperativa",
+          "title": "Frente Amplio rechazó acusación a Mirosevic: \"Kast sigue creyendo que está en la oposición\"",
+          "description": "La secretaria general del Frente Amplio, Constanza Martínez , afirmó en Cooperativa que el Presidente José Antonio Kast \"sigue creyendo que está en la oposición\" , como lo muestra su  acusación al titular de la Comisión de Constitución del Senado, Vlado Mirosevic (Partido Liberal), de \"obstruir\" la agenda de seguridad . Mediante una publicación en X, y luego en un punto de prensa este miércoles, el Mandatario instó al parlamentario a sacar adelante una serie de propuestas que tienen discusión inmediata , como la ley antibarricadas , la ley \"Mi Cabo\", la reforma migratoria, y la ley Naín-Retamal 2.0. Consultada al respecto en El Primer Café , la extimonel frenteamplista fustigó: \" El Presidente sigue creyendo que está en la oposición , (cuando en realidad) él está a cargo del Gobierno y tiene todas las posibilidades de implementar planes y programas en materia de seguridad que todavía están pendientes. De hecho, la aplicación de la Ley de Seguridad Municipal requiere un reglamento que tiene que hacer el Ejecutivo\". \" Creo que producto del mal desempeño que ha tenido el Gobierno , pretende hacer de nuevo un debate artificial con la oposición , que hoy no es la que tiene las posibilidades de gobernar (...) El senador Mirosevic tiene la facultad de establecer los tiempos (de tramitación) que se requieran, pero lo que puede hacer el Ejecutivo es mucho más\", insistió la exdelegada presidencial metropolitana. Además, Martínez cuestionó que la ley antibarricadas sea parte del reclamo del Presidente: \" ¿Qué tipo de urgencia se requiere en una cuestión que ya está penada por la ley? Es simplemente una discusión ideológica, que se plantea nuevamente después de que la reforma de seguridad fuera rechazada no solo por la oposición, sino que por todos los entendidos en la materia, al no cumplir ningún estándar\". \"Le pido al presidente de la Comisión de Constitución que saquemos adelante estos proyectos con la rapidez que los chilenos demandan\", pidió el Mandatario en X al senador Mirosevic. (Foto: ATON) A su turno, la secretaria nacional de la Democracia Cristiana, Alejandra Krauss , calificó la declaración contra Mirosevic como \" un despropósito y una desubicación del Presidente Kast desde el ámbito en que ejerce el cargo , por cuanto es Jefe de Estado, y como tal, debe mantenerse en esa posición\". \" Él está llamado a convocar al diálogo, a instar a visiones más globales, y no a entrar a la pelea chiquitita ... Ya no es candidato , ni menos parlamentario. En consecuencia, creo que comete un error, y puede que en su forma de ver la política entienda que es así (como debe hacerse, porque) sus pares de la ultraderecha en otros Estados suelen tener exabruptos y cumplir roles distintos . Pero en nuestro país tenemos una larga tradición republicana y, en eso, los presidentes son muy cuidadosos\", remarcó la exministra del Trabajo. Diputado UDI: Se espera que el senador Mirosevic contribuya Desde la otra vereda, el diputado UDI Eduardo Cretton desestimó la crítica de Martínez hacia la estrategia de La Moneda : \"Este Gobierno ha demostrado tener una estrategia y un plan concreto en materia de seguridad, y en eso los números no mienten: hay 84 por ciento menos de ingresos irregulares, 20 por ciento menos de homicidios, 24 por ciento menos de robos con violencia. Nunca es suficiente cuando se habla de este tema, pero el ministro (de Seguridad Pública, Martín) Arrau ha logrado contener la crisis de seguridad, y los datos lo avalan \". En cuanto a los dichos del Mandatario , el gremialista relevó que \"queda mucho por hacer, y se espera que el senador Mirosevic contribuya a hacer avanzar las distintas iniciativas, y que también tengamos más iniciativas en materia de seguridad\". De hecho, coincidió con Kast en denunciar \"una actitud obstruccionista del senador Mirosevic\" . Por último, el secretario general del Partido Republicano, Vicente Bruna, rechazó los reparos de Martínez hacia la ley antibarricadas : \"Creo que la seguridad no debiese ser algo ideológico, porque es un principio básico que permite la sana convivencia en el país, y encuentro un poco escandalizador que, para el Frente Amplio , el que las personas puedan transitar libremente por la calle -que es un derecho constitucional- sea un tema ideológico . Me parece muy grave\".",
+          "url": "https://www.cooperativa.cl/noticias/pais/presidente-kast/frente-amplio-rechazo-acusacion-a-mirosevic-kast-sigue-creyendo-que/2026-12-02/120007.html",
+          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261202/imag/foto_0000000220261202120007.jpg",
+          "published_raw": "Wed, 02 Dec 2026 12:00:07 -0300",
+          "published_at": "2026-12-02T12:00:07-0300",
+          "country": "Chile",
+          "region": "Chile",
+          "language": "es",
+          "score_institutional": 8,
+          "score_elections": 1,
+          "score_international": 0,
+          "score_conflict": 2,
+          "score_policy": 0,
+          "score_ideology": 1,
+          "score_actor": 7,
+          "score_noise": 1,
+          "score_accident": 0,
+          "political_evidence": 18,
+          "primary_topic": "Instituciones y gobierno",
+          "secondary_topic": "Conflictos y seguridad",
+          "decision": "ACCEPT",
+          "filter_confidence": "high",
+          "cluster_id": "PML-EVENT-002"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "cluster_id": "PML-EVENT-018",
+      "title": "Sánchez niega su participación en la trama del ‘caso Leire’ y lamenta haber sufrido “una investigación policial sin garantía ni control”",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-12-02/sanchez-niega-su-participacion-en-la-trama-del-caso-leire-y-lamenta-haber-sufrido-una-investigacion-policial-sin-garantia-ni-control.html",
+      "representative_source": "EL PAÍS",
+      "topic": "Instituciones y gobierno",
+      "event_type": "INSTITUTIONAL_CRISIS",
+      "geography": {
+        "group": "No identificado",
+        "country": "No identificado / Internacional"
+      },
+      "relevance": {
+        "score": 55.8,
+        "level": "MEDIA",
+        "editorial_utility": 49.8
+      },
+      "selection": {
+        "reason": "PML 55.8; diversidad relajada para completar el brief; nuevo tipo de evento",
+        "tier": "STRICT",
+        "strict_eligible": true,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "EL PAÍS"
+      },
+      "first_seen": "2026-12-02T15:59:06-0300",
+      "last_seen": "2026-12-02T15:59:06-0300",
+      "entities": [],
+      "event_terms": [],
+      "analysis": {
+        "summary": "El presidente afirma que está “muy tranquilo” y reprocha que en el informe de la UCO “no se refleja ninguna conducta concreta mía ni ningún mensaje en el que yo haya participado o esté en copia”",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / Internacional.",
         "watch_next": [
           "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
           "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
@@ -374,32 +372,32 @@
       },
       "articles": [
         {
-          "source_id": "cooperativa_politica",
-          "source": "Cooperativa",
-          "title": "Bancada PS pide \"buscar la responsabilidad en las abstenciones\" tras fallida acusación contra Rabat",
-          "description": "El jefe de la bancada del Partido Socialista en la Cámara de Diputadas y Diputados, Raúl Leiva , afirmó este martes que las abstenciones desde el Partido de la Gente (PDG) y los descuelgues parlamentarios , como la ausencia en la votación del diputado Jaime Mulet , son los principales motivos que explican la caída de la acusación constitucional contra el ministro de Justicia . En entrevista con El Diario de Cooperativa , el legislador descartó asumir un mea culpa opositor y focalizó el análisis político en las bancadas bisagra que no concurrieron con su voto a favor en la sala . \" La acusación obtuvo 74 votos a favor y solo 69 en contra , y hay que buscar la responsabilidad en las abstenciones . Uno hubiera esperado eventualmente que el Partido de la Gente (PDG) apoyara esta acusación constitucional como lo plantearon desde un principio, pero ahí hubo una decisión, una ruptura interna que dividió aguas (con parlamentarios que se abstuvieron)\", analizó Leiva. El jefe de la bancada del Partido Socialista, Raúl Leiva, remarcó que \"hay que buscar la responsabilidad en las abstenciones\" para explicar el fracaso del libelo acusatorio. (FOTO: ATON) Según advirtió el militante PS, estas posturas impidieron \"que por dos votos nosotros pudiéramos aprobar la acusación constitucional para que el Senado resolviera \", sumando a la molestia interna que generó la inasistencia de parlamentarios del su propio sector durante la decisiva jornada legislativa. \" La ausencia del diputado (Jaime) Mulet también es un tema que generó cierta controversia al interior también de la oposición . Todo lo anterior, partiendo de la base que la oposición tiene solo 64 votos en la Cámara de Diputados, y que logró remontar 10 de ellos en la sala\", cuestionó en Cooperativa Leiva, que advirtió también que \" habrá que buscar las responsabilidades y cada uno tendrá que asumirlas \". Finalmente, el diputado descartó negociaciones previas vinculantes , argumentando que el reclamo de la oposición responde a declaraciones públicas que la propia colectividad había manifestado con anterioridad. PDG analiza permanencia de Valenzuela como jefe de bancada Desde el Partido de la Gente, se han cuestionado si el diputado Juan Marcelo Valenzuela , quien se abstuvo en la votación, puede seguir liderando la bancada si la mayoría estuvo por respaldar a la oposición, pese a que votaron como quisieron. \"Vamos a tener una conversación en la interna como bancada para tomar las decisiones y hacer los ajustes necesarios para que esto no vuelva a ocurrir. (La permanencia de Valenzuela) es una conversación que vamos a tener nosotros en la interna, pero claramente acá tienen que haber ajustes \", aseguró la diputada Tamara Ramírez. El diputado Patricio Briones contrastó con su compañera de militante y enfatizó que \"en el PDG las cosas funcionan como debe funcionar un país. Hay diversidad de opiniones, hay opiniones disímiles, no hay quiebre interno, no hay problemas de liderazgo; al contrario, Juan ha sido un tremendo líder, que se tomó libertad de acción para poder poner la conciencia propia, las acciones propias, lo que el territorio les dice\".",
-          "url": "https://www.cooperativa.cl/noticias/pais/politica/camara-baja/bancada-ps-pide-buscar-la-responsabilidad-en-las-abstenciones-tras/2026-12-01/101919.html",
-          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261201/imag/foto_0000000320261201101919.png",
-          "published_raw": "Tue, 01 Dec 2026 10:19:19 -0300",
-          "published_at": "2026-12-01T10:19:19-0300",
-          "country": "Chile",
-          "region": "Chile",
+          "source_id": "elpais_america",
+          "source": "EL PAÍS",
+          "title": "Sánchez niega su participación en la trama del ‘caso Leire’ y lamenta haber sufrido “una investigación policial sin garantía ni control”",
+          "description": "El presidente afirma que está “muy tranquilo” y reprocha que en el informe de la UCO “no se refleja ninguna conducta concreta mía ni ningún mensaje en el que yo haya participado o esté en copia”",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-02/sanchez-niega-su-participacion-en-la-trama-del-caso-leire-y-lamenta-haber-sufrido-una-investigacion-policial-sin-garantia-ni-control.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/UZHTVCVXXVGH5CD7JPOTOTI54Y.jpg?auth=aa46478c6e7b88b2d883aa44a786c779808d97483ac7b3ddd348f46e3e9e80b0",
+          "published_raw": "Wed, 02 Dec 2026 18:59:06 GMT",
+          "published_at": "2026-12-02T15:59:06-0300",
+          "country": "No identificado",
+          "region": "Internacional",
           "language": "es",
-          "score_institutional": 5,
-          "score_elections": 1,
+          "score_institutional": 1,
+          "score_elections": 0,
           "score_international": 0,
-          "score_conflict": 0,
+          "score_conflict": 1,
           "score_policy": 0,
-          "score_ideology": 1,
-          "score_actor": 4,
+          "score_ideology": 0,
+          "score_actor": 1,
           "score_noise": 0,
           "score_accident": 0,
-          "political_evidence": 11,
+          "political_evidence": 3,
           "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Elecciones y opinión pública",
+          "secondary_topic": "Conflictos y seguridad",
           "decision": "ACCEPT",
-          "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-009"
+          "filter_confidence": "medium",
+          "cluster_id": "PML-EVENT-018"
         }
       ]
     }
@@ -412,25 +410,25 @@
     "stories": [
       {
         "position": 1,
-        "cluster_id": "PML-EVENT-001",
-        "title": "Esquirlas de la AC en el oficialismo: una diputada desterrada de la UDI y nuevos pedidos contra Rabat",
+        "cluster_id": "PML-EVENT-003",
+        "title": "Kast acusó a Mirosevic de \"obstruir\" la agenda de seguridad en el Senado",
         "topic": "Instituciones y gobierno",
         "event_type": "GENERAL_POLITICAL_EVENT",
         "representative_source": "Cooperativa",
-        "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/esquirlas-de-la-ac-en-el-oficialismo-una-diputada-desterrada-de-la-udi/2026-12-01/192834.html",
+        "url": "https://www.cooperativa.cl/noticias/pais/presidente-kast/kast-acuso-a-mirosevic-de-obstruir-la-agenda-de-seguridad-en-el-senado/2026-12-02/102820.html",
         "geography": {
           "country": "Chile",
           "region": "Chile"
         },
         "relevance": {
-          "score": 50.5,
+          "score": 49,
           "level": "BAJA",
           "components": {
-            "political_impact": 51,
-            "freshness": 80,
+            "political_impact": 55,
+            "freshness": 62,
             "source_count": 30,
-            "geographic_scope": 40,
-            "continuity": 32
+            "geographic_scope": 55,
+            "continuity": 28
           }
         },
         "coverage": {
@@ -438,36 +436,36 @@
           "source_count": 1,
           "sources": "Cooperativa"
         },
-        "first_seen": "2026-12-01T19:28:34-0300",
-        "last_seen": "2026-12-01T19:28:34-0300",
+        "first_seen": "2026-12-02T10:28:20-0300",
+        "last_seen": "2026-12-02T10:28:20-0300",
         "articles": [
           {
             "source_id": "cooperativa_politica",
             "source": "Cooperativa",
-            "title": "Esquirlas de la AC en el oficialismo: una diputada desterrada de la UDI y nuevos pedidos contra Rabat",
-            "description": "Las esquirlas de la acusación constitucional (AC) contra el ministro de Justicia, Fernando Rabat , siguen tensionando al oficialismo. Pese a que el libelo fue desestimado en la Cámara de Diputadas y Diputados , con 75 votos a favor, 69 en contra y nueve abstenciones que terminaron favoreciendo al Gobierno, las diferencias internas quedaron en evidencia. La diputada Ximena Naranjo (independiente) fue apartada de la bancada de la Unión Demócrata Independiente (UDI) tras respaldar la acusación , mientras parlamentarios de Chile Vamos insisten en que Rabat debe dejar el cargo . Las críticas apuntan a la decisión adoptada por el Ministerio de Justicia en materia de reducciones de condenas y al costo político que, según estos legisladores, ha significado para el conjunto de la derecha. \"Yo creo que efectivamente queda una acción más: el Presidente tiene que pedirle la renuncia al ministro antes de que ocurra el cambio de gabinete general que se ha anunciado, porque la decisión de los decretos fue una mala decisión y que ha traído estas consecuencias en términos políticos\", planteó la diputada independiente Natalia Romero , integrante de la bancada UDI. En la misma línea, el diputado Mauro González (Renovación Nacional) afirmó que \"el ministro de Justicia debería dar un paso al costado por el bien del Gobierno\" , argumentando que la cartera \"necesita oxígeno\". Desde la Cámara Alta, en tanto, el senador independiente Rojo Edwards , integrante del comité de senadores de RN, dijo que considera \"razonable que el ministro Rabat pueda aportar\" con el Gobierno de Kast, \"pero desde otro lugar , porque el error que se cometió fue muy grave y arrastró a toda la coalición\". Ximena Naranjo, apartada de la bancada UDI: \"Costos políticos que uno a veces paga\" Por otra parte, la diputada Naranjo, única parlamentaria oficialista que votó a favor de la AC contra el ministro de Justicia, confirmó esta tarde su dimisión a la bancada UDI. La renuncia llegó tras la solicitud de la directiva gremialista, liderada por el diputado y presidente de la UDI, Guillermo Ramírez , quien explicó que la colectividad considera que la parlamentaria por el Distrito 2° se apartó de los acuerdos adoptados internamente. \"La diputada Naranjo tomó una opción, que nosotros respetamos, pero que no compartimos , y acordamos que ella presentara su renuncia para desafiliarse de la bancada de la UDI\", dijo el timonel. Tras anunciar su salida del comité, Naranjo descartó cualquier arrepentimiento por haber respaldado la AC y aseguró que las consecuencias que enfrenta \"son los costos políticos que uno a veces paga cuando tiene algunos ideales o ser consecuente\". \" Ningún arrepentimiento : si tuviese que votar de nuevo, lo haría de la misma forma . (...) Más allá de eso, yo soy oficialista, soy una mujer de derecha\", zanjó la diputada. Su decisión también recibió muestras de respaldo desde la oposición: el diputado Antonio Rivas (Partido Socialista) llegó hasta las dependencias de la bancada UDI con un ramo de margaritas amarillas para agradecerle su postura. El diputado PS Antonio Rivas agradeció a su colega Ximena Naranjo por haber votado a favor de la acusación constitucional contra Fernando Rabat. La parlamentaria independiente fue expulsada de la bancada de la UDI. @Cooperativa https://t.co/Kjuu8PqGP6 — Jorge Espinoza Cuellar (@espinozacuellar) December 1, 2026 En medio de las presiones, el Presidente José Antonio Kast respaldó hoy a Rabat y cuestionó el tiempo destinado a la AC , afirmando que los diputados podrían haber estado \"en terreno buscando oportunidades de trabajo\". Rabat retomó su agenda legislativa: \"Estoy trabajando con mucho agrado\" Por su parte, el titular de Justicia retomó su agenda legislativa en el Congreso tras el rechazo del libelo en su contra y hoy estuvo presente en la aprobación de la Ley de Responsabilidad Penal Adolescente por parte del Senado , que despachó el proyecto -que fortalece las sanciones para menores que cometan delitos de especial gravedad- a su tercer trámite legislativo. El secretario de Estado destacó el avance legislativo de la iniciativa y se refirió a los parlamentarios del oficialismo que insisten en pedir su salida del Gabinete: \"A los ministros de Estado los designa el señor Presidente de la República y yo sigo siendo ministro de Justicia y Derechos Humanos \", expresó. \"Estoy trabajando con mucho agrado en el Congreso Nacional y en particular en el Senado de la República , donde hemos aprobado, con todos los votos del oficialismo más votos de partidos de oposición, las reformas sustanciales al régimen de responsabilidad penal adolescente\", puntualizó. ⚖️ A tercer trámite proyecto que fortalece las sanciones para adolescentes infractores de ley en casos de delitos de especial gravedad. La iniciativa de autoría de los actuales senadores @andreslongton @senadorbecker y @Cami_FloresO aumenta penas para delitos violentos, modifica reglas de responsabilidad penal adolescente y refuerza medidas de reinserción social. Ahora continuará su tramitación en la Cámara de Diputadas y Diputados. 📲Más detalles en https://t.co/NoKV9p3Njs — Senado Chile (@Senado_Chile) December 2, 2026",
-            "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/esquirlas-de-la-ac-en-el-oficialismo-una-diputada-desterrada-de-la-udi/2026-12-01/192834.html",
-            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261201/imag/foto_0000000220261201192834.jpg",
-            "published_raw": "Tue, 01 Dec 2026 19:28:34 -0300",
-            "published_at": "2026-12-01T19:28:34-0300",
+            "title": "Kast acusó a Mirosevic de \"obstruir\" la agenda de seguridad en el Senado",
+            "description": "El Presidente José Antonio Kast acusó este miércoles al líder de la Comisión de Constitución del Senado, Vlado Mirosevic (Partido Liberal) , de estar \"obstruyendo\" el avance de la agenda de seguridad del Gobierno . \"La discusión de proyectos de ley en materias de seguridad e inmigración están detenidos (sic) en la Comisión de Constitución del Senado . La obstrucción política no puede anteponerse a las urgencias de la ciudadanía . Le pido al presidente de la Comisión de Constitución que saquemos adelante estos proyectos con la rapidez que los chilenos demandan\", escribió esta mañana en X el Mandatario. La discusión de proyectos de ley en materias de seguridad e inmigración están detenidos en la Comisión de Constitución del Senado. La obstrucción política no puede anteponerse a las urgencias de la ciudadanía. Le pido al Presidente de la Comisión de Constitución que saquemos adelante estos proyectos con la rapidez que los chilenos demandan. — José Antonio Kast Rist (@PresidenteKast) December 2, 2026 Más tarde, en una actividad en Quilicura, Kast volvió a apuntar contra el parlamentario de la Región de Arica : \"Aquí no caben 'movimientos administrativos' -como dicen algunos en el Senado- para impedir impedir el avance de leyes que son absolutamente necesarias. Le hago una solicitud al senador Vlado Mirosevic: que convoque a la Comisión de Constitución para sesionar de manera extraordinaria. Solo le puedo hacer una invitación, él es el presidente de la Comisión\", puntualizó. \"Necesitamos que se acelere el trámite de la ley de derogación de rebajas de condena. Necesitamos que se aceleren la ley antibarricadas y más normas que están ahí.  ¿De quién depende? De la voluntad del presidente de la Comisión de Constitución del Senado , el senador Vlado Mirosevic... Senador, usted representa a esas regiones; por favor, emita ese informe para que la Sala (de la Cámara Alta) pueda votar ese proyecto\", arremetió. En paralelo, el Presidente anunció un nuevo proyecto de ley para gestionar y disponer de vehículos en aparcaderos municipales. Según explicó, cada vehículo va a tener 60 días de plazo para que su dueño pueda ir a retirarlo; si no, será rematado o convertido en chatarra. La decisión tiene como finalidad descomprimir los corrales municipales. Mirosevic: \"El Presidente falta a la verdad\" La crítica del Mandatario fue respondida por el propio Mirosevic, quien d esestimó un presunto obstruccionismo y defendió el trabajo desarrollado por la comisión técnica que encabeza . El diputado llamó a discutir \"con una cierta honestidad cívica\" y acusó a Kast de \"faltar a la verdad\" , dado que \" esta es la comisión que más sesiona en el Congreso Nacional desde que yo soy presidente \". \"No me vengan a responsabilizar a mí de los malos resultados en seguridad que ayer se dieron a conocer al país. Es sospechoso, puede que haya un plan detrás. Además de faltar a la verdad , rompe el diálogo que estamos teniendo genuinamente en esta comisión \", arremetió el parlamentario. Por lo demás, fustigó que \"cuando le pone urgencia a 13 proyectos, es como no ponerle urgencia a nada, porque hay que elegir alguno\", y recordó que \"cuando yo llegué (a encabezar la comisión), las primeras cosas que despachamos fueron a pedido del Gobierno. Entonces, ¿dónde está el obstruccionismo? \". Asimismo, aseguró que, al ser de Arica, \"nadie me tiene que explicar lo que significa la migración descontrolada. La legislación de 5 días para expulsar es evidentemente poco tiempo \". Debido a esto, Mirosevic señaló que están \" buscando un acuerdo para proponerle al Gobierno una fecha razonable que sea posible de aprobar . La Cámara se lo rechazó, no yo, no esta comisión\". Por su parte, la presidenta del Senado, Paulina Núñez (RN), anticipó que \"podríamos ponerlo en tabla, pero no nos olvidemos de que requiere de un quórum. Por lo tanto, difícilmente podremos hacerlo si no tenemos los votos necesarios , y eso requiere de una conversación\". Vocero arremete por \"ignorancia\" de Mirosevic en seguridad Desde La Moneda, en tanto, el vocero de Gobierno, Gonzalo Arenas , replicó: \" Sorprende la ignorancia del senador Mirosevic sobre los resultados en materia de seguridad ciudadana, porque los resultados han sido exitosos\". A su vez, el senador y timonel republicano, Arturo Squella , fustigó que \"no se pueden esperar dos meses para lograr un acuerdo\" en materia migratoria , alertando que \"lo peor que puede pasar es que (la iniciativa) esté durmiendo en el cajón de una comisión\". \"Al final, espero que los chilenos sepan con quién cuentan para enfrentar la migración ilegal\", cerró el parlamentario.",
+            "url": "https://www.cooperativa.cl/noticias/pais/presidente-kast/kast-acuso-a-mirosevic-de-obstruir-la-agenda-de-seguridad-en-el-senado/2026-12-02/102820.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261202/imag/foto_0000000220261202102820.jpeg",
+            "published_raw": "Wed, 02 Dec 2026 10:28:20 -0300",
+            "published_at": "2026-12-02T10:28:20-0300",
             "country": "Chile",
             "region": "Chile",
             "language": "es",
-            "score_institutional": 12,
+            "score_institutional": 8,
             "score_elections": 0,
-            "score_international": 1,
-            "score_conflict": 0,
+            "score_international": 0,
+            "score_conflict": 1,
             "score_policy": 0,
-            "score_ideology": 2,
-            "score_actor": 7,
+            "score_ideology": 1,
+            "score_actor": 5,
             "score_noise": 0,
             "score_accident": 0,
-            "political_evidence": 22,
+            "political_evidence": 15,
             "primary_topic": "Instituciones y gobierno",
-            "secondary_topic": "Ideología y competencia política",
+            "secondary_topic": "Conflictos y seguridad",
             "decision": "ACCEPT",
             "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-001"
+            "cluster_id": "PML-EVENT-003"
           }
         ],
         "article_count": 1,
@@ -478,28 +476,28 @@
             "Estado e instituciones",
             "Congreso y proceso legislativo"
           ],
-          "chile_utility": 71.5
+          "chile_utility": 70
         },
         "repeated_in_general_top5": false
       },
       {
         "position": 2,
-        "cluster_id": "PML-EVENT-023",
-        "title": "Encuesta CEP: La brecha generacional en el uso de IA llega a 70 puntos",
-        "topic": "Economía y políticas públicas",
+        "cluster_id": "PML-EVENT-006",
+        "title": "Presidentes de la Cámara y Senado proponer disolver Consejo de Asignaciones Parlamentarias",
+        "topic": "Instituciones y gobierno",
         "event_type": "GENERAL_POLITICAL_EVENT",
         "representative_source": "Cooperativa",
-        "url": "https://www.cooperativa.cl/noticias/pais/poblacion/encuesta-cep-la-brecha-generacional-en-el-uso-de-ia-llega-a-70-puntos/2026-12-01/104415.html",
+        "url": "https://www.cooperativa.cl/noticias/pais/politica/camara-baja/presidentes-de-la-camara-y-senado-proponer-disolver-consejo-de/2026-12-02/161429.html",
         "geography": {
           "country": "Chile",
           "region": "Chile"
         },
         "relevance": {
-          "score": 45.3,
+          "score": 49,
           "level": "BAJA",
           "components": {
-            "political_impact": 50,
-            "freshness": 62,
+            "political_impact": 54,
+            "freshness": 72,
             "source_count": 30,
             "geographic_scope": 40,
             "continuity": 28
@@ -510,70 +508,70 @@
           "source_count": 1,
           "sources": "Cooperativa"
         },
-        "first_seen": "2026-12-01T10:44:15-0300",
-        "last_seen": "2026-12-01T10:44:15-0300",
+        "first_seen": "2026-12-02T16:14:29-0300",
+        "last_seen": "2026-12-02T16:14:29-0300",
         "articles": [
           {
             "source_id": "cooperativa_politica",
             "source": "Cooperativa",
-            "title": "Encuesta CEP: La brecha generacional en el uso de IA llega a 70 puntos",
-            "description": "La última encuesta del Centro de Estudios Públicos (CEP) reveló una brecha de 70 puntos porcentuales en el uso de inteligencia artificial (IA) entre los adultos más jóvenes y los de mayor edad. Mientras el 87% de las personas de 18 a 29 años dijo haberla utilizado alguna vez, la proporción llegó al 17% entre quienes tienen 60 años o más. En el total de la muestra, el 55% señaló haber usado IA alguna vez y el 44% respondió que nunca lo había hecho . La diferencia por edad también se observó en los tramos intermedios: el 74% de las personas de 30 a 44 años la ha utilizado, cifra que baja al 48% entre las de 45 a 59 años. Entre quienes han utilizado IA, el 39% dijo que la usa a diario : un 26% varias veces al día y un 13% una vez al día. Otro 32% la utiliza algunas veces a la semana, un 15% algunas veces al mes y un 14% casi nunca. Al preguntarles por sus usos más frecuentes de la IA durante el último mes, el 80% mencionó buscar información o resolver dudas , por ejemplo, sobre salud, recetas o noticias. Le siguieron el trabajo (52%), el estudio (48%) y la entretención (39%). Un 30% mencionó la organización de actividades, como planificar viajes, y un 13%, conversar sobre temas personales o buscar compañía. El 82% cree que la IA hace que las personas piensen menos Del total de encuestados, el 82% estuvo de acuerdo con que la IA está haciendo que las personas piensen menos . Un 77% considera que pone en riesgo la privacidad de los datos personales, un 73% cree que reduce el contacto cara a cara y un 68% estima que perjudica el aprendizaje de los estudiantes. Al mismo tiempo, el 56% cree que la IA permite trabajar de manera más eficiente y un 41% considera que, en general, es beneficiosa para las personas. Ante la afirmación de que ayuda a mejorar la atención de salud, un 33% estuvo de acuerdo y un 38% manifestó su desacuerdo. Rechazo a que las autoridades usen IA para tomar decisiones de gobierno De las cinco situaciones que planteó el CEP, el uso de IA por parte de las autoridades para tomar decisiones de gobierno generó el mayor rechazo . Un 80% se manifestó en desacuerdo, un 9% estuvo de acuerdo y otro 9% no estuvo de acuerdo ni en desacuerdo. Un 69% rechazó que una IA atienda sus trámites o reclamos en lugar de una persona. El mismo porcentaje se mostró en desacuerdo con viajar en un automóvil conducido por IA. Además, un 60% rechazó que una IA lo opere, incluso bajo la supervisión de un médico , y un 58% expresó su desacuerdo con que el contenido que ve, lee o escucha sea producido por IA. Lea también: Datos estatales: qué define el acuerdo con OpenAI y qué queda para futuros contratos En el plano personal, el 81% de quienes han utilizado IA dijo que prefiere hablar de sus problemas con otra persona . Un 13% señaló que la IA le hace compañía cuando siente soledad y un 26% manifestó que le gustaría dejar de usarla. El 70% cree que con la IA se perderán más empleos de los que se crearán Siete de cada diez encuestados creen que en Chile se perderán más empleos de los que se crearán por el uso de la IA . Un 22% espera que se cree y se pierda una cantidad similar de puestos de trabajo, mientras que un 6% prevé que se crearán más de los que se perderán. El 2% no supo o no contestó. Al preguntar a las personas con empleo por su propia situación, el 39% se declaró muy o bastante preocupado por la posibilidad de que la IA reemplace su trabajo en los próximos dos años . El 60% dijo estar poco o nada preocupado. La preocupación fue mayor a partir de los 45 años: alcanzó al 48% de los ocupados de 45 a 59 años y al 47% de quienes tienen 60 años o más . Entre los trabajadores de 18 a 29 años llegó al 33%, y en el grupo de 30 a 44 años, al 32%. En cuanto al uso de la IA en el trabajo , el 56% de las personas con empleo que han utilizado esta tecnología señaló que les permite trabajar más rápido y el 47% consideró que mejora la calidad de su trabajo. El CEP realizó la encuesta entre el 9 de octubre y el 17 de noviembre de 2026 . Entrevistó presencialmente a 1.495 personas de 18 años o más en sus hogares, en 136 comunas del país. El margen de error estimado para la muestra total es de ±2,8 puntos porcentuales, con un nivel de confianza del 95%. Encuesta CEP N°97: Resultados completos de octubre y noviembre de 2026 by Cooperativa.cl",
-            "url": "https://www.cooperativa.cl/noticias/pais/poblacion/encuesta-cep-la-brecha-generacional-en-el-uso-de-ia-llega-a-70-puntos/2026-12-01/104415.html",
-            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261201/imag/foto_0000001420261201104415.jpg",
-            "published_raw": "Tue, 01 Dec 2026 10:44:15 -0300",
-            "published_at": "2026-12-01T10:44:15-0300",
+            "title": "Presidentes de la Cámara y Senado proponer disolver Consejo de Asignaciones Parlamentarias",
+            "description": "Los presidentes de ambas cámaras del Congreso propusieron este miércoles disolver el Consejo Resolutivo de Asignaciones Parlamentarias , en medio de la polémica por el uso de bencina por parte de los diputados y senadores. Este ítem tiene un costo de 1.200 millones de pesos anuales para el Estado y los parlamentarios apuntan a traspasar sus funciones a la Comisión para la Fijación de Remuneraciones o al Comité de Auditoría Parlamentaria. Esta situación requiere una modificación legal, la que se puede discutir en la próxima ley de reajuste al sector público, precisaron. Los presidentes de ambas cámaras del Congreso proponen disolver el consejo resolutivo de asignaciones parlamentarias y traspasar sus funciones a la Comisión para la Fijación de Remuneraciones o al Comité de auditoría parlamentaria. @Cooperativa — Jorge Espinoza Cuellar (@espinozacuellar) December 2, 2026 La presidenta del Senado, Paulina Núñez (RN), planteó que \"si algún parlamentario cree que se va a salvar solo, por decirlo de alguna manera, de cara a la ciudadanía, quiero informarle que precisamente las asignaciones se fijan por organismos externos a nosotros, y si alguien voluntariamente quiere renunciar a aquello lo puede hacer\". \"Supe que el último que había renunciado después andaba casi llorando para que le devolvieran la tarjeta de la bencina. Entonces, seamos responsables\", añadió. Por su parte, el presidente de la Cámara Baja, Jorge Alessandri (UDI), aseveró que estas críticas se deben a que \"los ministros no publican sus gastos en bencinas, los alcaldes tampoco publican su gasto en bencina ni el de sus equipos, porque los generales tampoco lo hacen, entonces como la Cámara es el único que transparenta, miran más\". \"Lo que tiene que entender la ciudadanía es que hay un tope para todos los parlamentarios, la diferencia es que el de Magallanes va a requerir más pasaje aéreo que el de Santiago que se va en auto\", precisó.",
+            "url": "https://www.cooperativa.cl/noticias/pais/politica/camara-baja/presidentes-de-la-camara-y-senado-proponer-disolver-consejo-de/2026-12-02/161429.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261202/imag/foto_0000000220261202161429.jpg",
+            "published_raw": "Wed, 02 Dec 2026 16:14:29 -0300",
+            "published_at": "2026-12-02T16:14:29-0300",
             "country": "Chile",
             "region": "Chile",
             "language": "es",
-            "score_institutional": 1,
-            "score_elections": 1,
+            "score_institutional": 8,
+            "score_elections": 0,
             "score_international": 0,
             "score_conflict": 0,
-            "score_policy": 2,
+            "score_policy": 0,
             "score_ideology": 0,
-            "score_actor": 0,
+            "score_actor": 5,
             "score_noise": 0,
             "score_accident": 0,
-            "political_evidence": 4,
-            "primary_topic": "Economía y políticas públicas",
-            "secondary_topic": "Instituciones y gobierno",
+            "political_evidence": 13,
+            "primary_topic": "Instituciones y gobierno",
+            "secondary_topic": null,
             "decision": "ACCEPT",
-            "filter_confidence": "medium",
-            "cluster_id": "PML-EVENT-023"
+            "filter_confidence": "high",
+            "cluster_id": "PML-EVENT-006"
           }
         ],
         "article_count": 1,
         "unique_sources": 1,
         "political_science_fit": {
-          "bonus": 19,
+          "bonus": 21,
           "labels": [
-            "Elecciones y opinión pública",
-            "Economía y políticas públicas"
+            "Estado e instituciones",
+            "Congreso y proceso legislativo"
           ],
-          "chile_utility": 64.3
+          "chile_utility": 70
         },
         "repeated_in_general_top5": false
       },
       {
         "position": 3,
-        "cluster_id": "PML-EVENT-002",
-        "title": "Aprobación de Kast cayó 13 puntos y llegó al 21%, según encuesta CEP",
-        "topic": "Ideología y competencia política",
-        "event_type": "POLITICAL_STATEMENT",
+        "cluster_id": "PML-EVENT-004",
+        "title": "Asoman los primeros nombres para reemplazar a Rosanna Costa en el Banco Central",
+        "topic": "Instituciones y gobierno",
+        "event_type": "GENERAL_POLITICAL_EVENT",
         "representative_source": "Cooperativa",
-        "url": "https://www.cooperativa.cl/noticias/pais/politica/encuestas/aprobacion-de-kast-cayo-13-puntos-y-llego-al-21-segun-encuesta-cep/2026-12-01/083820.html",
+        "url": "https://www.cooperativa.cl/noticias/economia/banco-central/asoman-los-primeros-nombres-para-reemplazar-a-rosanna-costa-en-el-banco/2026-12-02/142920.html",
         "geography": {
           "country": "Chile",
           "region": "Chile"
         },
         "relevance": {
-          "score": 47.9,
+          "score": 48.4,
           "level": "BAJA",
           "components": {
-            "political_impact": 49,
-            "freshness": 62,
+            "political_impact": 50,
+            "freshness": 72,
             "source_count": 30,
-            "geographic_scope": 55,
+            "geographic_scope": 40,
             "continuity": 34
           }
         },
@@ -582,44 +580,47 @@
           "source_count": 1,
           "sources": "Cooperativa"
         },
-        "first_seen": "2026-12-01T08:38:20-0300",
-        "last_seen": "2026-12-01T08:38:20-0300",
+        "first_seen": "2026-12-02T14:29:20-0300",
+        "last_seen": "2026-12-02T14:29:20-0300",
         "articles": [
           {
             "source_id": "cooperativa_politica",
             "source": "Cooperativa",
-            "title": "Aprobación de Kast cayó 13 puntos y llegó al 21%, según encuesta CEP",
-            "description": "La aprobación del Presidente José Antonio Kast cayó 13 puntos porcentuales y llegó al 21% , según la encuesta N°97 del Centro de Estudios Públicos (CEP), correspondiente a octubre y noviembre de 2026. En la medición de abril y mayo , un 34% aprobaba la forma en que el Mandatario conducía su Gobierno. En el mismo periodo, la desaprobación subió del 52% al 69% , un alza de 17 puntos porcentuales. Así, la distancia entre quienes desaprueban la gestión presidencial y quienes la respaldan pasó de 18 a 48 puntos. El CEP calificó ambas variaciones como estadísticamente significativas. La baja también se observó al preguntar por la confianza en las instituciones: un 17% dijo tener mucha o bastante confianza en el Gobierno, frente al 28% de la medición anterior . El Congreso alcanzó un 11% y los partidos políticos ocuparon el último lugar, con un 5%. Las universidades (62%), la Policía de Investigaciones (60%) y Carabineros (57%) encabezaron la lista. Muy mala situación política: 63% La proporción de quienes consideran que la situación política de Chile es mala o muy mala subió del 52% al 63% . A su vez, el porcentaje que la calificó de buena o muy buena bajó del 12% al 6%, mientras que un 28% la evaluó como \"ni buena ni mala\". Consultados por los tres problemas a los que el Gobierno debería dedicar sus mayores esfuerzos, el 55% mencionó la delincuencia, los asaltos y los robos . Le siguieron la salud, con un 38%, y el empleo, que pasó del 18% al 35% de las menciones. En cuanto a la democracia, el 54% sostuvo que es preferible a cualquier otra forma de gobierno , el mismo porcentaje que en abril y mayo. Un 29% respondió que le da lo mismo un régimen democrático que uno autoritario y un 15% consideró que, en algunas circunstancias, un régimen autoritario puede ser preferible. Vodanovic y Bachelet lideran evaluación El alcalde de Maipú, Tomás Vodanovic, mantuvo el primer lugar que obtuvo en la encuesta anterior . Su evaluación positiva entre quienes lo conocen subió seis puntos y llegó al 54%. Le siguieron los expresidentes Michelle Bachelet (52%) y Gabriel Boric (38%) . Este último también subió seis puntos. Kast registró la mayor caída en la evaluación positiva de las figuras políticas : bajó 15 puntos y llegó al 20% entre quienes lo conocen. En la misma pregunta, las opiniones negativas sobre el Presidente aumentaron 18 puntos, hasta el 56%. Jorge Quiroz obtuvo el porcentaje más alto de evaluaciones negativas (64%) , 12 puntos más que en abril y mayo. En tanto, Claudio Alvarado registró la mayor alza en las opiniones positivas, con un aumento de nueve puntos que lo situó en el 22%. La mirada de los analistas Respecto a la notable aprobación de personeros de centroizquierda, Roberto Munita, director de Administración Pública de la U. Andrés Bello , apuntó que \"desde un tiempo a esta parte -y no es algo propio de este Gobierno, sino que también le pasó a los anteriores-, la gente tiende a sentirse más de oposición , y por supuesto, eso hace que las figuras de oposición tiendan a subir, y al contrario, que las figuras del oficialismo tiendan a disminuir\". A su vez,  Tomás Duval, analista político de la U. Autónoma , observó que \"solo el ministro (de Vivienda, Iván) Poduje se sitúa en el rango de los 10 primeros mejor evaluados. Por lo tanto, el problema para el Gobierno del Presidente Kast es económico, pero también político \". En tanto, Gonzalo Müller, analista y académico de Ciencia Política de la U. del Desarrollo , relevó que \"como toda encuesta, es una foto de un momento, y en este caso, del peor momento del Gobierno . La encuesta fue tomada durante octubre y la primera quincena de noviembre, en medio de la crisis del caso Rabat, y también del paro de camioneros y otras circunstancias. Es en esa tormenta perfecta de crisis , y del alza del costo de la vida a propósito de los combustibles, que fue tomada la foto de la encuesta CEP\". En ese sentido, resaltó que \" la caída de popularidad del Gobierno transmite esos mismos costos a los partidos y a sus figuras más emblemáticas, que sufren las consecuencias de esta mala evaluación. Y al revés, la oposición trata de cosechar esta caída , y eso explica que el alcalde Vodanovic, Michelle Bachelet y Gabriel Boric lideren las evaluaciones positivas\". [Lea también]   Republicanos defiende a Quiroz tras la CEP: \"Es el adulto responsable que llega a poner orden\" Por último, Marco Moreno, decano de la Facultad de Economía y Gobierno de la U. Central , estimó que los resultados dan cuenta de que \"se está agotando la paciencia con la que se juzga\" al Ejecutivo , y por tanto, afirmó que \"lo más urgente para La Moneda es concentrarse en dos o tres compromisos, y mostrar que los está cumpliendo. Si cada semana cambia la prioridad, a la gente le cuesta ver que avanzó\". \" Para el Gobierno, el dato más incómodo es que Quiroz tenga una evaluación negativa incluso mayor que la del Presidente Kast . Eso importa porque es el ministro que tiene que convencer a la gente de que las decisiones económicas van a mejorar su vida\", precisó el académico. En la oposición , en tanto, Moreno relevó que \"las figuras mejor evaluadas son un alcalde y dos expresidentes, que tienen peso propio. La pregunta es: ¿Cuánto de este respaldo pueden convertir los partidos en acuerdos, y en una propuesta común? \". Subió la identificación con la izquierda En una escala de 1 a 10, donde 1 representa a la izquierda y 10 a la derecha, el 43% se ubicó en el centro (5 o 6), la opción más frecuente. La proporción de quienes se identifican con la izquierda (1 a 4) subió del 21% al 26% , mientras que la de quienes se sitúan en la derecha (7 a 10) bajó del 22% al 17% . Ambos cambios fueron estadísticamente significativos. Al preguntarles con qué partido se identifican o simpatizan más, el 56% respondió \"ninguno\" . El Partido Socialista obtuvo el 7% de las menciones, seguido por el Frente Amplio y el Partido Comunista, con un 6% cada uno. El Partido de la Gente alcanzó un 5% y el Partido Republicano, un 4%. La encuesta se realizó entre el 9 de octubre y el 17 de noviembre de 2026 , mediante entrevistas presenciales en sus hogares a 1.495 personas de 18 años o más, en 136 comunas del país. El CEP informó un margen de error estimado de 2,8 puntos porcentuales y un nivel de confianza del 95%. Revisa la encuesta: Encuesta CEP N°97: Resultados completos de octubre y noviembre de 2026 by Cooperativa.cl",
-            "url": "https://www.cooperativa.cl/noticias/pais/politica/encuestas/aprobacion-de-kast-cayo-13-puntos-y-llego-al-21-segun-encuesta-cep/2026-12-01/083820.html",
-            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261201/imag/foto_0000001320261201083820.jpg",
-            "published_raw": "Tue, 01 Dec 2026 08:38:20 -0300",
-            "published_at": "2026-12-01T08:38:20-0300",
+            "title": "Asoman los primeros nombres para reemplazar a Rosanna Costa en el Banco Central",
+            "description": "El Gobierno abrió las primeras conversaciones informales con senadores para definir al reemplazante de Rosanna Costa en el consejo del Banco Central , proceso en el que ya comenzaron a sonar figuras como los exministros Felipe Larraín y Juan Andrés Fontaine , además del exvicepresidente del ente rector, Sebastián Claro . Pese a que han trascendido reuniones preliminares con parlamentarios del oficialismo, en el Congreso demandan acelerar los canales formales de negociación ante el estrecho margen que impone el calendario legislativo previo al receso estival. En esa línea, el presidente de la Comisión de Hacienda de la Cámara Alta , senador Javier Macaya (UDI) , instó a abrir la mesa de conversación, al mismo tiempo que \" valoró y reconoció el trabajo que hizo Rosanna Costa \". \" Mi gratitud por el aporte que hizo al Banco Central . En lo que viene ahora, es el Ejecutivo el que tiene que generar las conversaciones , no solamente entre ellos y ver quién es la persona , sino que también con el propio Parlamento , y nosotros esperamos que esas conversaciones puedan iniciarse en los próximos días, porque hay un plazo -que es febrero- en el que se concreta el anuncio de la salida de Rosanna Costa\", enfatizó el legislador. Perfil requerido: autonomía y rigor técnico El debate no solo gira en torno a nombres partidistas, sino al blindaje técnico que requiere la testera del instituto emisor frente al ciclo económico nacional. El diputado republicano Agustín Romero , quien preside la Comisión de Hacienda en la Cámara Baja, también valoró la gestión de Costa al mando del Banco Central y dijo esperar que \"quien la suceda esté a la altura de ese estándar\" . Según indicó el parlamentario, \" es un cargo demasiado importante para la economía chilena y requiere rigor técnico , criterio propio y un compromiso firme con la autonomía del Banco Central de Chile \". Desde el Frente Amplio, en tanto, el senador Diego Ibáñez , integrante de la Comisión de Economía de la Cámara Alta, señaló que aún no existe \"ninguna luz\" sobre la definición del nombramiento. En ese contexto, llamó al Mandatario a escoger a \"una persona que sea objetiva, que sea técnicamente impecable, que venga, ojalá, del mundo de la academia y que no esté vinculada a ningún partido ni posición política previa para poder analizar con objetividad las malas decisiones económicas que está tomando este Gobierno\". Atribución presidencial y la salida de Rosanna Costa El mecanismo legal distingue dos decisiones: para llenar la vacante en el Consejo se requiere el acuerdo de la Cámara Alta, mientras que la presidencia del Banco Central es una designación directa y exclusiva del Presidente de la República entre los cinco integrantes que conforman el órgano colegiado. Respecto a los criterios y tiempos de esta definición, el vocero de Gobierno , Gonzalo Arenas , comentó que \" es una atribución del Presidente de la República y él lo anunciará en su debido momento \". \"Solo quiero señalar que, para nosotros, Rosanna Costa fue realmente un gran aporte en su labor desde el Banco Central, y Chile le agradece y le debe mucho por todos estos años en los cuales se ha dedicado al servicio público \", puntualizó la autoridad. La salida programada de Rosanna Costa será el 3 de febrero, fecha en que concluye su periodo como presidenta y en que, además, hará efectiva su renuncia voluntaria al cargo de consejera , pese a que podía mantenerse en funciones hasta fines de 2029.",
+            "url": "https://www.cooperativa.cl/noticias/economia/banco-central/asoman-los-primeros-nombres-para-reemplazar-a-rosanna-costa-en-el-banco/2026-12-02/142920.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261202/imag/foto_0000000220261202142920.png",
+            "published_raw": "Wed, 02 Dec 2026 14:29:20 -0300",
+            "published_at": "2026-12-02T14:29:20-0300",
             "country": "Chile",
             "region": "Chile",
             "language": "es",
-            "score_institutional": 4,
-            "score_elections": 1,
+            "score_institutional": 7,
+            "score_elections": 0,
             "score_international": 0,
-            "score_conflict": 1,
-            "score_policy": 3,
-            "score_ideology": 5,
+            "score_conflict": 0,
+            "score_policy": 1,
+            "score_ideology": 0,
             "score_actor": 6,
             "score_noise": 0,
             "score_accident": 0,
-            "political_evidence": 20,
-            "primary_topic": "Ideología y competencia política",
-            "secondary_topic": "Instituciones y gobierno",
+            "political_evidence": 14,
+            "primary_topic": "Instituciones y gobierno",
+            "secondary_topic": "Economía y políticas públicas",
             "decision": "ACCEPT",
             "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-002"
+            "cluster_id": "PML-EVENT-004"
           }
         ],
         "article_count": 1,
         "unique_sources": 1,
         "political_science_fit": {
-          "bonus": 10,
-          "labels": "Elecciones y opinión pública",
-          "chile_utility": 57.9
+          "bonus": 18,
+          "labels": [
+            "Estado e instituciones",
+            "Economía y políticas públicas"
+          ],
+          "chile_utility": 66.4
         },
         "repeated_in_general_top5": false
       }
@@ -627,53 +628,41 @@
   },
   "topics": [
     {
-      "topic": "Relaciones internacionales",
-      "event_count": 2,
-      "maximum_relevance": 61.2,
-      "leading_story": "Marco Rubio alerta de la posibilidad de que la guerra en Ucrania se extienda a otros países"
+      "topic": "Elecciones y opinión pública",
+      "event_count": 1,
+      "maximum_relevance": 70.2,
+      "leading_story": "Presidenciales 2029: Boric y Parisi lideran menciones espontáneas"
     },
     {
       "topic": "Instituciones y gobierno",
-      "event_count": 26,
-      "maximum_relevance": 58.5,
-      "leading_story": "Kast acusó a Mirosevic de \"obstruir\" la agenda de seguridad en el Senado"
-    },
-    {
-      "topic": "Elecciones y opinión pública",
-      "event_count": 5,
-      "maximum_relevance": 54,
-      "leading_story": "La Justicia francesa condena a un año de inhabilitación a un alcalde por negarse a casar a un argelino en situación irregular"
-    },
-    {
-      "topic": "Conflictos y seguridad",
-      "event_count": 3,
-      "maximum_relevance": 51.5,
-      "leading_story": "Guatemala: ¿vuelven las “épocas oscuras” de la violencia política y la penetración del narco?"
+      "event_count": 16,
+      "maximum_relevance": 61.7,
+      "leading_story": "Noruega destituye al presidente del Comité del Nobel de la Paz tras tres años en el cargo"
     },
     {
       "topic": "Ideología y competencia política",
       "event_count": 1,
-      "maximum_relevance": 47.9,
-      "leading_story": "Aprobación de Kast cayó 13 puntos y llegó al 21%, según encuesta CEP"
+      "maximum_relevance": 53.2,
+      "leading_story": "Pedro Sánchez deja una izquierda descabezada para ejercer la oposición"
     },
     {
-      "topic": "Economía y políticas públicas",
+      "topic": "Conflictos y seguridad",
       "event_count": 1,
-      "maximum_relevance": 45.3,
-      "leading_story": "Encuesta CEP: La brecha generacional en el uso de IA llega a 70 puntos"
+      "maximum_relevance": 40.1,
+      "leading_story": "Universidades, policías, FF.AA. y radios, líderes en la confianza ciudadana"
     }
   ],
   "changes_since_yesterday": {
     "status": "available",
     "data": {
-      "entered_top5": ["PML-EVENT-025", "PML-EVENT-011", "PML-EVENT-019"],
-      "exited_top5": ["PML-EVENT-023", "PML-EVENT-003", "PML-EVENT-028"],
-      "retained_top5": ["PML-EVENT-024", "PML-EVENT-009"]
+      "entered_top5": ["PML-EVENT-010", "PML-EVENT-016", "PML-EVENT-012", "PML-EVENT-002", "PML-EVENT-018"],
+      "exited_top5": ["PML-EVENT-025", "PML-EVENT-011", "PML-EVENT-024", "PML-EVENT-019", "PML-EVENT-009"],
+      "retained_top5": []
     }
   },
   "sources": {
-    "representative_sources": ["EL PAÍS", "Cooperativa", "France 24"],
-    "source_count": 3
+    "representative_sources": ["Cooperativa", "EL PAÍS"],
+    "source_count": 2
   },
   "system": {
     "collection_status": "completed",
