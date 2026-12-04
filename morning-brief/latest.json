@@ -4,9 +4,9 @@
     "version": "0.2.4",
     "status": "validated",
     "date": "2026-12-04",
-    "data_latest_timestamp": "2026-12-04T05:06:18-0300",
-    "data_age_hours": 1.5,
-    "generated_at": "2026-12-04T06:33:52-0300",
+    "data_latest_timestamp": "2026-12-04T16:26:19-0300",
+    "data_age_hours": 1.1,
+    "generated_at": "2026-12-04T17:34:44-0300",
     "timezone": "America/Santiago",
     "relevance_model": "PML Relevance Score v0.3.1",
     "selector_model": "PML Top Stories Selector v0.1",
@@ -16,7 +16,7 @@
   },
   "summary": {
     "headline": "Panorama Político Diario",
-    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 35 eventos políticos rankeados. El principal evento se concentra en Chile y pertenece al eje de Elecciones y opinión pública.",
+    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 35 eventos políticos rankeados. El principal evento se concentra en No identificado y pertenece al eje de Instituciones y gobierno.",
     "diversity": "La selección cubre 2 temas, 2 áreas geográficas y 4 tipos de evento político.",
     "why_it_matters": null
   },
@@ -25,14 +25,90 @@
     "ranked_events": 35,
     "topics": 2,
     "geographies": 2,
-    "representative_sources": 2,
-    "average_top5_relevance": 57.9,
-    "maximum_relevance": 65.2
+    "representative_sources": 3,
+    "average_top5_relevance": 59.4,
+    "maximum_relevance": 64.9
   },
   "top_stories": [
     {
       "position": 1,
-      "cluster_id": "PML-EVENT-016",
+      "cluster_id": "PML-EVENT-022",
+      "title": "El Tribunal Supremo autoriza la ejecución por fusilamiento de Nidal Hasan, autor de la matanza de Fort Hood",
+      "url": "https://elpais.com/us/2026-12-04/el-tribunal-supremo-autoriza-la-ejecucion-por-fusilamiento-de-nidal-hasan-autor-de-la-matanza-de-fort-hood.html",
+      "representative_source": "EL PAÍS",
+      "topic": "Instituciones y gobierno",
+      "event_type": "INSTITUTIONAL_CRISIS",
+      "geography": {
+        "group": "No identificado",
+        "country": "No identificado / Internacional"
+      },
+      "relevance": {
+        "score": 64.9,
+        "level": "MEDIA-ALTA",
+        "editorial_utility": 64.9
+      },
+      "selection": {
+        "reason": "PML 64.9",
+        "tier": "STRICT",
+        "strict_eligible": true,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "EL PAÍS"
+      },
+      "first_seen": "2026-12-04T16:26:19-0300",
+      "last_seen": "2026-12-04T16:26:19-0300",
+      "entities": "supremo",
+      "event_terms": [
+        "tribunal",
+        "supremo"
+      ],
+      "analysis": {
+        "summary": "La decisión de los magistrados da luz verde a la primera ejecución militar desde 1961. Está fijada para este sábado en Texas",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / Internacional.",
+        "watch_next": [
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
+          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
+          null
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "elpais_america",
+          "source": "EL PAÍS",
+          "title": "El Tribunal Supremo autoriza la ejecución por fusilamiento de Nidal Hasan, autor de la matanza de Fort Hood",
+          "description": "La decisión de los magistrados da luz verde a la primera ejecución militar desde 1961. Está fijada para este sábado en Texas",
+          "url": "https://elpais.com/us/2026-12-04/el-tribunal-supremo-autoriza-la-ejecucion-por-fusilamiento-de-nidal-hasan-autor-de-la-matanza-de-fort-hood.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/AHSHJGPUJBGQLMQKQC4W5J4JHY.jpg?auth=cf0684ea763ca809bc39b329a8dde54438752397ddaa704101762629ab082321",
+          "published_raw": "Fri, 04 Dec 2026 19:26:19 GMT",
+          "published_at": "2026-12-04T16:26:19-0300",
+          "country": "No identificado",
+          "region": "Internacional",
+          "language": "es",
+          "score_institutional": 2,
+          "score_elections": 0,
+          "score_international": 0,
+          "score_conflict": 1,
+          "score_policy": 0,
+          "score_ideology": 0,
+          "score_actor": 0,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 3,
+          "primary_topic": "Instituciones y gobierno",
+          "secondary_topic": "Conflictos y seguridad",
+          "decision": "ACCEPT",
+          "filter_confidence": "medium",
+          "cluster_id": "PML-EVENT-022"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "cluster_id": "PML-EVENT-014",
       "title": "Presidenciales 2029: Boric y Parisi lideran menciones espontáneas",
       "url": "https://www.cooperativa.cl/noticias/pais/politica/presidenciales/presidenciales-2029-boric-y-parisi-lideran-menciones-espontaneas/2026-12-03/115434.html",
       "representative_source": "Cooperativa",
@@ -43,12 +119,12 @@
         "country": "Chile"
       },
       "relevance": {
-        "score": 65.2,
-        "level": "MEDIA-ALTA",
-        "editorial_utility": 65.2
+        "score": 60.8,
+        "level": "MEDIA",
+        "editorial_utility": 72.8
       },
       "selection": {
-        "reason": "PML 65.2",
+        "reason": "PML 60.8; aporta diversidad temática; aporta diversidad geográfica; nuevo tipo de evento",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -102,13 +178,89 @@
           "secondary_topic": null,
           "decision": "ACCEPT",
           "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-016"
+          "cluster_id": "PML-EVENT-014"
         }
       ]
     },
     {
-      "position": 2,
-      "cluster_id": "PML-EVENT-015",
+      "position": 3,
+      "cluster_id": "PML-EVENT-003",
+      "title": "Vlado Mirosevic: El Gobierno ataca a la oposición para no hacerse responsable de sus malos resultados",
+      "url": "https://www.cooperativa.cl/noticias/pais/politica/senado/vlado-mirosevic-el-gobierno-ataca-a-la-oposicion-para-no-hacerse/2026-12-04/090002.html",
+      "representative_source": "Cooperativa",
+      "topic": "Instituciones y gobierno",
+      "event_type": "CONFLICT_ESCALATION",
+      "geography": {
+        "group": "Chile",
+        "country": "Chile"
+      },
+      "relevance": {
+        "score": 64.3,
+        "level": "MEDIA-ALTA",
+        "editorial_utility": 62.3
+      },
+      "selection": {
+        "reason": "PML 64.3; nuevo tipo de evento",
+        "tier": "STRICT",
+        "strict_eligible": true,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "Cooperativa"
+      },
+      "first_seen": "2026-12-04T09:00:02-0300",
+      "last_seen": "2026-12-04T09:00:02-0300",
+      "entities": [
+        "senado",
+        "congreso"
+      ],
+      "event_terms": "oposicion",
+      "analysis": {
+        "summary": "El presidente de la Comisión de Constitución del Senado, Vlado Mirosevic (Partido Liberal), afirmó en Cooperativa que el Gobierno se empeñó en acusarlo de \"obstruir\" la agenda de seguridad \"para no hacerse responsable de sus malos resultados\" . Inmediatamente después de que el Presidente José Antonio Kast lo emplazara con el fin de acelerar la tramitación de ciertos proyectos en la materia, el parlamentario se ha dedicado a refutar la idea de un trabajo lento en la instancia…",
+        "why_it_matters": "Es relevante por sus implicancias para la seguridad, la acción estatal, la diplomacia y las relaciones internacionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
+        "watch_next": [
+          "Comunicados oficiales, decisiones diplomáticas y medidas anunciadas por los actores directamente involucrados.",
+          "Cambios verificables en la situación de seguridad o en la respuesta de organismos internacionales.",
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "cooperativa_politica",
+          "source": "Cooperativa",
+          "title": "Vlado Mirosevic: El Gobierno ataca a la oposición para no hacerse responsable de sus malos resultados",
+          "description": "El presidente de la Comisión de Constitución del Senado, Vlado Mirosevic (Partido Liberal), afirmó en Cooperativa que el Gobierno se empeñó en acusarlo de \"obstruir\" la agenda de seguridad \"para no hacerse responsable de sus malos resultados\" . Inmediatamente después de que el Presidente José Antonio Kast lo emplazara con el fin de acelerar la tramitación de ciertos proyectos en la materia, el parlamentario se ha dedicado a refutar la idea de un trabajo lento en la instancia que lidera. En El Diario de Cooperativa , el legislador aclaró que  La Moneda lanzó dos recriminaciones distintas en su contra : \"Se dieron cuenta de que lo que dijo el Presidente faltaba tan derechamente a la verdad , que era preferible que el vocero (Gonzalo Arenas) lo arreglara\". \"El Presidente básicamente dijo que yo he obstruido la agenda de seguridad en la Comisión de Constitución. Informaciones periodísticas recientes han demostrado que no solo no ha frenado la agenda, sino que ha avanzado más rápido que ninguna otra . De hecho, yo llevo poco más de un mes en la presidencia , pero he convocado a sesiones extraordinarias todas las semanas, y llevamos la mayor cantidad de días sesionados del Congreso \", profundizó. \"Yo creo que el Presidente no tenía los antecedentes sobre la mesa cuando dijo lo que dijo\", estimó el senador Mirosevic. (Foto: ATON) Sobre la supuesta priorización de iniciativas que interesan a la oposición , por sobre las propuestas de seguridad -algo que apuntó el senador y miembro de la instancia Andrés Longton (RN)-, Mirosevic subrayó: \" El único proyecto de todos los que hemos visto en este mes y medio que yo puse en tabla   -que son entre ocho a diez- y que no cuenta con urgencia del Ejecutivo , es el que tiene que ver con la inversión temeraria por parte de altos ejecutivos de las AFP \". En definitiva, \"cuando salí con estadísticas en mano a responder que era falsa la afirmación del Presidente, y se dieron cuenta en La Moneda de que lo que habían dicho era falso, entonces preguntaron: '¿Qué pasa con estos otros cuatro proyectos?' Justo eligieron los que no hemos discutido, porque por cosas de tiempo, partimos por los otros. Entonces, aquí hay un doble engaño \". De hecho, el parlamentario relevó que \"el Gobierno tenía 14 urgencias cuando yo llegué a la comisión\" , por lo que según los registros del Congreso, la instancia ha avanzado en la mayoría de ellas . \"Como no le ha ido bien, la 'agarró' con el líder de una comisión\" Con todo, Mirosevic atribuye la arremetida del Mandatario a \" una clara intención política : primero, de retomar el control de la agenda, y segundo, de atacar a la oposición para no hacerse responsable de los malos resultados del Gobierno . Como no le ha ido bien, no encuentra nada mejor que 'agarrarla' con el presidente de una comisión que lleva un mes y medio\" en el cargo. \"Es bastante ilógico lo que dicen.  Yo creo que el Presidente no tenía los antecedentes sobre la mesa cuando dijo lo que dijo , y por eso es que el vocero después corrigió, diciendo que se refería a cuatro proyectos\", insistió. Además, descartó haber dialogado sobre la controversia con -por ejemplo- el titular de la Segpres, José García Ruminot , que es el enlace de La Moneda con el Parlamento: \"No he podido hablar con nadie del Gobierno. Me da la impresión de que los ministros también se vieron sorprendidos por esta ofensiva que -como decía- es comunicacional, política, teledirigida para retomar la agenda, y ocultar las dificultades que están teniendo\". Si bien el senador aseguró que, pese a este incidente, mantiene su disposición por apresurar la tramitación de proyectos de seguridad, cree que el plazo impuesto por el Ejecutivo para sacar tal agenda antes de Navidad \"es una promesa engañosa, porque los tiempos no dan\" . \"No me pueden responsabilizar a mí de una fecha en la que yo no participé; Yo jamás hubiese dicho esa fecha, porque es engañosa. Lo único que digo es que voy a trabajar con el pie en el acelerador, como lo he hecho desde que asumí\", zanjó.",
+          "url": "https://www.cooperativa.cl/noticias/pais/politica/senado/vlado-mirosevic-el-gobierno-ataca-a-la-oposicion-para-no-hacerse/2026-12-04/090002.html",
+          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261204/imag/foto_0000000220261204090002.jpg",
+          "published_raw": "Fri, 04 Dec 2026 09:00:02 -0300",
+          "published_at": "2026-12-04T09:00:02-0300",
+          "country": "Chile",
+          "region": "Chile",
+          "language": "es",
+          "score_institutional": 6,
+          "score_elections": 0,
+          "score_international": 0,
+          "score_conflict": 1,
+          "score_policy": 0,
+          "score_ideology": 1,
+          "score_actor": 5,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 13,
+          "primary_topic": "Instituciones y gobierno",
+          "secondary_topic": "Conflictos y seguridad",
+          "decision": "ACCEPT",
+          "filter_confidence": "high",
+          "cluster_id": "PML-EVENT-003"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "cluster_id": "PML-EVENT-013",
       "title": "Parisi lamentó rechazo de AC contra Rabat y dijo que PDG votará en bloque la próxima vez",
       "url": "https://www.cooperativa.cl/noticias/pais/politica/pdg/parisi-lamento-rechazo-de-ac-contra-rabat-y-dijo-que-pdg-votara-en/2026-12-03/180253.html",
       "representative_source": "Cooperativa",
@@ -119,12 +271,12 @@
         "country": "Chile"
       },
       "relevance": {
-        "score": 61.2,
+        "score": 57.2,
         "level": "MEDIA",
-        "editorial_utility": 68.2
+        "editorial_utility": 53.2
       },
       "selection": {
-        "reason": "PML 61.2; aporta diversidad temática; nuevo tipo de evento",
+        "reason": "PML 57.2; diversidad relajada para completar el brief; nuevo tipo de evento",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -175,88 +327,12 @@
           "secondary_topic": "Elecciones y opinión pública",
           "decision": "ACCEPT",
           "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-015"
-        }
-      ]
-    },
-    {
-      "position": 3,
-      "cluster_id": "PML-EVENT-013",
-      "title": "El líder opositor Edmundo González Urrutia está de vuelta en Venezuela, tras dos años en España",
-      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261204-el-l%C3%ADder-opositor-edmundo-gonz%C3%A1lez-urrutia-est%C3%A1-de-vuelta-en-venezuela-tras-dos-a%C3%B1os-en-espa%C3%B1a",
-      "representative_source": "France 24",
-      "topic": "Elecciones y opinión pública",
-      "event_type": "GENERAL_POLITICAL_EVENT",
-      "geography": {
-        "group": "América Latina",
-        "country": "Venezuela / América Latina"
-      },
-      "relevance": {
-        "score": 56.7,
-        "level": "MEDIA",
-        "editorial_utility": 59.7
-      },
-      "selection": {
-        "reason": "PML 56.7; fallback editorial controlado; aporta diversidad geográfica; nuevo tipo de evento",
-        "tier": "FALLBACK",
-        "strict_eligible": false,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "France 24"
-      },
-      "first_seen": "2026-12-03T23:34:20-0300",
-      "last_seen": "2026-12-03T23:34:20-0300",
-      "entities": "venezuela",
-      "event_terms": [
-        "victoria",
-        "oposicion"
-      ],
-      "analysis": {
-        "summary": "El candidato presidencial en los comicios de 2024, que reclamó su victoria basado en más de 80% de las actas electorales en poder de la oposición, regresó luego de más de dos años en España. Fue recibido en el aeropuerto Simón Bolívar por la líder opositora y ganadora del Premio Nobel de la Paz 2025, María Corina Machado.",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Elecciones y opinión pública y la sitúa en Venezuela / América Latina.",
-        "watch_next": [
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
-          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
-          null
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "france24_latam",
-          "source": "France 24",
-          "title": "El líder opositor Edmundo González Urrutia está de vuelta en Venezuela, tras dos años en España",
-          "description": "El candidato presidencial en los comicios de 2024, que reclamó su victoria basado en más de 80% de las actas electorales en poder de la oposición, regresó luego de más de dos años en España. Fue recibido en el aeropuerto Simón Bolívar por la líder opositora y ganadora del Premio Nobel de la Paz 2025, María Corina Machado. El Departamento de Estado estadounidense atribuyó el retorno a las conversaciones entre el Gobierno reconocido por Washington y la Asamblea Nacional de 2015.",
-          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261204-el-l%C3%ADder-opositor-edmundo-gonz%C3%A1lez-urrutia-est%C3%A1-de-vuelta-en-venezuela-tras-dos-a%C3%B1os-en-espa%C3%B1a",
-          "image_url": "https://s.france24.com/media/display/6fee6b7e-ef8e-11f1-8312-39135063a4e7/w:1024/p:16x9/2026-12-04T025359Z-1517349541-RC2Q0PAWRDYW-RTRMADP-3-VENEZUELA-OPPOSITION.jpg",
-          "published_raw": "Fri, 04 Dec 2026 02:34:20 GMT",
-          "published_at": "2026-12-03T23:34:20-0300",
-          "country": "Venezuela",
-          "region": "América Latina",
-          "language": "es",
-          "score_institutional": 1,
-          "score_elections": 2,
-          "score_international": 1,
-          "score_conflict": 0,
-          "score_policy": 0,
-          "score_ideology": 0,
-          "score_actor": 2,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 6,
-          "primary_topic": "Elecciones y opinión pública",
-          "secondary_topic": "Instituciones y gobierno",
-          "decision": "ACCEPT",
-          "filter_confidence": "high",
           "cluster_id": "PML-EVENT-013"
         }
       ]
     },
     {
-      "position": 4,
+      "position": 5,
       "cluster_id": "PML-EVENT-019",
       "title": "Bolivia vive nuevo foco de protestas por el diésel: los transportistas abren una huelga indefinida",
       "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261202-bolivia-vive-nuevo-foco-de-protestas-por-el-di%C3%A9sel-los-transportistas-abren-una-huelga-indefinida",
@@ -268,12 +344,12 @@
         "country": "Bolivia / América Latina"
       },
       "relevance": {
-        "score": 53,
-        "level": "MEDIA",
-        "editorial_utility": 51
+        "score": 50,
+        "level": "BAJA",
+        "editorial_utility": 43
       },
       "selection": {
-        "reason": "PML 53; nuevo tipo de evento",
+        "reason": "PML 50; diversidad relajada para completar el brief; aporta diversidad geográfica",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -327,82 +403,6 @@
           "cluster_id": "PML-EVENT-019"
         }
       ]
-    },
-    {
-      "position": 5,
-      "cluster_id": "PML-EVENT-001",
-      "title": "Frente Amplio rechazó acusación a Mirosevic: \"Kast sigue creyendo que está en la oposición\"",
-      "url": "https://www.cooperativa.cl/noticias/pais/presidente-kast/frente-amplio-rechazo-acusacion-a-mirosevic-kast-sigue-creyendo-que/2026-12-02/120007.html",
-      "representative_source": "Cooperativa",
-      "topic": "Instituciones y gobierno",
-      "event_type": "INSTITUTIONAL_DECISION",
-      "geography": {
-        "group": "Chile",
-        "country": "Chile"
-      },
-      "relevance": {
-        "score": 53.6,
-        "level": "MEDIA",
-        "editorial_utility": 48.6
-      },
-      "selection": {
-        "reason": "PML 53.6; diversidad relajada para completar el brief",
-        "tier": "STRICT",
-        "strict_eligible": true,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "Cooperativa"
-      },
-      "first_seen": "2026-12-02T12:00:07-0300",
-      "last_seen": "2026-12-02T12:00:07-0300",
-      "entities": "senado",
-      "event_terms": [
-        "oposicion",
-        "crisis"
-      ],
-      "analysis": {
-        "summary": "La secretaria general del Frente Amplio, Constanza Martínez , afirmó en Cooperativa que el Presidente José Antonio Kast \"sigue creyendo que está en la oposición\" , como lo muestra su  acusación al titular de la Comisión de Constitución del Senado, Vlado Mirosevic (Partido Liberal), de \"obstruir\" la agenda de seguridad .",
-        "why_it_matters": "Es relevante porque involucra una decisión institucional que puede modificar reglas, prioridades o el desarrollo de la agenda pública. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
-        "watch_next": [
-          "Las siguientes etapas formales de la decisión y su implementación por las instituciones involucradas.",
-          "Nuevas resoluciones, actos administrativos o pronunciamientos oficiales vinculados al proceso.",
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "cooperativa_politica",
-          "source": "Cooperativa",
-          "title": "Frente Amplio rechazó acusación a Mirosevic: \"Kast sigue creyendo que está en la oposición\"",
-          "description": "La secretaria general del Frente Amplio, Constanza Martínez , afirmó en Cooperativa que el Presidente José Antonio Kast \"sigue creyendo que está en la oposición\" , como lo muestra su  acusación al titular de la Comisión de Constitución del Senado, Vlado Mirosevic (Partido Liberal), de \"obstruir\" la agenda de seguridad . Mediante una publicación en X, y luego en un punto de prensa este miércoles, el Mandatario instó al parlamentario a sacar adelante una serie de propuestas que tienen discusión inmediata , como la ley antibarricadas , la ley \"Mi Cabo\", la reforma migratoria, y la ley Naín-Retamal 2.0. Consultada al respecto en El Primer Café , la extimonel frenteamplista fustigó: \" El Presidente sigue creyendo que está en la oposición , (cuando en realidad) él está a cargo del Gobierno y tiene todas las posibilidades de implementar planes y programas en materia de seguridad que todavía están pendientes. De hecho, la aplicación de la Ley de Seguridad Municipal requiere un reglamento que tiene que hacer el Ejecutivo\". \" Creo que producto del mal desempeño que ha tenido el Gobierno , pretende hacer de nuevo un debate artificial con la oposición , que hoy no es la que tiene las posibilidades de gobernar (...) El senador Mirosevic tiene la facultad de establecer los tiempos (de tramitación) que se requieran, pero lo que puede hacer el Ejecutivo es mucho más\", insistió la exdelegada presidencial metropolitana. Además, Martínez cuestionó que la ley antibarricadas sea parte del reclamo del Presidente: \" ¿Qué tipo de urgencia se requiere en una cuestión que ya está penada por la ley? Es simplemente una discusión ideológica, que se plantea nuevamente después de que la reforma de seguridad fuera rechazada no solo por la oposición, sino que por todos los entendidos en la materia, al no cumplir ningún estándar\". \"Le pido al presidente de la Comisión de Constitución que saquemos adelante estos proyectos con la rapidez que los chilenos demandan\", pidió el Mandatario en X al senador Mirosevic. (Foto: ATON) A su turno, la secretaria nacional de la Democracia Cristiana, Alejandra Krauss , calificó la declaración contra Mirosevic como \" un despropósito y una desubicación del Presidente Kast desde el ámbito en que ejerce el cargo , por cuanto es Jefe de Estado, y como tal, debe mantenerse en esa posición\". \" Él está llamado a convocar al diálogo, a instar a visiones más globales, y no a entrar a la pelea chiquitita ... Ya no es candidato , ni menos parlamentario. En consecuencia, creo que comete un error, y puede que en su forma de ver la política entienda que es así (como debe hacerse, porque) sus pares de la ultraderecha en otros Estados suelen tener exabruptos y cumplir roles distintos . Pero en nuestro país tenemos una larga tradición republicana y, en eso, los presidentes son muy cuidadosos\", remarcó la exministra del Trabajo. Diputado UDI: Se espera que el senador Mirosevic contribuya Desde la otra vereda, el diputado UDI Eduardo Cretton desestimó la crítica de Martínez hacia la estrategia de La Moneda : \"Este Gobierno ha demostrado tener una estrategia y un plan concreto en materia de seguridad, y en eso los números no mienten: hay 84 por ciento menos de ingresos irregulares, 20 por ciento menos de homicidios, 24 por ciento menos de robos con violencia. Nunca es suficiente cuando se habla de este tema, pero el ministro (de Seguridad Pública, Martín) Arrau ha logrado contener la crisis de seguridad, y los datos lo avalan \". En cuanto a los dichos del Mandatario , el gremialista relevó que \"queda mucho por hacer, y se espera que el senador Mirosevic contribuya a hacer avanzar las distintas iniciativas, y que también tengamos más iniciativas en materia de seguridad\". De hecho, coincidió con Kast en denunciar \"una actitud obstruccionista del senador Mirosevic\" . Por último, el secretario general del Partido Republicano, Vicente Bruna, rechazó los reparos de Martínez hacia la ley antibarricadas : \"Creo que la seguridad no debiese ser algo ideológico, porque es un principio básico que permite la sana convivencia en el país, y encuentro un poco escandalizador que, para el Frente Amplio , el que las personas puedan transitar libremente por la calle -que es un derecho constitucional- sea un tema ideológico . Me parece muy grave\".",
-          "url": "https://www.cooperativa.cl/noticias/pais/presidente-kast/frente-amplio-rechazo-acusacion-a-mirosevic-kast-sigue-creyendo-que/2026-12-02/120007.html",
-          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261202/imag/foto_0000000220261202120007.jpg",
-          "published_raw": "Wed, 02 Dec 2026 12:00:07 -0300",
-          "published_at": "2026-12-02T12:00:07-0300",
-          "country": "Chile",
-          "region": "Chile",
-          "language": "es",
-          "score_institutional": 8,
-          "score_elections": 1,
-          "score_international": 0,
-          "score_conflict": 2,
-          "score_policy": 0,
-          "score_ideology": 1,
-          "score_actor": 7,
-          "score_noise": 1,
-          "score_accident": 0,
-          "political_evidence": 18,
-          "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Conflictos y seguridad",
-          "decision": "ACCEPT",
-          "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-001"
-        }
-      ]
     }
   ],
   "chile_brief": {
@@ -413,7 +413,79 @@
     "stories": [
       {
         "position": 1,
-        "cluster_id": "PML-EVENT-010",
+        "cluster_id": "PML-EVENT-001",
+        "title": "Diputado republicano contesta a Mirosevic: Hay sesiones en que se discute la inmortalidad del cangrejo",
+        "topic": "Instituciones y gobierno",
+        "event_type": "GENERAL_POLITICAL_EVENT",
+        "representative_source": "Cooperativa",
+        "url": "https://www.cooperativa.cl/noticias/pais/politica/partido-republicano/diputado-republicano-contesta-a-mirosevic-hay-sesiones-en-que-se/2026-12-04/130131.html",
+        "geography": {
+          "country": "Chile",
+          "region": "Chile"
+        },
+        "relevance": {
+          "score": 54.2,
+          "level": "MEDIA",
+          "components": {
+            "political_impact": 51,
+            "freshness": 95,
+            "source_count": 30,
+            "geographic_scope": 40,
+            "continuity": 32
+          }
+        },
+        "coverage": {
+          "article_count": 1,
+          "source_count": 1,
+          "sources": "Cooperativa"
+        },
+        "first_seen": "2026-12-04T13:01:31-0300",
+        "last_seen": "2026-12-04T13:01:31-0300",
+        "articles": [
+          {
+            "source_id": "cooperativa_politica",
+            "source": "Cooperativa",
+            "title": "Diputado republicano contesta a Mirosevic: Hay sesiones en que se discute la inmortalidad del cangrejo",
+            "description": "El jefe de la bancada de diputados republicanos, Benjamín Romero,  señaló en El Primer Café  que la defensa que hizo el senador liberal Vlado Mirosevic a su propia gestión legislativa como presidente de la Comisión de Constitución  constituye \"el clásico ejemplo de contarle cuentos a la ciudadanía\". Mirosevic mantiene una pugna con el Presidente Kast luego que éste lo acusara de \"obstruir\" la tramitación de la agenda de seguridad de su Administración, lo que el parlamentario desmintió en Cooperativa   y acusó que la queja buscó \"atacar a la oposición para no hacerse responsable de los malos resultados\" del Ejecutivo. El senador liberal también criticó que el Mandatario estaba \"mal informado\" al hacer ese reproche, ya que -según dijo y como han expuesto diversos medios- ha  \"convocado a sesiones extraordinarias todas las semanas, y llevamos la mayor cantidad de días sesionados del Congreso (...). El Gobierno tenía 14 (proyectos bajo) urgencias cuando llegué a la comisión\" y la instancia ha avanzado en la mayoría de ellas, sostuvo.  [Lea también]  \"Obstruccionismo\": Republicanos advierte que PS podría quedar sin la presidencia del Senado Ante esto, Moreno llamó a hacer \"una simple comparativa en esto. Uno de los proyectos que se le critica al senador Mirosevic (de no tramitar) es la Ley Naín-Retamal 2.0. ¿Hace cuánto salió de la Cámara? Si no me equivoco, esa iniciativa se despachó el 11 de agosto. (Por lo tanto), lleva casi cien días, o un poco más, en el Senado\". \"Tú puedes sacar la estadística diciendo 'yo sesioné muchas veces', pero este es el clásico ejemplo donde los que sabemos cómo funciona el Congreso podemos tratar de contarle cuentos a la ciudadanía. Yo puedo sesionar 17 veces y nunca citar para votar un proyecto, y te puedo hacer una estadística que (muestre que) yo sesioné más\", denunció el diputado republicano. \"Entonces, tú aquí puedes tener sesiones y sesiones y sesiones donde discuten de la inmortalidad del cangrejo sobre el proyecto, y después puedes ir a mostrar que lo hiciste tantas veces y que vas liderando un ranking, pero no avanza (la iniciativa)\", profundizó.  Por lo tanto, \"lo que acá se pide es (el avance legislativo) en algunos temas puntuales: Naín-Retamal 2.0, antibarricadas 2.0, antiencapuchados y control de identidad en estados de excepción -que se despachó el 4 de agosto al Senado-. El senador Mirosevic debiese tener la voluntad para tramitarlos rápidamente\", expresó Moreno. [Lea también] Frente Amplio rechazó acusación a Mirosevic: \"Kast sigue creyendo que está en la oposición\" Walker: Con 14 proyectos bajo urgencia, uno no puede hacer milagros A su turno, el exministro Ignacio Walker felicitó a Mirosevic por \"la serenidad, tranquilidad y racionalidad\" que demostró durante la entrevista, dada la cantidad de 14 proyectos bajo discusión urgente cuya tramitación debe gestionar. \"Imagínense el respeto con que responde al Presidente de la República (...). 14 proyectos con discusión inmediata; es que eso no puede ser, ahí hay una falla de diseño.  Los que hemos estado en las comisiones del Senado y de la Cámara de Diputados sabemos que uno no puede hacer milagros\", dijo el otrora legislador. \"No se puede legislar apurado.   Cada uno de los proyectos que el diputado Moreno mencionó requieren de mucha reflexión, de evidencia empírica, de los datos. La buena política pública tiene que ver qué pasa con la experiencia comparada (...), no se puede ir a matacaballo en materias tan delicadas\", agregó Walker. En tanto, el  extimonel RN Cristián Monckeberg atribuyó el reproche presidencial a \"una estrategia más bien comunicacional: una llamada de atención de que los temas de seguridad son relevantes, son importantes y que hay que apurarlos, que hay que empujarlos. Trató de dar un golpe de timón\". En este contexto, si bien \"normalmente los parlamentarios interpelan al Gobierno, a los ministros y al Presidente, el problema de estas interpelaciones es que la figura del Mandatario también baja a la arena\", reconoció.",
+            "url": "https://www.cooperativa.cl/noticias/pais/politica/partido-republicano/diputado-republicano-contesta-a-mirosevic-hay-sesiones-en-que-se/2026-12-04/130131.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261204/imag/foto_0000000220261204130131.png",
+            "published_raw": "Fri, 04 Dec 2026 13:01:31 -0300",
+            "published_at": "2026-12-04T13:01:31-0300",
+            "country": "Chile",
+            "region": "Chile",
+            "language": "es",
+            "score_institutional": 8,
+            "score_elections": 0,
+            "score_international": 0,
+            "score_conflict": 1,
+            "score_policy": 1,
+            "score_ideology": 1,
+            "score_actor": 5,
+            "score_noise": 0,
+            "score_accident": 0,
+            "political_evidence": 16,
+            "primary_topic": "Instituciones y gobierno",
+            "secondary_topic": "Conflictos y seguridad",
+            "decision": "ACCEPT",
+            "filter_confidence": "high",
+            "cluster_id": "PML-EVENT-001"
+          }
+        ],
+        "article_count": 1,
+        "unique_sources": 1,
+        "political_science_fit": {
+          "bonus": 21,
+          "labels": [
+            "Estado e instituciones",
+            "Congreso y proceso legislativo"
+          ],
+          "chile_utility": 75.2
+        },
+        "repeated_in_general_top5": false
+      },
+      {
+        "position": 2,
+        "cluster_id": "PML-EVENT-009",
         "title": "Oposición solicitará comisión investigadora por rebaja de penas a pederastas",
         "topic": "Instituciones y gobierno",
         "event_type": "GENERAL_POLITICAL_EVENT",
@@ -424,11 +496,11 @@
           "region": "Chile"
         },
         "relevance": {
-          "score": 51.7,
+          "score": 47.2,
           "level": "BAJA",
           "components": {
             "political_impact": 51,
-            "freshness": 80,
+            "freshness": 62,
             "source_count": 30,
             "geographic_scope": 40,
             "continuity": 44
@@ -468,7 +540,7 @@
             "secondary_topic": "Elecciones y opinión pública",
             "decision": "ACCEPT",
             "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-010"
+            "cluster_id": "PML-EVENT-009"
           }
         ],
         "article_count": 1,
@@ -479,12 +551,12 @@
             "Estado e instituciones",
             "Congreso y proceso legislativo"
           ],
-          "chile_utility": 72.7
+          "chile_utility": 68.2
         },
         "repeated_in_general_top5": false
       },
       {
-        "position": 2,
+        "position": 3,
         "cluster_id": "PML-EVENT-002",
         "title": "\"Obstruccionismo\": Republicanos advierte que PS podría quedar sin la presidencia del Senado",
         "topic": "Instituciones y gobierno",
@@ -496,11 +568,11 @@
           "region": "Chile"
         },
         "relevance": {
-          "score": 51.1,
+          "score": 46.6,
           "level": "BAJA",
           "components": {
             "political_impact": 53,
-            "freshness": 80,
+            "freshness": 62,
             "source_count": 30,
             "geographic_scope": 40,
             "continuity": 32
@@ -551,76 +623,7 @@
             "Estado e instituciones",
             "Congreso y proceso legislativo"
           ],
-          "chile_utility": 72.1
-        },
-        "repeated_in_general_top5": false
-      },
-      {
-        "position": 3,
-        "cluster_id": "PML-EVENT-007",
-        "title": "Franco Parisi se reúne con una bancada PDG dividida y entre rumores de quiebre",
-        "topic": "Instituciones y gobierno",
-        "event_type": "GENERAL_POLITICAL_EVENT",
-        "representative_source": "Cooperativa",
-        "url": "https://www.cooperativa.cl/noticias/pais/politica/pdg/franco-parisi-se-reune-con-una-bancada-pdg-dividida-y-entre-rumores-de/2026-12-03/143837.html",
-        "geography": {
-          "country": "Chile",
-          "region": "Chile"
-        },
-        "relevance": {
-          "score": 50.9,
-          "level": "BAJA",
-          "components": {
-            "political_impact": 51,
-            "freshness": 80,
-            "source_count": 30,
-            "geographic_scope": 40,
-            "continuity": 36
-          }
-        },
-        "coverage": {
-          "article_count": 1,
-          "source_count": 1,
-          "sources": "Cooperativa"
-        },
-        "first_seen": "2026-12-03T14:38:37-0300",
-        "last_seen": "2026-12-03T14:38:37-0300",
-        "articles": [
-          {
-            "source_id": "cooperativa_politica",
-            "source": "Cooperativa",
-            "title": "Franco Parisi se reúne con una bancada PDG dividida y entre rumores de quiebre",
-            "description": "En medio de las tensiones generadas por la división de la colectividad en la votación de la acusación constitucional en contra del ministro Fernando Rabat , Franco Parisi se reúne este jueves con los diputados de la bancada del Partido de la Gente. Aunque Parisi apoyaba el libelo, la bancada decidió dar libertad de acción a los diputados, por lo que nueve de ellos votaron a favor, dos en contra y tres se abstuvieron, situación que llevó a diversos cuestionamientos de la oposición. El diputado Fabián Ossandón  consideró \"necesario generar un espacio de diálogo y reflexión. Nuestra diversidad de opiniones y nuestra independencia para tomar decisiones son parte de lo que nos diferencia de la política tradicional, y el desafío es seguir fortaleciendo nuestra unidad, coherencia política y capacidad de construir acuerdos sin perder nuestra esencia\". \"Me interesa que conversemos sobre cómo seguiremos fortaleciendo nuestra unidad y cómo nos vamos a relacionar de aquí en adelante con la oposición y el oficialismo, especialmente cuando recibimos ataques cada vez que nuestras posiciones no coinciden con los intereses de uno u otro sector\", añadió. Lea también: Presidenciales 2029: Boric y Parisi lideran menciones espontáneas Uno de los temas que se tratará en el encuentro es la jefatura de bancada, actualmente ejercida por Juan Marcelo Valenzuela , quien se abstuvo en la votación de la acusación, contra la opinión del líder natural del partido. El diputado Roberto Arroyo, que no participa en el encuentro, dijo que \"respecto de Juan Marcelo Valenzuela, creo que esa evaluación debe hacerse con altura de miras, pensando en lo que es mejor para la bancada y no desde una reacción solamente, ya que su trabajo para mí ha sido impecable\". \"Hoy es el momento de que Franco Parisi ejerza un liderazgo capaz de convocar, liderar y unir. El Partido de la Gente tiene un peso político importante y no podemos desperdiciarlo en diferencias internas\", puntualizó.",
-            "url": "https://www.cooperativa.cl/noticias/pais/politica/pdg/franco-parisi-se-reune-con-una-bancada-pdg-dividida-y-entre-rumores-de/2026-12-03/143837.html",
-            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261203/imag/foto_0000000220261203143837.jpg",
-            "published_raw": "Thu, 03 Dec 2026 14:38:37 -0300",
-            "published_at": "2026-12-03T14:38:37-0300",
-            "country": "Chile",
-            "region": "Chile",
-            "language": "es",
-            "score_institutional": 3,
-            "score_elections": 1,
-            "score_international": 0,
-            "score_conflict": 0,
-            "score_policy": 0,
-            "score_ideology": 0,
-            "score_actor": 5,
-            "score_noise": 0,
-            "score_accident": 0,
-            "political_evidence": 9,
-            "primary_topic": "Instituciones y gobierno",
-            "secondary_topic": "Elecciones y opinión pública",
-            "decision": "ACCEPT",
-            "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-007"
-          }
-        ],
-        "article_count": 1,
-        "unique_sources": 1,
-        "political_science_fit": {
-          "bonus": 9,
-          "labels": "Estado e instituciones",
-          "chile_utility": 59.9
+          "chile_utility": 67.6
         },
         "repeated_in_general_top5": false
       }
@@ -628,28 +631,28 @@
   },
   "topics": [
     {
+      "topic": "Instituciones y gobierno",
+      "event_count": 28,
+      "maximum_relevance": 64.9,
+      "leading_story": "El Tribunal Supremo autoriza la ejecución por fusilamiento de Nidal Hasan, autor de la matanza de Fort Hood"
+    },
+    {
       "topic": "Elecciones y opinión pública",
-      "event_count": 3,
-      "maximum_relevance": 65.2,
+      "event_count": 2,
+      "maximum_relevance": 60.8,
       "leading_story": "Presidenciales 2029: Boric y Parisi lideran menciones espontáneas"
     },
     {
-      "topic": "Instituciones y gobierno",
-      "event_count": 28,
-      "maximum_relevance": 61.2,
-      "leading_story": "Parisi lamentó rechazo de AC contra Rabat y dijo que PDG votará en bloque la próxima vez"
+      "topic": "Conflictos y seguridad",
+      "event_count": 2,
+      "maximum_relevance": 55.1,
+      "leading_story": "La Policía colombiana captura a tres disidentes de las extintas FARC por los atentados contra Caracol Radio y RCN en Cali"
     },
     {
       "topic": "Ideología y competencia política",
       "event_count": 2,
-      "maximum_relevance": 54.8,
+      "maximum_relevance": 51,
       "leading_story": "¿Cómo afecta a las personas LGTBI+ un Gobierno central con la extrema derecha?"
-    },
-    {
-      "topic": "Conflictos y seguridad",
-      "event_count": 1,
-      "maximum_relevance": 37.8,
-      "leading_story": "Guatemala: ¿vuelven las “épocas oscuras” de la violencia política y la penetración del narco?"
     },
     {
       "topic": "Relaciones internacionales",
@@ -659,15 +662,11 @@
     }
   ],
   "changes_since_yesterday": {
-    "status": "available",
-    "data": {
-      "entered_top5": ["PML-EVENT-015", "PML-EVENT-013", "PML-EVENT-019", "PML-EVENT-001"],
-      "exited_top5": ["PML-EVENT-010", "PML-EVENT-012", "PML-EVENT-002", "PML-EVENT-018"],
-      "retained_top5": "PML-EVENT-016"
-    }
+    "status": "not_available",
+    "data": []
   },
   "sources": {
-    "representative_sources": ["Cooperativa", "France 24", "EL PAÍS"],
+    "representative_sources": ["EL PAÍS", "Cooperativa", "France 24"],
     "source_count": 3
   },
   "system": {
