@@ -3,10 +3,10 @@
     "product": "PML Morning Brief",
     "version": "0.2.4",
     "status": "validated",
-    "date": "2026-12-04",
-    "data_latest_timestamp": "2026-12-04T16:26:19-0300",
-    "data_age_hours": 1.1,
-    "generated_at": "2026-12-04T17:34:44-0300",
+    "date": "2026-12-05",
+    "data_latest_timestamp": "2026-12-05T16:23:00-0300",
+    "data_age_hours": 0.7,
+    "generated_at": "2026-12-05T17:05:52-0300",
     "timezone": "America/Santiago",
     "relevance_model": "PML Relevance Score v0.3.1",
     "selector_model": "PML Top Stories Selector v0.1",
@@ -16,41 +16,118 @@
   },
   "summary": {
     "headline": "Panorama Político Diario",
-    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 35 eventos políticos rankeados. El principal evento se concentra en No identificado y pertenece al eje de Instituciones y gobierno.",
-    "diversity": "La selección cubre 2 temas, 2 áreas geográficas y 4 tipos de evento político.",
+    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 27 eventos políticos rankeados. El principal evento se concentra en Chile y pertenece al eje de Ideología y competencia política.",
+    "diversity": "La selección cubre 2 temas, 2 áreas geográficas y 2 tipos de evento político.",
     "why_it_matters": null
   },
   "metrics": {
     "key_stories": 5,
-    "ranked_events": 35,
+    "ranked_events": 27,
     "topics": 2,
     "geographies": 2,
-    "representative_sources": 3,
-    "average_top5_relevance": 59.4,
-    "maximum_relevance": 64.9
+    "representative_sources": 2,
+    "average_top5_relevance": 55,
+    "maximum_relevance": 57.9
   },
   "top_stories": [
     {
       "position": 1,
-      "cluster_id": "PML-EVENT-022",
-      "title": "El Tribunal Supremo autoriza la ejecución por fusilamiento de Nidal Hasan, autor de la matanza de Fort Hood",
-      "url": "https://elpais.com/us/2026-12-04/el-tribunal-supremo-autoriza-la-ejecucion-por-fusilamiento-de-nidal-hasan-autor-de-la-matanza-de-fort-hood.html",
+      "cluster_id": "PML-EVENT-011",
+      "title": "Boric en encuentro progresista: \"Nuestro principal deber es ofrecer una alternativa\"",
+      "url": "https://www.cooperativa.cl/noticias/pais/gabriel-boric/boric-en-encuentro-progresista-nuestro-principal-deber-es-ofrecer-una/2026-12-05/143636.html",
+      "representative_source": "Cooperativa",
+      "topic": "Ideología y competencia política",
+      "event_type": "GENERAL_POLITICAL_EVENT",
+      "geography": {
+        "group": "Chile",
+        "country": "Chile"
+      },
+      "relevance": {
+        "score": 57.9,
+        "level": "MEDIA",
+        "editorial_utility": 57.9
+      },
+      "selection": {
+        "reason": "PML 57.9; fallback editorial controlado",
+        "tier": "FALLBACK",
+        "strict_eligible": false,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "Cooperativa"
+      },
+      "first_seen": "2026-12-05T14:36:36-0300",
+      "last_seen": "2026-12-05T14:36:36-0300",
+      "entities": [
+        "boric",
+        "chile",
+        "bachelet"
+      ],
+      "event_terms": "oposicion",
+      "analysis": {
+        "summary": "El expresidente Gabriel Boric hizo un llamado a fortalecer la presencia en los territorios este sábado en el marco de l Encuentro Nacional de Municipios Progresistas , instancia convocada por la Red de Centros de Pensamiento del sector y que reúne a distintos representantes del mundo municipal y político.",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Ideología y competencia política y la sitúa en Chile.",
+        "watch_next": [
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
+          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
+          null
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "cooperativa_politica",
+          "source": "Cooperativa",
+          "title": "Boric en encuentro progresista: \"Nuestro principal deber es ofrecer una alternativa\"",
+          "description": "El expresidente Gabriel Boric hizo un llamado a fortalecer la presencia en los territorios este sábado en el marco de l Encuentro Nacional de Municipios Progresistas , instancia convocada por la Red de Centros de Pensamiento del sector y que reúne a distintos representantes del mundo municipal y político. La actividad se desarrolló en medio del ciclo político con el sector progresista en búsqueda de espacios de articulación , una agenda común y definiciones sobre el papel que debe desempeñar frente al Gobierno de José Antonio Kast. En esa línea, el líder del Frente Amplio apuntó al municipalismo como uno de los espacios para fortalecer el trabajo territorial y recuperar el vínculo con la ciudadanía. \"(Debemos) generarle entusiasmo a la gente. No caigamos en el fácil camino de alimentar la rabia . La gente puede estar enojada con el gobierno actual o con el que sea. Eso siempre pasa, a nosotros nos pasó también. Pero no nos quedemos en el facilismo de azuzar ese malestar, sino que nuestro principal deber es ofrecer una alternativa \", sostuvo. Asimismo, agregó que \"esa alternativa no lo vamos a ofrecer desde púlpitos, sino trabajando en terreno, en concreto. No vamos a lograr construir una alternativa si no vamos a escuchar a la gente . Empujemos a nuestros partidos a que estemos en terreno desde los municipios, desde las juntas de vecinos\". Gonzalo Durán, exalcalde de Independencia y exdelegado presidencial metropolitano, ofició la actividad como presentador y destacó que existe una coincidencia entre los sectores de centroizquierda e izquierda respecto a lo s desafíos que enfrentan los municipios. \"Hoy día hay mucha unidad a nivel del municipalismo progresista, sin perjuicio que hacemos un esfuerzo por la unidad amplia del municipalismo, y queremos hoy día, en esta actividad, consolidar ese proceso en la perspectiva de los desafíos que tenemos hacia adelante \", afirmó. De esa forma, aseveró que \"desde el centro hasta la izquierda están completamente alineados con los desafíos del municipalismo hacia adelante, especialmente en el contexto de u n Gobierno que ha puesto en riesgo la situación de los municipios del país, tanto desde el punto de vista de su autonomía como desde el punto de vista presupuestario \". Javiera Reyes: El municipalismo es una pieza clave en la articulación de la política Los alcaldes del sector ya habían iniciado espacios de coordinación durante marzo, antes del cambio y de mando, y volvieron a reunirse en junio en la Región de Coquimbo. Entre las materias que han marcado el trabajo figuran el financiamiento municipal , la seguridad, la autonomía de los gobiernos locales y los eventuales efectos de las reformas del Ejecutivo sobre los servicios que entregan los municipios. La alcaldesa de Lo Espejo, Javiera Reyes, enfatizó que \" el municipalismo es una pieza clave en la articulación de la política , que eso es un espacio de conexión real con las urgencias que tienen los distintos habitantes de un determinado lugar, y esas urgencias al final van marcando el sentido común del país\". \"Eso a mí me parece que es central a la hora de poder construir una posición , que no solamente tenga la capacidad de criticar cuando es necesario criticar, sino que una posición que tenga también la capacidad de poder proponer un proyecto país que permita convencer a la gran mayoría de los chilenos y las chilenas\", sostuvo. Por su parte, la alcaldesa de Quinta Normal, Karina Delfino, valoró el encuentro: \"Creo que hoy día estamos mirando al futuro más allá de la coyuntura; creo que Chile necesita un proyecto político que se haga cargo de las necesidades de las personas \", señaló, mencionando entre las prioridades la economía, la seguridad y la descentralización. En tanto, el alcalde de Maipú, Tomás Vodanovic, planteó la necesidad de conectar las reflexiones del municipalismo con el trabajo de los parlamentarios, los partidos y sus militantes. \"Yo creo que es importante que como progresismo nos demos el tiempo también de poder pensar, reflexionar y construir un proyecto país \", sostuvo. El encuentro se produjo en la antesala de una nueva reunión programa para el próximo 11 de diciembre , cuando representantes de los partidos de la oposición se encuentren con l os expresidentes Gabriel Boric y Michelle Bachelet para abordar los desafíos del sector y avanzar en lineamientos para el 2027. &nbsp;",
+          "url": "https://www.cooperativa.cl/noticias/pais/gabriel-boric/boric-en-encuentro-progresista-nuestro-principal-deber-es-ofrecer-una/2026-12-05/143636.html",
+          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261205/imag/foto_0000000220261205143636.jpg",
+          "published_raw": "Sat, 05 Dec 2026 14:36:36 -0300",
+          "published_at": "2026-12-05T14:36:36-0300",
+          "country": "Chile",
+          "region": "Chile",
+          "language": "es",
+          "score_institutional": 1,
+          "score_elections": 0,
+          "score_international": 0,
+          "score_conflict": 1,
+          "score_policy": 0,
+          "score_ideology": 2,
+          "score_actor": 2,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 6,
+          "primary_topic": "Ideología y competencia política",
+          "secondary_topic": "Instituciones y gobierno",
+          "decision": "ACCEPT",
+          "filter_confidence": "high",
+          "cluster_id": "PML-EVENT-011"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "cluster_id": "PML-EVENT-019",
+      "title": "El ejército de Estados Unidos fusila a Nidal Hasan, autor de la matanza de Fort Hood en 2009",
+      "url": "https://elpais.com/us/2026-12-05/el-ejercito-de-estados-unidos-fusila-a-nidal-hasan-autor-de-la-matanza-de-fort-hood-en-2009.html",
       "representative_source": "EL PAÍS",
       "topic": "Instituciones y gobierno",
-      "event_type": "INSTITUTIONAL_CRISIS",
+      "event_type": "GENERAL_POLITICAL_EVENT",
       "geography": {
-        "group": "No identificado",
+        "group": "Estados Unidos",
         "country": "No identificado / Internacional"
       },
       "relevance": {
-        "score": 64.9,
-        "level": "MEDIA-ALTA",
-        "editorial_utility": 64.9
+        "score": 57.5,
+        "level": "MEDIA",
+        "editorial_utility": 66.5
       },
       "selection": {
-        "reason": "PML 64.9",
-        "tier": "STRICT",
-        "strict_eligible": true,
+        "reason": "PML 57.5; fallback editorial controlado; aporta diversidad temática; aporta diversidad geográfica",
+        "tier": "FALLBACK",
+        "strict_eligible": false,
         "selector": "PML Top Stories Selector v0.3"
       },
       "coverage": {
@@ -58,15 +135,15 @@
         "source_count": 1,
         "sources": "EL PAÍS"
       },
-      "first_seen": "2026-12-04T16:26:19-0300",
-      "last_seen": "2026-12-04T16:26:19-0300",
+      "first_seen": "2026-12-05T16:23:00-0300",
+      "last_seen": "2026-12-05T16:23:00-0300",
       "entities": "supremo",
       "event_terms": [
         "tribunal",
         "supremo"
       ],
       "analysis": {
-        "summary": "La decisión de los magistrados da luz verde a la primera ejecución militar desde 1961. Está fijada para este sábado en Texas",
+        "summary": "El Tribunal Supremo rechazó un recurso de último minuto de los abogados del expsiquiatra, momentos antes de la ejecución en la base militar",
         "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / Internacional.",
         "watch_next": [
           "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
@@ -79,12 +156,12 @@
         {
           "source_id": "elpais_america",
           "source": "EL PAÍS",
-          "title": "El Tribunal Supremo autoriza la ejecución por fusilamiento de Nidal Hasan, autor de la matanza de Fort Hood",
-          "description": "La decisión de los magistrados da luz verde a la primera ejecución militar desde 1961. Está fijada para este sábado en Texas",
-          "url": "https://elpais.com/us/2026-12-04/el-tribunal-supremo-autoriza-la-ejecucion-por-fusilamiento-de-nidal-hasan-autor-de-la-matanza-de-fort-hood.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/AHSHJGPUJBGQLMQKQC4W5J4JHY.jpg?auth=cf0684ea763ca809bc39b329a8dde54438752397ddaa704101762629ab082321",
-          "published_raw": "Fri, 04 Dec 2026 19:26:19 GMT",
-          "published_at": "2026-12-04T16:26:19-0300",
+          "title": "El ejército de Estados Unidos fusila a Nidal Hasan, autor de la matanza de Fort Hood en 2009",
+          "description": "El Tribunal Supremo rechazó un recurso de último minuto de los abogados del expsiquiatra, momentos antes de la ejecución en la base militar",
+          "url": "https://elpais.com/us/2026-12-05/el-ejercito-de-estados-unidos-fusila-a-nidal-hasan-autor-de-la-matanza-de-fort-hood-en-2009.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/YZSDP3CN7JEETL2IRVMCGBJ65M.jpg?auth=3006bfff49f56485751db47350b750b8a592e6ae9fa176f92d7e16a7c2ee2b30",
+          "published_raw": "Sat, 05 Dec 2026 19:23:00 GMT",
+          "published_at": "2026-12-05T16:23:00-0300",
           "country": "No identificado",
           "region": "Internacional",
           "language": "es",
@@ -102,89 +179,13 @@
           "secondary_topic": "Conflictos y seguridad",
           "decision": "ACCEPT",
           "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-022"
-        }
-      ]
-    },
-    {
-      "position": 2,
-      "cluster_id": "PML-EVENT-014",
-      "title": "Presidenciales 2029: Boric y Parisi lideran menciones espontáneas",
-      "url": "https://www.cooperativa.cl/noticias/pais/politica/presidenciales/presidenciales-2029-boric-y-parisi-lideran-menciones-espontaneas/2026-12-03/115434.html",
-      "representative_source": "Cooperativa",
-      "topic": "Elecciones y opinión pública",
-      "event_type": "ELECTORAL_EVENT",
-      "geography": {
-        "group": "Chile",
-        "country": "Chile"
-      },
-      "relevance": {
-        "score": 60.8,
-        "level": "MEDIA",
-        "editorial_utility": 72.8
-      },
-      "selection": {
-        "reason": "PML 60.8; aporta diversidad temática; aporta diversidad geográfica; nuevo tipo de evento",
-        "tier": "STRICT",
-        "strict_eligible": true,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "Cooperativa"
-      },
-      "first_seen": "2026-12-03T11:54:34-0300",
-      "last_seen": "2026-12-03T11:54:34-0300",
-      "entities": [
-        "boric",
-        "bachelet"
-      ],
-      "event_terms": "eleccion",
-      "analysis": {
-        "summary": "Si las elecciones presidenciales de 2029 fueran este domingo , Franco Parisi lideraría -con 16 por ciento- las preferencias en una lista cerrada de candidatos ; en empate técnico con Johannes Kaiser (15%) y Evelyn Matthei (14%), según la medición más reciente del Panel Ciudadano UDD .",
-        "why_it_matters": "Es relevante porque forma parte de un proceso electoral y puede afectar su calendario, reglas, candidaturas, alianzas o resultados oficiales. En esta edición, PML la clasifica dentro de Elecciones y opinión pública y la sitúa en Chile.",
-        "watch_next": [
-          "Anuncios oficiales sobre calendario, candidaturas, reglas o resultados del proceso electoral.",
-          "Decisiones de autoridades electorales o judiciales que modifiquen aspectos formales del proceso.",
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "cooperativa_politica",
-          "source": "Cooperativa",
-          "title": "Presidenciales 2029: Boric y Parisi lideran menciones espontáneas",
-          "description": "Si las elecciones presidenciales de 2029 fueran este domingo , Franco Parisi lideraría -con 16 por ciento- las preferencias en una lista cerrada de candidatos ; en empate técnico con Johannes Kaiser (15%) y Evelyn Matthei (14%), según la medición más reciente del Panel Ciudadano UDD . El estudio, aplicado entre el 28 y el 30 de noviembre a 1.146 personas, sitúa a Gabriel Boric (13%) y Michelle Bachelet (12%) en cuatro y quinto lugar, al cierre de un grupo de cinco figuras separadas por apenas cuatro puntos porcentuales. Más atrás quedaron Jeannette Jara (5%), Tomás Vodanovic (3%) e Iván Poduje (3%). En tanto, un 10 por ciento de los consultados manifestó no saber por quién votaría, y un 6 por ciento señaló que no elegiría a ninguno o no sufragaría.  Según la encuesta Panel Ciudadano UDD, Franco Parisi encabeza hoy las preferencias dentro de una lista cerrada de candidatos. Boric encabeza las menciones espontáneas El escenario cambia cuando se pregunta por las preferencias presidenciales sin presentar una lista de nombres. En esta modalidad, Gabriel Boric obtiene el primer lugar, con 12 por ciento , en empate técnico con Franco Parisi (11%) y Johannes Kaiser (10%). Les siguen Michelle Bachelet (7%), Evelyn Matthei (6%) y Jeannette Jara (3%). Sin embargo, el 30 por ciento de los encuestados no supo indicar por quién votaría , mientras que otro 13 por ciento respondió que no elegiría a ninguno o no participaría en la elección. La medición también mostró diferencias según el comportamiento electoral. Entre quienes votaban antes de la obligatoriedad del sufragio, Boric lideró con un 16 por ciento, seguido por Bachelet (15%) en la lista cerrada. En cambio, Parisi obtuvo un 22 por ciento entre quienes comenzaron a votar desde que el sufragio es obligatorio , seguido por Kaiser (16%) y Matthei (15%).   Gabriel Boric lideró las menciones espontáneas con un 12%. Bachelet registra la única alza Al comparar los resultados con una medición anterior, realizada en octubre, Michelle Bachelet fue la única figura que aumentó sus preferencias: pasó de 8 a 12 por ciento en la consulta con lista de candidatos, y en las menciones espontáneas avanzó de 4 a 7 por ciento. Según el informe, el crecimiento de Bachelet provino principalmente de personas que anteriormente manifestaban su preferencia por Jeannette Jara , quien pasó del 7% al 5% en la lista cerrada. La medición también analizó las posiciones ideológicas de los encuestados y concluyó que las principales diferencias entre los electorados son valóricas, en lugar de económicas.",
-          "url": "https://www.cooperativa.cl/noticias/pais/politica/presidenciales/presidenciales-2029-boric-y-parisi-lideran-menciones-espontaneas/2026-12-03/115434.html",
-          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261203/imag/foto_0000001720261203115434.png",
-          "published_raw": "Thu, 03 Dec 2026 11:54:34 -0300",
-          "published_at": "2026-12-03T11:54:34-0300",
-          "country": "Chile",
-          "region": "Chile",
-          "language": "es",
-          "score_institutional": 0,
-          "score_elections": 4,
-          "score_international": 0,
-          "score_conflict": 0,
-          "score_policy": 0,
-          "score_ideology": 0,
-          "score_actor": 1,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 5,
-          "primary_topic": "Elecciones y opinión pública",
-          "secondary_topic": null,
-          "decision": "ACCEPT",
-          "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-014"
+          "cluster_id": "PML-EVENT-019"
         }
       ]
     },
     {
       "position": 3,
-      "cluster_id": "PML-EVENT-003",
+      "cluster_id": "PML-EVENT-004",
       "title": "Vlado Mirosevic: El Gobierno ataca a la oposición para no hacerse responsable de sus malos resultados",
       "url": "https://www.cooperativa.cl/noticias/pais/politica/senado/vlado-mirosevic-el-gobierno-ataca-a-la-oposicion-para-no-hacerse/2026-12-04/090002.html",
       "representative_source": "Cooperativa",
@@ -195,12 +196,12 @@
         "country": "Chile"
       },
       "relevance": {
-        "score": 64.3,
-        "level": "MEDIA-ALTA",
-        "editorial_utility": 62.3
+        "score": 55.5,
+        "level": "MEDIA",
+        "editorial_utility": 53.5
       },
       "selection": {
-        "reason": "PML 64.3; nuevo tipo de evento",
+        "reason": "PML 55.5; nuevo tipo de evento",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -216,7 +217,10 @@
         "senado",
         "congreso"
       ],
-      "event_terms": "oposicion",
+      "event_terms": [
+        "oposicion",
+        "interpelacion"
+      ],
       "analysis": {
         "summary": "El presidente de la Comisión de Constitución del Senado, Vlado Mirosevic (Partido Liberal), afirmó en Cooperativa que el Gobierno se empeñó en acusarlo de \"obstruir\" la agenda de seguridad \"para no hacerse responsable de sus malos resultados\" . Inmediatamente después de que el Presidente José Antonio Kast lo emplazara con el fin de acelerar la tramitación de ciertos proyectos en la materia, el parlamentario se ha dedicado a refutar la idea de un trabajo lento en la instancia…",
         "why_it_matters": "Es relevante por sus implicancias para la seguridad, la acción estatal, la diplomacia y las relaciones internacionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
@@ -232,7 +236,7 @@
           "source_id": "cooperativa_politica",
           "source": "Cooperativa",
           "title": "Vlado Mirosevic: El Gobierno ataca a la oposición para no hacerse responsable de sus malos resultados",
-          "description": "El presidente de la Comisión de Constitución del Senado, Vlado Mirosevic (Partido Liberal), afirmó en Cooperativa que el Gobierno se empeñó en acusarlo de \"obstruir\" la agenda de seguridad \"para no hacerse responsable de sus malos resultados\" . Inmediatamente después de que el Presidente José Antonio Kast lo emplazara con el fin de acelerar la tramitación de ciertos proyectos en la materia, el parlamentario se ha dedicado a refutar la idea de un trabajo lento en la instancia que lidera. En El Diario de Cooperativa , el legislador aclaró que  La Moneda lanzó dos recriminaciones distintas en su contra : \"Se dieron cuenta de que lo que dijo el Presidente faltaba tan derechamente a la verdad , que era preferible que el vocero (Gonzalo Arenas) lo arreglara\". \"El Presidente básicamente dijo que yo he obstruido la agenda de seguridad en la Comisión de Constitución. Informaciones periodísticas recientes han demostrado que no solo no ha frenado la agenda, sino que ha avanzado más rápido que ninguna otra . De hecho, yo llevo poco más de un mes en la presidencia , pero he convocado a sesiones extraordinarias todas las semanas, y llevamos la mayor cantidad de días sesionados del Congreso \", profundizó. \"Yo creo que el Presidente no tenía los antecedentes sobre la mesa cuando dijo lo que dijo\", estimó el senador Mirosevic. (Foto: ATON) Sobre la supuesta priorización de iniciativas que interesan a la oposición , por sobre las propuestas de seguridad -algo que apuntó el senador y miembro de la instancia Andrés Longton (RN)-, Mirosevic subrayó: \" El único proyecto de todos los que hemos visto en este mes y medio que yo puse en tabla   -que son entre ocho a diez- y que no cuenta con urgencia del Ejecutivo , es el que tiene que ver con la inversión temeraria por parte de altos ejecutivos de las AFP \". En definitiva, \"cuando salí con estadísticas en mano a responder que era falsa la afirmación del Presidente, y se dieron cuenta en La Moneda de que lo que habían dicho era falso, entonces preguntaron: '¿Qué pasa con estos otros cuatro proyectos?' Justo eligieron los que no hemos discutido, porque por cosas de tiempo, partimos por los otros. Entonces, aquí hay un doble engaño \". De hecho, el parlamentario relevó que \"el Gobierno tenía 14 urgencias cuando yo llegué a la comisión\" , por lo que según los registros del Congreso, la instancia ha avanzado en la mayoría de ellas . \"Como no le ha ido bien, la 'agarró' con el líder de una comisión\" Con todo, Mirosevic atribuye la arremetida del Mandatario a \" una clara intención política : primero, de retomar el control de la agenda, y segundo, de atacar a la oposición para no hacerse responsable de los malos resultados del Gobierno . Como no le ha ido bien, no encuentra nada mejor que 'agarrarla' con el presidente de una comisión que lleva un mes y medio\" en el cargo. \"Es bastante ilógico lo que dicen.  Yo creo que el Presidente no tenía los antecedentes sobre la mesa cuando dijo lo que dijo , y por eso es que el vocero después corrigió, diciendo que se refería a cuatro proyectos\", insistió. Además, descartó haber dialogado sobre la controversia con -por ejemplo- el titular de la Segpres, José García Ruminot , que es el enlace de La Moneda con el Parlamento: \"No he podido hablar con nadie del Gobierno. Me da la impresión de que los ministros también se vieron sorprendidos por esta ofensiva que -como decía- es comunicacional, política, teledirigida para retomar la agenda, y ocultar las dificultades que están teniendo\". Si bien el senador aseguró que, pese a este incidente, mantiene su disposición por apresurar la tramitación de proyectos de seguridad, cree que el plazo impuesto por el Ejecutivo para sacar tal agenda antes de Navidad \"es una promesa engañosa, porque los tiempos no dan\" . \"No me pueden responsabilizar a mí de una fecha en la que yo no participé; Yo jamás hubiese dicho esa fecha, porque es engañosa. Lo único que digo es que voy a trabajar con el pie en el acelerador, como lo he hecho desde que asumí\", zanjó.",
+          "description": "El presidente de la Comisión de Constitución del Senado, Vlado Mirosevic (Partido Liberal), afirmó en Cooperativa que el Gobierno se empeñó en acusarlo de \"obstruir\" la agenda de seguridad \"para no hacerse responsable de sus malos resultados\" . Inmediatamente después de que el Presidente José Antonio Kast lo emplazara con el fin de acelerar la tramitación de ciertos proyectos en la materia, el parlamentario se ha dedicado a refutar la idea de un trabajo lento en la instancia que lidera. En El Diario de Cooperativa , el legislador aclaró que  La Moneda lanzó dos recriminaciones distintas en su contra : \"Se dieron cuenta de que lo que dijo el Presidente faltaba tan derechamente a la verdad , que era preferible que el vocero (Gonzalo Arenas) lo arreglara\". \"El Presidente básicamente dijo que yo he obstruido la agenda de seguridad en la Comisión de Constitución. Informaciones periodísticas recientes han demostrado que no solo no ha frenado la agenda, sino que ha avanzado más rápido que ninguna otra . De hecho, yo llevo poco más de un mes en la presidencia , pero he convocado a sesiones extraordinarias todas las semanas, y llevamos la mayor cantidad de días sesionados del Congreso \", profundizó. \"Yo creo que el Presidente no tenía los antecedentes sobre la mesa cuando dijo lo que dijo\", estimó el senador Mirosevic. (Foto: ATON) Sobre la supuesta priorización de iniciativas que interesan a la oposición , por sobre las propuestas de seguridad -algo que apuntó el senador y miembro de la instancia Andrés Longton (RN)-, Mirosevic subrayó: \" El único proyecto de todos los que hemos visto en este mes y medio que yo puse en tabla   -que son entre ocho a diez- y que no cuenta con urgencia del Ejecutivo , es el que tiene que ver con la inversión temeraria por parte de altos ejecutivos de las AFP \". En definitiva, \"cuando salí con estadísticas en mano a responder que era falsa la afirmación del Presidente, y se dieron cuenta en La Moneda de que lo que habían dicho era falso, entonces preguntaron: '¿Qué pasa con estos otros cuatro proyectos?' Justo eligieron los que no hemos discutido, porque por cosas de tiempo, partimos por los otros. Entonces, aquí hay un doble engaño \". De hecho, el parlamentario relevó que \"el Gobierno tenía 14 urgencias cuando yo llegué a la comisión\" , por lo que según los registros del Congreso, la instancia ha avanzado en la mayoría de ellas . \"Como no le ha ido bien, la 'agarró' con el líder de una comisión\" Con todo, Mirosevic atribuye la arremetida del Mandatario a \" una clara intención política : primero, de retomar el control de la agenda, y segundo, de atacar a la oposición para no hacerse responsable de los malos resultados del Gobierno . Como no le ha ido bien, no encuentra nada mejor que 'agarrarla' con el presidente de una comisión que lleva un mes y medio\" en el cargo. \"Es bastante ilógico lo que dicen.  Yo creo que el Presidente no tenía los antecedentes sobre la mesa cuando dijo lo que dijo , y por eso es que el vocero después corrigió, diciendo que se refería a cuatro proyectos\", insistió. Además, descartó haber dialogado sobre la controversia con -por ejemplo- el titular de la Segpres, José García Ruminot , que es el enlace de La Moneda con el Parlamento: \"No he podido hablar con nadie del Gobierno. Me da la impresión de que los ministros también se vieron sorprendidos por esta ofensiva que -como decía- es comunicacional, política, teledirigida para retomar la agenda, y ocultar las dificultades que están teniendo\". Si bien el senador aseguró que, pese a este incidente, mantiene su disposición por apresurar la tramitación de proyectos de seguridad, cree que el plazo impuesto por el Ejecutivo para sacar tal agenda antes de Navidad \"es una promesa engañosa, porque los tiempos no dan\" . \"No me pueden responsabilizar a mí de una fecha en la que yo no participé; Yo jamás hubiese dicho esa fecha, porque es engañosa. Lo único que digo es que voy a trabajar con el pie en el acelerador, como lo he hecho desde que asumí\", zanjó. Vocero Arenas: Kast tenía toda la razón y todos los antecedentes cuando hizo la interpelación Posteriormente, desde el Gobierno, el vocero Gonzalo Arenas respondió a Mirosevic y afirmó que \"el Presidente tenía toda la razón y todos los antecedentes cuando hizo la interpelación\". \"Una cosa es avanzar y otra es sesionar, y creo que los comentarios del senador Mirosevic no ayudan en nada al respeto que se debe dar siempre a la institución presidencial\",  agregó. Estas declaraciones de Arenas se dieron luego de haber provocado nuevamente la molestia en el oficialismo por haber tratado de \"ignorante\" al parlamentario liberal. Por ejemplo, el senador republicano Rodolfo Carter  sinceró que no le gustó la respuesta del vocero y llamó a \"medir las palabras\" y \"tener un lenguaje lo más respetuoso y prudente posible\" para sumar las voluntades de la oposición en la tramitación de proyectos de seguridad. \"Tenemos que ahorrarnos esos comentarios\",  expresó.",
           "url": "https://www.cooperativa.cl/noticias/pais/politica/senado/vlado-mirosevic-el-gobierno-ataca-a-la-oposicion-para-no-hacerse/2026-12-04/090002.html",
           "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261204/imag/foto_0000000220261204090002.jpg",
           "published_raw": "Fri, 04 Dec 2026 09:00:02 -0300",
@@ -242,43 +246,43 @@
           "language": "es",
           "score_institutional": 6,
           "score_elections": 0,
-          "score_international": 0,
+          "score_international": 1,
           "score_conflict": 1,
           "score_policy": 0,
           "score_ideology": 1,
-          "score_actor": 5,
+          "score_actor": 6,
           "score_noise": 0,
           "score_accident": 0,
-          "political_evidence": 13,
+          "political_evidence": 15,
           "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Conflictos y seguridad",
+          "secondary_topic": "Relaciones internacionales",
           "decision": "ACCEPT",
           "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-003"
+          "cluster_id": "PML-EVENT-004"
         }
       ]
     },
     {
       "position": 4,
-      "cluster_id": "PML-EVENT-013",
-      "title": "Parisi lamentó rechazo de AC contra Rabat y dijo que PDG votará en bloque la próxima vez",
-      "url": "https://www.cooperativa.cl/noticias/pais/politica/pdg/parisi-lamento-rechazo-de-ac-contra-rabat-y-dijo-que-pdg-votara-en/2026-12-03/180253.html",
+      "cluster_id": "PML-EVENT-008",
+      "title": "Analista: La salida de Poduje sorprende porque era uno de los pocos ministros con buena aprobación",
+      "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/analista-la-salida-de-poduje-sorprende-porque-era-uno-de-los-pocos/2026-12-05/094721.html",
       "representative_source": "Cooperativa",
       "topic": "Instituciones y gobierno",
-      "event_type": "INSTITUTIONAL_DECISION",
+      "event_type": "GENERAL_POLITICAL_EVENT",
       "geography": {
         "group": "Chile",
         "country": "Chile"
       },
       "relevance": {
-        "score": 57.2,
+        "score": 52.2,
         "level": "MEDIA",
-        "editorial_utility": 53.2
+        "editorial_utility": 46.2
       },
       "selection": {
-        "reason": "PML 57.2; diversidad relajada para completar el brief; nuevo tipo de evento",
-        "tier": "STRICT",
-        "strict_eligible": true,
+        "reason": "PML 52.2; fallback editorial controlado; diversidad relajada para completar el brief",
+        "tier": "FALLBACK",
+        "strict_eligible": false,
         "selector": "PML Top Stories Selector v0.3"
       },
       "coverage": {
@@ -286,86 +290,13 @@
         "source_count": 1,
         "sources": "Cooperativa"
       },
-      "first_seen": "2026-12-03T18:02:53-0300",
-      "last_seen": "2026-12-03T18:02:53-0300",
+      "first_seen": "2026-12-05T09:47:21-0300",
+      "last_seen": "2026-12-05T09:47:21-0300",
       "entities": "chile",
       "event_terms": [],
       "analysis": {
-        "summary": "El líder del Partido de la Gente, Franco Parisi, aseguró que Chile perdió al rechazar la acusación constitucional contra el ministro Fernando Rabat y adelantó que la colectividad votará en bloque cualquier otro posible libelo similar, dejando atrás la libertad de acción.",
-        "why_it_matters": "Es relevante porque involucra una decisión institucional que puede modificar reglas, prioridades o el desarrollo de la agenda pública. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
-        "watch_next": [
-          "Las siguientes etapas formales de la decisión y su implementación por las instituciones involucradas.",
-          "Nuevas resoluciones, actos administrativos o pronunciamientos oficiales vinculados al proceso.",
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "cooperativa_politica",
-          "source": "Cooperativa",
-          "title": "Parisi lamentó rechazo de AC contra Rabat y dijo que PDG votará en bloque la próxima vez",
-          "description": "El líder del Partido de la Gente, Franco Parisi, aseguró que Chile perdió al rechazar la acusación constitucional contra el ministro Fernando Rabat y adelantó que la colectividad votará en bloque cualquier otro posible libelo similar, dejando atrás la libertad de acción. Tras reunirse este jueves con los parlamentarios del partido , el excandidato presidencial sostuvo que \"la bancada está más unida que nunca y la decisión de la bancada fue única y soberana, que era libertad de acción y así se actuó. Sin embargo, creo que, en general, la votación que se logró, sacando de la discusión el mérito, creo que Chile perdió, las víctimas perdieron\". \"El acuerdo es seguir trabajando lo más unido posible, entendiendo que hay diferencias internas y que vamos a discutir cada uno de los procesos que vengan más adelante, acusaciones constitucionales o leyes importantes que el PDG ha sacado adelante\", recalcó. Parisi insistió en que \"seguimos coordinados, limamos asperezas, puntos de vista, mejoramos la coordinación, también mi participación, donde yo soy el principal responsable de la cohesión y fallé en este entonces\". El jefe de bancada, Juan Marcelo Valenzuela, aseveró que \"hoy día hemos tomado un acuerdo con todos nuestros colegas, los hemos escuchado, hemos dialogado y dijimos que cada vez que haya una acusación constitucional se va a marcar una postura y por lo tanto si gana una mayoría vamos a tomar postura\". \"Ese es parte del aprendizaje que hoy día tenemos. Franco llega como un líder, él genera un diálogo que lo que genera es un PDG más fortalecido , con un reglamento más fortalecido y con una mirada clara\", valoró.",
-          "url": "https://www.cooperativa.cl/noticias/pais/politica/pdg/parisi-lamento-rechazo-de-ac-contra-rabat-y-dijo-que-pdg-votara-en/2026-12-03/180253.html",
-          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261203/imag/foto_0000000220261203180253.jpg",
-          "published_raw": "Thu, 03 Dec 2026 18:02:53 -0300",
-          "published_at": "2026-12-03T18:02:53-0300",
-          "country": "Chile",
-          "region": "Chile",
-          "language": "es",
-          "score_institutional": 2,
-          "score_elections": 1,
-          "score_international": 0,
-          "score_conflict": 0,
-          "score_policy": 0,
-          "score_ideology": 0,
-          "score_actor": 2,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 5,
-          "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Elecciones y opinión pública",
-          "decision": "ACCEPT",
-          "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-013"
-        }
-      ]
-    },
-    {
-      "position": 5,
-      "cluster_id": "PML-EVENT-019",
-      "title": "Bolivia vive nuevo foco de protestas por el diésel: los transportistas abren una huelga indefinida",
-      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261202-bolivia-vive-nuevo-foco-de-protestas-por-el-di%C3%A9sel-los-transportistas-abren-una-huelga-indefinida",
-      "representative_source": "France 24",
-      "topic": "Instituciones y gobierno",
-      "event_type": "INSTITUTIONAL_CRISIS",
-      "geography": {
-        "group": "América Latina",
-        "country": "Bolivia / América Latina"
-      },
-      "relevance": {
-        "score": 50,
-        "level": "BAJA",
-        "editorial_utility": 43
-      },
-      "selection": {
-        "reason": "PML 50; diversidad relajada para completar el brief; aporta diversidad geográfica",
-        "tier": "STRICT",
-        "strict_eligible": true,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "France 24"
-      },
-      "first_seen": "2026-12-02T19:36:52-0300",
-      "last_seen": "2026-12-02T19:36:52-0300",
-      "entities": [],
-      "event_terms": "protestas",
-      "analysis": {
-        "summary": "Los choferes cumplieron este miércoles 2 de diciembre el tercer día de paro con marchas en La Paz, donde la Policía los dispersó con gases lacrimógenos, y bloqueos de rutas en Santa Cruz y Oruro. Reclaman al Gobierno de Rodrigo Paz la derogación del decreto que eliminó el subsidio al combustible, una medida acordada con el FMI y que ata su precio al mercado internacional.",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Bolivia / América Latina.",
+        "summary": "El analista político Marco Moreno, decano de la Facultad de Economía, Gobierno y Comunicaciones de la Universidad Central , afirmó  que la salida de Iván Poduje de la cartera de Vivienda y Urbanismo \"sorprende\" debido a que era uno de los pocos ministros con buenos niveles de aprobación  y conocimiento público,  reflejando -al mismo tiempo- un problema estructural en la toma de decisiones en el Ejecutivo.",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
         "watch_next": [
           "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
           "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
@@ -375,32 +306,109 @@
       },
       "articles": [
         {
-          "source_id": "france24_latam",
-          "source": "France 24",
-          "title": "Bolivia vive nuevo foco de protestas por el diésel: los transportistas abren una huelga indefinida",
-          "description": "Los choferes cumplieron este miércoles 2 de diciembre el tercer día de paro con marchas en La Paz, donde la Policía los dispersó con gases lacrimógenos, y bloqueos de rutas en Santa Cruz y Oruro. Reclaman al Gobierno de Rodrigo Paz la derogación del decreto que eliminó el subsidio al combustible, una medida acordada con el FMI y que ata su precio al mercado internacional.",
-          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261202-bolivia-vive-nuevo-foco-de-protestas-por-el-di%C3%A9sel-los-transportistas-abren-una-huelga-indefinida",
-          "image_url": "https://s.france24.com/media/display/e1dfd474-ee9a-11f1-9b9c-39135063a4e7/w:1024/p:16x9/665bc0b15d9ca1cdd01662ca6b8c53f041aa7e8dw.jpg",
-          "published_raw": "Wed, 02 Dec 2026 22:36:52 GMT",
-          "published_at": "2026-12-02T19:36:52-0300",
-          "country": "Bolivia",
-          "region": "América Latina",
+          "source_id": "cooperativa_politica",
+          "source": "Cooperativa",
+          "title": "Analista: La salida de Poduje sorprende porque era uno de los pocos ministros con buena aprobación",
+          "description": "El analista político Marco Moreno, decano de la Facultad de Economía, Gobierno y Comunicaciones de la Universidad Central , afirmó  que la salida de Iván Poduje de la cartera de Vivienda y Urbanismo \"sorprende\" debido a que era uno de los pocos ministros con buenos niveles de aprobación  y conocimiento público,  reflejando -al mismo tiempo- un problema estructural en la toma de decisiones en el Ejecutivo. En conversación con El Diario de Cooperativa , el académico explicó que el arquitecto \"era una persona que estaba en terreno, que había imprimido cierta celeridad en el tema de vivienda, en un momento en que este es un problema que estamos teniendo en el país; por lo tanto, sorprende por un lado esa salida\". \"En la encuesta Brecha Pública UCEN-Qualiz que desarrollamos en la Universidad Central, veíamos cómo de las tres autoridades mejor evaluadas de Gobierno, Poduje era el que más aparecía en términos de lo que dicen los ciudadanos y también a lo que llamamos la élite. Estaba bien evaluado tanto en la ciudadanía como en la élite\", puntualizó. [Lea también]   \"Un tremendo error\": Chile Vamos y PDG cargan contra La Moneda por salida de Poduje Sin embargo, Moreno explicó que uno de los factores que llevó al Presidente Kast a tomar esa decisión fue que Poduje \"había venido sosteniendo disputas especialmente con el ministro de Hacienda (Jorge Quiroz) desde abril , cuando señaló que su jefe era el Presidente Kast \" . \"Luego (hubo otra disputa) en el mes de agosto, cuando se comenzó a formular el Presupuesto 2027, por una baja que hubo en el presupuesto del Ministerio de Vivienda . Por lo tanto, veíamos un conflicto que iba solo creciendo hasta lo que ocurrió con la decisión que tomó el Presidente ayer (por una entrevista en la que Poduje criticó al director de Presupuestos) \", puntualizó. \"Problema de arquitectura decisional\" Marco Moreno catalogó la decisión del Mandatario como \"el refugio de la última palabra. Cuando sube la presión, Kast recurre a lo que controla directamente: quién se queda y quién sale del Gabinete. Con el ministro Rabat lo usó para sostenerlo ; con Poduje, para sacarlo\". \"El problema es que si hasta una disputa entre Vivienda y Hacienda necesita que intervenga el Presidente, los ministros aprenden que para resolver sus diferencias tienen que llegar a Kast, y Kast termina haciéndose cargo de todas las situaciones\", aseveró el profesor. El analista subrayó que las disputas al interior del Gabinete responden a \"un problema de cómo se toman las decisiones en el Gobierno del Presidente Kast; un problema de arquitectura decisional que (no se trata) de un hecho puntual, sino que estamos viendo que marca una cierta tendencia respecto de cómo se están tomando las decisiones en el Gobierno\". \"Frente a la caída en la aprobación y frente a todos los problemas que está teniendo el Gobierno, el Presidente se refugia para mostrar su autoridad y su liderazgo \", concluyó.",
+          "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/analista-la-salida-de-poduje-sorprende-porque-era-uno-de-los-pocos/2026-12-05/094721.html",
+          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261205/imag/foto_0000000220261205094721.jpg",
+          "published_raw": "Sat, 05 Dec 2026 09:47:21 -0300",
+          "published_at": "2026-12-05T09:47:21-0300",
+          "country": "Chile",
+          "region": "Chile",
           "language": "es",
-          "score_institutional": 2,
-          "score_elections": 0,
+          "score_institutional": 5,
+          "score_elections": 1,
           "score_international": 0,
-          "score_conflict": 2,
-          "score_policy": 0,
+          "score_conflict": 1,
+          "score_policy": 2,
           "score_ideology": 0,
-          "score_actor": 0,
+          "score_actor": 2,
           "score_noise": 0,
           "score_accident": 0,
-          "political_evidence": 4,
+          "political_evidence": 11,
           "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Conflictos y seguridad",
+          "secondary_topic": "Economía y políticas públicas",
           "decision": "ACCEPT",
-          "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-019"
+          "filter_confidence": "high",
+          "cluster_id": "PML-EVENT-008"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "cluster_id": "PML-EVENT-005",
+      "title": "No va más: Presidente Kast removió al ministro Iván Poduje",
+      "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/no-va-mas-presidente-kast-removio-al-ministro-ivan-poduje/2026-12-04/195427.html",
+      "representative_source": "Cooperativa",
+      "topic": "Instituciones y gobierno",
+      "event_type": "GENERAL_POLITICAL_EVENT",
+      "geography": {
+        "group": "Chile",
+        "country": "Chile"
+      },
+      "relevance": {
+        "score": 52.1,
+        "level": "MEDIA",
+        "editorial_utility": 43.1
+      },
+      "selection": {
+        "reason": "PML 52.1; fallback editorial controlado; diversidad relajada para completar el brief",
+        "tier": "FALLBACK",
+        "strict_eligible": false,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "Cooperativa"
+      },
+      "first_seen": "2026-12-04T19:54:27-0300",
+      "last_seen": "2026-12-04T19:54:27-0300",
+      "entities": [
+        "boric",
+        "bachelet",
+        "chile"
+      ],
+      "event_terms": [],
+      "analysis": {
+        "summary": "El Presidente José Antonio Kast resolvió remover de su cargo este viernes al ministro de Vivienda y Urbanismo, Iván Poduje , luego de la controversia que protagonizó con la Dirección de Presupuestos (Dipres) y que abrió un nuevo flanco político para el Gobierno. La decisión se produjo después de una reunión entre el Mandatario y el secretario de Estado en el Palacio de La Moneda , la cual se extendió por aproximadamente 25 minutos y terminó cerca de las 19.20 horas.",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
+        "watch_next": [
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
+          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
+          null
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "cooperativa_politica",
+          "source": "Cooperativa",
+          "title": "No va más: Presidente Kast removió al ministro Iván Poduje",
+          "description": "El Presidente José Antonio Kast resolvió remover de su cargo este viernes al ministro de Vivienda y Urbanismo, Iván Poduje , luego de la controversia que protagonizó con la Dirección de Presupuestos (Dipres) y que abrió un nuevo flanco político para el Gobierno. La decisión se produjo después de una reunión entre el Mandatario y el secretario de Estado en el Palacio de La Moneda , la cual se extendió por aproximadamente 25 minutos y terminó cerca de las 19.20 horas. [Fotos] La solitaria y cabizbaja salida de Iván Poduje de La Moneda https://t.co/UpEENgbnD9 https://t.co/YE4oQl6AjS — Cooperativa (@Cooperativa) December 5, 2026 La salida de Poduje fue confirmada a las 20.11 horas por el subsecretario y vocero de Gobierno, Gonzalo Arenas , quien llegó hasta el Patio de los Naranjos para comunicar oficialmente la determinación. \"Por encargo del Presidente de la República, don José Antonio Kast, les quiero comunicar que el Presidente ha decidido pedirle la renuncia al señor Iván Poduje al cargo de ministro de Vivienda y Urbanismo\" , señaló el portavoz. Arenas indicó que el Jefe de Estado \"agradece la labor desempeñada por el exministro a lo largo de estos nueve meses y le desea el mayor de los éxitos en sus nuevos desafíos profesionales\".  Junto con ello, el vocero entregó una señal sobre las razones políticas detrás de la decisión: \"Para el Gobierno, el trabajo del gabinete ministerial se hace en equipo, y las diferencias que puedan existir se deben trabajar internamente y de manera coordinada\".   La subsecretaria de Vivienda y Urbanismo, Natalia Aguilar , asumirá la subrogancia de la cartera mientras el Ejecutivo define quién ocupará el cargo. Arquitecto de profesión, Poduje era el ministro de la Administración Kast mejor evaluado por la ciudadanía en los sondeos de opinión. En la última encuesta del Centro de Estudios Públicos (CEP) , dada a conocer el pasado martes, figuraba como el cuarto político con mejor valoración ciudadana , detrás de los expresidentes Gabriel Boric y Michelle Bachelet y el alcalde, de Maipú, Tomás Vodanovic , y como la figura mejor posicionada del gabinete . Pese a su buena evaluación en los sondeos, la gestión de Poduje estuvo marcada por diversas controversias y episodios de tensión , tanto por su estilo confrontacional como por sus intervenciones públicas . Sus declaraciones sobre distintos actores políticos, los cruces en torno a proyectos habitacionales y sus diferencias con otras autoridades del Ejecutivo fueron generando sucesivos flancos para La Moneda. Las críticas a la Dipres, la gota que colmó el vaso El conflicto que terminó precipitando la salida de Poduje se originó luego de una entrevista con El Mercurio  en la que cuestionó duramente al director de Presupuestos, José Pablo Gómez , y responsabilizó al organismo por la paralización de proyectos habitacionales y de infraestructura. \"(El director de Presupuestos) está metido en una oficina, no da la cara \", acusó. Sus declaraciones provocaron incomodidad en el Ejecutivo , especialmente porque contravinieron la instrucción de resolver las diferencias entre ministerios por canales internos y no a través de los medios de comunicación. La tensión quedó en evidencia durante la jornada, cuando el biministro del Interior y de la Secretaría General de Gobierno, Claudio Alvarado , formuló un reproche público al titular de Vivienda: \"Si existe una diferencia, se conversa internamente y no públicamente\" .  Más tarde, durante una actividad en Huechuraba, Poduje moderó sus cuestionamientos y calificó lo ocurrido como un \"error sin dolo\" , descartando intencionalidad en las cifras cuestionadas. Las declaraciones también generaron cuestionamientos en el oficialismo. El presidente de la Cámara de Diputadas y Diputados, Jorge Alessandri (UDI), sostuvo que el estilo del ministro responde también al respaldo que recibe de las máximas autoridades del Ejecutivo. \"Tiene dos jefes el ministro -todos los ministros tienen dos jefes-: Claudio Alvarado por una parte, coordinador del gabinete, y el Presidente de la República por otra. Si ese estilo se va repitiendo en el tiempo, es porque esos dos jefes autorizan y avalan ese estilo \", apuntó el dirigente de Chile Vamos.",
+          "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/no-va-mas-presidente-kast-removio-al-ministro-ivan-poduje/2026-12-04/195427.html",
+          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261204/imag/foto_0000001320261204195427.jpg",
+          "published_raw": "Fri, 04 Dec 2026 19:54:27 -0300",
+          "published_at": "2026-12-04T19:54:27-0300",
+          "country": "Chile",
+          "region": "Chile",
+          "language": "es",
+          "score_institutional": 6,
+          "score_elections": 1,
+          "score_international": 0,
+          "score_conflict": 1,
+          "score_policy": 1,
+          "score_ideology": 0,
+          "score_actor": 5,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 14,
+          "primary_topic": "Instituciones y gobierno",
+          "secondary_topic": "Elecciones y opinión pública",
+          "decision": "ACCEPT",
+          "filter_confidence": "high",
+          "cluster_id": "PML-EVENT-005"
         }
       ]
     }
@@ -413,7 +421,79 @@
     "stories": [
       {
         "position": 1,
-        "cluster_id": "PML-EVENT-001",
+        "cluster_id": "PML-EVENT-006",
+        "title": "Gobierno tras salida de Poduje: A los ministros se les evalúa en función de su gestión, no de la opinión pública",
+        "topic": "Instituciones y gobierno",
+        "event_type": "OPINION_ANALYSIS",
+        "representative_source": "Cooperativa",
+        "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gobierno-tras-salida-de-poduje-a-los-ministros-se-les-evalua-en-funcion/2026-12-05/141438.html",
+        "geography": {
+          "country": "Chile",
+          "region": "Chile"
+        },
+        "relevance": {
+          "score": 53.8,
+          "level": "MEDIA",
+          "components": {
+            "political_impact": 46,
+            "freshness": 100,
+            "source_count": 30,
+            "geographic_scope": 40,
+            "continuity": 30
+          }
+        },
+        "coverage": {
+          "article_count": 1,
+          "source_count": 1,
+          "sources": "Cooperativa"
+        },
+        "first_seen": "2026-12-05T14:14:38-0300",
+        "last_seen": "2026-12-05T14:14:38-0300",
+        "articles": [
+          {
+            "source_id": "cooperativa_politica",
+            "source": "Cooperativa",
+            "title": "Gobierno tras salida de Poduje: A los ministros se les evalúa en función de su gestión, no de la opinión pública",
+            "description": "El Gobierno respondió a las críticas políticas transversales que se originaron luego de que el Presidente Kast destituyera a Iván Poduje como ministro de Vivienda,   y enfatizó que a los secretarios de Estado \"no se les evalúa en función de lo que piense la opinión pública, sino que en capacidades de gestión\". Poduje fue removido del cargo el viernes después que, en una entrevista con El Mercurio, criticara duramente a la Dirección de Presupuestos (Dipres) por entregar datos erróneos  sobre el porcentaje de ejecución presupuestaria de su cartera hasta octubre, además de reprochar que su director, José Pablo Gómez, \"no da la cara\" ni responde sus requerimientos vía WhatsApp,  ni tampoco publica \"los 30 proyectos (en vivienda) que tiene paralizados (por no identificar sus recursos)\". La destitución del arquitecto -definida por el Mandatario tras una reunión de 25 minutos con él en La Moneda- provocó el descontento de comités de vivienda y amplia confusión en el mundo político,  producto de la alta valoración ciudadana de la que gozaba a raíz de su perfil resolutivo y confrontacional, además de su trabajo en terreno. En este contexto, mientras se encontraba en la Región de Aysén, el biministro del Interior y de la Segegob, Claudio Alvarado,  se refirió a la decisión presidencial en 24 Horas. \"Todo Gobierno evalúa permanentemente el desempeño de quienes somos autoridades, ministros, subsecretarios y delegados. Dentro de eso, se determinó de que el Ministerio de Vivienda requería un cambio de dirección\", señaló.  \"A los ministros no se les evalúa en función de lo que piense la opinión pública, sino según sus capacidades de gestión.  Aquí, lo importante es que se tomó la decisión y el Gobierno sigue funcionando\", agregó Alvarado.  Decisión \"lamentable\" y \"difícil de entender\", dijeron desde el Congreso Desde el Congreso continuaron las reacciones negativas por la salida de Poduje. El diputado RN y presidente de la Comisión de Vivienda, Juan Carlos Beltrán, expresó que, si bien \"respeta\" la decisión de Kast, también la encuentra \"lamentable\". \"En mi concepto, el (ex)ministro Iván Poduje ha sido una tremenda autoridad, una persona que ha representado el sentir de cientos y miles de familias que necesitan y requieren una vivienda.  Hoy, esa gente se siente abandonada y desilusionada, porque objetivamente no hemos visto una autoridad en terreno como lo ha hecho él\", manifestó. En la misma línea, el diputado PPD José Montalva indicó que \"se hace difícil entender la decisión del Gobierno. Yo fui muy crítico del ministro Poduje al principio, pero nunca dejó de contestarme el teléfono, los (mensajes de) WhatsApp, de cumplir los compromisos, de estar en terreno. Entonces, no se entiende; hay tanto ministro en tela de juicio y cuando hay uno que hace la pega, lo sacan\". Por su parte, el gobernador metropolitano, Claudio Orrego -que tuvo diversos roces con Poduje por la paralización de proyectos en la región- fue más duro y aprovechó de apuntar a la necesidad de cambiar el gabinete más allá del Minvu. \"No es bueno que un Gobierno empiece a paralizar lo que venía de antes. Esto no fue una ciclovía nomás: es el último tramo del tren de Melipilla, es el GAM y es el corredor del Biobío. Este es un mandato que se dedicó a paralizar obras, y hoy día lo que más necesitamos son obras actuando\", fustigó. \"Espero que el Gobierno tenga la humildad de reconocer que su plan de emergencia, al menos en el corto plazo, fracasó. O sea, hoy día estamos peor que hace ocho meses. Hay gente que no llega a fin de mes, hay gente que no tiene trabajo. La gente todavía no entiende que un ministro (Fernando Rabat) que abierta y públicamente cometió algo que el Presidente declaró como un error garrafal, que era indultar a pedófilos sin la obligación de la Corte Suprema,  esté todavía en su cargo. Yo espero que este cambio de Gabinete no sea el último: aquí se requiere una cirugía mayor de un Ejecutivo desconectado con el país\", sentenció.",
+            "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gobierno-tras-salida-de-poduje-a-los-ministros-se-les-evalua-en-funcion/2026-12-05/141438.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261205/imag/foto_0000000220261205141438.png",
+            "published_raw": "Sat, 05 Dec 2026 14:14:38 -0300",
+            "published_at": "2026-12-05T14:14:38-0300",
+            "country": "Chile",
+            "region": "Chile",
+            "language": "es",
+            "score_institutional": 8,
+            "score_elections": 0,
+            "score_international": 0,
+            "score_conflict": 0,
+            "score_policy": 1,
+            "score_ideology": 0,
+            "score_actor": 4,
+            "score_noise": 0,
+            "score_accident": 0,
+            "political_evidence": 13,
+            "primary_topic": "Instituciones y gobierno",
+            "secondary_topic": "Economía y políticas públicas",
+            "decision": "ACCEPT",
+            "filter_confidence": "high",
+            "cluster_id": "PML-EVENT-006"
+          }
+        ],
+        "article_count": 1,
+        "unique_sources": 1,
+        "political_science_fit": {
+          "bonus": 19,
+          "labels": [
+            "Estado e instituciones",
+            "Elecciones y opinión pública"
+          ],
+          "chile_utility": 72.8
+        },
+        "repeated_in_general_top5": false
+      },
+      {
+        "position": 2,
+        "cluster_id": "PML-EVENT-002",
         "title": "Diputado republicano contesta a Mirosevic: Hay sesiones en que se discute la inmortalidad del cangrejo",
         "topic": "Instituciones y gobierno",
         "event_type": "GENERAL_POLITICAL_EVENT",
@@ -424,11 +504,11 @@
           "region": "Chile"
         },
         "relevance": {
-          "score": 54.2,
-          "level": "MEDIA",
+          "score": 46,
+          "level": "BAJA",
           "components": {
             "political_impact": 51,
-            "freshness": 95,
+            "freshness": 62,
             "source_count": 30,
             "geographic_scope": 40,
             "continuity": 32
@@ -468,150 +548,6 @@
             "secondary_topic": "Conflictos y seguridad",
             "decision": "ACCEPT",
             "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-001"
-          }
-        ],
-        "article_count": 1,
-        "unique_sources": 1,
-        "political_science_fit": {
-          "bonus": 21,
-          "labels": [
-            "Estado e instituciones",
-            "Congreso y proceso legislativo"
-          ],
-          "chile_utility": 75.2
-        },
-        "repeated_in_general_top5": false
-      },
-      {
-        "position": 2,
-        "cluster_id": "PML-EVENT-009",
-        "title": "Oposición solicitará comisión investigadora por rebaja de penas a pederastas",
-        "topic": "Instituciones y gobierno",
-        "event_type": "GENERAL_POLITICAL_EVENT",
-        "representative_source": "Cooperativa",
-        "url": "https://www.cooperativa.cl/noticias/pais/politica/camara-baja/oposicion-solicitara-comision-investigadora-por-rebaja-de-penas-a/2026-12-03/160132.html",
-        "geography": {
-          "country": "Chile",
-          "region": "Chile"
-        },
-        "relevance": {
-          "score": 47.2,
-          "level": "BAJA",
-          "components": {
-            "political_impact": 51,
-            "freshness": 62,
-            "source_count": 30,
-            "geographic_scope": 40,
-            "continuity": 44
-          }
-        },
-        "coverage": {
-          "article_count": 1,
-          "source_count": 1,
-          "sources": "Cooperativa"
-        },
-        "first_seen": "2026-12-03T16:01:32-0300",
-        "last_seen": "2026-12-03T16:01:32-0300",
-        "articles": [
-          {
-            "source_id": "cooperativa_politica",
-            "source": "Cooperativa",
-            "title": "Oposición solicitará comisión investigadora por rebaja de penas a pederastas",
-            "description": "Tras el rechazo de la acusación constitucional en contra del ministro Fernando Rabat , la oposición juntó las firmas para la apertura de una comisión especial investigadora sobre las rebajas de penas a abusadores y violadores de menores. El texto tiene el apoyo de 62 parlamentarios y busca que se siga investigando la responsabilidad del Ejecutivo en esta decisión. El diputado Daniel Manouchehri (PS) planteó que \"queremos saber quién decidió cambiar el criterio para otorgar estas rebajas, qué sabía La Moneda y cómo se protegió a las víctimas. El Gobierno tendrá que responder, Chile y las víctimas requieren toda la verdad\". Esta solicitud se dará cuenta en la sesión del lunes 14 de diciembre tras el receso distrital, y deberá ser ratificada con una votación de la Sala.",
-            "url": "https://www.cooperativa.cl/noticias/pais/politica/camara-baja/oposicion-solicitara-comision-investigadora-por-rebaja-de-penas-a/2026-12-03/160132.html",
-            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261203/imag/foto_0000000220261203160132.jpg",
-            "published_raw": "Thu, 03 Dec 2026 16:01:32 -0300",
-            "published_at": "2026-12-03T16:01:32-0300",
-            "country": "Chile",
-            "region": "Chile",
-            "language": "es",
-            "score_institutional": 4,
-            "score_elections": 1,
-            "score_international": 0,
-            "score_conflict": 0,
-            "score_policy": 0,
-            "score_ideology": 0,
-            "score_actor": 3,
-            "score_noise": 0,
-            "score_accident": 0,
-            "political_evidence": 8,
-            "primary_topic": "Instituciones y gobierno",
-            "secondary_topic": "Elecciones y opinión pública",
-            "decision": "ACCEPT",
-            "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-009"
-          }
-        ],
-        "article_count": 1,
-        "unique_sources": 1,
-        "political_science_fit": {
-          "bonus": 21,
-          "labels": [
-            "Estado e instituciones",
-            "Congreso y proceso legislativo"
-          ],
-          "chile_utility": 68.2
-        },
-        "repeated_in_general_top5": false
-      },
-      {
-        "position": 3,
-        "cluster_id": "PML-EVENT-002",
-        "title": "\"Obstruccionismo\": Republicanos advierte que PS podría quedar sin la presidencia del Senado",
-        "topic": "Instituciones y gobierno",
-        "event_type": "POLITICAL_STATEMENT",
-        "representative_source": "Cooperativa",
-        "url": "https://www.cooperativa.cl/noticias/pais/politica/obstruccionismo-republicanos-advierte-que-ps-podria-quedar-sin-la/2026-12-03/141326.html",
-        "geography": {
-          "country": "Chile",
-          "region": "Chile"
-        },
-        "relevance": {
-          "score": 46.6,
-          "level": "BAJA",
-          "components": {
-            "political_impact": 53,
-            "freshness": 62,
-            "source_count": 30,
-            "geographic_scope": 40,
-            "continuity": 32
-          }
-        },
-        "coverage": {
-          "article_count": 1,
-          "source_count": 1,
-          "sources": "Cooperativa"
-        },
-        "first_seen": "2026-12-03T14:13:26-0300",
-        "last_seen": "2026-12-03T14:13:26-0300",
-        "articles": [
-          {
-            "source_id": "cooperativa_politica",
-            "source": "Cooperativa",
-            "title": "\"Obstruccionismo\": Republicanos advierte que PS podría quedar sin la presidencia del Senado",
-            "description": "En medio de la disputa por la agenda de seguridad, el diputado republicano Luis Sánchez advirtió que el Partido Socialista podría quedar sin la presidencia del Senado en 2027 si la oposición no colabora con los proyectos del Gobierno. Sus declaraciones apuntan al acuerdo administrativo que contempla que el PS encabece la Cámara Alta el próximo año , y se producen tras los cuestionamientos del Presidente José Antonio Kast al trabajo de la Comisión de Constitución, presidida por el senador liberal Vlado Mirosevic. Sánchez instó al legislador por la Región de Arica a que \" empiece a activar la discusión , el debate dentro de la Comisión de Constitución de los proyectos priorizados por el Gobierno\". En ese contexto, recordó que existe un acuerdo para la conducción del Senado y sostuvo que \"yo creo que si es que aspiran a que exista algún tipo de acuerdo transversal para que eso se logre, debiesen colaborar de buena voluntad\" . \"Porque si toman el camino del entrampamiento, yo me imagino que los senadores van a buscar a otra persona que pueda representar mejor una vocación de conducción colaborativa en el Senado\", agregó. El acuerdo administrativo para la conducción del Senado fue suscrito por bancadas del oficialismo y la oposición, incluido el Partido Republicano, y contempla que el PS asuma la presidencia de la Cámara Alta en 2027. Vodanovic acusa falta de claridad en la agenda . Por su parte, la senadora y presidenta del Partido Socialista, Paulina Vodanovic, respaldó la conducción de Vlado Mirosevic en la Comisión de Constitución y cuestionó las acusaciones de obstruccionismo provenientes del Ejecutivo. La parlamentaria destacó que \"se está poniendo un prejuicio sobre una comisión que, desde que la preside el senador Mirosevic, es la comisión que más sesiones tiene -tres veces a la semana, con dos o tres proyectos en cada sesión- y donde el propio Gobierno le ha dado urgencia a todo \". Además, Vodanovic cuestionó que el Ejecutivo impulse simultáneamente iniciativas que buscan derogar y modificar los beneficios penitenciarios, ambas con discusión inmediata. \"O derogamos o arreglamos, pero no se pueden tramitar a la par eso. Entonces, aquí hay un problema desde el Gobierno de que no tienen claridad acerca de la agenda de seguridad \", afirmó. El senador Matías Walker (DC) comentó que \"me parece inoficioso e inconducente esta polémica que mantiene el gobierno con el presidente de la Comisión de Constitución, Vlado Mirosevic. Me consta que es la comisión que más ha sesionado para avanzar en proyectos de seguridad y por otra parte, jamás se puede poner en duda el acuerdo administrativo en el Senado\". \"El próximo año, como presidente del Senado, va a asumir el senador Alfonso de Urresti, y eso no está en duda\", agregó.",
-            "url": "https://www.cooperativa.cl/noticias/pais/politica/obstruccionismo-republicanos-advierte-que-ps-podria-quedar-sin-la/2026-12-03/141326.html",
-            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261203/imag/foto_0000001420261203141326.jpg",
-            "published_raw": "Thu, 03 Dec 2026 14:13:26 -0300",
-            "published_at": "2026-12-03T14:13:26-0300",
-            "country": "Chile",
-            "region": "Chile",
-            "language": "es",
-            "score_institutional": 6,
-            "score_elections": 0,
-            "score_international": 0,
-            "score_conflict": 1,
-            "score_policy": 0,
-            "score_ideology": 2,
-            "score_actor": 7,
-            "score_noise": 0,
-            "score_accident": 0,
-            "political_evidence": 16,
-            "primary_topic": "Instituciones y gobierno",
-            "secondary_topic": "Ideología y competencia política",
-            "decision": "ACCEPT",
-            "filter_confidence": "high",
             "cluster_id": "PML-EVENT-002"
           }
         ],
@@ -623,7 +559,76 @@
             "Estado e instituciones",
             "Congreso y proceso legislativo"
           ],
-          "chile_utility": 67.6
+          "chile_utility": 67
+        },
+        "repeated_in_general_top5": false
+      },
+      {
+        "position": 3,
+        "cluster_id": "PML-EVENT-013",
+        "title": "Parisi lamentó rechazo de AC contra Rabat y dijo que PDG votará en bloque la próxima vez",
+        "topic": "Instituciones y gobierno",
+        "event_type": "INSTITUTIONAL_DECISION",
+        "representative_source": "Cooperativa",
+        "url": "https://www.cooperativa.cl/noticias/pais/politica/pdg/parisi-lamento-rechazo-de-ac-contra-rabat-y-dijo-que-pdg-votara-en/2026-12-03/180253.html",
+        "geography": {
+          "country": "Chile",
+          "region": "Chile"
+        },
+        "relevance": {
+          "score": 49.2,
+          "level": "BAJA",
+          "components": {
+            "political_impact": 80,
+            "freshness": 40,
+            "source_count": 30,
+            "geographic_scope": 40,
+            "continuity": 32
+          }
+        },
+        "coverage": {
+          "article_count": 1,
+          "source_count": 1,
+          "sources": "Cooperativa"
+        },
+        "first_seen": "2026-12-03T18:02:53-0300",
+        "last_seen": "2026-12-03T18:02:53-0300",
+        "articles": [
+          {
+            "source_id": "cooperativa_politica",
+            "source": "Cooperativa",
+            "title": "Parisi lamentó rechazo de AC contra Rabat y dijo que PDG votará en bloque la próxima vez",
+            "description": "El líder del Partido de la Gente, Franco Parisi, aseguró que Chile perdió al rechazar la acusación constitucional contra el ministro Fernando Rabat y adelantó que la colectividad votará en bloque cualquier otro posible libelo similar, dejando atrás la libertad de acción. Tras reunirse este jueves con los parlamentarios del partido , el excandidato presidencial sostuvo que \"la bancada está más unida que nunca y la decisión de la bancada fue única y soberana, que era libertad de acción y así se actuó. Sin embargo, creo que, en general, la votación que se logró, sacando de la discusión el mérito, creo que Chile perdió, las víctimas perdieron\". \"El acuerdo es seguir trabajando lo más unido posible, entendiendo que hay diferencias internas y que vamos a discutir cada uno de los procesos que vengan más adelante, acusaciones constitucionales o leyes importantes que el PDG ha sacado adelante\", recalcó. Parisi insistió en que \"seguimos coordinados, limamos asperezas, puntos de vista, mejoramos la coordinación, también mi participación, donde yo soy el principal responsable de la cohesión y fallé en este entonces\". El jefe de bancada, Juan Marcelo Valenzuela, aseveró que \"hoy día hemos tomado un acuerdo con todos nuestros colegas, los hemos escuchado, hemos dialogado y dijimos que cada vez que haya una acusación constitucional se va a marcar una postura y por lo tanto si gana una mayoría vamos a tomar postura\". \"Ese es parte del aprendizaje que hoy día tenemos. Franco llega como un líder, él genera un diálogo que lo que genera es un PDG más fortalecido , con un reglamento más fortalecido y con una mirada clara\", valoró.",
+            "url": "https://www.cooperativa.cl/noticias/pais/politica/pdg/parisi-lamento-rechazo-de-ac-contra-rabat-y-dijo-que-pdg-votara-en/2026-12-03/180253.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261203/imag/foto_0000000220261203180253.jpg",
+            "published_raw": "Thu, 03 Dec 2026 18:02:53 -0300",
+            "published_at": "2026-12-03T18:02:53-0300",
+            "country": "Chile",
+            "region": "Chile",
+            "language": "es",
+            "score_institutional": 2,
+            "score_elections": 1,
+            "score_international": 0,
+            "score_conflict": 0,
+            "score_policy": 0,
+            "score_ideology": 0,
+            "score_actor": 2,
+            "score_noise": 0,
+            "score_accident": 0,
+            "political_evidence": 5,
+            "primary_topic": "Instituciones y gobierno",
+            "secondary_topic": "Elecciones y opinión pública",
+            "decision": "ACCEPT",
+            "filter_confidence": "high",
+            "cluster_id": "PML-EVENT-013"
+          }
+        ],
+        "article_count": 1,
+        "unique_sources": 1,
+        "political_science_fit": {
+          "bonus": 13,
+          "labels": "Estado e instituciones",
+          "chile_utility": 62.2
         },
         "repeated_in_general_top5": false
       }
@@ -631,34 +636,28 @@
   },
   "topics": [
     {
-      "topic": "Instituciones y gobierno",
-      "event_count": 28,
-      "maximum_relevance": 64.9,
-      "leading_story": "El Tribunal Supremo autoriza la ejecución por fusilamiento de Nidal Hasan, autor de la matanza de Fort Hood"
+      "topic": "Ideología y competencia política",
+      "event_count": 1,
+      "maximum_relevance": 57.9,
+      "leading_story": "Boric en encuentro progresista: \"Nuestro principal deber es ofrecer una alternativa\""
     },
     {
-      "topic": "Elecciones y opinión pública",
-      "event_count": 2,
-      "maximum_relevance": 60.8,
-      "leading_story": "Presidenciales 2029: Boric y Parisi lideran menciones espontáneas"
+      "topic": "Instituciones y gobierno",
+      "event_count": 23,
+      "maximum_relevance": 57.5,
+      "leading_story": "El ejército de Estados Unidos fusila a Nidal Hasan, autor de la matanza de Fort Hood en 2009"
     },
     {
       "topic": "Conflictos y seguridad",
       "event_count": 2,
-      "maximum_relevance": 55.1,
+      "maximum_relevance": 45.6,
       "leading_story": "La Policía colombiana captura a tres disidentes de las extintas FARC por los atentados contra Caracol Radio y RCN en Cali"
     },
     {
-      "topic": "Ideología y competencia política",
-      "event_count": 2,
-      "maximum_relevance": 51,
-      "leading_story": "¿Cómo afecta a las personas LGTBI+ un Gobierno central con la extrema derecha?"
-    },
-    {
-      "topic": "Relaciones internacionales",
+      "topic": "Elecciones y opinión pública",
       "event_count": 1,
-      "maximum_relevance": 32,
-      "leading_story": "Costa Rica niega la entrada a la relatora de la ONU sobre los Territorios Palestinos, Francesca Albanese"
+      "maximum_relevance": 40.8,
+      "leading_story": "¿Quién es Xavier Jordán, el señalado como autor intelectual del asesinato de Fernando Villavicencio?"
     }
   ],
   "changes_since_yesterday": {
@@ -666,7 +665,7 @@
     "data": []
   },
   "sources": {
-    "representative_sources": ["EL PAÍS", "Cooperativa", "France 24"],
+    "representative_sources": ["Cooperativa", "EL PAÍS", "France 24"],
     "source_count": 3
   },
   "system": {
