@@ -4,35 +4,341 @@
     "version": "0.2.4",
     "status": "validated",
     "date": "2026-12-06",
-    "data_latest_timestamp": "2026-12-06T01:45:01-0300",
-    "data_age_hours": 6.8,
-    "generated_at": "2026-12-06T08:34:07-0300",
+    "data_latest_timestamp": "2026-12-06T15:27:46-0300",
+    "data_age_hours": 1.6,
+    "generated_at": "2026-12-06T17:04:50-0300",
     "timezone": "America/Santiago",
     "relevance_model": "PML Relevance Score v0.3.1",
     "selector_model": "PML Top Stories Selector v0.1",
     "chile_selector_model": "PML Chile Political Science Selector v0.1",
     "top_diversity_fallback": false,
-    "editorial_topic_diversity_met": true
+    "editorial_topic_diversity_met": false
   },
   "summary": {
     "headline": "Panorama Político Diario",
-    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 27 eventos políticos rankeados. El principal evento se concentra en Internacional y pertenece al eje de Instituciones y gobierno.",
-    "diversity": "La selección cubre 3 temas, 3 áreas geográficas y 2 tipos de evento político.",
+    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 29 eventos políticos rankeados. El principal evento se concentra en América Latina y pertenece al eje de Instituciones y gobierno.",
+    "diversity": "La selección cubre 2 temas, 3 áreas geográficas y 3 tipos de evento político.",
     "why_it_matters": null
   },
   "metrics": {
     "key_stories": 5,
-    "ranked_events": 27,
-    "topics": 3,
+    "ranked_events": 29,
+    "topics": 2,
     "geographies": 3,
-    "representative_sources": 2,
-    "average_top5_relevance": 55.8,
-    "maximum_relevance": 57.3
+    "representative_sources": 3,
+    "average_top5_relevance": 60.2,
+    "maximum_relevance": 68.9
   },
   "top_stories": [
     {
       "position": 1,
-      "cluster_id": "PML-EVENT-020",
+      "cluster_id": "PML-EVENT-017",
+      "title": "El Supremo de Brasil avanza hacia la validación de una ley que beneficiaría a Bolsonaro",
+      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261206-el-supremo-de-brasil-avanza-hacia-la-validaci%C3%B3n-de-una-ley-que-beneficiar%C3%ADa-a-bolsonaro",
+      "representative_source": "France 24",
+      "topic": "Instituciones y gobierno",
+      "event_type": "INSTITUTIONAL_DECISION",
+      "geography": {
+        "group": "América Latina",
+        "country": "Brasil / América Latina"
+      },
+      "relevance": {
+        "score": 68.9,
+        "level": "MEDIA-ALTA",
+        "editorial_utility": 68.9
+      },
+      "selection": {
+        "reason": "PML 68.9",
+        "tier": "STRICT",
+        "strict_eligible": true,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "France 24"
+      },
+      "first_seen": "2026-12-06T12:41:27-0300",
+      "last_seen": "2026-12-06T12:41:27-0300",
+      "entities": [
+        "supremo",
+        "brasil",
+        "bolsonaro",
+        "lula"
+      ],
+      "event_terms": [
+        "supremo",
+        "tribunal"
+      ],
+      "analysis": {
+        "summary": "El Supremo Tribunal de Brasil alcanzó este domingo una mayoría favorable a la ley que reduce las penas por la trama golpista contra Lula y que podría beneficiar al expresidente Jair Bolsonaro, condenado a 27 años de cárcel. La votación seguirá abierta hasta el 15 de diciembre y los magistrados aún pueden modificar sus posiciones. La eventual reducción de la condena de Bolsonaro todavía no está determinada.",
+        "why_it_matters": "Es relevante porque involucra una decisión institucional que puede modificar reglas, prioridades o el desarrollo de la agenda pública. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Brasil / América Latina.",
+        "watch_next": [
+          "Las siguientes etapas formales de la decisión y su implementación por las instituciones involucradas.",
+          "Nuevas resoluciones, actos administrativos o pronunciamientos oficiales vinculados al proceso.",
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "france24_latam",
+          "source": "France 24",
+          "title": "El Supremo de Brasil avanza hacia la validación de una ley que beneficiaría a Bolsonaro",
+          "description": "El Supremo Tribunal de Brasil alcanzó este domingo una mayoría favorable a la ley que reduce las penas por la trama golpista contra Lula y que podría beneficiar al expresidente Jair Bolsonaro, condenado a 27 años de cárcel. La votación seguirá abierta hasta el 15 de diciembre y los magistrados aún pueden modificar sus posiciones. La eventual reducción de la condena de Bolsonaro todavía no está determinada.",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261206-el-supremo-de-brasil-avanza-hacia-la-validaci%C3%B3n-de-una-ley-que-beneficiar%C3%ADa-a-bolsonaro",
+          "image_url": "https://s.france24.com/media/display/7f7f73fe-f18b-11f1-ada4-dbc46eed09f8/w:1024/p:16x9/9fc52107d4f8f56a4d3019a2b91a77b204c4dbae.jpg",
+          "published_raw": "Sun, 06 Dec 2026 15:41:27 GMT",
+          "published_at": "2026-12-06T12:41:27-0300",
+          "country": "Brasil",
+          "region": "América Latina",
+          "language": "es",
+          "score_institutional": 3,
+          "score_elections": 1,
+          "score_international": 0,
+          "score_conflict": 0,
+          "score_policy": 0,
+          "score_ideology": 0,
+          "score_actor": 0,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 4,
+          "primary_topic": "Instituciones y gobierno",
+          "secondary_topic": "Elecciones y opinión pública",
+          "decision": "ACCEPT",
+          "filter_confidence": "medium",
+          "cluster_id": "PML-EVENT-017"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "cluster_id": "PML-EVENT-007",
+      "title": "Parisi ante eventual carrera presidencial de Poduje: \"Si va por la derecha, se facilita nuestro horizonte\"",
+      "url": "https://www.cooperativa.cl/noticias/pais/politica/pdg/parisi-ante-eventual-carrera-presidencial-de-poduje-si-va-por-la/2026-12-06/150209.html",
+      "representative_source": "Cooperativa",
+      "topic": "Elecciones y opinión pública",
+      "event_type": "GENERAL_POLITICAL_EVENT",
+      "geography": {
+        "group": "Chile",
+        "country": "Chile"
+      },
+      "relevance": {
+        "score": 57.5,
+        "level": "MEDIA",
+        "editorial_utility": 69.5
+      },
+      "selection": {
+        "reason": "PML 57.5; fallback editorial controlado; aporta diversidad temática; aporta diversidad geográfica; nuevo tipo de evento",
+        "tier": "FALLBACK",
+        "strict_eligible": false,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "Cooperativa"
+      },
+      "first_seen": "2026-12-06T15:02:09-0300",
+      "last_seen": "2026-12-06T15:02:09-0300",
+      "entities": [
+        "bachelet",
+        "boric"
+      ],
+      "event_terms": [
+        "eleccion",
+        "oposicion"
+      ],
+      "analysis": {
+        "summary": "La salida de Iván Poduje del Ministerio de Vivienda reabrió el debate sobre la carrera presidencial, especialmente ante las especulaciones de una candidatura independiente fuera de La Moneda; situación a la que el líder del Partido de la Gente (PDG), Franco Parisi, comienza a adelantarse también. El analista político Marco Moreno evaluó la posición con la que queda el exsecretario de Estado ante una eventual candidatura.",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Elecciones y opinión pública y la sitúa en Chile.",
+        "watch_next": [
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
+          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
+          null
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "cooperativa_politica",
+          "source": "Cooperativa",
+          "title": "Parisi ante eventual carrera presidencial de Poduje: \"Si va por la derecha, se facilita nuestro horizonte\"",
+          "description": "La salida de Iván Poduje del Ministerio de Vivienda reabrió el debate sobre la carrera presidencial, especialmente ante las especulaciones de una candidatura independiente fuera de La Moneda; situación a la que el líder del Partido de la Gente (PDG), Franco Parisi, comienza a adelantarse también. El analista político Marco Moreno evaluó la posición con la que queda el exsecretario de Estado ante una eventual candidatura. Esto, en el marco que alcanzó un 37% de valoración positiva en la última encuesta CEP e incluso apareció entre los 10 nombres presidenciales del Panel Ciudadano UDD. \"Para proyectarse a una presidencial, el principal desafío es que ese reconocimiento por su trabajo en el Ministerio de Vivienda se traduzca en confianza para gobernar el país\" , señaló el experto. En ese sentido, explicó que \"una cosa es la evaluación que las personas hacen por el desempeño de alguien, y otra cosa es que vean en esa persona cualidades especiales para poder, por ejemplo, llevar adelante un desafío parlamentario o presidencial. La prueba electoral es llegar a gente que lo conozca más allá de su trabajo en Vivienda y que podría eventualmente confiar en él para conducir el país\". [Lea también] Aprobación de Kast cayó 13 puntos y llegó al 21%, según encuesta CEP Por lo anterior, el líder del PDG aseveró que \"las candidaturas presidenciales son de largo plazo, largo aliento, es mucho trabajo. Nosotros hemos hecho el trabajo largo, estamos bien posicionados , no significa que está la carrera corrida, vamos a seguir tratando de preocuparnos de la gente y no cometer errores, per o si Poduje va por la derecha, créame que se facilita nuestro horizonte \". En esta anticipada carrera presidencial, Parisi comenzó a mover sus fichas y busca capitalizar el descontento ciudadano, endureciendo el tono contra la conducción del Gobierno y apuntando a la clase media como eje de su campaña. De todas formas, el líder PDG reparó en que \" ser candidato presidencial desde lejos parece muy atractivo , muy sexy, por la preponderancia que toma, pero créeme que se pasa mal. Por lo menos es un trabajo bastante complejo y me alegro que él tenga el cariño de la gente, que se lo ganó, merecido, pero las candidaturas presidenciales son un poquito más dolorosas y costosas de lo que aparentan \". En la oposición, los nombres que destacan en los sondeos rumbo a la próxima carrera presidencial se encuentra la expresidenta Michelle Bachelet, el alcalde de Maipú, Tomás Vodanovic, y el exmandatario Gabriel Boric.",
+          "url": "https://www.cooperativa.cl/noticias/pais/politica/pdg/parisi-ante-eventual-carrera-presidencial-de-poduje-si-va-por-la/2026-12-06/150209.html",
+          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261206/imag/foto_0000000220261206150209.jpg",
+          "published_raw": "Sun, 06 Dec 2026 15:02:09 -0300",
+          "published_at": "2026-12-06T15:02:09-0300",
+          "country": "Chile",
+          "region": "Chile",
+          "language": "es",
+          "score_institutional": 2,
+          "score_elections": 4,
+          "score_international": 0,
+          "score_conflict": 0,
+          "score_policy": 1,
+          "score_ideology": 1,
+          "score_actor": 4,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 12,
+          "primary_topic": "Elecciones y opinión pública",
+          "secondary_topic": "Instituciones y gobierno",
+          "decision": "ACCEPT",
+          "filter_confidence": "high",
+          "cluster_id": "PML-EVENT-007"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "cluster_id": "PML-EVENT-016",
+      "title": "Adama Barrow es reelegido presidente de Gambia en unas reñidas elecciones",
+      "url": "https://elpais.com/internacional/2026-12-06/adama-barrow-es-reelegido-presidente-de-gambia-en-unas-renidas-elecciones.html",
+      "representative_source": "EL PAÍS",
+      "topic": "Instituciones y gobierno",
+      "event_type": "ELECTORAL_EVENT",
+      "geography": {
+        "group": "No identificado",
+        "country": "No identificado / Internacional"
+      },
+      "relevance": {
+        "score": 66.3,
+        "level": "MEDIA-ALTA",
+        "editorial_utility": 65.3
+      },
+      "selection": {
+        "reason": "PML 66.3; nuevo tipo de evento",
+        "tier": "STRICT",
+        "strict_eligible": true,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "EL PAÍS"
+      },
+      "first_seen": "2026-12-06T15:27:46-0300",
+      "last_seen": "2026-12-06T15:27:46-0300",
+      "entities": [],
+      "event_terms": "oposicion",
+      "analysis": {
+        "summary": "El actual presidente obtiene el 39% de los votos y se beneficia de la división de la oposición en seis candidaturas diferentes",
+        "why_it_matters": "Es relevante porque forma parte de un proceso electoral y puede afectar su calendario, reglas, candidaturas, alianzas o resultados oficiales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / Internacional.",
+        "watch_next": [
+          "Anuncios oficiales sobre calendario, candidaturas, reglas o resultados del proceso electoral.",
+          "Decisiones de autoridades electorales o judiciales que modifiquen aspectos formales del proceso.",
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "elpais_america",
+          "source": "EL PAÍS",
+          "title": "Adama Barrow es reelegido presidente de Gambia en unas reñidas elecciones",
+          "description": "El actual presidente obtiene el 39% de los votos y se beneficia de la división de la oposición en seis candidaturas diferentes",
+          "url": "https://elpais.com/internacional/2026-12-06/adama-barrow-es-reelegido-presidente-de-gambia-en-unas-renidas-elecciones.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/6HTVYAILS5ITRAGQICWBJTMGCU.jpg?auth=141c8e6ad1967694f47d8c5a1abb98fde537f201bf24e310606eef34f9acf12f",
+          "published_raw": "Sun, 06 Dec 2026 18:27:46 GMT",
+          "published_at": "2026-12-06T15:27:46-0300",
+          "country": "No identificado",
+          "region": "Internacional",
+          "language": "es",
+          "score_institutional": 1,
+          "score_elections": 1,
+          "score_international": 0,
+          "score_conflict": 0,
+          "score_policy": 0,
+          "score_ideology": 0,
+          "score_actor": 2,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 4,
+          "primary_topic": "Instituciones y gobierno",
+          "secondary_topic": "Elecciones y opinión pública",
+          "decision": "ACCEPT",
+          "filter_confidence": "medium",
+          "cluster_id": "PML-EVENT-016"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "cluster_id": "PML-EVENT-022",
+      "title": "Charles Schumer, el líder de los demócratas en el Senado de EE UU, anuncia su retirada en 2028",
+      "url": "https://elpais.com/us/2026-12-06/charles-schumer-el-lider-de-los-democratas-en-el-senado-de-ee-uu-anuncia-su-retirada-en-2028.html",
+      "representative_source": "EL PAÍS",
+      "topic": "Instituciones y gobierno",
+      "event_type": "GENERAL_POLITICAL_EVENT",
+      "geography": {
+        "group": "Chile",
+        "country": "No identificado / Internacional"
+      },
+      "relevance": {
+        "score": 56,
+        "level": "MEDIA",
+        "editorial_utility": 51
+      },
+      "selection": {
+        "reason": "PML 56; fallback editorial controlado; diversidad relajada para completar el brief",
+        "tier": "FALLBACK",
+        "strict_eligible": false,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "EL PAÍS"
+      },
+      "first_seen": "2026-12-06T14:02:50-0300",
+      "last_seen": "2026-12-06T14:02:50-0300",
+      "entities": "senado",
+      "event_terms": [],
+      "analysis": {
+        "summary": "El veterano senador, de 76 años y uno de los hombres más influyentes en la política nacional, acaba de renovar su mandato al frente del grupo político, pese a crecientes llamamientos de las bases para una renovación en las altas esferas del partido",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / Internacional.",
+        "watch_next": [
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
+          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
+          null
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "elpais_america",
+          "source": "EL PAÍS",
+          "title": "Charles Schumer, el líder de los demócratas en el Senado de EE UU, anuncia su retirada en 2028",
+          "description": "El veterano senador, de 76 años y uno de los hombres más influyentes en la política nacional, acaba de renovar su mandato al frente del grupo político, pese a crecientes llamamientos de las bases para una renovación en las altas esferas del partido",
+          "url": "https://elpais.com/us/2026-12-06/charles-schumer-el-lider-de-los-democratas-en-el-senado-de-ee-uu-anuncia-su-retirada-en-2028.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/II7Q5NSV4VKNPE2HZ6LK5T4JJM.jpg?auth=5385c828c642b8dc4d737a201b4fade1fd2b2c28273ead3993cf48db5ed61bd8",
+          "published_raw": "Sun, 06 Dec 2026 17:02:50 GMT",
+          "published_at": "2026-12-06T14:02:50-0300",
+          "country": "No identificado",
+          "region": "Internacional",
+          "language": "es",
+          "score_institutional": 1,
+          "score_elections": 0,
+          "score_international": 0,
+          "score_conflict": 0,
+          "score_policy": 0,
+          "score_ideology": 0,
+          "score_actor": 2,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 3,
+          "primary_topic": "Instituciones y gobierno",
+          "secondary_topic": null,
+          "decision": "ACCEPT",
+          "filter_confidence": "medium",
+          "cluster_id": "PML-EVENT-022"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "cluster_id": "PML-EVENT-023",
       "title": "La relevancia de los partidos árabes expande el discurso racista en Israel",
       "url": "https://elpais.com/internacional/2026-12-06/la-relevancia-de-los-partidos-arabes-expande-el-discurso-racista-en-israel.html",
       "representative_source": "EL PAÍS",
@@ -43,12 +349,12 @@
         "country": "No identificado / Internacional"
       },
       "relevance": {
-        "score": 57.3,
+        "score": 52.3,
         "level": "MEDIA",
-        "editorial_utility": 57.3
+        "editorial_utility": 44.3
       },
       "selection": {
-        "reason": "PML 57.3; fallback editorial controlado",
+        "reason": "PML 52.3; fallback editorial controlado; diversidad relajada para completar el brief; aporta diversidad geográfica",
         "tier": "FALLBACK",
         "strict_eligible": false,
         "selector": "PML Top Stories Selector v0.3"
@@ -99,305 +405,7 @@
           "secondary_topic": "Conflictos y seguridad",
           "decision": "ACCEPT",
           "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-020"
-        }
-      ]
-    },
-    {
-      "position": 2,
-      "cluster_id": "PML-EVENT-016",
-      "title": "Los atentados en Colombia reviven el miedo a una escalada de la violencia",
-      "url": "https://elpais.com/america-colombia/2026-12-06/los-atentados-en-colombia-reviven-el-miedo-a-una-escalada-de-la-violencia.html",
-      "representative_source": "EL PAÍS",
-      "topic": "Conflictos y seguridad",
-      "event_type": "GENERAL_POLITICAL_EVENT",
-      "geography": {
-        "group": "América Latina",
-        "country": "Colombia / América Latina"
-      },
-      "relevance": {
-        "score": 57.3,
-        "level": "MEDIA",
-        "editorial_utility": 66.3
-      },
-      "selection": {
-        "reason": "PML 57.3; fallback editorial controlado; aporta diversidad temática; aporta diversidad geográfica",
-        "tier": "FALLBACK",
-        "strict_eligible": false,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "EL PAÍS"
-      },
-      "first_seen": "2026-12-06T01:30:00-0300",
-      "last_seen": "2026-12-06T01:30:00-0300",
-      "entities": "colombia",
-      "event_terms": [],
-      "analysis": {
-        "summary": "Si bien el temor a los grupos armados impulsó la agenda del presidente Abelardo de la Espriella, los ataques recientes evidencian las grietas en su estrategia de seguridad",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Conflictos y seguridad y la sitúa en Colombia / América Latina.",
-        "watch_next": [
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
-          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
-          null
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "elpais_america",
-          "source": "EL PAÍS",
-          "title": "Los atentados en Colombia reviven el miedo a una escalada de la violencia",
-          "description": "Si bien el temor a los grupos armados impulsó la agenda del presidente Abelardo de la Espriella, los ataques recientes evidencian las grietas en su estrategia de seguridad",
-          "url": "https://elpais.com/america-colombia/2026-12-06/los-atentados-en-colombia-reviven-el-miedo-a-una-escalada-de-la-violencia.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/VH46NGCVVVPZJKURT4TWNT5SQ4.jpg?auth=a03b9443d2813d6de7f2bee4140ae1860e1d85d8db7104985356e9b704441d8a",
-          "published_raw": "Sun, 06 Dec 2026 04:30:00 GMT",
-          "published_at": "2026-12-06T01:30:00-0300",
-          "country": "Colombia",
-          "region": "América Latina",
-          "language": "es",
-          "score_institutional": 1,
-          "score_elections": 0,
-          "score_international": 0,
-          "score_conflict": 2,
-          "score_policy": 0,
-          "score_ideology": 0,
-          "score_actor": 1,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 4,
-          "primary_topic": "Conflictos y seguridad",
-          "secondary_topic": "Instituciones y gobierno",
-          "decision": "ACCEPT",
-          "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-016"
-        }
-      ]
-    },
-    {
-      "position": 3,
-      "cluster_id": "PML-EVENT-003",
-      "title": "Vlado Mirosevic: El Gobierno ataca a la oposición para no hacerse responsable de sus malos resultados",
-      "url": "https://www.cooperativa.cl/noticias/pais/politica/senado/vlado-mirosevic-el-gobierno-ataca-a-la-oposicion-para-no-hacerse/2026-12-04/090002.html",
-      "representative_source": "Cooperativa",
-      "topic": "Instituciones y gobierno",
-      "event_type": "CONFLICT_ESCALATION",
-      "geography": {
-        "group": "Chile",
-        "country": "Chile"
-      },
-      "relevance": {
-        "score": 52.5,
-        "level": "MEDIA",
-        "editorial_utility": 55.5
-      },
-      "selection": {
-        "reason": "PML 52.5; aporta diversidad geográfica; nuevo tipo de evento",
-        "tier": "STRICT",
-        "strict_eligible": true,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "Cooperativa"
-      },
-      "first_seen": "2026-12-04T09:00:02-0300",
-      "last_seen": "2026-12-04T09:00:02-0300",
-      "entities": [
-        "senado",
-        "congreso"
-      ],
-      "event_terms": [
-        "oposicion",
-        "interpelacion"
-      ],
-      "analysis": {
-        "summary": "El presidente de la Comisión de Constitución del Senado, Vlado Mirosevic (Partido Liberal), afirmó en Cooperativa que el Gobierno se empeñó en acusarlo de \"obstruir\" la agenda de seguridad \"para no hacerse responsable de sus malos resultados\" . Inmediatamente después de que el Presidente José Antonio Kast lo emplazara con el fin de acelerar la tramitación de ciertos proyectos en la materia, el parlamentario se ha dedicado a refutar la idea de un trabajo lento en la instancia…",
-        "why_it_matters": "Es relevante por sus implicancias para la seguridad, la acción estatal, la diplomacia y las relaciones internacionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
-        "watch_next": [
-          "Comunicados oficiales, decisiones diplomáticas y medidas anunciadas por los actores directamente involucrados.",
-          "Cambios verificables en la situación de seguridad o en la respuesta de organismos internacionales.",
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "cooperativa_politica",
-          "source": "Cooperativa",
-          "title": "Vlado Mirosevic: El Gobierno ataca a la oposición para no hacerse responsable de sus malos resultados",
-          "description": "El presidente de la Comisión de Constitución del Senado, Vlado Mirosevic (Partido Liberal), afirmó en Cooperativa que el Gobierno se empeñó en acusarlo de \"obstruir\" la agenda de seguridad \"para no hacerse responsable de sus malos resultados\" . Inmediatamente después de que el Presidente José Antonio Kast lo emplazara con el fin de acelerar la tramitación de ciertos proyectos en la materia, el parlamentario se ha dedicado a refutar la idea de un trabajo lento en la instancia que lidera. En El Diario de Cooperativa , el legislador aclaró que  La Moneda lanzó dos recriminaciones distintas en su contra : \"Se dieron cuenta de que lo que dijo el Presidente faltaba tan derechamente a la verdad , que era preferible que el vocero (Gonzalo Arenas) lo arreglara\". \"El Presidente básicamente dijo que yo he obstruido la agenda de seguridad en la Comisión de Constitución. Informaciones periodísticas recientes han demostrado que no solo no ha frenado la agenda, sino que ha avanzado más rápido que ninguna otra . De hecho, yo llevo poco más de un mes en la presidencia , pero he convocado a sesiones extraordinarias todas las semanas, y llevamos la mayor cantidad de días sesionados del Congreso \", profundizó. \"Yo creo que el Presidente no tenía los antecedentes sobre la mesa cuando dijo lo que dijo\", estimó el senador Mirosevic. (Foto: ATON) Sobre la supuesta priorización de iniciativas que interesan a la oposición , por sobre las propuestas de seguridad -algo que apuntó el senador y miembro de la instancia Andrés Longton (RN)-, Mirosevic subrayó: \" El único proyecto de todos los que hemos visto en este mes y medio que yo puse en tabla   -que son entre ocho a diez- y que no cuenta con urgencia del Ejecutivo , es el que tiene que ver con la inversión temeraria por parte de altos ejecutivos de las AFP \". En definitiva, \"cuando salí con estadísticas en mano a responder que era falsa la afirmación del Presidente, y se dieron cuenta en La Moneda de que lo que habían dicho era falso, entonces preguntaron: '¿Qué pasa con estos otros cuatro proyectos?' Justo eligieron los que no hemos discutido, porque por cosas de tiempo, partimos por los otros. Entonces, aquí hay un doble engaño \". De hecho, el parlamentario relevó que \"el Gobierno tenía 14 urgencias cuando yo llegué a la comisión\" , por lo que según los registros del Congreso, la instancia ha avanzado en la mayoría de ellas . \"Como no le ha ido bien, la 'agarró' con el líder de una comisión\" Con todo, Mirosevic atribuye la arremetida del Mandatario a \" una clara intención política : primero, de retomar el control de la agenda, y segundo, de atacar a la oposición para no hacerse responsable de los malos resultados del Gobierno . Como no le ha ido bien, no encuentra nada mejor que 'agarrarla' con el presidente de una comisión que lleva un mes y medio\" en el cargo. \"Es bastante ilógico lo que dicen.  Yo creo que el Presidente no tenía los antecedentes sobre la mesa cuando dijo lo que dijo , y por eso es que el vocero después corrigió, diciendo que se refería a cuatro proyectos\", insistió. Además, descartó haber dialogado sobre la controversia con -por ejemplo- el titular de la Segpres, José García Ruminot , que es el enlace de La Moneda con el Parlamento: \"No he podido hablar con nadie del Gobierno. Me da la impresión de que los ministros también se vieron sorprendidos por esta ofensiva que -como decía- es comunicacional, política, teledirigida para retomar la agenda, y ocultar las dificultades que están teniendo\". Si bien el senador aseguró que, pese a este incidente, mantiene su disposición por apresurar la tramitación de proyectos de seguridad, cree que el plazo impuesto por el Ejecutivo para sacar tal agenda antes de Navidad \"es una promesa engañosa, porque los tiempos no dan\" . \"No me pueden responsabilizar a mí de una fecha en la que yo no participé; Yo jamás hubiese dicho esa fecha, porque es engañosa. Lo único que digo es que voy a trabajar con el pie en el acelerador, como lo he hecho desde que asumí\", zanjó. Vocero Arenas: Kast tenía toda la razón y todos los antecedentes cuando hizo la interpelación Posteriormente, desde el Gobierno, el vocero Gonzalo Arenas respondió a Mirosevic y afirmó que \"el Presidente tenía toda la razón y todos los antecedentes cuando hizo la interpelación\". \"Una cosa es avanzar y otra es sesionar, y creo que los comentarios del senador Mirosevic no ayudan en nada al respeto que se debe dar siempre a la institución presidencial\",  agregó. Estas declaraciones de Arenas se dieron luego de haber provocado nuevamente la molestia en el oficialismo por haber tratado de \"ignorante\" al parlamentario liberal. Por ejemplo, el senador republicano Rodolfo Carter  sinceró que no le gustó la respuesta del vocero y llamó a \"medir las palabras\" y \"tener un lenguaje lo más respetuoso y prudente posible\" para sumar las voluntades de la oposición en la tramitación de proyectos de seguridad. \"Tenemos que ahorrarnos esos comentarios\",  expresó.",
-          "url": "https://www.cooperativa.cl/noticias/pais/politica/senado/vlado-mirosevic-el-gobierno-ataca-a-la-oposicion-para-no-hacerse/2026-12-04/090002.html",
-          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261204/imag/foto_0000000220261204090002.jpg",
-          "published_raw": "Fri, 04 Dec 2026 09:00:02 -0300",
-          "published_at": "2026-12-04T09:00:02-0300",
-          "country": "Chile",
-          "region": "Chile",
-          "language": "es",
-          "score_institutional": 6,
-          "score_elections": 0,
-          "score_international": 1,
-          "score_conflict": 1,
-          "score_policy": 0,
-          "score_ideology": 1,
-          "score_actor": 6,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 15,
-          "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Relaciones internacionales",
-          "decision": "ACCEPT",
-          "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-003"
-        }
-      ]
-    },
-    {
-      "position": 4,
-      "cluster_id": "PML-EVENT-021",
-      "title": "La extrema derecha se alimenta de las tesis marxistas de Gramsci en su camino hacia el poder en Alemania",
-      "url": "https://elpais.com/internacional/2026-12-06/la-extrema-derecha-se-alimenta-de-las-tesis-marxistas-de-gramsci-en-su-camino-hacia-el-poder-en-alemania.html",
-      "representative_source": "EL PAÍS",
-      "topic": "Ideología y competencia política",
-      "event_type": "GENERAL_POLITICAL_EVENT",
-      "geography": {
-        "group": "Internacional",
-        "country": "No identificado / Internacional"
-      },
-      "relevance": {
-        "score": 57,
-        "level": "MEDIA",
-        "editorial_utility": 55
-      },
-      "selection": {
-        "reason": "PML 57; fallback editorial controlado; diversidad relajada para completar el brief; aporta diversidad temática",
-        "tier": "FALLBACK",
-        "strict_eligible": false,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "EL PAÍS"
-      },
-      "first_seen": "2026-12-06T01:45:01-0300",
-      "last_seen": "2026-12-06T01:45:01-0300",
-      "entities": "alemania",
-      "event_terms": [],
-      "analysis": {
-        "summary": "La teoría sobre la hegemonía cultural del filósofo comunista italiano guía la estrategia de AfD para convertirse en la mayor fuerza política alemana",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Ideología y competencia política y la sitúa en No identificado / Internacional.",
-        "watch_next": [
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
-          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
-          null
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "elpais_america",
-          "source": "EL PAÍS",
-          "title": "La extrema derecha se alimenta de las tesis marxistas de Gramsci en su camino hacia el poder en Alemania",
-          "description": "La teoría sobre la hegemonía cultural del filósofo comunista italiano guía la estrategia de AfD para convertirse en la mayor fuerza política alemana",
-          "url": "https://elpais.com/internacional/2026-12-06/la-extrema-derecha-se-alimenta-de-las-tesis-marxistas-de-gramsci-en-su-camino-hacia-el-poder-en-alemania.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/QYYWMLA2GRD7PJALECF7Q6KHHA.jpg?auth=743e9e20648caed2b6ddddaa22dd591330288f47bc4851dfa1549bb59bf4a2e4",
-          "published_raw": "Sun, 06 Dec 2026 04:45:01 GMT",
-          "published_at": "2026-12-06T01:45:01-0300",
-          "country": "No identificado",
-          "region": "Internacional",
-          "language": "es",
-          "score_institutional": 0,
-          "score_elections": 0,
-          "score_international": 0,
-          "score_conflict": 0,
-          "score_policy": 0,
-          "score_ideology": 3,
-          "score_actor": 0,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 3,
-          "primary_topic": "Ideología y competencia política",
-          "secondary_topic": null,
-          "decision": "ACCEPT",
-          "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-021"
-        }
-      ]
-    },
-    {
-      "position": 5,
-      "cluster_id": "PML-EVENT-022",
-      "title": "“Franco está ahora sonriendo”: por qué el universo MAGA celebra la victoria conservadora en España con alabanzas al dictador",
-      "url": "https://elpais.com/us/2026-12-06/franco-esta-ahora-sonriendo-por-que-el-universo-maga-celebra-la-victoria-conservadora-en-espana-con-alabanzas-al-dictador.html",
-      "representative_source": "EL PAÍS",
-      "topic": "Ideología y competencia política",
-      "event_type": "GENERAL_POLITICAL_EVENT",
-      "geography": {
-        "group": "No identificado",
-        "country": "No identificado / Internacional"
-      },
-      "relevance": {
-        "score": 55.1,
-        "level": "MEDIA",
-        "editorial_utility": 50.1
-      },
-      "selection": {
-        "reason": "PML 55.1; fallback editorial controlado; diversidad relajada para completar el brief",
-        "tier": "FALLBACK",
-        "strict_eligible": false,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "EL PAÍS"
-      },
-      "first_seen": "2026-12-06T01:30:01-0300",
-      "last_seen": "2026-12-06T01:30:01-0300",
-      "entities": [],
-      "event_terms": "victoria",
-      "analysis": {
-        "summary": "Ideólogos trumpistas ensalzan al militar como salvador de los valores occidentales y cristianos frente a la amenaza comunista y pintan una imagen idealizada de la España de posguerra",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Ideología y competencia política y la sitúa en No identificado / Internacional.",
-        "watch_next": [
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
-          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
-          null
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "elpais_america",
-          "source": "EL PAÍS",
-          "title": "“Franco está ahora sonriendo”: por qué el universo MAGA celebra la victoria conservadora en España con alabanzas al dictador",
-          "description": "Ideólogos trumpistas ensalzan al militar como salvador de los valores occidentales y cristianos frente a la amenaza comunista y pintan una imagen idealizada de la España de posguerra",
-          "url": "https://elpais.com/us/2026-12-06/franco-esta-ahora-sonriendo-por-que-el-universo-maga-celebra-la-victoria-conservadora-en-espana-con-alabanzas-al-dictador.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/EON3SCOOOFIAZPS5HXFRXSZGGQ.jpg?auth=9722b3d689a843131cde7cefe79212fb80adef2d621db54cfa47aa4bad4927fb",
-          "published_raw": "Sun, 06 Dec 2026 04:30:01 GMT",
-          "published_at": "2026-12-06T01:30:01-0300",
-          "country": "No identificado",
-          "region": "Internacional",
-          "language": "es",
-          "score_institutional": 0,
-          "score_elections": 0,
-          "score_international": 0,
-          "score_conflict": 1,
-          "score_policy": 0,
-          "score_ideology": 2,
-          "score_actor": 0,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 3,
-          "primary_topic": "Ideología y competencia política",
-          "secondary_topic": "Conflictos y seguridad",
-          "decision": "ACCEPT",
-          "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-022"
+          "cluster_id": "PML-EVENT-023"
         }
       ]
     }
@@ -410,25 +418,25 @@
     "stories": [
       {
         "position": 1,
-        "cluster_id": "PML-EVENT-005",
-        "title": "Gobierno tras salida de Poduje: A los ministros se les evalúa en función de su gestión, no de la opinión pública",
+        "cluster_id": "PML-EVENT-014",
+        "title": "Parisi lamentó rechazo de AC contra Rabat y dijo que PDG votará en bloque la próxima vez",
         "topic": "Instituciones y gobierno",
-        "event_type": "OPINION_ANALYSIS",
+        "event_type": "INSTITUTIONAL_DECISION",
         "representative_source": "Cooperativa",
-        "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gobierno-tras-salida-de-poduje-a-los-ministros-se-les-evalua-en-funcion/2026-12-05/141438.html",
+        "url": "https://www.cooperativa.cl/noticias/pais/politica/pdg/parisi-lamento-rechazo-de-ac-contra-rabat-y-dijo-que-pdg-votara-en/2026-12-03/180253.html",
         "geography": {
           "country": "Chile",
           "region": "Chile"
         },
         "relevance": {
-          "score": 50.8,
+          "score": 45.5,
           "level": "BAJA",
           "components": {
-            "political_impact": 46,
-            "freshness": 88,
+            "political_impact": 80,
+            "freshness": 25,
             "source_count": 30,
             "geographic_scope": 40,
-            "continuity": 30
+            "continuity": 32
           }
         },
         "coverage": {
@@ -436,52 +444,118 @@
           "source_count": 1,
           "sources": "Cooperativa"
         },
-        "first_seen": "2026-12-05T14:14:38-0300",
-        "last_seen": "2026-12-05T14:14:38-0300",
+        "first_seen": "2026-12-03T18:02:53-0300",
+        "last_seen": "2026-12-03T18:02:53-0300",
         "articles": [
           {
             "source_id": "cooperativa_politica",
             "source": "Cooperativa",
-            "title": "Gobierno tras salida de Poduje: A los ministros se les evalúa en función de su gestión, no de la opinión pública",
-            "description": "El Gobierno respondió a las críticas políticas transversales que se originaron luego de que el Presidente Kast destituyera a Iván Poduje como ministro de Vivienda,   y enfatizó que a los secretarios de Estado \"no se les evalúa en función de lo que piense la opinión pública, sino que en capacidades de gestión\". Poduje fue removido del cargo el viernes después que, en una entrevista con El Mercurio, criticara duramente a la Dirección de Presupuestos (Dipres) por entregar datos erróneos  sobre el porcentaje de ejecución presupuestaria de su cartera hasta octubre, además de reprochar que su director, José Pablo Gómez, \"no da la cara\" ni responde sus requerimientos vía WhatsApp,  ni tampoco publica \"los 30 proyectos (en vivienda) que tiene paralizados (por no identificar sus recursos)\". La destitución del arquitecto -definida por el Mandatario tras una reunión de 25 minutos con él en La Moneda- provocó el descontento de comités de vivienda y amplia confusión en el mundo político,  producto de la alta valoración ciudadana de la que gozaba a raíz de su perfil resolutivo y confrontacional, además de su trabajo en terreno. En este contexto, mientras se encontraba en la Región de Aysén, el biministro del Interior y de la Segegob, Claudio Alvarado,  se refirió a la decisión presidencial en 24 Horas. \"Todo Gobierno evalúa permanentemente el desempeño de quienes somos autoridades, ministros, subsecretarios y delegados. Dentro de eso, se determinó de que el Ministerio de Vivienda requería un cambio de dirección\", señaló.  \"A los ministros no se les evalúa en función de lo que piense la opinión pública, sino según sus capacidades de gestión.  Aquí, lo importante es que se tomó la decisión y el Gobierno sigue funcionando\", agregó Alvarado.  Decisión \"lamentable\" y \"difícil de entender\", dijeron desde el Congreso Desde el Congreso continuaron las reacciones negativas por la salida de Poduje. El diputado RN y presidente de la Comisión de Vivienda, Juan Carlos Beltrán, expresó que, si bien \"respeta\" la decisión de Kast, también la encuentra \"lamentable\". \"En mi concepto, el (ex)ministro Iván Poduje ha sido una tremenda autoridad, una persona que ha representado el sentir de cientos y miles de familias que necesitan y requieren una vivienda.  Hoy, esa gente se siente abandonada y desilusionada, porque objetivamente no hemos visto una autoridad en terreno como lo ha hecho él\", manifestó. En la misma línea, el diputado PPD José Montalva indicó que \"se hace difícil entender la decisión del Gobierno. Yo fui muy crítico del ministro Poduje al principio, pero nunca dejó de contestarme el teléfono, los (mensajes de) WhatsApp, de cumplir los compromisos, de estar en terreno. Entonces, no se entiende; hay tanto ministro en tela de juicio y cuando hay uno que hace la pega, lo sacan\". A los cuestionamientos se sumó la excandidata presidencial Evelyn Matthei , quien cuestionó que se saque del gabinete \" al ministro (Poduje) por criticar y mantienen a quien liberó pedófilos (Rabat) \". \" ¿Mundo al revés? No , es la forma de controlar a través del miedo y castigar al que no obedece \", arremetió la otrora líder comunal de Providencia. \"Se requiere una cirugía mayor de un Ejecutivo desconectado con el país\", dice Orrego Por su parte, el gobernador metropolitano, Claudio Orrego -que tuvo diversos roces con Poduje por la paralización de proyectos en la región- fue más duro y aprovechó de apuntar a la necesidad de cambiar el gabinete más allá del Minvu. \"No es bueno que un Gobierno empiece a paralizar lo que venía de antes. Esto no fue una ciclovía nomás: es el último tramo del tren de Melipilla, es el GAM y es el corredor del Biobío. Este es un mandato que se dedicó a paralizar obras, y hoy día lo que más necesitamos son obras actuando\", fustigó. \"Espero que el Gobierno tenga la humildad de reconocer que su plan de emergencia, al menos en el corto plazo, fracasó. O sea, hoy día estamos peor que hace ocho meses. Hay gente que no llega a fin de mes, hay gente que no tiene trabajo. La gente todavía no entiende que un ministro (Fernando Rabat) que abierta y públicamente cometió algo que el Presidente declaró como un error garrafal, que era indultar a pedófilos sin la obligación de la Corte Suprema,  esté todavía en su cargo. Yo espero que este cambio de Gabinete no sea el último: aquí se requiere una cirugía mayor de un Ejecutivo desconectado con el país\", sentenció.",
-            "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gobierno-tras-salida-de-poduje-a-los-ministros-se-les-evalua-en-funcion/2026-12-05/141438.html",
-            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261205/imag/foto_0000000220261205141438.png",
-            "published_raw": "Sat, 05 Dec 2026 14:14:38 -0300",
-            "published_at": "2026-12-05T14:14:38-0300",
+            "title": "Parisi lamentó rechazo de AC contra Rabat y dijo que PDG votará en bloque la próxima vez",
+            "description": "El líder del Partido de la Gente, Franco Parisi, aseguró que Chile perdió al rechazar la acusación constitucional contra el ministro Fernando Rabat y adelantó que la colectividad votará en bloque cualquier otro posible libelo similar, dejando atrás la libertad de acción. Tras reunirse este jueves con los parlamentarios del partido , el excandidato presidencial sostuvo que \"la bancada está más unida que nunca y la decisión de la bancada fue única y soberana, que era libertad de acción y así se actuó. Sin embargo, creo que, en general, la votación que se logró, sacando de la discusión el mérito, creo que Chile perdió, las víctimas perdieron\". \"El acuerdo es seguir trabajando lo más unido posible, entendiendo que hay diferencias internas y que vamos a discutir cada uno de los procesos que vengan más adelante, acusaciones constitucionales o leyes importantes que el PDG ha sacado adelante\", recalcó. Parisi insistió en que \"seguimos coordinados, limamos asperezas, puntos de vista, mejoramos la coordinación, también mi participación, donde yo soy el principal responsable de la cohesión y fallé en este entonces\". El jefe de bancada, Juan Marcelo Valenzuela, aseveró que \"hoy día hemos tomado un acuerdo con todos nuestros colegas, los hemos escuchado, hemos dialogado y dijimos que cada vez que haya una acusación constitucional se va a marcar una postura y por lo tanto si gana una mayoría vamos a tomar postura\". \"Ese es parte del aprendizaje que hoy día tenemos. Franco llega como un líder, él genera un diálogo que lo que genera es un PDG más fortalecido , con un reglamento más fortalecido y con una mirada clara\", valoró.",
+            "url": "https://www.cooperativa.cl/noticias/pais/politica/pdg/parisi-lamento-rechazo-de-ac-contra-rabat-y-dijo-que-pdg-votara-en/2026-12-03/180253.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261203/imag/foto_0000000220261203180253.jpg",
+            "published_raw": "Thu, 03 Dec 2026 18:02:53 -0300",
+            "published_at": "2026-12-03T18:02:53-0300",
             "country": "Chile",
             "region": "Chile",
             "language": "es",
-            "score_institutional": 8,
-            "score_elections": 0,
+            "score_institutional": 2,
+            "score_elections": 1,
             "score_international": 0,
             "score_conflict": 0,
-            "score_policy": 1,
+            "score_policy": 0,
             "score_ideology": 0,
-            "score_actor": 4,
+            "score_actor": 2,
             "score_noise": 0,
             "score_accident": 0,
-            "political_evidence": 13,
+            "political_evidence": 5,
             "primary_topic": "Instituciones y gobierno",
-            "secondary_topic": "Economía y políticas públicas",
+            "secondary_topic": "Elecciones y opinión pública",
             "decision": "ACCEPT",
             "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-005"
+            "cluster_id": "PML-EVENT-014"
           }
         ],
         "article_count": 1,
         "unique_sources": 1,
         "political_science_fit": {
-          "bonus": 19,
-          "labels": [
-            "Estado e instituciones",
-            "Elecciones y opinión pública"
-          ],
-          "chile_utility": 69.8
+          "bonus": 13,
+          "labels": "Estado e instituciones",
+          "chile_utility": 58.5
         },
         "repeated_in_general_top5": false
       },
       {
         "position": 2,
+        "cluster_id": "PML-EVENT-003",
+        "title": "Vlado Mirosevic: El Gobierno ataca a la oposición para no hacerse responsable de sus malos resultados",
+        "topic": "Instituciones y gobierno",
+        "event_type": "CONFLICT_ESCALATION",
+        "representative_source": "Cooperativa",
+        "url": "https://www.cooperativa.cl/noticias/pais/politica/senado/vlado-mirosevic-el-gobierno-ataca-a-la-oposicion-para-no-hacerse/2026-12-04/090002.html",
+        "geography": {
+          "country": "Chile",
+          "region": "Chile"
+        },
+        "relevance": {
+          "score": 48.7,
+          "level": "BAJA",
+          "components": {
+            "political_impact": 87,
+            "freshness": 25,
+            "source_count": 30,
+            "geographic_scope": 40,
+            "continuity": 44
+          }
+        },
+        "coverage": {
+          "article_count": 1,
+          "source_count": 1,
+          "sources": "Cooperativa"
+        },
+        "first_seen": "2026-12-04T09:00:02-0300",
+        "last_seen": "2026-12-04T09:00:02-0300",
+        "articles": [
+          {
+            "source_id": "cooperativa_politica",
+            "source": "Cooperativa",
+            "title": "Vlado Mirosevic: El Gobierno ataca a la oposición para no hacerse responsable de sus malos resultados",
+            "description": "El presidente de la Comisión de Constitución del Senado, Vlado Mirosevic (Partido Liberal), afirmó en Cooperativa que el Gobierno se empeñó en acusarlo de \"obstruir\" la agenda de seguridad \"para no hacerse responsable de sus malos resultados\" . Inmediatamente después de que el Presidente José Antonio Kast lo emplazara con el fin de acelerar la tramitación de ciertos proyectos en la materia, el parlamentario se ha dedicado a refutar la idea de un trabajo lento en la instancia que lidera. En El Diario de Cooperativa , el legislador aclaró que  La Moneda lanzó dos recriminaciones distintas en su contra : \"Se dieron cuenta de que lo que dijo el Presidente faltaba tan derechamente a la verdad , que era preferible que el vocero (Gonzalo Arenas) lo arreglara\". \"El Presidente básicamente dijo que yo he obstruido la agenda de seguridad en la Comisión de Constitución. Informaciones periodísticas recientes han demostrado que no solo no ha frenado la agenda, sino que ha avanzado más rápido que ninguna otra . De hecho, yo llevo poco más de un mes en la presidencia , pero he convocado a sesiones extraordinarias todas las semanas, y llevamos la mayor cantidad de días sesionados del Congreso \", profundizó. \"Yo creo que el Presidente no tenía los antecedentes sobre la mesa cuando dijo lo que dijo\", estimó el senador Mirosevic. (Foto: ATON) Sobre la supuesta priorización de iniciativas que interesan a la oposición , por sobre las propuestas de seguridad -algo que apuntó el senador y miembro de la instancia Andrés Longton (RN)-, Mirosevic subrayó: \" El único proyecto de todos los que hemos visto en este mes y medio que yo puse en tabla   -que son entre ocho a diez- y que no cuenta con urgencia del Ejecutivo , es el que tiene que ver con la inversión temeraria por parte de altos ejecutivos de las AFP \". En definitiva, \"cuando salí con estadísticas en mano a responder que era falsa la afirmación del Presidente, y se dieron cuenta en La Moneda de que lo que habían dicho era falso, entonces preguntaron: '¿Qué pasa con estos otros cuatro proyectos?' Justo eligieron los que no hemos discutido, porque por cosas de tiempo, partimos por los otros. Entonces, aquí hay un doble engaño \". De hecho, el parlamentario relevó que \"el Gobierno tenía 14 urgencias cuando yo llegué a la comisión\" , por lo que según los registros del Congreso, la instancia ha avanzado en la mayoría de ellas . \"Como no le ha ido bien, la 'agarró' con el líder de una comisión\" Con todo, Mirosevic atribuye la arremetida del Mandatario a \" una clara intención política : primero, de retomar el control de la agenda, y segundo, de atacar a la oposición para no hacerse responsable de los malos resultados del Gobierno . Como no le ha ido bien, no encuentra nada mejor que 'agarrarla' con el presidente de una comisión que lleva un mes y medio\" en el cargo. \"Es bastante ilógico lo que dicen.  Yo creo que el Presidente no tenía los antecedentes sobre la mesa cuando dijo lo que dijo , y por eso es que el vocero después corrigió, diciendo que se refería a cuatro proyectos\", insistió. Además, descartó haber dialogado sobre la controversia con -por ejemplo- el titular de la Segpres, José García Ruminot , que es el enlace de La Moneda con el Parlamento: \"No he podido hablar con nadie del Gobierno. Me da la impresión de que los ministros también se vieron sorprendidos por esta ofensiva que -como decía- es comunicacional, política, teledirigida para retomar la agenda, y ocultar las dificultades que están teniendo\". Si bien el senador aseguró que, pese a este incidente, mantiene su disposición por apresurar la tramitación de proyectos de seguridad, cree que el plazo impuesto por el Ejecutivo para sacar tal agenda antes de Navidad \"es una promesa engañosa, porque los tiempos no dan\" . \"No me pueden responsabilizar a mí de una fecha en la que yo no participé; Yo jamás hubiese dicho esa fecha, porque es engañosa. Lo único que digo es que voy a trabajar con el pie en el acelerador, como lo he hecho desde que asumí\", zanjó. Vocero Arenas: Kast tenía toda la razón y todos los antecedentes cuando hizo la interpelación Posteriormente, desde el Gobierno, el vocero Gonzalo Arenas respondió a Mirosevic y afirmó que \"el Presidente tenía toda la razón y todos los antecedentes cuando hizo la interpelación\". \"Una cosa es avanzar y otra es sesionar, y creo que los comentarios del senador Mirosevic no ayudan en nada al respeto que se debe dar siempre a la institución presidencial\",  agregó. Estas declaraciones de Arenas se dieron luego de haber provocado nuevamente la molestia en el oficialismo por haber tratado de \"ignorante\" al parlamentario liberal. Por ejemplo, el senador republicano Rodolfo Carter  sinceró que no le gustó la respuesta del vocero y llamó a \"medir las palabras\" y \"tener un lenguaje lo más respetuoso y prudente posible\" para sumar las voluntades de la oposición en la tramitación de proyectos de seguridad. \"Tenemos que ahorrarnos esos comentarios\",  expresó.",
+            "url": "https://www.cooperativa.cl/noticias/pais/politica/senado/vlado-mirosevic-el-gobierno-ataca-a-la-oposicion-para-no-hacerse/2026-12-04/090002.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261204/imag/foto_0000000220261204090002.jpg",
+            "published_raw": "Fri, 04 Dec 2026 09:00:02 -0300",
+            "published_at": "2026-12-04T09:00:02-0300",
+            "country": "Chile",
+            "region": "Chile",
+            "language": "es",
+            "score_institutional": 6,
+            "score_elections": 0,
+            "score_international": 1,
+            "score_conflict": 1,
+            "score_policy": 0,
+            "score_ideology": 1,
+            "score_actor": 6,
+            "score_noise": 0,
+            "score_accident": 0,
+            "political_evidence": 15,
+            "primary_topic": "Instituciones y gobierno",
+            "secondary_topic": "Relaciones internacionales",
+            "decision": "ACCEPT",
+            "filter_confidence": "high",
+            "cluster_id": "PML-EVENT-003"
+          }
+        ],
+        "article_count": 1,
+        "unique_sources": 1,
+        "political_science_fit": {
+          "bonus": 9,
+          "labels": "Estado e instituciones",
+          "chile_utility": 57.7
+        },
+        "repeated_in_general_top5": false
+      },
+      {
+        "position": 3,
         "cluster_id": "PML-EVENT-012",
         "title": "Diputadas exigen urgencia al proyecto \"Rueda Segura\" ante aumento de robos de neumáticos",
         "topic": "Instituciones y gobierno",
@@ -493,11 +567,11 @@
           "region": "Chile"
         },
         "relevance": {
-          "score": 51.8,
+          "score": 47.8,
           "level": "BAJA",
           "components": {
             "political_impact": 50,
-            "freshness": 88,
+            "freshness": 72,
             "source_count": 30,
             "geographic_scope": 40,
             "continuity": 28
@@ -545,76 +619,7 @@
         "political_science_fit": {
           "bonus": 9,
           "labels": "Estado e instituciones",
-          "chile_utility": 60.8
-        },
-        "repeated_in_general_top5": false
-      },
-      {
-        "position": 3,
-        "cluster_id": "PML-EVENT-007",
-        "title": "Analista: La salida de Poduje sorprende porque era uno de los pocos ministros con buena aprobación",
-        "topic": "Instituciones y gobierno",
-        "event_type": "GENERAL_POLITICAL_EVENT",
-        "representative_source": "Cooperativa",
-        "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/analista-la-salida-de-poduje-sorprende-porque-era-uno-de-los-pocos/2026-12-05/094721.html",
-        "geography": {
-          "country": "Chile",
-          "region": "Chile"
-        },
-        "relevance": {
-          "score": 50.2,
-          "level": "BAJA",
-          "components": {
-            "political_impact": 50,
-            "freshness": 80,
-            "source_count": 30,
-            "geographic_scope": 40,
-            "continuity": 32
-          }
-        },
-        "coverage": {
-          "article_count": 1,
-          "source_count": 1,
-          "sources": "Cooperativa"
-        },
-        "first_seen": "2026-12-05T09:47:21-0300",
-        "last_seen": "2026-12-05T09:47:21-0300",
-        "articles": [
-          {
-            "source_id": "cooperativa_politica",
-            "source": "Cooperativa",
-            "title": "Analista: La salida de Poduje sorprende porque era uno de los pocos ministros con buena aprobación",
-            "description": "El analista político Marco Moreno, decano de la Facultad de Economía, Gobierno y Comunicaciones de la Universidad Central , afirmó  que la salida de Iván Poduje de la cartera de Vivienda y Urbanismo \"sorprende\" debido a que era uno de los pocos ministros con buenos niveles de aprobación  y conocimiento público,  reflejando -al mismo tiempo- un problema estructural en la toma de decisiones en el Ejecutivo. En conversación con El Diario de Cooperativa , el académico explicó que el arquitecto \"era una persona que estaba en terreno, que había imprimido cierta celeridad en el tema de vivienda, en un momento en que este es un problema que estamos teniendo en el país; por lo tanto, sorprende por un lado esa salida\". \"En la encuesta Brecha Pública UCEN-Qualiz que desarrollamos en la Universidad Central, veíamos cómo de las tres autoridades mejor evaluadas de Gobierno, Poduje era el que más aparecía en términos de lo que dicen los ciudadanos y también a lo que llamamos la élite. Estaba bien evaluado tanto en la ciudadanía como en la élite\", puntualizó. [Lea también]   \"Un tremendo error\": Chile Vamos y PDG cargan contra La Moneda por salida de Poduje Sin embargo, Moreno explicó que uno de los factores que llevó al Presidente Kast a tomar esa decisión fue que Poduje \"había venido sosteniendo disputas especialmente con el ministro de Hacienda (Jorge Quiroz) desde abril , cuando señaló que su jefe era el Presidente Kast \" . \"Luego (hubo otra disputa) en el mes de agosto, cuando se comenzó a formular el Presupuesto 2027, por una baja que hubo en el presupuesto del Ministerio de Vivienda . Por lo tanto, veíamos un conflicto que iba solo creciendo hasta lo que ocurrió con la decisión que tomó el Presidente ayer (por una entrevista en la que Poduje criticó al director de Presupuestos) \", puntualizó. \"Problema de arquitectura decisional\" Marco Moreno catalogó la decisión del Mandatario como \"el refugio de la última palabra. Cuando sube la presión, Kast recurre a lo que controla directamente: quién se queda y quién sale del Gabinete. Con el ministro Rabat lo usó para sostenerlo ; con Poduje, para sacarlo\". \"El problema es que si hasta una disputa entre Vivienda y Hacienda necesita que intervenga el Presidente, los ministros aprenden que para resolver sus diferencias tienen que llegar a Kast, y Kast termina haciéndose cargo de todas las situaciones\", aseveró el profesor. El analista subrayó que las disputas al interior del Gabinete responden a \"un problema de cómo se toman las decisiones en el Gobierno del Presidente Kast; un problema de arquitectura decisional que (no se trata) de un hecho puntual, sino que estamos viendo que marca una cierta tendencia respecto de cómo se están tomando las decisiones en el Gobierno\". \"Frente a la caída en la aprobación y frente a todos los problemas que está teniendo el Gobierno, el Presidente se refugia para mostrar su autoridad y su liderazgo \", concluyó.",
-            "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/analista-la-salida-de-poduje-sorprende-porque-era-uno-de-los-pocos/2026-12-05/094721.html",
-            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261205/imag/foto_0000000220261205094721.jpg",
-            "published_raw": "Sat, 05 Dec 2026 09:47:21 -0300",
-            "published_at": "2026-12-05T09:47:21-0300",
-            "country": "Chile",
-            "region": "Chile",
-            "language": "es",
-            "score_institutional": 5,
-            "score_elections": 1,
-            "score_international": 0,
-            "score_conflict": 1,
-            "score_policy": 2,
-            "score_ideology": 0,
-            "score_actor": 2,
-            "score_noise": 0,
-            "score_accident": 0,
-            "political_evidence": 11,
-            "primary_topic": "Instituciones y gobierno",
-            "secondary_topic": "Economía y políticas públicas",
-            "decision": "ACCEPT",
-            "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-007"
-          }
-        ],
-        "article_count": 1,
-        "unique_sources": 1,
-        "political_science_fit": {
-          "bonus": 9,
-          "labels": "Estado e instituciones",
-          "chile_utility": 59.2
+          "chile_utility": 56.8
         },
         "repeated_in_general_top5": false
       }
@@ -623,39 +628,35 @@
   "topics": [
     {
       "topic": "Instituciones y gobierno",
-      "event_count": 19,
-      "maximum_relevance": 57.3,
-      "leading_story": "La relevancia de los partidos árabes expande el discurso racista en Israel"
+      "event_count": 20,
+      "maximum_relevance": 68.9,
+      "leading_story": "El Supremo de Brasil avanza hacia la validación de una ley que beneficiaría a Bolsonaro"
+    },
+    {
+      "topic": "Elecciones y opinión pública",
+      "event_count": 3,
+      "maximum_relevance": 57.5,
+      "leading_story": "Parisi ante eventual carrera presidencial de Poduje: \"Si va por la derecha, se facilita nuestro horizonte\""
     },
     {
       "topic": "Conflictos y seguridad",
       "event_count": 2,
-      "maximum_relevance": 57.3,
+      "maximum_relevance": 52.3,
       "leading_story": "Los atentados en Colombia reviven el miedo a una escalada de la violencia"
     },
     {
       "topic": "Ideología y competencia política",
       "event_count": 4,
-      "maximum_relevance": 57,
+      "maximum_relevance": 52,
       "leading_story": "La extrema derecha se alimenta de las tesis marxistas de Gramsci en su camino hacia el poder en Alemania"
-    },
-    {
-      "topic": "Elecciones y opinión pública",
-      "event_count": 2,
-      "maximum_relevance": 53.9,
-      "leading_story": "Tensiones políticas marcan el primer acto público de María Corina Machado y Edmundo González"
     }
   ],
   "changes_since_yesterday": {
-    "status": "available",
-    "data": {
-      "entered_top5": ["PML-EVENT-016", "PML-EVENT-021", "PML-EVENT-022"],
-      "exited_top5": ["PML-EVENT-019", "PML-EVENT-010", "PML-EVENT-011"],
-      "retained_top5": ["PML-EVENT-020", "PML-EVENT-003"]
-    }
+    "status": "not_available",
+    "data": []
   },
   "sources": {
-    "representative_sources": ["EL PAÍS", "Cooperativa", "France 24"],
+    "representative_sources": ["France 24", "EL PAÍS", "Cooperativa"],
     "source_count": 3
   },
   "system": {
