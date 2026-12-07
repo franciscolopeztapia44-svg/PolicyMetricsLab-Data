@@ -3,10 +3,10 @@
     "product": "PML Morning Brief",
     "version": "0.2.4",
     "status": "validated",
-    "date": "2026-12-06",
-    "data_latest_timestamp": "2026-12-06T18:06:12-0300",
-    "data_age_hours": 5.3,
-    "generated_at": "2026-12-06T23:21:27-0300",
+    "date": "2026-12-07",
+    "data_latest_timestamp": "2026-12-07T06:38:48-0300",
+    "data_age_hours": 3.3,
+    "generated_at": "2026-12-07T09:54:16-0300",
     "timezone": "America/Santiago",
     "relevance_model": "PML Relevance Score v0.3.1",
     "selector_model": "PML Top Stories Selector v0.1",
@@ -16,23 +16,23 @@
   },
   "summary": {
     "headline": "Panorama Político Diario",
-    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 29 eventos políticos rankeados. El principal evento se concentra en América Latina y pertenece al eje de Instituciones y gobierno.",
-    "diversity": "La selección cubre 2 temas, 3 áreas geográficas y 3 tipos de evento político.",
+    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 31 eventos políticos rankeados. El principal evento se concentra en América Latina y pertenece al eje de Instituciones y gobierno.",
+    "diversity": "La selección cubre 2 temas, 2 áreas geográficas y 3 tipos de evento político.",
     "why_it_matters": null
   },
   "metrics": {
     "key_stories": 5,
-    "ranked_events": 29,
+    "ranked_events": 31,
     "topics": 2,
-    "geographies": 3,
+    "geographies": 2,
     "representative_sources": 3,
-    "average_top5_relevance": 60.6,
-    "maximum_relevance": 67.6
+    "average_top5_relevance": 59.2,
+    "maximum_relevance": 63.9
   },
   "top_stories": [
     {
       "position": 1,
-      "cluster_id": "PML-EVENT-016",
+      "cluster_id": "PML-EVENT-017",
       "title": "El Supremo de Brasil avanza hacia la validación de una ley que beneficiaría a Bolsonaro",
       "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261206-el-supremo-de-brasil-avanza-hacia-la-validaci%C3%B3n-de-una-ley-que-beneficiar%C3%ADa-a-bolsonaro",
       "representative_source": "France 24",
@@ -43,12 +43,12 @@
         "country": "Brasil / América Latina"
       },
       "relevance": {
-        "score": 67.6,
+        "score": 63.9,
         "level": "MEDIA-ALTA",
-        "editorial_utility": 67.6
+        "editorial_utility": 63.9
       },
       "selection": {
-        "reason": "PML 67.6",
+        "reason": "PML 63.9",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -107,29 +107,29 @@
           "secondary_topic": "Elecciones y opinión pública",
           "decision": "ACCEPT",
           "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-016"
+          "cluster_id": "PML-EVENT-017"
         }
       ]
     },
     {
       "position": 2,
-      "cluster_id": "PML-EVENT-007",
-      "title": "Parisi ante eventual carrera presidencial de Poduje: \"Si va por la derecha, se facilita nuestro horizonte\"",
-      "url": "https://www.cooperativa.cl/noticias/pais/politica/pdg/parisi-ante-eventual-carrera-presidencial-de-poduje-si-va-por-la/2026-12-06/150209.html",
-      "representative_source": "Cooperativa",
-      "topic": "Elecciones y opinión pública",
+      "cluster_id": "PML-EVENT-024",
+      "title": "La ONU se asoma al vértigo de la ingobernabilidad",
+      "url": "https://elpais.com/internacional/2026-12-07/la-onu-se-asoma-al-vertigo-de-la-ingobernabilidad.html",
+      "representative_source": "EL PAÍS",
+      "topic": "Conflictos y seguridad",
       "event_type": "GENERAL_POLITICAL_EVENT",
       "geography": {
-        "group": "Chile",
-        "country": "Chile"
+        "group": "No identificado",
+        "country": "No identificado / Internacional"
       },
       "relevance": {
-        "score": 56.2,
+        "score": 57.6,
         "level": "MEDIA",
-        "editorial_utility": 68.2
+        "editorial_utility": 65.6
       },
       "selection": {
-        "reason": "PML 56.2; fallback editorial controlado; aporta diversidad temática; aporta diversidad geográfica; nuevo tipo de evento",
+        "reason": "PML 57.6; fallback editorial controlado; aporta diversidad temática; nuevo tipo de evento",
         "tier": "FALLBACK",
         "strict_eligible": false,
         "selector": "PML Top Stories Selector v0.3"
@@ -137,21 +137,15 @@
       "coverage": {
         "article_count": 1,
         "source_count": 1,
-        "sources": "Cooperativa"
+        "sources": "EL PAÍS"
       },
-      "first_seen": "2026-12-06T15:02:09-0300",
-      "last_seen": "2026-12-06T15:02:09-0300",
-      "entities": [
-        "bachelet",
-        "boric"
-      ],
-      "event_terms": [
-        "eleccion",
-        "oposicion"
-      ],
+      "first_seen": "2026-12-07T01:45:01-0300",
+      "last_seen": "2026-12-07T01:45:01-0300",
+      "entities": "onu",
+      "event_terms": "guerra",
       "analysis": {
-        "summary": "La salida de Iván Poduje del Ministerio de Vivienda reabrió el debate sobre la carrera presidencial, especialmente ante las especulaciones de una candidatura independiente fuera de La Moneda; situación a la que el líder del Partido de la Gente (PDG), Franco Parisi, comienza a adelantarse también. El analista político Marco Moreno evaluó la posición con la que queda el exsecretario de Estado ante una eventual candidatura.",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Elecciones y opinión pública y la sitúa en Chile.",
+        "summary": "Estados Unidos impulsa la candidatura de la emiratí Nusseibeh, criticada por el papel de su país en la guerra de Sudán, frente a la costarricense Grynspan, la que ha recibido más apoyos en el Consejo de Seguridad",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Conflictos y seguridad y la sitúa en No identificado / Internacional.",
         "watch_next": [
           "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
           "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
@@ -161,38 +155,38 @@
       },
       "articles": [
         {
-          "source_id": "cooperativa_politica",
-          "source": "Cooperativa",
-          "title": "Parisi ante eventual carrera presidencial de Poduje: \"Si va por la derecha, se facilita nuestro horizonte\"",
-          "description": "La salida de Iván Poduje del Ministerio de Vivienda reabrió el debate sobre la carrera presidencial, especialmente ante las especulaciones de una candidatura independiente fuera de La Moneda; situación a la que el líder del Partido de la Gente (PDG), Franco Parisi, comienza a adelantarse también. El analista político Marco Moreno evaluó la posición con la que queda el exsecretario de Estado ante una eventual candidatura. Esto, en el marco que alcanzó un 37% de valoración positiva en la última encuesta CEP e incluso apareció entre los 10 nombres presidenciales del Panel Ciudadano UDD. \"Para proyectarse a una presidencial, el principal desafío es que ese reconocimiento por su trabajo en el Ministerio de Vivienda se traduzca en confianza para gobernar el país\" , señaló el experto. En ese sentido, explicó que \"una cosa es la evaluación que las personas hacen por el desempeño de alguien, y otra cosa es que vean en esa persona cualidades especiales para poder, por ejemplo, llevar adelante un desafío parlamentario o presidencial. La prueba electoral es llegar a gente que lo conozca más allá de su trabajo en Vivienda y que podría eventualmente confiar en él para conducir el país\". [Lea también] Aprobación de Kast cayó 13 puntos y llegó al 21%, según encuesta CEP Por lo anterior, el líder del PDG aseveró que \"las candidaturas presidenciales son de largo plazo, largo aliento, es mucho trabajo. Nosotros hemos hecho el trabajo largo, estamos bien posicionados , no significa que está la carrera corrida, vamos a seguir tratando de preocuparnos de la gente y no cometer errores, per o si Poduje va por la derecha, créame que se facilita nuestro horizonte \". En esta anticipada carrera presidencial, Parisi comenzó a mover sus fichas y busca capitalizar el descontento ciudadano, endureciendo el tono contra la conducción del Gobierno y apuntando a la clase media como eje de su campaña. De todas formas, el líder PDG reparó en que \" ser candidato presidencial desde lejos parece muy atractivo , muy sexy, por la preponderancia que toma, pero créeme que se pasa mal. Por lo menos es un trabajo bastante complejo y me alegro que él tenga el cariño de la gente, que se lo ganó, merecido, pero las candidaturas presidenciales son un poquito más dolorosas y costosas de lo que aparentan \". En la oposición, los nombres que destacan en los sondeos rumbo a la próxima carrera presidencial se encuentra la expresidenta Michelle Bachelet, el alcalde de Maipú, Tomás Vodanovic, y el exmandatario Gabriel Boric.",
-          "url": "https://www.cooperativa.cl/noticias/pais/politica/pdg/parisi-ante-eventual-carrera-presidencial-de-poduje-si-va-por-la/2026-12-06/150209.html",
-          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261206/imag/foto_0000000220261206150209.jpg",
-          "published_raw": "Sun, 06 Dec 2026 15:02:09 -0300",
-          "published_at": "2026-12-06T15:02:09-0300",
-          "country": "Chile",
-          "region": "Chile",
+          "source_id": "elpais_america",
+          "source": "EL PAÍS",
+          "title": "La ONU se asoma al vértigo de la ingobernabilidad",
+          "description": "Estados Unidos impulsa la candidatura de la emiratí Nusseibeh, criticada por el papel de su país en la guerra de Sudán, frente a la costarricense Grynspan, la que ha recibido más apoyos en el Consejo de Seguridad",
+          "url": "https://elpais.com/internacional/2026-12-07/la-onu-se-asoma-al-vertigo-de-la-ingobernabilidad.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/OVCMBJTGLZBUDGOMSI2R7C5CNI.jpg?auth=69accaa08fa48a5f2924b508c9fc974d8e99674d77c538bb33c292838c44fc7f",
+          "published_raw": "Mon, 07 Dec 2026 04:45:01 GMT",
+          "published_at": "2026-12-07T01:45:01-0300",
+          "country": "No identificado",
+          "region": "Internacional",
           "language": "es",
-          "score_institutional": 2,
-          "score_elections": 4,
-          "score_international": 0,
-          "score_conflict": 0,
-          "score_policy": 1,
-          "score_ideology": 1,
-          "score_actor": 4,
+          "score_institutional": 0,
+          "score_elections": 0,
+          "score_international": 1,
+          "score_conflict": 2,
+          "score_policy": 0,
+          "score_ideology": 0,
+          "score_actor": 0,
           "score_noise": 0,
           "score_accident": 0,
-          "political_evidence": 12,
-          "primary_topic": "Elecciones y opinión pública",
-          "secondary_topic": "Instituciones y gobierno",
+          "political_evidence": 3,
+          "primary_topic": "Conflictos y seguridad",
+          "secondary_topic": "Relaciones internacionales",
           "decision": "ACCEPT",
-          "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-007"
+          "filter_confidence": "medium",
+          "cluster_id": "PML-EVENT-024"
         }
       ]
     },
     {
       "position": 3,
-      "cluster_id": "PML-EVENT-015",
+      "cluster_id": "PML-EVENT-016",
       "title": "Adama Barrow es reelegido presidente de Gambia en unas reñidas elecciones",
       "url": "https://elpais.com/internacional/2026-12-06/adama-barrow-es-reelegido-presidente-de-gambia-en-unas-renidas-elecciones.html",
       "representative_source": "EL PAÍS",
@@ -203,12 +197,12 @@
         "country": "No identificado / Internacional"
       },
       "relevance": {
-        "score": 66.3,
-        "level": "MEDIA-ALTA",
-        "editorial_utility": 65.3
+        "score": 61.3,
+        "level": "MEDIA",
+        "editorial_utility": 60.3
       },
       "selection": {
-        "reason": "PML 66.3; nuevo tipo de evento",
+        "reason": "PML 61.3; nuevo tipo de evento",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -259,21 +253,21 @@
           "secondary_topic": "Elecciones y opinión pública",
           "decision": "ACCEPT",
           "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-015"
+          "cluster_id": "PML-EVENT-016"
         }
       ]
     },
     {
       "position": 4,
-      "cluster_id": "PML-EVENT-021",
-      "title": "Eisenkot anuncia un Gobierno en Israel para reemplazar a Netanyahu",
-      "url": "https://elpais.com/internacional/2026-12-06/eisenkot-anuncia-un-gobierno-en-israel-para-reemplazar-a-netanyahu.html",
-      "representative_source": "EL PAÍS",
+      "cluster_id": "PML-EVENT-004",
+      "title": "Tensión por agenda ACOT: Kast denuncia trabas y parlamentarios ven \"poco realista\" meta de Navidad",
+      "url": "https://www.cooperativa.cl/noticias/pais/politica/agenda-legislativa/tension-por-agenda-acot-kast-denuncia-trabas-y-parlamentarios-ven-poco/2026-12-07/011142.html",
+      "representative_source": "Cooperativa",
       "topic": "Instituciones y gobierno",
       "event_type": "GENERAL_POLITICAL_EVENT",
       "geography": {
-        "group": "Internacional",
-        "country": "No identificado / Internacional"
+        "group": "Chile",
+        "country": "Chile"
       },
       "relevance": {
         "score": 58.2,
@@ -289,15 +283,18 @@
       "coverage": {
         "article_count": 1,
         "source_count": 1,
-        "sources": "EL PAÍS"
+        "sources": "Cooperativa"
       },
-      "first_seen": "2026-12-06T18:06:12-0300",
-      "last_seen": "2026-12-06T18:06:12-0300",
-      "entities": "israel",
-      "event_terms": [],
+      "first_seen": "2026-12-07T01:11:42-0300",
+      "last_seen": "2026-12-07T01:11:42-0300",
+      "entities": [
+        "senado",
+        "congreso"
+      ],
+      "event_terms": "oposicion",
       "analysis": {
-        "summary": "El exjefe del Estado Mayor comunica al presidente, horas antes de concluir el plazo, la formación de un Ejecutivo en minoría “de emergencia”. Cuenta con el apoyo árabe para la investidura y buscará “ampliarlo desde una posición de estabilidad y fuerza”",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / Internacional.",
+        "summary": "El debate legislativo en materia de seguridad se tensó luego de que el Presidente José Antonio Kast emplazara a la Comisión de Constitución del Senado por presuntamente mantener estancados proyectos prioritarios sobre control migratorio y delincuencia . La controversia se instala a menos de un mes de que concluya el plazo establecido para Navidad , horizonte que el propio mandatario fijó en agosto pasado al presentar en cadena nacional la Agenda contra el Crimen Organizado y…",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
         "watch_next": [
           "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
           "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
@@ -307,45 +304,45 @@
       },
       "articles": [
         {
-          "source_id": "elpais_america",
-          "source": "EL PAÍS",
-          "title": "Eisenkot anuncia un Gobierno en Israel para reemplazar a Netanyahu",
-          "description": "El exjefe del Estado Mayor comunica al presidente, horas antes de concluir el plazo, la formación de un Ejecutivo en minoría “de emergencia”. Cuenta con el apoyo árabe para la investidura y buscará “ampliarlo desde una posición de estabilidad y fuerza”",
-          "url": "https://elpais.com/internacional/2026-12-06/eisenkot-anuncia-un-gobierno-en-israel-para-reemplazar-a-netanyahu.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/NV5UD65GSVCY5A36BWUI2EQ53A.jpg?auth=bfb4b0f37a1c45123128c288b4162cc139c01bf552664a038f60eca8718ebc97",
-          "published_raw": "Sun, 06 Dec 2026 21:06:12 GMT",
-          "published_at": "2026-12-06T18:06:12-0300",
-          "country": "No identificado",
-          "region": "Internacional",
+          "source_id": "cooperativa_politica",
+          "source": "Cooperativa",
+          "title": "Tensión por agenda ACOT: Kast denuncia trabas y parlamentarios ven \"poco realista\" meta de Navidad",
+          "description": "El debate legislativo en materia de seguridad se tensó luego de que el Presidente José Antonio Kast emplazara a la Comisión de Constitución del Senado por presuntamente mantener estancados proyectos prioritarios sobre control migratorio y delincuencia . La controversia se instala a menos de un mes de que concluya el plazo establecido para Navidad , horizonte que el propio mandatario fijó en agosto pasado al presentar en cadena nacional la Agenda contra el Crimen Organizado y el Terrorismo (ACOT) . Frente a la acusación de presunta \"obstrucción política\" emitida desde el Palacio de Gobierno, los parlamentarios de la Cámara Alta reaccionaron con reparos tanto a la conducción de la instancia como a la gestión del propio Ejecutivo . El senador del Partido por la Democracia (PPD) y expresidente de dicha comisión, Pedro Araya , advirtió que \" aquí hay que ver que hay culpas compartidas \", dado que, \"por una parte, el Gobierno tiene culpa en el retraso de la agenda ACOT porque no ha utilizado las herramientas constitucionales que tiene , como son por ejemplo la urgencia y poder tener una conversación con el Senado en orden a qué proyectos se van a despachar\". \"Pero también hay una culpa por parte del senador (Vlado) Mirosevic de no haber priorizado proyectos que son importantes en la agenda ACOT , como la reforma constitucional de seguridad pública o aquel que permite ampliar el plazo de detención de inmigrantes que se encuentran con orden de expulsión\", arremetió el legislador. En contraste con los cuestionamientos, la comisión presidida por Vlado Mirosevic elevó su promedio a dos sesiones por semana. (FOTO: ATON) El registro de sesiones bajo la conducción de Mirosevic Pese a este emplazamiento, los datos de funcionamiento reflejan que la actividad de la instancia legislativa aumentó desde que el senador Mirosevic asumió su presidencia en octubre. Desde esa fecha, el órgano ha llevado a cabo 14 sesiones , a las que se sumaron tres encuentros adicionales en la semana del 30 de noviembre. El ritmo contrasta con el periodo transcurrido entre el 11 de marzo y el 20 de octubre, cuando la comisión sesionó en 37 oportunidades . Si bien la comparación omite los recesos correspondientes a las semanas regionales, la mesa parlamentaria ha promediado dos sesiones por semana bajo la actual dirección . Advertencia de RN por inviabilidad del plazo Desde Renovación Nacional (RN), el senador Andrés Longton desestimó que la cantidad de sesiones sea el factor determinante para destrabar el paquete legislativo e hizo hincapié en que sacar adelante una quincena de iniciativas antes de fin de año resulta impracticable . \"Son 15 proyectos donde no tenemos la presidencia de la Comisión de Constitución. Acá no tiene que ver con el número de veces que se sesione, sino con la intensidad en que se sesione esas veces \", enfatizó el legislador, que recordó también que \"hubo una polémica\" con el cambio de presidencia en la instancia . Desde Renovación Nacional, el senador Andrés Longton descartó que los plazos autoimpuestos se alcancen a materializar. (FOTO: ATON) \"El senador Mirosevic está ahí de manera pasajera, por lo tanto, alguien que está de manera pasajera no tiene toda la autonomía para tomar decisiones en razón de las urgencias que el Presidente impone. No se va a cumplir la agenda ACOT porque estamos ya ad portas de terminar el año , porque la presidencia de la Comisión de Constitución está en manos de la oposición \", puntualizó. Finalmente, Longton advirtió \" que sacar esa cantidad de proyectos en poco tiempo no es un panorama realista y eso también hay que reconocerlo \". La tramitación de los proyectos de seguridad e inmigración se retomará el próximo lunes 14 de diciembre , una vez concluida la semana regional de trabajo territorial, fecha en la que el Congreso enfrentará el tramo final para definir el destino legislativo de la agenda ACOT.",
+          "url": "https://www.cooperativa.cl/noticias/pais/politica/agenda-legislativa/tension-por-agenda-acot-kast-denuncia-trabas-y-parlamentarios-ven-poco/2026-12-07/011142.html",
+          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261207/imag/foto_0000000420261207011142.jpg",
+          "published_raw": "Mon, 07 Dec 2026 01:11:42 -0300",
+          "published_at": "2026-12-07T01:11:42-0300",
+          "country": "Chile",
+          "region": "Chile",
           "language": "es",
-          "score_institutional": 2,
+          "score_institutional": 7,
           "score_elections": 0,
           "score_international": 0,
-          "score_conflict": 0,
+          "score_conflict": 3,
           "score_policy": 0,
           "score_ideology": 0,
-          "score_actor": 1,
+          "score_actor": 4,
           "score_noise": 0,
           "score_accident": 0,
-          "political_evidence": 3,
+          "political_evidence": 14,
           "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": null,
+          "secondary_topic": "Conflictos y seguridad",
           "decision": "ACCEPT",
-          "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-021"
+          "filter_confidence": "high",
+          "cluster_id": "PML-EVENT-004"
         }
       ]
     },
     {
       "position": 5,
       "cluster_id": "PML-EVENT-022",
-      "title": "Charles Schumer, el líder de los demócratas en el Senado de EE UU, anuncia su retirada en 2028",
-      "url": "https://elpais.com/us/2026-12-06/charles-schumer-el-lider-de-los-democratas-en-el-senado-de-ee-uu-anuncia-su-retirada-en-2028.html",
+      "title": "El PP exige a Sánchez conocer de antemano las decisiones que llevará en funciones al Consejo de Ministros",
+      "url": "https://elpais.com/espana/elecciones-generales/2026-12-07/el-pp-exige-a-sanchez-conocer-de-antemano-las-decisiones-que-llevara-en-funciones-al-consejo-de-ministros.html",
       "representative_source": "EL PAÍS",
       "topic": "Instituciones y gobierno",
       "event_type": "GENERAL_POLITICAL_EVENT",
       "geography": {
-        "group": "Chile",
+        "group": "No identificado",
         "country": "No identificado / Internacional"
       },
       "relevance": {
@@ -364,12 +361,12 @@
         "source_count": 1,
         "sources": "EL PAÍS"
       },
-      "first_seen": "2026-12-06T14:02:50-0300",
-      "last_seen": "2026-12-06T14:02:50-0300",
-      "entities": "senado",
+      "first_seen": "2026-12-07T06:38:48-0300",
+      "last_seen": "2026-12-07T06:38:48-0300",
+      "entities": [],
       "event_terms": [],
       "analysis": {
-        "summary": "El veterano senador, de 76 años y uno de los hombres más influyentes en la política nacional, acaba de renovar su mandato al frente del grupo político, pese a crecientes llamamientos de las bases para una renovación en las altas esferas del partido",
+        "summary": "El documento que los populares han trasladado a La Moncloa incluye peticiones de información junto con exigencias que limitan el margen de maniobra que concede la ley al Ejecutivo, como la concesión de indultos",
         "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / Internacional.",
         "watch_next": [
           "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
@@ -382,22 +379,22 @@
         {
           "source_id": "elpais_america",
           "source": "EL PAÍS",
-          "title": "Charles Schumer, el líder de los demócratas en el Senado de EE UU, anuncia su retirada en 2028",
-          "description": "El veterano senador, de 76 años y uno de los hombres más influyentes en la política nacional, acaba de renovar su mandato al frente del grupo político, pese a crecientes llamamientos de las bases para una renovación en las altas esferas del partido",
-          "url": "https://elpais.com/us/2026-12-06/charles-schumer-el-lider-de-los-democratas-en-el-senado-de-ee-uu-anuncia-su-retirada-en-2028.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/II7Q5NSV4VKNPE2HZ6LK5T4JJM.jpg?auth=5385c828c642b8dc4d737a201b4fade1fd2b2c28273ead3993cf48db5ed61bd8",
-          "published_raw": "Sun, 06 Dec 2026 17:02:50 GMT",
-          "published_at": "2026-12-06T14:02:50-0300",
+          "title": "El PP exige a Sánchez conocer de antemano las decisiones que llevará en funciones al Consejo de Ministros",
+          "description": "El documento que los populares han trasladado a La Moncloa incluye peticiones de información junto con exigencias que limitan el margen de maniobra que concede la ley al Ejecutivo, como la concesión de indultos",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-07/el-pp-exige-a-sanchez-conocer-de-antemano-las-decisiones-que-llevara-en-funciones-al-consejo-de-ministros.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/YT43PRWWSJCCJA3HUAMJU27FMA.jpg?auth=306eaeb83daa8c5a1d06d0c48d1aabee2cf9ab72822c700adf21b1285902f15a",
+          "published_raw": "Mon, 07 Dec 2026 09:38:48 GMT",
+          "published_at": "2026-12-07T06:38:48-0300",
           "country": "No identificado",
           "region": "Internacional",
           "language": "es",
-          "score_institutional": 1,
+          "score_institutional": 2,
           "score_elections": 0,
           "score_international": 0,
           "score_conflict": 0,
           "score_policy": 0,
           "score_ideology": 0,
-          "score_actor": 2,
+          "score_actor": 1,
           "score_noise": 0,
           "score_accident": 0,
           "political_evidence": 3,
@@ -418,7 +415,76 @@
     "stories": [
       {
         "position": 1,
-        "cluster_id": "PML-EVENT-009",
+        "cluster_id": "PML-EVENT-008",
+        "title": "Parisi ante eventual carrera presidencial de Poduje: \"Si va por la derecha, se facilita nuestro horizonte\"",
+        "topic": "Elecciones y opinión pública",
+        "event_type": "GENERAL_POLITICAL_EVENT",
+        "representative_source": "Cooperativa",
+        "url": "https://www.cooperativa.cl/noticias/pais/politica/pdg/parisi-ante-eventual-carrera-presidencial-de-poduje-si-va-por-la/2026-12-06/150209.html",
+        "geography": {
+          "country": "Chile",
+          "region": "Chile"
+        },
+        "relevance": {
+          "score": 52.5,
+          "level": "MEDIA",
+          "components": {
+            "political_impact": 51,
+            "freshness": 80,
+            "source_count": 30,
+            "geographic_scope": 40,
+            "continuity": 52
+          }
+        },
+        "coverage": {
+          "article_count": 1,
+          "source_count": 1,
+          "sources": "Cooperativa"
+        },
+        "first_seen": "2026-12-06T15:02:09-0300",
+        "last_seen": "2026-12-06T15:02:09-0300",
+        "articles": [
+          {
+            "source_id": "cooperativa_politica",
+            "source": "Cooperativa",
+            "title": "Parisi ante eventual carrera presidencial de Poduje: \"Si va por la derecha, se facilita nuestro horizonte\"",
+            "description": "La salida de Iván Poduje del Ministerio de Vivienda reabrió el debate sobre la carrera presidencial, especialmente ante las especulaciones de una candidatura independiente fuera de La Moneda; situación a la que el líder del Partido de la Gente (PDG), Franco Parisi, comienza a adelantarse también. El analista político Marco Moreno evaluó la posición con la que queda el exsecretario de Estado ante una eventual candidatura. Esto, en el marco que alcanzó un 37% de valoración positiva en la última encuesta CEP e incluso apareció entre los 10 nombres presidenciales del Panel Ciudadano UDD. \"Para proyectarse a una presidencial, el principal desafío es que ese reconocimiento por su trabajo en el Ministerio de Vivienda se traduzca en confianza para gobernar el país\" , señaló el experto. En ese sentido, explicó que \"una cosa es la evaluación que las personas hacen por el desempeño de alguien, y otra cosa es que vean en esa persona cualidades especiales para poder, por ejemplo, llevar adelante un desafío parlamentario o presidencial. La prueba electoral es llegar a gente que lo conozca más allá de su trabajo en Vivienda y que podría eventualmente confiar en él para conducir el país\". [Lea también] Aprobación de Kast cayó 13 puntos y llegó al 21%, según encuesta CEP Por lo anterior, el líder del PDG aseveró que \"las candidaturas presidenciales son de largo plazo, largo aliento, es mucho trabajo. Nosotros hemos hecho el trabajo largo, estamos bien posicionados , no significa que está la carrera corrida, vamos a seguir tratando de preocuparnos de la gente y no cometer errores, per o si Poduje va por la derecha, créame que se facilita nuestro horizonte \". En esta anticipada carrera presidencial, Parisi comenzó a mover sus fichas y busca capitalizar el descontento ciudadano, endureciendo el tono contra la conducción del Gobierno y apuntando a la clase media como eje de su campaña. De todas formas, el líder PDG reparó en que \" ser candidato presidencial desde lejos parece muy atractivo , muy sexy, por la preponderancia que toma, pero créeme que se pasa mal. Por lo menos es un trabajo bastante complejo y me alegro que él tenga el cariño de la gente, que se lo ganó, merecido, pero las candidaturas presidenciales son un poquito más dolorosas y costosas de lo que aparentan \". En la oposición, los nombres que destacan en los sondeos rumbo a la próxima carrera presidencial se encuentra la expresidenta Michelle Bachelet, el alcalde de Maipú, Tomás Vodanovic, y el exmandatario Gabriel Boric.",
+            "url": "https://www.cooperativa.cl/noticias/pais/politica/pdg/parisi-ante-eventual-carrera-presidencial-de-poduje-si-va-por-la/2026-12-06/150209.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261206/imag/foto_0000000220261206150209.jpg",
+            "published_raw": "Sun, 06 Dec 2026 15:02:09 -0300",
+            "published_at": "2026-12-06T15:02:09-0300",
+            "country": "Chile",
+            "region": "Chile",
+            "language": "es",
+            "score_institutional": 2,
+            "score_elections": 4,
+            "score_international": 0,
+            "score_conflict": 0,
+            "score_policy": 1,
+            "score_ideology": 1,
+            "score_actor": 4,
+            "score_noise": 0,
+            "score_accident": 0,
+            "political_evidence": 12,
+            "primary_topic": "Elecciones y opinión pública",
+            "secondary_topic": "Instituciones y gobierno",
+            "decision": "ACCEPT",
+            "filter_confidence": "high",
+            "cluster_id": "PML-EVENT-008"
+          }
+        ],
+        "article_count": 1,
+        "unique_sources": 1,
+        "political_science_fit": {
+          "bonus": 10,
+          "labels": "Elecciones y opinión pública",
+          "chile_utility": 62.5
+        },
+        "repeated_in_general_top5": false
+      },
+      {
+        "position": 2,
+        "cluster_id": "PML-EVENT-010",
         "title": "\"Falta una conversación\": Araya advirtió quiebre legislativo entre el PPD y el PS por caso Firmas",
         "topic": "Instituciones y gobierno",
         "event_type": "POLITICAL_STATEMENT",
@@ -429,11 +495,11 @@
           "region": "Chile"
         },
         "relevance": {
-          "score": 54.4,
-          "level": "MEDIA",
+          "score": 49.4,
+          "level": "BAJA",
           "components": {
             "political_impact": 48,
-            "freshness": 100,
+            "freshness": 80,
             "source_count": 30,
             "geographic_scope": 40,
             "continuity": 30
@@ -473,7 +539,7 @@
             "secondary_topic": "Ideología y competencia política",
             "decision": "ACCEPT",
             "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-009"
+            "cluster_id": "PML-EVENT-010"
           }
         ],
         "article_count": 1,
@@ -481,12 +547,12 @@
         "political_science_fit": {
           "bonus": 9,
           "labels": "Estado e instituciones",
-          "chile_utility": 63.4
+          "chile_utility": 58.4
         },
         "repeated_in_general_top5": false
       },
       {
-        "position": 2,
+        "position": 3,
         "cluster_id": "PML-EVENT-003",
         "title": "Vlado Mirosevic: El Gobierno ataca a la oposición para no hacerse responsable de sus malos resultados",
         "topic": "Instituciones y gobierno",
@@ -553,75 +619,6 @@
           "chile_utility": 57.7
         },
         "repeated_in_general_top5": false
-      },
-      {
-        "position": 3,
-        "cluster_id": "PML-EVENT-013",
-        "title": "Diputadas exigen urgencia al proyecto \"Rueda Segura\" ante aumento de robos de neumáticos",
-        "topic": "Instituciones y gobierno",
-        "event_type": "GENERAL_POLITICAL_EVENT",
-        "representative_source": "Cooperativa",
-        "url": "https://www.cooperativa.cl/noticias/pais/politica/camara-baja/diputadas-exigen-urgencia-al-proyecto-rueda-segura-ante-aumento-de/2026-12-05/180929.html",
-        "geography": {
-          "country": "Chile",
-          "region": "Chile"
-        },
-        "relevance": {
-          "score": 47.8,
-          "level": "BAJA",
-          "components": {
-            "political_impact": 50,
-            "freshness": 72,
-            "source_count": 30,
-            "geographic_scope": 40,
-            "continuity": 28
-          }
-        },
-        "coverage": {
-          "article_count": 1,
-          "source_count": 1,
-          "sources": "Cooperativa"
-        },
-        "first_seen": "2026-12-05T18:09:29-0300",
-        "last_seen": "2026-12-05T18:09:29-0300",
-        "articles": [
-          {
-            "source_id": "cooperativa_politica",
-            "source": "Cooperativa",
-            "title": "Diputadas exigen urgencia al proyecto \"Rueda Segura\" ante aumento de robos de neumáticos",
-            "description": "Las diputadas Macarena Santelices (independiente-UDI) y Catalina Del Real (Republicana) solicitaron al Gobierno otorgar urgencia legislativa al proyecto \"Rueda Segura\" , que busca combatir el robo de neumáticos mediante un registro obligatorio de compraventa de ruedas usadas. El llamado surge tras nuevos casos de este delito en la Región Metropolitana, entre ellos la detención de cuatro personas en La Granja , vinculadas a la sustracción y receptación de ruedas que eran ofrecidas a través de Facebook Marketplace. Al respecto, Santelices destacó que \"es fundamental poder avanzar en un registro en torno a los neumáticos usados para poder fiscalizar y desarticular a estas verdaderas bandas en torno al robo de neumáticos \". Por su parte, Del Real explicó que \"buscamos establecer un registro obligatorio de compra y venta de ruedas usadas para facilitar la fiscalización y sancionar a quienes lucran con este delito\". La iniciativa, que actualmente se encuentra en la Comisión de Obras Públicas, Transportes y Telecomunicaciones de la Cámara de Diputados , propone que quienes comercializan habitualmente ruedas usadas deban registrar sus operaciones, identificando a compradores, vendedores y la procedencia declarada de las especies. Estos antecedentes deberán conservarse durante al menos un año y estar disponibles para Carabineros, la PDI y el Ministerio Público, con el objetivo de facilitar la persecución del delito de receptación.",
-            "url": "https://www.cooperativa.cl/noticias/pais/politica/camara-baja/diputadas-exigen-urgencia-al-proyecto-rueda-segura-ante-aumento-de/2026-12-05/180929.html",
-            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261205/imag/foto_0000000220261205180929.jpg",
-            "published_raw": "Sat, 05 Dec 2026 18:09:29 -0300",
-            "published_at": "2026-12-05T18:09:29-0300",
-            "country": "Chile",
-            "region": "Chile",
-            "language": "es",
-            "score_institutional": 4,
-            "score_elections": 0,
-            "score_international": 0,
-            "score_conflict": 0,
-            "score_policy": 0,
-            "score_ideology": 0,
-            "score_actor": 1,
-            "score_noise": 0,
-            "score_accident": 0,
-            "political_evidence": 5,
-            "primary_topic": "Instituciones y gobierno",
-            "secondary_topic": null,
-            "decision": "ACCEPT",
-            "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-013"
-          }
-        ],
-        "article_count": 1,
-        "unique_sources": 1,
-        "political_science_fit": {
-          "bonus": 9,
-          "labels": "Estado e instituciones",
-          "chile_utility": 56.8
-        },
-        "repeated_in_general_top5": false
       }
     ]
   },
@@ -629,31 +626,35 @@
     {
       "topic": "Instituciones y gobierno",
       "event_count": 20,
-      "maximum_relevance": 67.6,
+      "maximum_relevance": 63.9,
       "leading_story": "El Supremo de Brasil avanza hacia la validación de una ley que beneficiaría a Bolsonaro"
+    },
+    {
+      "topic": "Conflictos y seguridad",
+      "event_count": 3,
+      "maximum_relevance": 57.6,
+      "leading_story": "La ONU se asoma al vértigo de la ingobernabilidad"
+    },
+    {
+      "topic": "Ideología y competencia política",
+      "event_count": 5,
+      "maximum_relevance": 53.8,
+      "leading_story": "Feijóo presiona a Abascal para formar una coalición mientras Vox guarda sus cartas"
     },
     {
       "topic": "Elecciones y opinión pública",
       "event_count": 3,
-      "maximum_relevance": 56.2,
+      "maximum_relevance": 52.5,
       "leading_story": "Parisi ante eventual carrera presidencial de Poduje: \"Si va por la derecha, se facilita nuestro horizonte\""
-    },
-    {
-      "topic": "Conflictos y seguridad",
-      "event_count": 2,
-      "maximum_relevance": 52.3,
-      "leading_story": "Los atentados en Colombia reviven el miedo a una escalada de la violencia"
-    },
-    {
-      "topic": "Ideología y competencia política",
-      "event_count": 4,
-      "maximum_relevance": 52,
-      "leading_story": "La extrema derecha se alimenta de las tesis marxistas de Gramsci en su camino hacia el poder en Alemania"
     }
   ],
   "changes_since_yesterday": {
-    "status": "not_available",
-    "data": []
+    "status": "available",
+    "data": {
+      "entered_top5": ["PML-EVENT-017", "PML-EVENT-024", "PML-EVENT-004"],
+      "exited_top5": ["PML-EVENT-007", "PML-EVENT-015", "PML-EVENT-021"],
+      "retained_top5": ["PML-EVENT-016", "PML-EVENT-022"]
+    }
   },
   "sources": {
     "representative_sources": ["France 24", "EL PAÍS", "Cooperativa"],
