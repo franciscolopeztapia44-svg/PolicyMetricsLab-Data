@@ -3,10 +3,10 @@
     "product": "PML Morning Brief",
     "version": "0.2.4",
     "status": "validated",
-    "date": "2026-12-07",
-    "data_latest_timestamp": "2026-12-07T22:11:09-0300",
-    "data_age_hours": 2.9,
-    "generated_at": "2026-12-08T01:06:09-0300",
+    "date": "2026-12-08",
+    "data_latest_timestamp": "2026-12-08T14:16:44-0300",
+    "data_age_hours": 0.6,
+    "generated_at": "2026-12-08T14:54:16-0300",
     "timezone": "America/Santiago",
     "relevance_model": "PML Relevance Score v0.3.1",
     "selector_model": "PML Top Stories Selector v0.1",
@@ -16,39 +16,39 @@
   },
   "summary": {
     "headline": "Panorama Político Diario",
-    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 29 eventos políticos rankeados. El principal evento se concentra en No identificado y pertenece al eje de Instituciones y gobierno.",
-    "diversity": "La selección cubre 2 temas, 2 áreas geográficas y 3 tipos de evento político.",
+    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 27 eventos políticos rankeados. El principal evento se concentra en Chile y pertenece al eje de Instituciones y gobierno.",
+    "diversity": "La selección cubre 2 temas, 3 áreas geográficas y 3 tipos de evento político.",
     "why_it_matters": null
   },
   "metrics": {
     "key_stories": 5,
-    "ranked_events": 29,
+    "ranked_events": 27,
     "topics": 2,
-    "geographies": 2,
-    "representative_sources": 2,
-    "average_top5_relevance": 56.8,
-    "maximum_relevance": 62.9
+    "geographies": 3,
+    "representative_sources": 3,
+    "average_top5_relevance": 54.7,
+    "maximum_relevance": 58.4
   },
   "top_stories": [
     {
       "position": 1,
-      "cluster_id": "PML-EVENT-022",
-      "title": "El Parlamento Europeo respalda por amplia mayoría el nombramiento de Hernández de Cos como presidente del BCE",
-      "url": "https://elpais.com/economia/2026-12-07/el-parlamento-europeo-respalda-por-amplia-mayoria-el-nombramiento-de-hernandez-de-cos-como-presidente-del-bce.html",
-      "representative_source": "EL PAÍS",
+      "cluster_id": "PML-EVENT-002",
+      "title": "\"Absolutamente descartado\" que libertarios entren al Gobierno, dijo Kaiser tras cita con Kast",
+      "url": "https://www.cooperativa.cl/noticias/pais/politica/absolutamente-descartado-que-libertarios-entren-al-gobierno-dijo/2026-12-08/114215.html",
+      "representative_source": "Cooperativa",
       "topic": "Instituciones y gobierno",
-      "event_type": "INSTITUTIONAL_DECISION",
+      "event_type": "POLITICAL_STATEMENT",
       "geography": {
-        "group": "No identificado",
-        "country": "No identificado / Internacional"
+        "group": "Chile",
+        "country": "Chile"
       },
       "relevance": {
-        "score": 62.9,
-        "level": "MEDIA-ALTA",
-        "editorial_utility": 62.9
+        "score": 58.4,
+        "level": "MEDIA",
+        "editorial_utility": 58.4
       },
       "selection": {
-        "reason": "PML 62.9",
+        "reason": "PML 58.4",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -56,72 +56,72 @@
       "coverage": {
         "article_count": 1,
         "source_count": 1,
-        "sources": "EL PAÍS"
+        "sources": "Cooperativa"
       },
-      "first_seen": "2026-12-07T15:28:17-0300",
-      "last_seen": "2026-12-07T15:28:17-0300",
+      "first_seen": "2026-12-08T11:42:15-0300",
+      "last_seen": "2026-12-08T11:42:15-0300",
       "entities": [],
-      "event_terms": [],
+      "event_terms": "oposicion",
       "analysis": {
-        "summary": "El exgobernador del Banco de España ha recibido un voto mayoritario en la Comisión de Economía de la Eurocámara",
-        "why_it_matters": "Es relevante porque involucra una decisión institucional que puede modificar reglas, prioridades o el desarrollo de la agenda pública. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / Internacional.",
+        "summary": "El diputado Johannes Kaiser, presidente del Partido Nacional Libertario (PNL) , se reunió el lunes a solas con el Presidente José Antonio Kast en La Moneda, donde abordaron las diferencias entre la colectividad y el Ejecutivo , y conversaron sobre los motivos detrás de la polémica remoción de Iván Poduje del Ministerio de Vivienda .",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
         "watch_next": [
-          "Las siguientes etapas formales de la decisión y su implementación por las instituciones involucradas.",
-          "Nuevas resoluciones, actos administrativos o pronunciamientos oficiales vinculados al proceso.",
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
+          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
+          null
         ],
         "status": "ready"
       },
       "articles": [
         {
-          "source_id": "elpais_america",
-          "source": "EL PAÍS",
-          "title": "El Parlamento Europeo respalda por amplia mayoría el nombramiento de Hernández de Cos como presidente del BCE",
-          "description": "El exgobernador del Banco de España ha recibido un voto mayoritario en la Comisión de Economía de la Eurocámara",
-          "url": "https://elpais.com/economia/2026-12-07/el-parlamento-europeo-respalda-por-amplia-mayoria-el-nombramiento-de-hernandez-de-cos-como-presidente-del-bce.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/LHT33PIMTREIREFOWE5T6675XI.jpg?auth=06def1b08163d9828e801ed280c3c4cb92c131087ab0ed4701d364f292cef5cc",
-          "published_raw": "Mon, 07 Dec 2026 18:28:17 GMT",
-          "published_at": "2026-12-07T15:28:17-0300",
-          "country": "No identificado",
-          "region": "Internacional",
+          "source_id": "cooperativa_politica",
+          "source": "Cooperativa",
+          "title": "\"Absolutamente descartado\" que libertarios entren al Gobierno, dijo Kaiser tras cita con Kast",
+          "description": "El diputado Johannes Kaiser, presidente del Partido Nacional Libertario (PNL) , se reunió el lunes a solas con el Presidente José Antonio Kast en La Moneda, donde abordaron las diferencias entre la colectividad y el Ejecutivo , y conversaron sobre los motivos detrás de la polémica remoción de Iván Poduje del Ministerio de Vivienda . Según publicó La Tercera , el encuentro se extendió por casi dos horas, a puertas cerradas, y a la salida Kaiser explicó: \" Conversamos de distintos tópicos, algunos más personales, algunos de interés general, esencialmente desempleo, seguridad y cuál es tanto nuestro interés como el PNL en ciertas iniciativas que se están avanzando, como el propio Ejecutivo. \"Fue una conversación muy grata y que espero sea productiva\", señaló el excandidato presidencial. Esta tarde me reuní con el Presidente del Partido Nacional Libertario, Johannes Kaiser, para conversar sobre diversas materias y los desafíos que tenemos como país. Agradezco el apoyo del PNL a muchos proyectos que hemos impulsado como Gobierno en la búsqueda de más orden y desarrollo para el país. — José Antonio Kast Rist (@PresidenteKast) December 7, 2026 Tras conversar con el Mandatario sobre la polémica salida de Poduje, el timonel libertario aseguró no tener \"la impresión de que le hayan hecho la cama al Presidente\". Diferencias por la hormonización de menores Kaiser también se refirió a los roces de su partido con la ministra de Salud, May Chomali, respecto al debate sobre la hormonización en menores de edad, que derivó en amenazas del PNL con una acusación constitucional luego del rechazo de una indicación que buscaba prohibir el financiamiento público de estos procedimientos . Ante la arremetida libertaria, la titular del Minsal optó por apresurar los cambios que su cartera preparaba para el Programa de Acompañamiento a la Identidad de Género (PAIG) , que busca brindar apoyo psicológico y social a niños, niñas y adolescentes trans y de género diverso. Tras sostener una reunión, desde el PNL señalaron que Chomali tiene hasta el 31 de diciembre para terminar con la hormonización de menores. [Lea también]   May Chomali negó \"compromiso\" con libertarios sobre terapias hormonales: No sé de dónde sale la AC Kaiser afirmó que esta situación fue abordada con el Presidente y reiteró la fecha impuesta por su partido: \"Hasta el día 31, tiene todavía la ministra tiempo, que se asignó ella misma, para tomar ciertas decisiones en materia de directiva del programa de salud trans\" , detalló. Al ser consultado sobre la insistencia de los libertarios para que el Mandatario otorgue indultos a exuniformados condenados por hechos ocurridos en el marco del 18-O, el parlamentario sostuvo que aún \"no ha habido señales\" en esa materia. Kaiser descarta llegada del PNL al Gabinete Finalmente, el timonel libertario afirmó que quedó \"absolutamente descartado\" que su partido integre alguno de los ministerios en el próximo cambio de Gabinete . La tienda que lidera mantiene su postura de ser una \"oposición amistosa\" que pueda marcar diferencias con el Gobierno en ciertas materias, aunque remarcaron que el oficialismo y el propio Ejecutivo han entrado en una actitud \"poco amistosa\" al momento de discutir ciertas iniciativas legales.",
+          "url": "https://www.cooperativa.cl/noticias/pais/politica/absolutamente-descartado-que-libertarios-entren-al-gobierno-dijo/2026-12-08/114215.html",
+          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261208/imag/foto_0000000220261208114215.jpg",
+          "published_raw": "Tue, 08 Dec 2026 11:42:15 -0300",
+          "published_at": "2026-12-08T11:42:15-0300",
+          "country": "Chile",
+          "region": "Chile",
           "language": "es",
-          "score_institutional": 2,
+          "score_institutional": 6,
           "score_elections": 0,
           "score_international": 0,
-          "score_conflict": 0,
-          "score_policy": 0,
+          "score_conflict": 1,
+          "score_policy": 3,
           "score_ideology": 0,
-          "score_actor": 1,
+          "score_actor": 5,
           "score_noise": 0,
           "score_accident": 0,
-          "political_evidence": 3,
+          "political_evidence": 15,
           "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": null,
+          "secondary_topic": "Economía y políticas públicas",
           "decision": "ACCEPT",
-          "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-022"
+          "filter_confidence": "high",
+          "cluster_id": "PML-EVENT-002"
         }
       ]
     },
     {
       "position": 2,
-      "cluster_id": "PML-EVENT-021",
-      "title": "El Departamento de Estado de EE UU fue blanco de un ciberataque hace dos semanas",
-      "url": "https://elpais.com/us/2026-12-08/el-departamento-de-estado-de-ee-uu-fue-blanco-de-un-ciberataque-hace-dos-semanas.html",
+      "cluster_id": "PML-EVENT-013",
+      "title": "La extrema derecha llega al poder en Alemania por primera vez desde 1945 al obtener AfD la presidencia de Sajonia-Anhalt",
+      "url": "https://elpais.com/internacional/2026-12-08/la-extrema-derecha-alemana-pierde-la-primera-votacion-en-el-parlamento-para-elegir-al-presidente-de-sajonia-anhalt.html",
       "representative_source": "EL PAÍS",
-      "topic": "Economía y políticas públicas",
+      "topic": "Ideología y competencia política",
       "event_type": "GENERAL_POLITICAL_EVENT",
       "geography": {
-        "group": "No identificado",
+        "group": "Internacional",
         "country": "No identificado / Internacional"
       },
       "relevance": {
-        "score": 54.8,
+        "score": 55.8,
         "level": "MEDIA",
-        "editorial_utility": 62.8
+        "editorial_utility": 67.8
       },
       "selection": {
-        "reason": "PML 54.8; fallback editorial controlado; aporta diversidad temática; nuevo tipo de evento",
+        "reason": "PML 55.8; fallback editorial controlado; aporta diversidad temática; aporta diversidad geográfica; nuevo tipo de evento",
         "tier": "FALLBACK",
         "strict_eligible": false,
         "selector": "PML Top Stories Selector v0.3"
@@ -131,13 +131,16 @@
         "source_count": 1,
         "sources": "EL PAÍS"
       },
-      "first_seen": "2026-12-07T22:11:09-0300",
-      "last_seen": "2026-12-07T22:11:09-0300",
-      "entities": [],
+      "first_seen": "2026-12-08T11:15:42-0300",
+      "last_seen": "2026-12-08T11:15:42-0300",
+      "entities": [
+        "alemania",
+        "siegmund"
+      ],
       "event_terms": [],
       "analysis": {
-        "summary": "Según medios nacionales, la agencia tuvo que desactivar un sistema para efectuar pagos destinados a vivienda, transporte, educación y nóminas para diplomáticos y empleados",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Economía y políticas públicas y la sitúa en No identificado / Internacional.",
+        "summary": "El candidato radical Ulrich Siegmund formará gobierno en ese ‘land’, al fallar el cordón sanitario del resto de los partidos",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Ideología y competencia política y la sitúa en No identificado / Internacional.",
         "watch_next": [
           "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
           "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
@@ -149,36 +152,36 @@
         {
           "source_id": "elpais_america",
           "source": "EL PAÍS",
-          "title": "El Departamento de Estado de EE UU fue blanco de un ciberataque hace dos semanas",
-          "description": "Según medios nacionales, la agencia tuvo que desactivar un sistema para efectuar pagos destinados a vivienda, transporte, educación y nóminas para diplomáticos y empleados",
-          "url": "https://elpais.com/us/2026-12-08/el-departamento-de-estado-de-ee-uu-fue-blanco-de-un-ciberataque-hace-dos-semanas.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/JM4NFG44TBPQXBJAVK4YVHGUAE.jpg?auth=a0502f5205e2bea0d9b581ce845eec452d8104cc2ef110e1d6dfbc01098fb155",
-          "published_raw": "Tue, 08 Dec 2026 01:11:09 GMT",
-          "published_at": "2026-12-07T22:11:09-0300",
+          "title": "La extrema derecha llega al poder en Alemania por primera vez desde 1945 al obtener AfD la presidencia de Sajonia-Anhalt",
+          "description": "El candidato radical Ulrich Siegmund formará gobierno en ese ‘land’, al fallar el cordón sanitario del resto de los partidos",
+          "url": "https://elpais.com/internacional/2026-12-08/la-extrema-derecha-alemana-pierde-la-primera-votacion-en-el-parlamento-para-elegir-al-presidente-de-sajonia-anhalt.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/GPUWRIDRY5AI3GHJF4VVVPPWLE.jpg?auth=6951da6dfe4a3b7625c1162e553fff592597397a06da482622e0a0ce3bec8b1a",
+          "published_raw": "Tue, 08 Dec 2026 14:15:42 GMT",
+          "published_at": "2026-12-08T11:15:42-0300",
           "country": "No identificado",
           "region": "Internacional",
           "language": "es",
-          "score_institutional": 0,
-          "score_elections": 0,
-          "score_international": 1,
+          "score_institutional": 1,
+          "score_elections": 1,
+          "score_international": 0,
           "score_conflict": 0,
-          "score_policy": 2,
-          "score_ideology": 0,
-          "score_actor": 0,
+          "score_policy": 0,
+          "score_ideology": 2,
+          "score_actor": 1,
           "score_noise": 0,
           "score_accident": 0,
-          "political_evidence": 3,
-          "primary_topic": "Economía y políticas públicas",
-          "secondary_topic": "Relaciones internacionales",
+          "political_evidence": 5,
+          "primary_topic": "Ideología y competencia política",
+          "secondary_topic": "Instituciones y gobierno",
           "decision": "ACCEPT",
-          "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-021"
+          "filter_confidence": "high",
+          "cluster_id": "PML-EVENT-013"
         }
       ]
     },
     {
       "position": 3,
-      "cluster_id": "PML-EVENT-017",
+      "cluster_id": "PML-EVENT-016",
       "title": "El Supremo de Brasil avanza hacia la validación de una ley que beneficiaría a Bolsonaro",
       "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261206-el-supremo-de-brasil-avanza-hacia-la-validaci%C3%B3n-de-una-ley-que-beneficiar%C3%ADa-a-bolsonaro",
       "representative_source": "France 24",
@@ -189,12 +192,12 @@
         "country": "Brasil / América Latina"
       },
       "relevance": {
-        "score": 56.9,
-        "level": "MEDIA",
-        "editorial_utility": 56.9
+        "score": 50.1,
+        "level": "BAJA",
+        "editorial_utility": 53.1
       },
       "selection": {
-        "reason": "PML 56.9; aporta diversidad geográfica",
+        "reason": "PML 50.1; aporta diversidad geográfica; nuevo tipo de evento",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -253,102 +256,29 @@
           "secondary_topic": "Elecciones y opinión pública",
           "decision": "ACCEPT",
           "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-017"
-        }
-      ]
-    },
-    {
-      "position": 4,
-      "cluster_id": "PML-EVENT-016",
-      "title": "Adama Barrow es reelegido presidente de Gambia en unas reñidas elecciones",
-      "url": "https://elpais.com/internacional/2026-12-06/adama-barrow-es-reelegido-presidente-de-gambia-en-unas-renidas-elecciones.html",
-      "representative_source": "EL PAÍS",
-      "topic": "Instituciones y gobierno",
-      "event_type": "ELECTORAL_EVENT",
-      "geography": {
-        "group": "No identificado",
-        "country": "No identificado / Internacional"
-      },
-      "relevance": {
-        "score": 54.3,
-        "level": "MEDIA",
-        "editorial_utility": 50.3
-      },
-      "selection": {
-        "reason": "PML 54.3; diversidad relajada para completar el brief; nuevo tipo de evento",
-        "tier": "STRICT",
-        "strict_eligible": true,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "EL PAÍS"
-      },
-      "first_seen": "2026-12-06T15:27:46-0300",
-      "last_seen": "2026-12-06T15:27:46-0300",
-      "entities": [],
-      "event_terms": "oposicion",
-      "analysis": {
-        "summary": "El actual presidente obtiene el 39% de los votos y se beneficia de la división de la oposición en seis candidaturas diferentes",
-        "why_it_matters": "Es relevante porque forma parte de un proceso electoral y puede afectar su calendario, reglas, candidaturas, alianzas o resultados oficiales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / Internacional.",
-        "watch_next": [
-          "Anuncios oficiales sobre calendario, candidaturas, reglas o resultados del proceso electoral.",
-          "Decisiones de autoridades electorales o judiciales que modifiquen aspectos formales del proceso.",
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "elpais_america",
-          "source": "EL PAÍS",
-          "title": "Adama Barrow es reelegido presidente de Gambia en unas reñidas elecciones",
-          "description": "El actual presidente obtiene el 39% de los votos y se beneficia de la división de la oposición en seis candidaturas diferentes",
-          "url": "https://elpais.com/internacional/2026-12-06/adama-barrow-es-reelegido-presidente-de-gambia-en-unas-renidas-elecciones.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/6HTVYAILS5ITRAGQICWBJTMGCU.jpg?auth=141c8e6ad1967694f47d8c5a1abb98fde537f201bf24e310606eef34f9acf12f",
-          "published_raw": "Sun, 06 Dec 2026 18:27:46 GMT",
-          "published_at": "2026-12-06T15:27:46-0300",
-          "country": "No identificado",
-          "region": "Internacional",
-          "language": "es",
-          "score_institutional": 1,
-          "score_elections": 1,
-          "score_international": 0,
-          "score_conflict": 0,
-          "score_policy": 0,
-          "score_ideology": 0,
-          "score_actor": 2,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 4,
-          "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Elecciones y opinión pública",
-          "decision": "ACCEPT",
-          "filter_confidence": "medium",
           "cluster_id": "PML-EVENT-016"
         }
       ]
     },
     {
-      "position": 5,
+      "position": 4,
       "cluster_id": "PML-EVENT-011",
-      "title": "La extrema derecha de Alemania aspira a formar su primer Gobierno frente a un cordón sanitario roto",
-      "url": "https://elpais.com/internacional/2026-12-07/la-extrema-derecha-de-alemania-aspira-a-formar-su-primer-gobierno-frente-a-un-cordon-sanitario-roto.html",
-      "representative_source": "EL PAÍS",
+      "title": "Desbordes plantea cierre perimetral del Parque Forestal tras caso de estudiantes UC",
+      "url": "https://www.cooperativa.cl/noticias/pais/policial/robos/desbordes-plantea-cierre-perimetral-del-parque-forestal-tras-caso-de/2026-12-08/141644.html",
+      "representative_source": "Cooperativa",
       "topic": "Instituciones y gobierno",
       "event_type": "GENERAL_POLITICAL_EVENT",
       "geography": {
-        "group": "Internacional",
-        "country": "No identificado / Internacional"
+        "group": "Chile",
+        "country": "Chile"
       },
       "relevance": {
-        "score": 55.2,
+        "score": 55.6,
         "level": "MEDIA",
-        "editorial_utility": 48.2
+        "editorial_utility": 50.6
       },
       "selection": {
-        "reason": "PML 55.2; fallback editorial controlado; diversidad relajada para completar el brief; aporta diversidad geográfica",
+        "reason": "PML 55.6; fallback editorial controlado; diversidad relajada para completar el brief",
         "tier": "FALLBACK",
         "strict_eligible": false,
         "selector": "PML Top Stories Selector v0.3"
@@ -356,18 +286,15 @@
       "coverage": {
         "article_count": 1,
         "source_count": 1,
-        "sources": "EL PAÍS"
+        "sources": "Cooperativa"
       },
-      "first_seen": "2026-12-07T15:18:09-0300",
-      "last_seen": "2026-12-07T15:18:09-0300",
-      "entities": [
-        "alemania",
-        "siegmund"
-      ],
-      "event_terms": [],
+      "first_seen": "2026-12-08T14:16:44-0300",
+      "last_seen": "2026-12-08T14:16:44-0300",
+      "entities": [],
+      "event_terms": "tribunal",
       "analysis": {
-        "summary": "Ulrich Siegmund, de AfD, se somete este martes a votación para ser presidente del ‘land’ de Sajonia-Anhalt",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / Internacional.",
+        "summary": "El alcalde de Santiago, Mario Desbordes (RN), planteó la idea de instalar un cierre perimetral completo en el Parque Forestal  tras el fatal robo que sufrieron tres estudiantes de derecho de la Universidad Católica (UC) , que terminó con la vida de Maximiano Rosas , cuyo último registro fue en ese lugar.",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
         "watch_next": [
           "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
           "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
@@ -377,32 +304,105 @@
       },
       "articles": [
         {
-          "source_id": "elpais_america",
-          "source": "EL PAÍS",
-          "title": "La extrema derecha de Alemania aspira a formar su primer Gobierno frente a un cordón sanitario roto",
-          "description": "Ulrich Siegmund, de AfD, se somete este martes a votación para ser presidente del ‘land’ de Sajonia-Anhalt",
-          "url": "https://elpais.com/internacional/2026-12-07/la-extrema-derecha-de-alemania-aspira-a-formar-su-primer-gobierno-frente-a-un-cordon-sanitario-roto.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/XYO2F2QM75FDPG64XBBHI5MEK4.JPG?auth=5509e38f1db76f8d9cc757707bbffc853d18913225b72cf37bfefd6b90068ad6",
-          "published_raw": "Mon, 07 Dec 2026 18:18:09 GMT",
-          "published_at": "2026-12-07T15:18:09-0300",
-          "country": "No identificado",
-          "region": "Internacional",
+          "source_id": "cooperativa_politica",
+          "source": "Cooperativa",
+          "title": "Desbordes plantea cierre perimetral del Parque Forestal tras caso de estudiantes UC",
+          "description": "El alcalde de Santiago, Mario Desbordes (RN), planteó la idea de instalar un cierre perimetral completo en el Parque Forestal  tras el fatal robo que sufrieron tres estudiantes de derecho de la Universidad Católica (UC) , que terminó con la vida de Maximiano Rosas , cuyo último registro fue en ese lugar. En medio del debate de seguridad por reiterados delitos que ocurren de noche en ese sector, el jefe comunal destacó que en \"el Parque Forestal los delitos han disminuido de manera importante desde el 2024 a la fecha\" , pero admitió que aún \"falta mucho por hacer, no hay duda, y tenemos que avanzar\" . \"Por eso hemos planteado, para evitar la vandalización de la Fuente Alemana , que ya está en licitación la reja patrimonial que la va a resguardar durante la noche. Viene un proyecto ahora -de mil millones (de pesos)- que va a arreglar el parque en términos de riego y ornamentación. Vamos a agregar cámaras de televigilancia en la medida de nuestras capacidades y postes inteligentes \", detalló. Asimismo, el exdiputado adelantó que, \"por último, el proyecto más grande, pero que por ahora no es posible para nosotros por los montos involucrados, sería el cierre completo del parque\" . En línea con el balance de Desbordes, el ministro de Seguridad, Martín Arrau, afirmó -en entrevista con TVN - que las \"cifras de delitos cometidos en el Barrio Bellavista, en todo ese polígono, han ido mejorando detrás de un enorme esfuerzo de los municipios, las policías y el Ministerio Público, (pero) son insuficientes\" frente a delitos de gravedad. Expertos advierten riesgos por eventual cierre No obstante, el urbanista de la UC Ricardo Hurtubia advirtió que cerrar este tipo de lugares conlleva a otro tipo de riesgos: \"Cuando tú le pones reja a un parque, probablemente tienes más control de lo que ocurre dentro de él, pero lo que ocurre fuera del perímetro enrejado es que la seguridad empeora . Se generan espacios residuales , y eso es más complejo y no es tan permeable el espacio, la gente no puede pasar\", puntualizó. El experto señaló que los \"lugares de los bordes, alrededor (del parque), se vuelven más peligrosos. Entonces, la solución va más por el lado de asegurarnos que haya vigilancia si es que el lugar está complicado, pero para que un lugar no sea complicado lo que tú necesitas es que la gente lo use\". Búsqueda de los sospechosos: Los hermanos Ñanco La discusión sobre el sector surgió en paralelo a las diligencias de la PDI y la Fiscalía Supraterritorial  para dar con el paradero de los hermanos Camilo y Johnny Ñanco Pérez , imputados como presuntos autores del asalto contra los tres jóvenes que venían de una fiesta en el Barrio Bellavista. [Lea también]   \"¿Si tomamos una cerveza?\": cómo captaban a sus víctimas los acusados del crimen de Maximiliano Rosas Sobre ambos sujetos pesan dos órdenes de detención vigentes, además de existir una tercera persona bajo investigación, por los delitos de robo con retención, robo con homicidio, infracción a la ley de drogas y delitos relacionados con el uso de tarjetas bancarias. Según los antecedentes del caso, su modus operandi consistía en abordar a jóvenes a la salida de discotecas, principalmente en Bellavista y Plaza Italia , mediante conversaciones amistosas y el ofrecimiento de bebidas alcohólicas para ganarse su confianza. 🎥 Nuevos videos y testimonios revelan cómo operaban los hermanos Ñanco, sospechosos del homicidio de Maximiliano Rosas, en el sector de Plaza Baquedano. Según los antecedentes de la investigación, los sujetos se acercaban a personas simulando celebrar cumpleaños para ganarse su confianza. Luego, les ofrecían alcohol o trasladarlos a otro lugar. El registro muestra un diálogo que parece aprendido de memoria, con el que buscaban convencer a sus potenciales víctimas. Estas imágenes se convirtieron en una de las principales pruebas reunidas por los investigadores. 🔎 Los hermanos mantienen órdenes de detención vigentes y son buscados por su presunta participación en el crimen del estudiante de Derecho de la Universidad Católica. #CHVNoticias #CHVNacional #CHVPolicial — CHV Noticias (@chvnoticias) December 8, 2026 Querella bajo reserva La abogada María Elena Santibáñez, representante de las víctimas,  informó que las acciones presentadas fueron declaradas admisibles el domingo por la mañana y que el tribunal acogió la solicitud de mantener bajo secreto tanto la querella como las diligencias requeridas . \"Solicitamos más diligencias vinculadas a las distintas transferencias , a los lugares, a las personas que intervinieron en relación también con otros hechos similares, como de esas características. La Fiscalía ha tomado cartas en el asunto y se ha designado una persona especial de la Fiscalía Centro Norte \", aseveró. La jurista destacó que, a su parecer, \"esa es la forma de investigar, que tiene que ver más con dar una mayor inteligencia a las investigaciones cuando hay un mismo modus operandi (en diferentes casos)\". [Lea también]   \"Era todo igual\": Jóvenes denunciaron el mismo robo que estudiantes UC, pero no fueron escuchados",
+          "url": "https://www.cooperativa.cl/noticias/pais/policial/robos/desbordes-plantea-cierre-perimetral-del-parque-forestal-tras-caso-de/2026-12-08/141644.html",
+          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261208/imag/foto_0000000220261208141644.jpg",
+          "published_raw": "Tue, 08 Dec 2026 14:16:44 -0300",
+          "published_at": "2026-12-08T14:16:44-0300",
+          "country": "Chile",
+          "region": "Chile",
           "language": "es",
-          "score_institutional": 2,
-          "score_elections": 1,
+          "score_institutional": 4,
+          "score_elections": 0,
           "score_international": 0,
-          "score_conflict": 0,
+          "score_conflict": 2,
           "score_policy": 0,
-          "score_ideology": 2,
-          "score_actor": 1,
+          "score_ideology": 0,
+          "score_actor": 2,
           "score_noise": 0,
           "score_accident": 0,
-          "political_evidence": 6,
+          "political_evidence": 8,
           "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Ideología y competencia política",
+          "secondary_topic": "Conflictos y seguridad",
           "decision": "ACCEPT",
           "filter_confidence": "high",
           "cluster_id": "PML-EVENT-011"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "cluster_id": "PML-EVENT-009",
+      "title": "Guillermo Rolando, el exsubsecretario de Piñera que reemplazaría a Poduje en el Minvu",
+      "url": "https://www.cooperativa.cl/noticias/pais/vivienda/guillermo-rolando-el-exsubsecretario-de-pinera-que-reemplazaria-a/2026-12-08/103252.html",
+      "representative_source": "Cooperativa",
+      "topic": "Instituciones y gobierno",
+      "event_type": "GENERAL_POLITICAL_EVENT",
+      "geography": {
+        "group": "Chile",
+        "country": "Chile"
+      },
+      "relevance": {
+        "score": 53.5,
+        "level": "MEDIA",
+        "editorial_utility": 45.5
+      },
+      "selection": {
+        "reason": "PML 53.5; fallback editorial controlado; diversidad relajada para completar el brief",
+        "tier": "FALLBACK",
+        "strict_eligible": false,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "Cooperativa"
+      },
+      "first_seen": "2026-12-08T10:32:52-0300",
+      "last_seen": "2026-12-08T10:32:52-0300",
+      "entities": "congreso",
+      "event_terms": [],
+      "analysis": {
+        "summary": "El ingeniero civil Guillermo Rolando (independiente) se posiciona como reemplazante del exministro Iván Poduje en la cartera de Vivienda y Urbanismo , en una eventual decisión del Presidente José Antonio Kast que apunta a mantener el diseño político de su Gobierno.",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
+        "watch_next": [
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
+          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
+          null
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "cooperativa_politica",
+          "source": "Cooperativa",
+          "title": "Guillermo Rolando, el exsubsecretario de Piñera que reemplazaría a Poduje en el Minvu",
+          "description": "El ingeniero civil Guillermo Rolando (independiente) se posiciona como reemplazante del exministro Iván Poduje en la cartera de Vivienda y Urbanismo , en una eventual decisión del Presidente José Antonio Kast que apunta a mantener el diseño político de su Gobierno. Pese a que la ceremonia de cambio de Gabinete está programada para este miércoles a las 08:00 de la mañana, La Tercera reveló que el Mandatario optó por el exsubsecretario de Vivienda de Sebastián Piñera para liderar el Minvu , luego de la bullada salida del arquitecto. Rolando estuvo en el cargo durante los cuatro años del segundo Gobierno del expresidente (2018-2022) , por lo que conoce de cerca el ministerio que liderará. Su vínculo con la cartera viene desde el año 2010 , cuando formó parte del equipo que elaboró el plan de reconstrucción tras el terremoto del 27-F, y también fue partícipe de la creación del subsidio para la clase media y del primer programa de apoyo al arriendo, destacó el diario. El profesional también entregó asesorías en política habitacional en distintas administraciones, fue consultor del Banco Mundial y del Banco Interamericano de Desarrollo (BID),  coordinador de organizaciones como TECHO y director ejecutivo de América Solidaria. Hoy ocupa el cargo de director ejecutivo de la ong Fútbol Más Global , que usa el deporte para promover el bienestar en contextos vulnerables. Sin alterar el diseño político del Gobierno Luego de la polémica salida de Iván Poduje , que fue removido el viernes ante reiterados conflictos con otros integrantes del Gabinete, como el ministro Jorge Quiroz (Hacienda) , y sus últimas críticas al trabajo realizado por la Dirección de Presupuestos (Dipres) , el Mandatario buscó un reemplazante que no altere el diseño político de su Gobierno: un equipo ministerial de mayoría independiente, con perfiles profesionales y técnicos, evitando que los partidos tomen control de los nombramientos. Si bien se especuló con la figura del exministro del Minvu de Sebastián Piñera Cristián Monckeberg como posible carta de reemplazo, la decisión del Ejecutivo apuntaba a un perfil técnico de \"un profesional destacado\" , como detalló este lunes el subsecretario vocero, Gonzalo Arenas. [Lea también] Gobierno respondió por qué salió Poduje y no Rabat del gabinete La figura de Guillermo Rolando también trasciende en medios como Ex-Ante , que destacó que su eventual nombramiento buscaría reparar los nexos del Gobierno con el Congreso y el mundo gremial , entre ellos la Cámara Chilena de la Construcción, que supuestamente quedaron dañados durante la gestión de Poduje. El Mercurio también destacó que el nombre del ingeniero \"cobró fuerza\" para llegar al Minvu; mientras que el periodista Christian Pino , esposo de la exvocera de Gobierno de Piñera Karla Rubilar, adelantó que -al \"cotejar\" con sus fuentes- Rolando \"sería el reemplazante de Iván Poduje\". ASÍ ADELANTÉ EN EXCLUSIVA PARA @lametrocl QUE GUILLERMO ROLANDO SERÍA EL REEMPLAZANTE DE @ipodujec Estaba en #Antofagasta cuando empezaron los llamados. Durante el día cotejé con mis fuentes los nombres que sonaban para el @Minvu. La llamada decisiva vino de #LaMoneda. «Está cerrado. El @PresidenteKast se decidió. Es @GuilleRolando», me dijo una fuente. — Christian Pino Lanata 🌲♥️🇨🇱 (@christianpino) December 8, 2026",
+          "url": "https://www.cooperativa.cl/noticias/pais/vivienda/guillermo-rolando-el-exsubsecretario-de-pinera-que-reemplazaria-a/2026-12-08/103252.html",
+          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261208/imag/foto_0000000220261208103252.jpg",
+          "published_raw": "Tue, 08 Dec 2026 10:32:52 -0300",
+          "published_at": "2026-12-08T10:32:52-0300",
+          "country": "Chile",
+          "region": "Chile",
+          "language": "es",
+          "score_institutional": 7,
+          "score_elections": 0,
+          "score_international": 0,
+          "score_conflict": 0,
+          "score_policy": 1,
+          "score_ideology": 0,
+          "score_actor": 2,
+          "score_noise": 1,
+          "score_accident": 0,
+          "political_evidence": 9,
+          "primary_topic": "Instituciones y gobierno",
+          "secondary_topic": "Economía y políticas públicas",
+          "decision": "ACCEPT",
+          "filter_confidence": "high",
+          "cluster_id": "PML-EVENT-009"
         }
       ]
     }
@@ -415,144 +415,6 @@
     "stories": [
       {
         "position": 1,
-        "cluster_id": "PML-EVENT-004",
-        "title": "Tensión por agenda ACOT: Kast denuncia trabas y parlamentarios ven \"poco realista\" meta de Navidad",
-        "topic": "Instituciones y gobierno",
-        "event_type": "GENERAL_POLITICAL_EVENT",
-        "representative_source": "Cooperativa",
-        "url": "https://www.cooperativa.cl/noticias/pais/politica/agenda-legislativa/tension-por-agenda-acot-kast-denuncia-trabas-y-parlamentarios-ven-poco/2026-12-07/011142.html",
-        "geography": {
-          "country": "Chile",
-          "region": "Chile"
-        },
-        "relevance": {
-          "score": 52.5,
-          "level": "MEDIA",
-          "components": {
-            "political_impact": 52,
-            "freshness": 72,
-            "source_count": 30,
-            "geographic_scope": 55,
-            "continuity": 46
-          }
-        },
-        "coverage": {
-          "article_count": 1,
-          "source_count": 1,
-          "sources": "Cooperativa"
-        },
-        "first_seen": "2026-12-07T01:11:42-0300",
-        "last_seen": "2026-12-07T01:11:42-0300",
-        "articles": [
-          {
-            "source_id": "cooperativa_politica",
-            "source": "Cooperativa",
-            "title": "Tensión por agenda ACOT: Kast denuncia trabas y parlamentarios ven \"poco realista\" meta de Navidad",
-            "description": "El debate legislativo en materia de seguridad se tensó luego de que el Presidente José Antonio Kast emplazara a la Comisión de Constitución del Senado por presuntamente mantener estancados proyectos prioritarios sobre control migratorio y delincuencia . La controversia se instala a menos de un mes de que concluya el plazo establecido para Navidad , horizonte que el propio mandatario fijó en agosto pasado al presentar en cadena nacional la Agenda contra el Crimen Organizado y el Terrorismo (ACOT) . Frente a la acusación de presunta \"obstrucción política\" emitida desde el Palacio de Gobierno, los parlamentarios de la Cámara Alta reaccionaron con reparos tanto a la conducción de la instancia como a la gestión del propio Ejecutivo . El senador del Partido por la Democracia (PPD) y expresidente de dicha comisión, Pedro Araya , advirtió que \" aquí hay que ver que hay culpas compartidas \", dado que, \"por una parte, el Gobierno tiene culpa en el retraso de la agenda ACOT porque no ha utilizado las herramientas constitucionales que tiene , como son por ejemplo la urgencia y poder tener una conversación con el Senado en orden a qué proyectos se van a despachar\". \"Pero también hay una culpa por parte del senador (Vlado) Mirosevic de no haber priorizado proyectos que son importantes en la agenda ACOT , como la reforma constitucional de seguridad pública o aquel que permite ampliar el plazo de detención de inmigrantes que se encuentran con orden de expulsión\", arremetió el legislador. En contraste con los cuestionamientos, la comisión presidida por Vlado Mirosevic elevó su promedio a dos sesiones por semana. (FOTO: ATON) El registro de sesiones bajo la conducción de Mirosevic Pese a este emplazamiento, los datos de funcionamiento reflejan que la actividad de la instancia legislativa aumentó desde que el senador Mirosevic asumió su presidencia en octubre. Desde esa fecha, el órgano ha llevado a cabo 14 sesiones , a las que se sumaron tres encuentros adicionales en la semana del 30 de noviembre. El ritmo contrasta con el periodo transcurrido entre el 11 de marzo y el 20 de octubre, cuando la comisión sesionó en 37 oportunidades . Si bien la comparación omite los recesos correspondientes a las semanas regionales, la mesa parlamentaria ha promediado dos sesiones por semana bajo la actual dirección . Advertencia de RN por inviabilidad del plazo Desde Renovación Nacional (RN), el senador Andrés Longton desestimó que la cantidad de sesiones sea el factor determinante para destrabar el paquete legislativo e hizo hincapié en que sacar adelante una quincena de iniciativas antes de fin de año resulta impracticable . \"Son 15 proyectos donde no tenemos la presidencia de la Comisión de Constitución. Acá no tiene que ver con el número de veces que se sesione, sino con la intensidad en que se sesione esas veces \", enfatizó el legislador, que recordó también que \"hubo una polémica\" con el cambio de presidencia en la instancia . Desde Renovación Nacional, el senador Andrés Longton descartó que los plazos autoimpuestos se alcancen a materializar. (FOTO: ATON) \"El senador Mirosevic está ahí de manera pasajera, por lo tanto, alguien que está de manera pasajera no tiene toda la autonomía para tomar decisiones en razón de las urgencias que el Presidente impone. No se va a cumplir la agenda ACOT porque estamos ya ad portas de terminar el año , porque la presidencia de la Comisión de Constitución está en manos de la oposición \", puntualizó. Finalmente, Longton advirtió \" que sacar esa cantidad de proyectos en poco tiempo no es un panorama realista y eso también hay que reconocerlo \". La tramitación de los proyectos de seguridad e inmigración se retomará el próximo lunes 14 de diciembre , una vez concluida la semana regional de trabajo territorial, fecha en la que el Congreso enfrentará el tramo final para definir el destino legislativo de la agenda ACOT.",
-            "url": "https://www.cooperativa.cl/noticias/pais/politica/agenda-legislativa/tension-por-agenda-acot-kast-denuncia-trabas-y-parlamentarios-ven-poco/2026-12-07/011142.html",
-            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261207/imag/foto_0000000420261207011142.jpg",
-            "published_raw": "Mon, 07 Dec 2026 01:11:42 -0300",
-            "published_at": "2026-12-07T01:11:42-0300",
-            "country": "Chile",
-            "region": "Chile",
-            "language": "es",
-            "score_institutional": 7,
-            "score_elections": 0,
-            "score_international": 0,
-            "score_conflict": 3,
-            "score_policy": 0,
-            "score_ideology": 0,
-            "score_actor": 4,
-            "score_noise": 0,
-            "score_accident": 0,
-            "political_evidence": 14,
-            "primary_topic": "Instituciones y gobierno",
-            "secondary_topic": "Conflictos y seguridad",
-            "decision": "ACCEPT",
-            "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-004"
-          }
-        ],
-        "article_count": 1,
-        "unique_sources": 1,
-        "political_science_fit": {
-          "bonus": 9,
-          "labels": "Estado e instituciones",
-          "chile_utility": 61.5
-        },
-        "repeated_in_general_top5": false
-      },
-      {
-        "position": 2,
-        "cluster_id": "PML-EVENT-008",
-        "title": "Parisi ante eventual carrera presidencial de Poduje: \"Si va por la derecha, se facilita nuestro horizonte\"",
-        "topic": "Elecciones y opinión pública",
-        "event_type": "GENERAL_POLITICAL_EVENT",
-        "representative_source": "Cooperativa",
-        "url": "https://www.cooperativa.cl/noticias/pais/politica/pdg/parisi-ante-eventual-carrera-presidencial-de-poduje-si-va-por-la/2026-12-06/150209.html",
-        "geography": {
-          "country": "Chile",
-          "region": "Chile"
-        },
-        "relevance": {
-          "score": 45.5,
-          "level": "BAJA",
-          "components": {
-            "political_impact": 51,
-            "freshness": 52,
-            "source_count": 30,
-            "geographic_scope": 40,
-            "continuity": 52
-          }
-        },
-        "coverage": {
-          "article_count": 1,
-          "source_count": 1,
-          "sources": "Cooperativa"
-        },
-        "first_seen": "2026-12-06T15:02:09-0300",
-        "last_seen": "2026-12-06T15:02:09-0300",
-        "articles": [
-          {
-            "source_id": "cooperativa_politica",
-            "source": "Cooperativa",
-            "title": "Parisi ante eventual carrera presidencial de Poduje: \"Si va por la derecha, se facilita nuestro horizonte\"",
-            "description": "La salida de Iván Poduje del Ministerio de Vivienda reabrió el debate sobre la carrera presidencial, especialmente ante las especulaciones de una candidatura independiente fuera de La Moneda; situación a la que el líder del Partido de la Gente (PDG), Franco Parisi, comienza a adelantarse también. El analista político Marco Moreno evaluó la posición con la que queda el exsecretario de Estado ante una eventual candidatura. Esto, en el marco que alcanzó un 37% de valoración positiva en la última encuesta CEP e incluso apareció entre los 10 nombres presidenciales del Panel Ciudadano UDD. \"Para proyectarse a una presidencial, el principal desafío es que ese reconocimiento por su trabajo en el Ministerio de Vivienda se traduzca en confianza para gobernar el país\" , señaló el experto. En ese sentido, explicó que \"una cosa es la evaluación que las personas hacen por el desempeño de alguien, y otra cosa es que vean en esa persona cualidades especiales para poder, por ejemplo, llevar adelante un desafío parlamentario o presidencial. La prueba electoral es llegar a gente que lo conozca más allá de su trabajo en Vivienda y que podría eventualmente confiar en él para conducir el país\". [Lea también] Aprobación de Kast cayó 13 puntos y llegó al 21%, según encuesta CEP Por lo anterior, el líder del PDG aseveró que \"las candidaturas presidenciales son de largo plazo, largo aliento, es mucho trabajo. Nosotros hemos hecho el trabajo largo, estamos bien posicionados , no significa que está la carrera corrida, vamos a seguir tratando de preocuparnos de la gente y no cometer errores, per o si Poduje va por la derecha, créame que se facilita nuestro horizonte \". En esta anticipada carrera presidencial, Parisi comenzó a mover sus fichas y busca capitalizar el descontento ciudadano, endureciendo el tono contra la conducción del Gobierno y apuntando a la clase media como eje de su campaña. De todas formas, el líder PDG reparó en que \" ser candidato presidencial desde lejos parece muy atractivo , muy sexy, por la preponderancia que toma, pero créeme que se pasa mal. Por lo menos es un trabajo bastante complejo y me alegro que él tenga el cariño de la gente, que se lo ganó, merecido, pero las candidaturas presidenciales son un poquito más dolorosas y costosas de lo que aparentan \". En la oposición, los nombres que destacan en los sondeos rumbo a la próxima carrera presidencial se encuentra la expresidenta Michelle Bachelet, el alcalde de Maipú, Tomás Vodanovic, y el exmandatario Gabriel Boric.",
-            "url": "https://www.cooperativa.cl/noticias/pais/politica/pdg/parisi-ante-eventual-carrera-presidencial-de-poduje-si-va-por-la/2026-12-06/150209.html",
-            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261206/imag/foto_0000000220261206150209.jpg",
-            "published_raw": "Sun, 06 Dec 2026 15:02:09 -0300",
-            "published_at": "2026-12-06T15:02:09-0300",
-            "country": "Chile",
-            "region": "Chile",
-            "language": "es",
-            "score_institutional": 2,
-            "score_elections": 4,
-            "score_international": 0,
-            "score_conflict": 0,
-            "score_policy": 1,
-            "score_ideology": 1,
-            "score_actor": 4,
-            "score_noise": 0,
-            "score_accident": 0,
-            "political_evidence": 12,
-            "primary_topic": "Elecciones y opinión pública",
-            "secondary_topic": "Instituciones y gobierno",
-            "decision": "ACCEPT",
-            "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-008"
-          }
-        ],
-        "article_count": 1,
-        "unique_sources": 1,
-        "political_science_fit": {
-          "bonus": 10,
-          "labels": "Elecciones y opinión pública",
-          "chile_utility": 55.5
-        },
-        "repeated_in_general_top5": false
-      },
-      {
-        "position": 3,
         "cluster_id": "PML-EVENT-003",
         "title": "Timonel PPD desestima nueva alianza sin el PS, como propuso Araya",
         "topic": "Instituciones y gobierno",
@@ -564,11 +426,11 @@
           "region": "Chile"
         },
         "relevance": {
-          "score": 52.2,
-          "level": "MEDIA",
+          "score": 48.2,
+          "level": "BAJA",
           "components": {
             "political_impact": 50,
-            "freshness": 88,
+            "freshness": 72,
             "source_count": 30,
             "geographic_scope": 40,
             "continuity": 32
@@ -616,50 +478,186 @@
         "political_science_fit": {
           "bonus": 9,
           "labels": "Estado e instituciones",
-          "chile_utility": 61.2
+          "chile_utility": 57.2
         },
         "repeated_in_general_top5": false
+      },
+      {
+        "position": 2,
+        "cluster_id": "PML-EVENT-002",
+        "title": "\"Absolutamente descartado\" que libertarios entren al Gobierno, dijo Kaiser tras cita con Kast",
+        "topic": "Instituciones y gobierno",
+        "event_type": "POLITICAL_STATEMENT",
+        "representative_source": "Cooperativa",
+        "url": "https://www.cooperativa.cl/noticias/pais/politica/absolutamente-descartado-que-libertarios-entren-al-gobierno-dijo/2026-12-08/114215.html",
+        "geography": {
+          "country": "Chile",
+          "region": "Chile"
+        },
+        "relevance": {
+          "score": 58.4,
+          "level": "MEDIA",
+          "components": {
+            "political_impact": 53,
+            "freshness": 100,
+            "source_count": 30,
+            "geographic_scope": 55,
+            "continuity": 32
+          }
+        },
+        "coverage": {
+          "article_count": 1,
+          "source_count": 1,
+          "sources": "Cooperativa"
+        },
+        "first_seen": "2026-12-08T11:42:15-0300",
+        "last_seen": "2026-12-08T11:42:15-0300",
+        "articles": [
+          {
+            "source_id": "cooperativa_politica",
+            "source": "Cooperativa",
+            "title": "\"Absolutamente descartado\" que libertarios entren al Gobierno, dijo Kaiser tras cita con Kast",
+            "description": "El diputado Johannes Kaiser, presidente del Partido Nacional Libertario (PNL) , se reunió el lunes a solas con el Presidente José Antonio Kast en La Moneda, donde abordaron las diferencias entre la colectividad y el Ejecutivo , y conversaron sobre los motivos detrás de la polémica remoción de Iván Poduje del Ministerio de Vivienda . Según publicó La Tercera , el encuentro se extendió por casi dos horas, a puertas cerradas, y a la salida Kaiser explicó: \" Conversamos de distintos tópicos, algunos más personales, algunos de interés general, esencialmente desempleo, seguridad y cuál es tanto nuestro interés como el PNL en ciertas iniciativas que se están avanzando, como el propio Ejecutivo. \"Fue una conversación muy grata y que espero sea productiva\", señaló el excandidato presidencial. Esta tarde me reuní con el Presidente del Partido Nacional Libertario, Johannes Kaiser, para conversar sobre diversas materias y los desafíos que tenemos como país. Agradezco el apoyo del PNL a muchos proyectos que hemos impulsado como Gobierno en la búsqueda de más orden y desarrollo para el país. — José Antonio Kast Rist (@PresidenteKast) December 7, 2026 Tras conversar con el Mandatario sobre la polémica salida de Poduje, el timonel libertario aseguró no tener \"la impresión de que le hayan hecho la cama al Presidente\". Diferencias por la hormonización de menores Kaiser también se refirió a los roces de su partido con la ministra de Salud, May Chomali, respecto al debate sobre la hormonización en menores de edad, que derivó en amenazas del PNL con una acusación constitucional luego del rechazo de una indicación que buscaba prohibir el financiamiento público de estos procedimientos . Ante la arremetida libertaria, la titular del Minsal optó por apresurar los cambios que su cartera preparaba para el Programa de Acompañamiento a la Identidad de Género (PAIG) , que busca brindar apoyo psicológico y social a niños, niñas y adolescentes trans y de género diverso. Tras sostener una reunión, desde el PNL señalaron que Chomali tiene hasta el 31 de diciembre para terminar con la hormonización de menores. [Lea también]   May Chomali negó \"compromiso\" con libertarios sobre terapias hormonales: No sé de dónde sale la AC Kaiser afirmó que esta situación fue abordada con el Presidente y reiteró la fecha impuesta por su partido: \"Hasta el día 31, tiene todavía la ministra tiempo, que se asignó ella misma, para tomar ciertas decisiones en materia de directiva del programa de salud trans\" , detalló. Al ser consultado sobre la insistencia de los libertarios para que el Mandatario otorgue indultos a exuniformados condenados por hechos ocurridos en el marco del 18-O, el parlamentario sostuvo que aún \"no ha habido señales\" en esa materia. Kaiser descarta llegada del PNL al Gabinete Finalmente, el timonel libertario afirmó que quedó \"absolutamente descartado\" que su partido integre alguno de los ministerios en el próximo cambio de Gabinete . La tienda que lidera mantiene su postura de ser una \"oposición amistosa\" que pueda marcar diferencias con el Gobierno en ciertas materias, aunque remarcaron que el oficialismo y el propio Ejecutivo han entrado en una actitud \"poco amistosa\" al momento de discutir ciertas iniciativas legales.",
+            "url": "https://www.cooperativa.cl/noticias/pais/politica/absolutamente-descartado-que-libertarios-entren-al-gobierno-dijo/2026-12-08/114215.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261208/imag/foto_0000000220261208114215.jpg",
+            "published_raw": "Tue, 08 Dec 2026 11:42:15 -0300",
+            "published_at": "2026-12-08T11:42:15-0300",
+            "country": "Chile",
+            "region": "Chile",
+            "language": "es",
+            "score_institutional": 6,
+            "score_elections": 0,
+            "score_international": 0,
+            "score_conflict": 1,
+            "score_policy": 3,
+            "score_ideology": 0,
+            "score_actor": 5,
+            "score_noise": 0,
+            "score_accident": 0,
+            "political_evidence": 15,
+            "primary_topic": "Instituciones y gobierno",
+            "secondary_topic": "Economía y políticas públicas",
+            "decision": "ACCEPT",
+            "filter_confidence": "high",
+            "cluster_id": "PML-EVENT-002"
+          }
+        ],
+        "article_count": 1,
+        "unique_sources": 1,
+        "political_science_fit": {
+          "bonus": 9,
+          "labels": "Estado e instituciones",
+          "chile_utility": 57.4
+        },
+        "repeated_in_general_top5": true
+      },
+      {
+        "position": 3,
+        "cluster_id": "PML-EVENT-011",
+        "title": "Desbordes plantea cierre perimetral del Parque Forestal tras caso de estudiantes UC",
+        "topic": "Instituciones y gobierno",
+        "event_type": "GENERAL_POLITICAL_EVENT",
+        "representative_source": "Cooperativa",
+        "url": "https://www.cooperativa.cl/noticias/pais/policial/robos/desbordes-plantea-cierre-perimetral-del-parque-forestal-tras-caso-de/2026-12-08/141644.html",
+        "geography": {
+          "country": "Chile",
+          "region": "Chile"
+        },
+        "relevance": {
+          "score": 55.6,
+          "level": "MEDIA",
+          "components": {
+            "political_impact": 52,
+            "freshness": 100,
+            "source_count": 30,
+            "geographic_scope": 40,
+            "continuity": 30
+          }
+        },
+        "coverage": {
+          "article_count": 1,
+          "source_count": 1,
+          "sources": "Cooperativa"
+        },
+        "first_seen": "2026-12-08T14:16:44-0300",
+        "last_seen": "2026-12-08T14:16:44-0300",
+        "articles": [
+          {
+            "source_id": "cooperativa_politica",
+            "source": "Cooperativa",
+            "title": "Desbordes plantea cierre perimetral del Parque Forestal tras caso de estudiantes UC",
+            "description": "El alcalde de Santiago, Mario Desbordes (RN), planteó la idea de instalar un cierre perimetral completo en el Parque Forestal  tras el fatal robo que sufrieron tres estudiantes de derecho de la Universidad Católica (UC) , que terminó con la vida de Maximiano Rosas , cuyo último registro fue en ese lugar. En medio del debate de seguridad por reiterados delitos que ocurren de noche en ese sector, el jefe comunal destacó que en \"el Parque Forestal los delitos han disminuido de manera importante desde el 2024 a la fecha\" , pero admitió que aún \"falta mucho por hacer, no hay duda, y tenemos que avanzar\" . \"Por eso hemos planteado, para evitar la vandalización de la Fuente Alemana , que ya está en licitación la reja patrimonial que la va a resguardar durante la noche. Viene un proyecto ahora -de mil millones (de pesos)- que va a arreglar el parque en términos de riego y ornamentación. Vamos a agregar cámaras de televigilancia en la medida de nuestras capacidades y postes inteligentes \", detalló. Asimismo, el exdiputado adelantó que, \"por último, el proyecto más grande, pero que por ahora no es posible para nosotros por los montos involucrados, sería el cierre completo del parque\" . En línea con el balance de Desbordes, el ministro de Seguridad, Martín Arrau, afirmó -en entrevista con TVN - que las \"cifras de delitos cometidos en el Barrio Bellavista, en todo ese polígono, han ido mejorando detrás de un enorme esfuerzo de los municipios, las policías y el Ministerio Público, (pero) son insuficientes\" frente a delitos de gravedad. Expertos advierten riesgos por eventual cierre No obstante, el urbanista de la UC Ricardo Hurtubia advirtió que cerrar este tipo de lugares conlleva a otro tipo de riesgos: \"Cuando tú le pones reja a un parque, probablemente tienes más control de lo que ocurre dentro de él, pero lo que ocurre fuera del perímetro enrejado es que la seguridad empeora . Se generan espacios residuales , y eso es más complejo y no es tan permeable el espacio, la gente no puede pasar\", puntualizó. El experto señaló que los \"lugares de los bordes, alrededor (del parque), se vuelven más peligrosos. Entonces, la solución va más por el lado de asegurarnos que haya vigilancia si es que el lugar está complicado, pero para que un lugar no sea complicado lo que tú necesitas es que la gente lo use\". Búsqueda de los sospechosos: Los hermanos Ñanco La discusión sobre el sector surgió en paralelo a las diligencias de la PDI y la Fiscalía Supraterritorial  para dar con el paradero de los hermanos Camilo y Johnny Ñanco Pérez , imputados como presuntos autores del asalto contra los tres jóvenes que venían de una fiesta en el Barrio Bellavista. [Lea también]   \"¿Si tomamos una cerveza?\": cómo captaban a sus víctimas los acusados del crimen de Maximiliano Rosas Sobre ambos sujetos pesan dos órdenes de detención vigentes, además de existir una tercera persona bajo investigación, por los delitos de robo con retención, robo con homicidio, infracción a la ley de drogas y delitos relacionados con el uso de tarjetas bancarias. Según los antecedentes del caso, su modus operandi consistía en abordar a jóvenes a la salida de discotecas, principalmente en Bellavista y Plaza Italia , mediante conversaciones amistosas y el ofrecimiento de bebidas alcohólicas para ganarse su confianza. 🎥 Nuevos videos y testimonios revelan cómo operaban los hermanos Ñanco, sospechosos del homicidio de Maximiliano Rosas, en el sector de Plaza Baquedano. Según los antecedentes de la investigación, los sujetos se acercaban a personas simulando celebrar cumpleaños para ganarse su confianza. Luego, les ofrecían alcohol o trasladarlos a otro lugar. El registro muestra un diálogo que parece aprendido de memoria, con el que buscaban convencer a sus potenciales víctimas. Estas imágenes se convirtieron en una de las principales pruebas reunidas por los investigadores. 🔎 Los hermanos mantienen órdenes de detención vigentes y son buscados por su presunta participación en el crimen del estudiante de Derecho de la Universidad Católica. #CHVNoticias #CHVNacional #CHVPolicial — CHV Noticias (@chvnoticias) December 8, 2026 Querella bajo reserva La abogada María Elena Santibáñez, representante de las víctimas,  informó que las acciones presentadas fueron declaradas admisibles el domingo por la mañana y que el tribunal acogió la solicitud de mantener bajo secreto tanto la querella como las diligencias requeridas . \"Solicitamos más diligencias vinculadas a las distintas transferencias , a los lugares, a las personas que intervinieron en relación también con otros hechos similares, como de esas características. La Fiscalía ha tomado cartas en el asunto y se ha designado una persona especial de la Fiscalía Centro Norte \", aseveró. La jurista destacó que, a su parecer, \"esa es la forma de investigar, que tiene que ver más con dar una mayor inteligencia a las investigaciones cuando hay un mismo modus operandi (en diferentes casos)\". [Lea también]   \"Era todo igual\": Jóvenes denunciaron el mismo robo que estudiantes UC, pero no fueron escuchados",
+            "url": "https://www.cooperativa.cl/noticias/pais/policial/robos/desbordes-plantea-cierre-perimetral-del-parque-forestal-tras-caso-de/2026-12-08/141644.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261208/imag/foto_0000000220261208141644.jpg",
+            "published_raw": "Tue, 08 Dec 2026 14:16:44 -0300",
+            "published_at": "2026-12-08T14:16:44-0300",
+            "country": "Chile",
+            "region": "Chile",
+            "language": "es",
+            "score_institutional": 4,
+            "score_elections": 0,
+            "score_international": 0,
+            "score_conflict": 2,
+            "score_policy": 0,
+            "score_ideology": 0,
+            "score_actor": 2,
+            "score_noise": 0,
+            "score_accident": 0,
+            "political_evidence": 8,
+            "primary_topic": "Instituciones y gobierno",
+            "secondary_topic": "Conflictos y seguridad",
+            "decision": "ACCEPT",
+            "filter_confidence": "high",
+            "cluster_id": "PML-EVENT-011"
+          }
+        ],
+        "article_count": 1,
+        "unique_sources": 1,
+        "political_science_fit": {
+          "bonus": 9,
+          "labels": "Estado e instituciones",
+          "chile_utility": 54.6
+        },
+        "repeated_in_general_top5": true
       }
     ]
   },
   "topics": [
     {
       "topic": "Instituciones y gobierno",
-      "event_count": 19,
-      "maximum_relevance": 62.9,
-      "leading_story": "El Parlamento Europeo respalda por amplia mayoría el nombramiento de Hernández de Cos como presidente del BCE"
-    },
-    {
-      "topic": "Economía y políticas públicas",
-      "event_count": 1,
-      "maximum_relevance": 54.8,
-      "leading_story": "El Departamento de Estado de EE UU fue blanco de un ciberataque hace dos semanas"
-    },
-    {
-      "topic": "Conflictos y seguridad",
-      "event_count": 2,
-      "maximum_relevance": 51.9,
-      "leading_story": "La ONU se asoma al vértigo de la ingobernabilidad"
+      "event_count": 18,
+      "maximum_relevance": 58.4,
+      "leading_story": "\"Absolutamente descartado\" que libertarios entren al Gobierno, dijo Kaiser tras cita con Kast"
     },
     {
       "topic": "Ideología y competencia política",
-      "event_count": 4,
-      "maximum_relevance": 48,
-      "leading_story": "Feijóo presiona a Abascal para formar una coalición mientras Vox guarda sus cartas"
+      "event_count": 3,
+      "maximum_relevance": 55.8,
+      "leading_story": "La extrema derecha llega al poder en Alemania por primera vez desde 1945 al obtener AfD la presidencia de Sajonia-Anhalt"
+    },
+    {
+      "topic": "Conflictos y seguridad",
+      "event_count": 3,
+      "maximum_relevance": 52.3,
+      "leading_story": "Más de 30 hombres armados asaltan una clínica en Bolivia para intentar liberar a un capo brasileño"
     },
     {
       "topic": "Elecciones y opinión pública",
       "event_count": 3,
-      "maximum_relevance": 45.5,
+      "maximum_relevance": 42.5,
       "leading_story": "Parisi ante eventual carrera presidencial de Poduje: \"Si va por la derecha, se facilita nuestro horizonte\""
     }
   ],
   "changes_since_yesterday": {
-    "status": "not_available",
-    "data": []
+    "status": "available",
+    "data": {
+      "entered_top5": ["PML-EVENT-002", "PML-EVENT-013", "PML-EVENT-009"],
+      "exited_top5": ["PML-EVENT-022", "PML-EVENT-021", "PML-EVENT-017"],
+      "retained_top5": ["PML-EVENT-016", "PML-EVENT-011"]
+    }
   },
   "sources": {
-    "representative_sources": ["EL PAÍS", "France 24", "Cooperativa"],
+    "representative_sources": ["Cooperativa", "EL PAÍS", "France 24"],
     "source_count": 3
   },
   "system": {
