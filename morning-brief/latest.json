@@ -4,9 +4,9 @@
     "version": "0.2.4",
     "status": "validated",
     "date": "2026-12-07",
-    "data_latest_timestamp": "2026-12-07T06:38:48-0300",
-    "data_age_hours": 3.3,
-    "generated_at": "2026-12-07T09:54:16-0300",
+    "data_latest_timestamp": "2026-12-07T22:11:09-0300",
+    "data_age_hours": 2.9,
+    "generated_at": "2026-12-08T01:06:09-0300",
     "timezone": "America/Santiago",
     "relevance_model": "PML Relevance Score v0.3.1",
     "selector_model": "PML Top Stories Selector v0.1",
@@ -16,22 +16,168 @@
   },
   "summary": {
     "headline": "Panorama Político Diario",
-    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 31 eventos políticos rankeados. El principal evento se concentra en América Latina y pertenece al eje de Instituciones y gobierno.",
+    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 29 eventos políticos rankeados. El principal evento se concentra en No identificado y pertenece al eje de Instituciones y gobierno.",
     "diversity": "La selección cubre 2 temas, 2 áreas geográficas y 3 tipos de evento político.",
     "why_it_matters": null
   },
   "metrics": {
     "key_stories": 5,
-    "ranked_events": 31,
+    "ranked_events": 29,
     "topics": 2,
     "geographies": 2,
-    "representative_sources": 3,
-    "average_top5_relevance": 59.2,
-    "maximum_relevance": 63.9
+    "representative_sources": 2,
+    "average_top5_relevance": 56.8,
+    "maximum_relevance": 62.9
   },
   "top_stories": [
     {
       "position": 1,
+      "cluster_id": "PML-EVENT-022",
+      "title": "El Parlamento Europeo respalda por amplia mayoría el nombramiento de Hernández de Cos como presidente del BCE",
+      "url": "https://elpais.com/economia/2026-12-07/el-parlamento-europeo-respalda-por-amplia-mayoria-el-nombramiento-de-hernandez-de-cos-como-presidente-del-bce.html",
+      "representative_source": "EL PAÍS",
+      "topic": "Instituciones y gobierno",
+      "event_type": "INSTITUTIONAL_DECISION",
+      "geography": {
+        "group": "No identificado",
+        "country": "No identificado / Internacional"
+      },
+      "relevance": {
+        "score": 62.9,
+        "level": "MEDIA-ALTA",
+        "editorial_utility": 62.9
+      },
+      "selection": {
+        "reason": "PML 62.9",
+        "tier": "STRICT",
+        "strict_eligible": true,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "EL PAÍS"
+      },
+      "first_seen": "2026-12-07T15:28:17-0300",
+      "last_seen": "2026-12-07T15:28:17-0300",
+      "entities": [],
+      "event_terms": [],
+      "analysis": {
+        "summary": "El exgobernador del Banco de España ha recibido un voto mayoritario en la Comisión de Economía de la Eurocámara",
+        "why_it_matters": "Es relevante porque involucra una decisión institucional que puede modificar reglas, prioridades o el desarrollo de la agenda pública. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / Internacional.",
+        "watch_next": [
+          "Las siguientes etapas formales de la decisión y su implementación por las instituciones involucradas.",
+          "Nuevas resoluciones, actos administrativos o pronunciamientos oficiales vinculados al proceso.",
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "elpais_america",
+          "source": "EL PAÍS",
+          "title": "El Parlamento Europeo respalda por amplia mayoría el nombramiento de Hernández de Cos como presidente del BCE",
+          "description": "El exgobernador del Banco de España ha recibido un voto mayoritario en la Comisión de Economía de la Eurocámara",
+          "url": "https://elpais.com/economia/2026-12-07/el-parlamento-europeo-respalda-por-amplia-mayoria-el-nombramiento-de-hernandez-de-cos-como-presidente-del-bce.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/LHT33PIMTREIREFOWE5T6675XI.jpg?auth=06def1b08163d9828e801ed280c3c4cb92c131087ab0ed4701d364f292cef5cc",
+          "published_raw": "Mon, 07 Dec 2026 18:28:17 GMT",
+          "published_at": "2026-12-07T15:28:17-0300",
+          "country": "No identificado",
+          "region": "Internacional",
+          "language": "es",
+          "score_institutional": 2,
+          "score_elections": 0,
+          "score_international": 0,
+          "score_conflict": 0,
+          "score_policy": 0,
+          "score_ideology": 0,
+          "score_actor": 1,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 3,
+          "primary_topic": "Instituciones y gobierno",
+          "secondary_topic": null,
+          "decision": "ACCEPT",
+          "filter_confidence": "medium",
+          "cluster_id": "PML-EVENT-022"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "cluster_id": "PML-EVENT-021",
+      "title": "El Departamento de Estado de EE UU fue blanco de un ciberataque hace dos semanas",
+      "url": "https://elpais.com/us/2026-12-08/el-departamento-de-estado-de-ee-uu-fue-blanco-de-un-ciberataque-hace-dos-semanas.html",
+      "representative_source": "EL PAÍS",
+      "topic": "Economía y políticas públicas",
+      "event_type": "GENERAL_POLITICAL_EVENT",
+      "geography": {
+        "group": "No identificado",
+        "country": "No identificado / Internacional"
+      },
+      "relevance": {
+        "score": 54.8,
+        "level": "MEDIA",
+        "editorial_utility": 62.8
+      },
+      "selection": {
+        "reason": "PML 54.8; fallback editorial controlado; aporta diversidad temática; nuevo tipo de evento",
+        "tier": "FALLBACK",
+        "strict_eligible": false,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "EL PAÍS"
+      },
+      "first_seen": "2026-12-07T22:11:09-0300",
+      "last_seen": "2026-12-07T22:11:09-0300",
+      "entities": [],
+      "event_terms": [],
+      "analysis": {
+        "summary": "Según medios nacionales, la agencia tuvo que desactivar un sistema para efectuar pagos destinados a vivienda, transporte, educación y nóminas para diplomáticos y empleados",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Economía y políticas públicas y la sitúa en No identificado / Internacional.",
+        "watch_next": [
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
+          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
+          null
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "elpais_america",
+          "source": "EL PAÍS",
+          "title": "El Departamento de Estado de EE UU fue blanco de un ciberataque hace dos semanas",
+          "description": "Según medios nacionales, la agencia tuvo que desactivar un sistema para efectuar pagos destinados a vivienda, transporte, educación y nóminas para diplomáticos y empleados",
+          "url": "https://elpais.com/us/2026-12-08/el-departamento-de-estado-de-ee-uu-fue-blanco-de-un-ciberataque-hace-dos-semanas.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/JM4NFG44TBPQXBJAVK4YVHGUAE.jpg?auth=a0502f5205e2bea0d9b581ce845eec452d8104cc2ef110e1d6dfbc01098fb155",
+          "published_raw": "Tue, 08 Dec 2026 01:11:09 GMT",
+          "published_at": "2026-12-07T22:11:09-0300",
+          "country": "No identificado",
+          "region": "Internacional",
+          "language": "es",
+          "score_institutional": 0,
+          "score_elections": 0,
+          "score_international": 1,
+          "score_conflict": 0,
+          "score_policy": 2,
+          "score_ideology": 0,
+          "score_actor": 0,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 3,
+          "primary_topic": "Economía y políticas públicas",
+          "secondary_topic": "Relaciones internacionales",
+          "decision": "ACCEPT",
+          "filter_confidence": "medium",
+          "cluster_id": "PML-EVENT-021"
+        }
+      ]
+    },
+    {
+      "position": 3,
       "cluster_id": "PML-EVENT-017",
       "title": "El Supremo de Brasil avanza hacia la validación de una ley que beneficiaría a Bolsonaro",
       "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261206-el-supremo-de-brasil-avanza-hacia-la-validaci%C3%B3n-de-una-ley-que-beneficiar%C3%ADa-a-bolsonaro",
@@ -43,12 +189,12 @@
         "country": "Brasil / América Latina"
       },
       "relevance": {
-        "score": 63.9,
-        "level": "MEDIA-ALTA",
-        "editorial_utility": 63.9
+        "score": 56.9,
+        "level": "MEDIA",
+        "editorial_utility": 56.9
       },
       "selection": {
-        "reason": "PML 63.9",
+        "reason": "PML 56.9; aporta diversidad geográfica",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -112,80 +258,7 @@
       ]
     },
     {
-      "position": 2,
-      "cluster_id": "PML-EVENT-024",
-      "title": "La ONU se asoma al vértigo de la ingobernabilidad",
-      "url": "https://elpais.com/internacional/2026-12-07/la-onu-se-asoma-al-vertigo-de-la-ingobernabilidad.html",
-      "representative_source": "EL PAÍS",
-      "topic": "Conflictos y seguridad",
-      "event_type": "GENERAL_POLITICAL_EVENT",
-      "geography": {
-        "group": "No identificado",
-        "country": "No identificado / Internacional"
-      },
-      "relevance": {
-        "score": 57.6,
-        "level": "MEDIA",
-        "editorial_utility": 65.6
-      },
-      "selection": {
-        "reason": "PML 57.6; fallback editorial controlado; aporta diversidad temática; nuevo tipo de evento",
-        "tier": "FALLBACK",
-        "strict_eligible": false,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "EL PAÍS"
-      },
-      "first_seen": "2026-12-07T01:45:01-0300",
-      "last_seen": "2026-12-07T01:45:01-0300",
-      "entities": "onu",
-      "event_terms": "guerra",
-      "analysis": {
-        "summary": "Estados Unidos impulsa la candidatura de la emiratí Nusseibeh, criticada por el papel de su país en la guerra de Sudán, frente a la costarricense Grynspan, la que ha recibido más apoyos en el Consejo de Seguridad",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Conflictos y seguridad y la sitúa en No identificado / Internacional.",
-        "watch_next": [
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
-          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
-          null
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "elpais_america",
-          "source": "EL PAÍS",
-          "title": "La ONU se asoma al vértigo de la ingobernabilidad",
-          "description": "Estados Unidos impulsa la candidatura de la emiratí Nusseibeh, criticada por el papel de su país en la guerra de Sudán, frente a la costarricense Grynspan, la que ha recibido más apoyos en el Consejo de Seguridad",
-          "url": "https://elpais.com/internacional/2026-12-07/la-onu-se-asoma-al-vertigo-de-la-ingobernabilidad.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/OVCMBJTGLZBUDGOMSI2R7C5CNI.jpg?auth=69accaa08fa48a5f2924b508c9fc974d8e99674d77c538bb33c292838c44fc7f",
-          "published_raw": "Mon, 07 Dec 2026 04:45:01 GMT",
-          "published_at": "2026-12-07T01:45:01-0300",
-          "country": "No identificado",
-          "region": "Internacional",
-          "language": "es",
-          "score_institutional": 0,
-          "score_elections": 0,
-          "score_international": 1,
-          "score_conflict": 2,
-          "score_policy": 0,
-          "score_ideology": 0,
-          "score_actor": 0,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 3,
-          "primary_topic": "Conflictos y seguridad",
-          "secondary_topic": "Relaciones internacionales",
-          "decision": "ACCEPT",
-          "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-024"
-        }
-      ]
-    },
-    {
-      "position": 3,
+      "position": 4,
       "cluster_id": "PML-EVENT-016",
       "title": "Adama Barrow es reelegido presidente de Gambia en unas reñidas elecciones",
       "url": "https://elpais.com/internacional/2026-12-06/adama-barrow-es-reelegido-presidente-de-gambia-en-unas-renidas-elecciones.html",
@@ -197,12 +270,12 @@
         "country": "No identificado / Internacional"
       },
       "relevance": {
-        "score": 61.3,
+        "score": 54.3,
         "level": "MEDIA",
-        "editorial_utility": 60.3
+        "editorial_utility": 50.3
       },
       "selection": {
-        "reason": "PML 61.3; nuevo tipo de evento",
+        "reason": "PML 54.3; diversidad relajada para completar el brief; nuevo tipo de evento",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -258,100 +331,24 @@
       ]
     },
     {
-      "position": 4,
-      "cluster_id": "PML-EVENT-004",
-      "title": "Tensión por agenda ACOT: Kast denuncia trabas y parlamentarios ven \"poco realista\" meta de Navidad",
-      "url": "https://www.cooperativa.cl/noticias/pais/politica/agenda-legislativa/tension-por-agenda-acot-kast-denuncia-trabas-y-parlamentarios-ven-poco/2026-12-07/011142.html",
-      "representative_source": "Cooperativa",
-      "topic": "Instituciones y gobierno",
-      "event_type": "GENERAL_POLITICAL_EVENT",
-      "geography": {
-        "group": "Chile",
-        "country": "Chile"
-      },
-      "relevance": {
-        "score": 58.2,
-        "level": "MEDIA",
-        "editorial_utility": 53.2
-      },
-      "selection": {
-        "reason": "PML 58.2; diversidad relajada para completar el brief; aporta diversidad geográfica",
-        "tier": "STRICT",
-        "strict_eligible": true,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "Cooperativa"
-      },
-      "first_seen": "2026-12-07T01:11:42-0300",
-      "last_seen": "2026-12-07T01:11:42-0300",
-      "entities": [
-        "senado",
-        "congreso"
-      ],
-      "event_terms": "oposicion",
-      "analysis": {
-        "summary": "El debate legislativo en materia de seguridad se tensó luego de que el Presidente José Antonio Kast emplazara a la Comisión de Constitución del Senado por presuntamente mantener estancados proyectos prioritarios sobre control migratorio y delincuencia . La controversia se instala a menos de un mes de que concluya el plazo establecido para Navidad , horizonte que el propio mandatario fijó en agosto pasado al presentar en cadena nacional la Agenda contra el Crimen Organizado y…",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
-        "watch_next": [
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
-          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
-          null
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "cooperativa_politica",
-          "source": "Cooperativa",
-          "title": "Tensión por agenda ACOT: Kast denuncia trabas y parlamentarios ven \"poco realista\" meta de Navidad",
-          "description": "El debate legislativo en materia de seguridad se tensó luego de que el Presidente José Antonio Kast emplazara a la Comisión de Constitución del Senado por presuntamente mantener estancados proyectos prioritarios sobre control migratorio y delincuencia . La controversia se instala a menos de un mes de que concluya el plazo establecido para Navidad , horizonte que el propio mandatario fijó en agosto pasado al presentar en cadena nacional la Agenda contra el Crimen Organizado y el Terrorismo (ACOT) . Frente a la acusación de presunta \"obstrucción política\" emitida desde el Palacio de Gobierno, los parlamentarios de la Cámara Alta reaccionaron con reparos tanto a la conducción de la instancia como a la gestión del propio Ejecutivo . El senador del Partido por la Democracia (PPD) y expresidente de dicha comisión, Pedro Araya , advirtió que \" aquí hay que ver que hay culpas compartidas \", dado que, \"por una parte, el Gobierno tiene culpa en el retraso de la agenda ACOT porque no ha utilizado las herramientas constitucionales que tiene , como son por ejemplo la urgencia y poder tener una conversación con el Senado en orden a qué proyectos se van a despachar\". \"Pero también hay una culpa por parte del senador (Vlado) Mirosevic de no haber priorizado proyectos que son importantes en la agenda ACOT , como la reforma constitucional de seguridad pública o aquel que permite ampliar el plazo de detención de inmigrantes que se encuentran con orden de expulsión\", arremetió el legislador. En contraste con los cuestionamientos, la comisión presidida por Vlado Mirosevic elevó su promedio a dos sesiones por semana. (FOTO: ATON) El registro de sesiones bajo la conducción de Mirosevic Pese a este emplazamiento, los datos de funcionamiento reflejan que la actividad de la instancia legislativa aumentó desde que el senador Mirosevic asumió su presidencia en octubre. Desde esa fecha, el órgano ha llevado a cabo 14 sesiones , a las que se sumaron tres encuentros adicionales en la semana del 30 de noviembre. El ritmo contrasta con el periodo transcurrido entre el 11 de marzo y el 20 de octubre, cuando la comisión sesionó en 37 oportunidades . Si bien la comparación omite los recesos correspondientes a las semanas regionales, la mesa parlamentaria ha promediado dos sesiones por semana bajo la actual dirección . Advertencia de RN por inviabilidad del plazo Desde Renovación Nacional (RN), el senador Andrés Longton desestimó que la cantidad de sesiones sea el factor determinante para destrabar el paquete legislativo e hizo hincapié en que sacar adelante una quincena de iniciativas antes de fin de año resulta impracticable . \"Son 15 proyectos donde no tenemos la presidencia de la Comisión de Constitución. Acá no tiene que ver con el número de veces que se sesione, sino con la intensidad en que se sesione esas veces \", enfatizó el legislador, que recordó también que \"hubo una polémica\" con el cambio de presidencia en la instancia . Desde Renovación Nacional, el senador Andrés Longton descartó que los plazos autoimpuestos se alcancen a materializar. (FOTO: ATON) \"El senador Mirosevic está ahí de manera pasajera, por lo tanto, alguien que está de manera pasajera no tiene toda la autonomía para tomar decisiones en razón de las urgencias que el Presidente impone. No se va a cumplir la agenda ACOT porque estamos ya ad portas de terminar el año , porque la presidencia de la Comisión de Constitución está en manos de la oposición \", puntualizó. Finalmente, Longton advirtió \" que sacar esa cantidad de proyectos en poco tiempo no es un panorama realista y eso también hay que reconocerlo \". La tramitación de los proyectos de seguridad e inmigración se retomará el próximo lunes 14 de diciembre , una vez concluida la semana regional de trabajo territorial, fecha en la que el Congreso enfrentará el tramo final para definir el destino legislativo de la agenda ACOT.",
-          "url": "https://www.cooperativa.cl/noticias/pais/politica/agenda-legislativa/tension-por-agenda-acot-kast-denuncia-trabas-y-parlamentarios-ven-poco/2026-12-07/011142.html",
-          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261207/imag/foto_0000000420261207011142.jpg",
-          "published_raw": "Mon, 07 Dec 2026 01:11:42 -0300",
-          "published_at": "2026-12-07T01:11:42-0300",
-          "country": "Chile",
-          "region": "Chile",
-          "language": "es",
-          "score_institutional": 7,
-          "score_elections": 0,
-          "score_international": 0,
-          "score_conflict": 3,
-          "score_policy": 0,
-          "score_ideology": 0,
-          "score_actor": 4,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 14,
-          "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Conflictos y seguridad",
-          "decision": "ACCEPT",
-          "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-004"
-        }
-      ]
-    },
-    {
       "position": 5,
-      "cluster_id": "PML-EVENT-022",
-      "title": "El PP exige a Sánchez conocer de antemano las decisiones que llevará en funciones al Consejo de Ministros",
-      "url": "https://elpais.com/espana/elecciones-generales/2026-12-07/el-pp-exige-a-sanchez-conocer-de-antemano-las-decisiones-que-llevara-en-funciones-al-consejo-de-ministros.html",
+      "cluster_id": "PML-EVENT-011",
+      "title": "La extrema derecha de Alemania aspira a formar su primer Gobierno frente a un cordón sanitario roto",
+      "url": "https://elpais.com/internacional/2026-12-07/la-extrema-derecha-de-alemania-aspira-a-formar-su-primer-gobierno-frente-a-un-cordon-sanitario-roto.html",
       "representative_source": "EL PAÍS",
       "topic": "Instituciones y gobierno",
       "event_type": "GENERAL_POLITICAL_EVENT",
       "geography": {
-        "group": "No identificado",
+        "group": "Internacional",
         "country": "No identificado / Internacional"
       },
       "relevance": {
-        "score": 54.8,
+        "score": 55.2,
         "level": "MEDIA",
-        "editorial_utility": 46.8
+        "editorial_utility": 48.2
       },
       "selection": {
-        "reason": "PML 54.8; fallback editorial controlado; diversidad relajada para completar el brief",
+        "reason": "PML 55.2; fallback editorial controlado; diversidad relajada para completar el brief; aporta diversidad geográfica",
         "tier": "FALLBACK",
         "strict_eligible": false,
         "selector": "PML Top Stories Selector v0.3"
@@ -361,12 +358,15 @@
         "source_count": 1,
         "sources": "EL PAÍS"
       },
-      "first_seen": "2026-12-07T06:38:48-0300",
-      "last_seen": "2026-12-07T06:38:48-0300",
-      "entities": [],
+      "first_seen": "2026-12-07T15:18:09-0300",
+      "last_seen": "2026-12-07T15:18:09-0300",
+      "entities": [
+        "alemania",
+        "siegmund"
+      ],
       "event_terms": [],
       "analysis": {
-        "summary": "El documento que los populares han trasladado a La Moncloa incluye peticiones de información junto con exigencias que limitan el margen de maniobra que concede la ley al Ejecutivo, como la concesión de indultos",
+        "summary": "Ulrich Siegmund, de AfD, se somete este martes a votación para ser presidente del ‘land’ de Sajonia-Anhalt",
         "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / Internacional.",
         "watch_next": [
           "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
@@ -379,30 +379,30 @@
         {
           "source_id": "elpais_america",
           "source": "EL PAÍS",
-          "title": "El PP exige a Sánchez conocer de antemano las decisiones que llevará en funciones al Consejo de Ministros",
-          "description": "El documento que los populares han trasladado a La Moncloa incluye peticiones de información junto con exigencias que limitan el margen de maniobra que concede la ley al Ejecutivo, como la concesión de indultos",
-          "url": "https://elpais.com/espana/elecciones-generales/2026-12-07/el-pp-exige-a-sanchez-conocer-de-antemano-las-decisiones-que-llevara-en-funciones-al-consejo-de-ministros.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/YT43PRWWSJCCJA3HUAMJU27FMA.jpg?auth=306eaeb83daa8c5a1d06d0c48d1aabee2cf9ab72822c700adf21b1285902f15a",
-          "published_raw": "Mon, 07 Dec 2026 09:38:48 GMT",
-          "published_at": "2026-12-07T06:38:48-0300",
+          "title": "La extrema derecha de Alemania aspira a formar su primer Gobierno frente a un cordón sanitario roto",
+          "description": "Ulrich Siegmund, de AfD, se somete este martes a votación para ser presidente del ‘land’ de Sajonia-Anhalt",
+          "url": "https://elpais.com/internacional/2026-12-07/la-extrema-derecha-de-alemania-aspira-a-formar-su-primer-gobierno-frente-a-un-cordon-sanitario-roto.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/XYO2F2QM75FDPG64XBBHI5MEK4.JPG?auth=5509e38f1db76f8d9cc757707bbffc853d18913225b72cf37bfefd6b90068ad6",
+          "published_raw": "Mon, 07 Dec 2026 18:18:09 GMT",
+          "published_at": "2026-12-07T15:18:09-0300",
           "country": "No identificado",
           "region": "Internacional",
           "language": "es",
           "score_institutional": 2,
-          "score_elections": 0,
+          "score_elections": 1,
           "score_international": 0,
           "score_conflict": 0,
           "score_policy": 0,
-          "score_ideology": 0,
+          "score_ideology": 2,
           "score_actor": 1,
           "score_noise": 0,
           "score_accident": 0,
-          "political_evidence": 3,
+          "political_evidence": 6,
           "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": null,
+          "secondary_topic": "Ideología y competencia política",
           "decision": "ACCEPT",
-          "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-022"
+          "filter_confidence": "high",
+          "cluster_id": "PML-EVENT-011"
         }
       ]
     }
@@ -415,6 +415,75 @@
     "stories": [
       {
         "position": 1,
+        "cluster_id": "PML-EVENT-004",
+        "title": "Tensión por agenda ACOT: Kast denuncia trabas y parlamentarios ven \"poco realista\" meta de Navidad",
+        "topic": "Instituciones y gobierno",
+        "event_type": "GENERAL_POLITICAL_EVENT",
+        "representative_source": "Cooperativa",
+        "url": "https://www.cooperativa.cl/noticias/pais/politica/agenda-legislativa/tension-por-agenda-acot-kast-denuncia-trabas-y-parlamentarios-ven-poco/2026-12-07/011142.html",
+        "geography": {
+          "country": "Chile",
+          "region": "Chile"
+        },
+        "relevance": {
+          "score": 52.5,
+          "level": "MEDIA",
+          "components": {
+            "political_impact": 52,
+            "freshness": 72,
+            "source_count": 30,
+            "geographic_scope": 55,
+            "continuity": 46
+          }
+        },
+        "coverage": {
+          "article_count": 1,
+          "source_count": 1,
+          "sources": "Cooperativa"
+        },
+        "first_seen": "2026-12-07T01:11:42-0300",
+        "last_seen": "2026-12-07T01:11:42-0300",
+        "articles": [
+          {
+            "source_id": "cooperativa_politica",
+            "source": "Cooperativa",
+            "title": "Tensión por agenda ACOT: Kast denuncia trabas y parlamentarios ven \"poco realista\" meta de Navidad",
+            "description": "El debate legislativo en materia de seguridad se tensó luego de que el Presidente José Antonio Kast emplazara a la Comisión de Constitución del Senado por presuntamente mantener estancados proyectos prioritarios sobre control migratorio y delincuencia . La controversia se instala a menos de un mes de que concluya el plazo establecido para Navidad , horizonte que el propio mandatario fijó en agosto pasado al presentar en cadena nacional la Agenda contra el Crimen Organizado y el Terrorismo (ACOT) . Frente a la acusación de presunta \"obstrucción política\" emitida desde el Palacio de Gobierno, los parlamentarios de la Cámara Alta reaccionaron con reparos tanto a la conducción de la instancia como a la gestión del propio Ejecutivo . El senador del Partido por la Democracia (PPD) y expresidente de dicha comisión, Pedro Araya , advirtió que \" aquí hay que ver que hay culpas compartidas \", dado que, \"por una parte, el Gobierno tiene culpa en el retraso de la agenda ACOT porque no ha utilizado las herramientas constitucionales que tiene , como son por ejemplo la urgencia y poder tener una conversación con el Senado en orden a qué proyectos se van a despachar\". \"Pero también hay una culpa por parte del senador (Vlado) Mirosevic de no haber priorizado proyectos que son importantes en la agenda ACOT , como la reforma constitucional de seguridad pública o aquel que permite ampliar el plazo de detención de inmigrantes que se encuentran con orden de expulsión\", arremetió el legislador. En contraste con los cuestionamientos, la comisión presidida por Vlado Mirosevic elevó su promedio a dos sesiones por semana. (FOTO: ATON) El registro de sesiones bajo la conducción de Mirosevic Pese a este emplazamiento, los datos de funcionamiento reflejan que la actividad de la instancia legislativa aumentó desde que el senador Mirosevic asumió su presidencia en octubre. Desde esa fecha, el órgano ha llevado a cabo 14 sesiones , a las que se sumaron tres encuentros adicionales en la semana del 30 de noviembre. El ritmo contrasta con el periodo transcurrido entre el 11 de marzo y el 20 de octubre, cuando la comisión sesionó en 37 oportunidades . Si bien la comparación omite los recesos correspondientes a las semanas regionales, la mesa parlamentaria ha promediado dos sesiones por semana bajo la actual dirección . Advertencia de RN por inviabilidad del plazo Desde Renovación Nacional (RN), el senador Andrés Longton desestimó que la cantidad de sesiones sea el factor determinante para destrabar el paquete legislativo e hizo hincapié en que sacar adelante una quincena de iniciativas antes de fin de año resulta impracticable . \"Son 15 proyectos donde no tenemos la presidencia de la Comisión de Constitución. Acá no tiene que ver con el número de veces que se sesione, sino con la intensidad en que se sesione esas veces \", enfatizó el legislador, que recordó también que \"hubo una polémica\" con el cambio de presidencia en la instancia . Desde Renovación Nacional, el senador Andrés Longton descartó que los plazos autoimpuestos se alcancen a materializar. (FOTO: ATON) \"El senador Mirosevic está ahí de manera pasajera, por lo tanto, alguien que está de manera pasajera no tiene toda la autonomía para tomar decisiones en razón de las urgencias que el Presidente impone. No se va a cumplir la agenda ACOT porque estamos ya ad portas de terminar el año , porque la presidencia de la Comisión de Constitución está en manos de la oposición \", puntualizó. Finalmente, Longton advirtió \" que sacar esa cantidad de proyectos en poco tiempo no es un panorama realista y eso también hay que reconocerlo \". La tramitación de los proyectos de seguridad e inmigración se retomará el próximo lunes 14 de diciembre , una vez concluida la semana regional de trabajo territorial, fecha en la que el Congreso enfrentará el tramo final para definir el destino legislativo de la agenda ACOT.",
+            "url": "https://www.cooperativa.cl/noticias/pais/politica/agenda-legislativa/tension-por-agenda-acot-kast-denuncia-trabas-y-parlamentarios-ven-poco/2026-12-07/011142.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261207/imag/foto_0000000420261207011142.jpg",
+            "published_raw": "Mon, 07 Dec 2026 01:11:42 -0300",
+            "published_at": "2026-12-07T01:11:42-0300",
+            "country": "Chile",
+            "region": "Chile",
+            "language": "es",
+            "score_institutional": 7,
+            "score_elections": 0,
+            "score_international": 0,
+            "score_conflict": 3,
+            "score_policy": 0,
+            "score_ideology": 0,
+            "score_actor": 4,
+            "score_noise": 0,
+            "score_accident": 0,
+            "political_evidence": 14,
+            "primary_topic": "Instituciones y gobierno",
+            "secondary_topic": "Conflictos y seguridad",
+            "decision": "ACCEPT",
+            "filter_confidence": "high",
+            "cluster_id": "PML-EVENT-004"
+          }
+        ],
+        "article_count": 1,
+        "unique_sources": 1,
+        "political_science_fit": {
+          "bonus": 9,
+          "labels": "Estado e instituciones",
+          "chile_utility": 61.5
+        },
+        "repeated_in_general_top5": false
+      },
+      {
+        "position": 2,
         "cluster_id": "PML-EVENT-008",
         "title": "Parisi ante eventual carrera presidencial de Poduje: \"Si va por la derecha, se facilita nuestro horizonte\"",
         "topic": "Elecciones y opinión pública",
@@ -426,11 +495,11 @@
           "region": "Chile"
         },
         "relevance": {
-          "score": 52.5,
-          "level": "MEDIA",
+          "score": 45.5,
+          "level": "BAJA",
           "components": {
             "political_impact": 51,
-            "freshness": 80,
+            "freshness": 52,
             "source_count": 30,
             "geographic_scope": 40,
             "continuity": 52
@@ -478,100 +547,31 @@
         "political_science_fit": {
           "bonus": 10,
           "labels": "Elecciones y opinión pública",
-          "chile_utility": 62.5
-        },
-        "repeated_in_general_top5": false
-      },
-      {
-        "position": 2,
-        "cluster_id": "PML-EVENT-010",
-        "title": "\"Falta una conversación\": Araya advirtió quiebre legislativo entre el PPD y el PS por caso Firmas",
-        "topic": "Instituciones y gobierno",
-        "event_type": "POLITICAL_STATEMENT",
-        "representative_source": "Cooperativa",
-        "url": "https://www.cooperativa.cl/noticias/pais/politica/ppd/falta-una-conversacion-araya-advirtio-quiebre-legislativo-entre-el/2026-12-06/180046.html",
-        "geography": {
-          "country": "Chile",
-          "region": "Chile"
-        },
-        "relevance": {
-          "score": 49.4,
-          "level": "BAJA",
-          "components": {
-            "political_impact": 48,
-            "freshness": 80,
-            "source_count": 30,
-            "geographic_scope": 40,
-            "continuity": 30
-          }
-        },
-        "coverage": {
-          "article_count": 1,
-          "source_count": 1,
-          "sources": "Cooperativa"
-        },
-        "first_seen": "2026-12-06T18:00:46-0300",
-        "last_seen": "2026-12-06T18:00:46-0300",
-        "articles": [
-          {
-            "source_id": "cooperativa_politica",
-            "source": "Cooperativa",
-            "title": "\"Falta una conversación\": Araya advirtió quiebre legislativo entre el PPD y el PS por caso Firmas",
-            "description": "El senador del Partido por la Democracia (PPD) Pedro Araya advirtió este domingo que la continuidad del trabajo legislativo conjunto entre su partido y el Partido Socialista (PS) se encuentra en revisión , a consecuencia del impacto político derivado del denominado caso Firmas en la Cámara Alta . En entrevista el programa \"Estado Nacional\" de TVN , el parlamentario explicó que existe una conversación pendiente entre ambas directivas para zanjar las diferencias y determinar los términos de convivencia en lo que resta del ciclo parlamentario. \"Lo que nosotros hemos planteado es que aquí falta una conversación que no se ha dado con el Partido Socialista , para ver si es factible que el PPD con el Partido Socialista sigan trabajando juntos en lo que queda de esta legislatura \", afirmó el legislador. Si bien Araya reconoció la trayectoria compartida por ambos sectores en la centroizquierda, recalcó que \"hay definiciones políticas que se tienen que tomar\" . Cuestionamientos a la jefatura del senador Castro Uno de los focos de tensión apunta a la conducción de la bancada socialista, a cargo del senador Juan Luis Castro , tras la polémica generada por el uso de la firma de la senadora Ximena Órdenes sin su consentimiento previo con el fin de retirar un permiso constitucional. \"Él tiene que evaluar su permanencia como jefe de comité, porque el daño que se le ha generado en primer lugar al Partido Socialista , a la centroizquierda y al Senado es enorme \", puntualizó el senador. La demora en resolver la jefatura del comité no solo ha generado fricciones bilaterales, sino que amenaza con extender sus efectos a los compromisos institucionales del Congreso . De acuerdo con el parlamentario, diversos sectores del oficialismo ven con inquietud el futuro de los pactos vigentes para la presidencia de la corporación.",
-            "url": "https://www.cooperativa.cl/noticias/pais/politica/ppd/falta-una-conversacion-araya-advirtio-quiebre-legislativo-entre-el/2026-12-06/180046.html",
-            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261206/imag/foto_0000000220261206180046.png",
-            "published_raw": "Sun, 06 Dec 2026 18:00:46 -0300",
-            "published_at": "2026-12-06T18:00:46-0300",
-            "country": "Chile",
-            "region": "Chile",
-            "language": "es",
-            "score_institutional": 4,
-            "score_elections": 0,
-            "score_international": 0,
-            "score_conflict": 0,
-            "score_policy": 0,
-            "score_ideology": 2,
-            "score_actor": 3,
-            "score_noise": 0,
-            "score_accident": 0,
-            "political_evidence": 9,
-            "primary_topic": "Instituciones y gobierno",
-            "secondary_topic": "Ideología y competencia política",
-            "decision": "ACCEPT",
-            "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-010"
-          }
-        ],
-        "article_count": 1,
-        "unique_sources": 1,
-        "political_science_fit": {
-          "bonus": 9,
-          "labels": "Estado e instituciones",
-          "chile_utility": 58.4
+          "chile_utility": 55.5
         },
         "repeated_in_general_top5": false
       },
       {
         "position": 3,
         "cluster_id": "PML-EVENT-003",
-        "title": "Vlado Mirosevic: El Gobierno ataca a la oposición para no hacerse responsable de sus malos resultados",
+        "title": "Timonel PPD desestima nueva alianza sin el PS, como propuso Araya",
         "topic": "Instituciones y gobierno",
-        "event_type": "CONFLICT_ESCALATION",
+        "event_type": "GENERAL_POLITICAL_EVENT",
         "representative_source": "Cooperativa",
-        "url": "https://www.cooperativa.cl/noticias/pais/politica/senado/vlado-mirosevic-el-gobierno-ataca-a-la-oposicion-para-no-hacerse/2026-12-04/090002.html",
+        "url": "https://www.cooperativa.cl/noticias/pais/politica/senado/timonel-ppd-desestima-nueva-alianza-sin-el-ps-como-propuso-araya/2026-12-07/152048.html",
         "geography": {
           "country": "Chile",
           "region": "Chile"
         },
         "relevance": {
-          "score": 48.7,
-          "level": "BAJA",
+          "score": 52.2,
+          "level": "MEDIA",
           "components": {
-            "political_impact": 87,
-            "freshness": 25,
+            "political_impact": 50,
+            "freshness": 88,
             "source_count": 30,
             "geographic_scope": 40,
-            "continuity": 44
+            "continuity": 32
           }
         },
         "coverage": {
@@ -579,33 +579,33 @@
           "source_count": 1,
           "sources": "Cooperativa"
         },
-        "first_seen": "2026-12-04T09:00:02-0300",
-        "last_seen": "2026-12-04T09:00:02-0300",
+        "first_seen": "2026-12-07T15:20:48-0300",
+        "last_seen": "2026-12-07T15:20:48-0300",
         "articles": [
           {
             "source_id": "cooperativa_politica",
             "source": "Cooperativa",
-            "title": "Vlado Mirosevic: El Gobierno ataca a la oposición para no hacerse responsable de sus malos resultados",
-            "description": "El presidente de la Comisión de Constitución del Senado, Vlado Mirosevic (Partido Liberal), afirmó en Cooperativa que el Gobierno se empeñó en acusarlo de \"obstruir\" la agenda de seguridad \"para no hacerse responsable de sus malos resultados\" . Inmediatamente después de que el Presidente José Antonio Kast lo emplazara con el fin de acelerar la tramitación de ciertos proyectos en la materia, el parlamentario se ha dedicado a refutar la idea de un trabajo lento en la instancia que lidera. En El Diario de Cooperativa , el legislador aclaró que  La Moneda lanzó dos recriminaciones distintas en su contra : \"Se dieron cuenta de que lo que dijo el Presidente faltaba tan derechamente a la verdad , que era preferible que el vocero (Gonzalo Arenas) lo arreglara\". \"El Presidente básicamente dijo que yo he obstruido la agenda de seguridad en la Comisión de Constitución. Informaciones periodísticas recientes han demostrado que no solo no ha frenado la agenda, sino que ha avanzado más rápido que ninguna otra . De hecho, yo llevo poco más de un mes en la presidencia , pero he convocado a sesiones extraordinarias todas las semanas, y llevamos la mayor cantidad de días sesionados del Congreso \", profundizó. \"Yo creo que el Presidente no tenía los antecedentes sobre la mesa cuando dijo lo que dijo\", estimó el senador Mirosevic. (Foto: ATON) Sobre la supuesta priorización de iniciativas que interesan a la oposición , por sobre las propuestas de seguridad -algo que apuntó el senador y miembro de la instancia Andrés Longton (RN)-, Mirosevic subrayó: \" El único proyecto de todos los que hemos visto en este mes y medio que yo puse en tabla   -que son entre ocho a diez- y que no cuenta con urgencia del Ejecutivo , es el que tiene que ver con la inversión temeraria por parte de altos ejecutivos de las AFP \". En definitiva, \"cuando salí con estadísticas en mano a responder que era falsa la afirmación del Presidente, y se dieron cuenta en La Moneda de que lo que habían dicho era falso, entonces preguntaron: '¿Qué pasa con estos otros cuatro proyectos?' Justo eligieron los que no hemos discutido, porque por cosas de tiempo, partimos por los otros. Entonces, aquí hay un doble engaño \". De hecho, el parlamentario relevó que \"el Gobierno tenía 14 urgencias cuando yo llegué a la comisión\" , por lo que según los registros del Congreso, la instancia ha avanzado en la mayoría de ellas . \"Como no le ha ido bien, la 'agarró' con el líder de una comisión\" Con todo, Mirosevic atribuye la arremetida del Mandatario a \" una clara intención política : primero, de retomar el control de la agenda, y segundo, de atacar a la oposición para no hacerse responsable de los malos resultados del Gobierno . Como no le ha ido bien, no encuentra nada mejor que 'agarrarla' con el presidente de una comisión que lleva un mes y medio\" en el cargo. \"Es bastante ilógico lo que dicen.  Yo creo que el Presidente no tenía los antecedentes sobre la mesa cuando dijo lo que dijo , y por eso es que el vocero después corrigió, diciendo que se refería a cuatro proyectos\", insistió. Además, descartó haber dialogado sobre la controversia con -por ejemplo- el titular de la Segpres, José García Ruminot , que es el enlace de La Moneda con el Parlamento: \"No he podido hablar con nadie del Gobierno. Me da la impresión de que los ministros también se vieron sorprendidos por esta ofensiva que -como decía- es comunicacional, política, teledirigida para retomar la agenda, y ocultar las dificultades que están teniendo\". Si bien el senador aseguró que, pese a este incidente, mantiene su disposición por apresurar la tramitación de proyectos de seguridad, cree que el plazo impuesto por el Ejecutivo para sacar tal agenda antes de Navidad \"es una promesa engañosa, porque los tiempos no dan\" . \"No me pueden responsabilizar a mí de una fecha en la que yo no participé; Yo jamás hubiese dicho esa fecha, porque es engañosa. Lo único que digo es que voy a trabajar con el pie en el acelerador, como lo he hecho desde que asumí\", zanjó. Vocero Arenas: Kast tenía toda la razón y todos los antecedentes cuando hizo la interpelación Posteriormente, desde el Gobierno, el vocero Gonzalo Arenas respondió a Mirosevic y afirmó que \"el Presidente tenía toda la razón y todos los antecedentes cuando hizo la interpelación\". \"Una cosa es avanzar y otra es sesionar, y creo que los comentarios del senador Mirosevic no ayudan en nada al respeto que se debe dar siempre a la institución presidencial\",  agregó. Estas declaraciones de Arenas se dieron luego de haber provocado nuevamente la molestia en el oficialismo por haber tratado de \"ignorante\" al parlamentario liberal. Por ejemplo, el senador republicano Rodolfo Carter  sinceró que no le gustó la respuesta del vocero y llamó a \"medir las palabras\" y \"tener un lenguaje lo más respetuoso y prudente posible\" para sumar las voluntades de la oposición en la tramitación de proyectos de seguridad. \"Tenemos que ahorrarnos esos comentarios\",  expresó.",
-            "url": "https://www.cooperativa.cl/noticias/pais/politica/senado/vlado-mirosevic-el-gobierno-ataca-a-la-oposicion-para-no-hacerse/2026-12-04/090002.html",
-            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261204/imag/foto_0000000220261204090002.jpg",
-            "published_raw": "Fri, 04 Dec 2026 09:00:02 -0300",
-            "published_at": "2026-12-04T09:00:02-0300",
+            "title": "Timonel PPD desestima nueva alianza sin el PS, como propuso Araya",
+            "description": "El diputado y timonel del PPD, Raúl Soto, salió a desestimar el llamado del senador de esa tienda Pedro Araya , en cuanto a explorar la posibilidad de una nueva alianza con la Democracia Cristiana (DC) y el Partido Liberal (PL), pero sin el Partido Socialista (PS). Las últimas declaraciones de Araya vuelven a hacer notar los roces al interior del Socialismo Democrático , que comenzaron cuando el PS decidió remover a ese parlamentario de la presidencia de la Comisión de Constitución y, semanas después, se profundizaron cuando él mismo destapó el llamado Caso Firmas , que mantiene como imputado al jefe del comité, Juan Luis Castro . Frente a la sugerencia de Araya, el diputado Soto subrayó : \"El PPD tiene una buena relación a nivel institucional con la DC, y también con el PS y el Frente Amplio. Tenemos una coordinación con el conjunto del progresismo y toda la oposición que queremos cuidar , sobre la base del principio de unidad en la diversidad. Eso es algo que debe continuar \". \"Si hay un problema que está radicado exclusivamente en el Senado, espero que los senadores conversen y eso se pueda resolver a la brevedad posible \", puntualizó el líder del PPD, aunque independiente de este acuerdo administrativo, anticipó que el bloque definirá un eventual pacto electoral \"más adelante\" . En la misma línea, la senadora y presidenta del PS, Paulina Vodanovic - que también se ha visto golpeada por el Caso Firmas -, reiteró: \" La situación con el PPD está radicada en un acuerdo en el Senado, y es allí donde la vamos a resolver dentro de un tiempo razonable , y también con el PL, porque los tres partidos conformamos el comité. Pero existe un buen ánimo de todos en orden a subsanar la situación que está pendiente\". En el largo plazo , en tanto, la legisladora subrayó que \" tenemos que buscar la mayor unidad posible dentro del progresismo . Nadie sobra, todos somos necesarios, porque lo que está en juego en Chile es bastante dramático: los derechos de las personas están en riesgo por este Gobierno. Por lo tanto, la obligación moral que nos asiste como oposición es el buscar las instancias de máxima unidad\". La insistencia de Araya A pesar de la negativa desde la mesa de su partido, el senador Araya insistió en que, al menos, se fomente una mayor coordinación en el Congreso entre el PPD y otras fuerzas distintas al PS. \"Sin duda, las alianzas políticas las definen las directivas de los partidos. En el Congreso Nacional, creo que deberíamos avanzar en una mayor coordinación con la DC, el PL y otras fuerzas políticas \", observó. Dicho esto, Araya consideró que \"lo más importante es el trabajo con la ciudadanía: el PPD tiene que tomar la iniciativa para articular una oposición amplia de centroizquierda , que convoque a quienes quieren una alternativa a la polarización, militen o no en un partido\". Frente a la tozudez de su colega, el senador y vicepresidente del PPD, Ricardo Celis , recordó que \"el PPD y el PS han mantenido una relación política de larga data, y la política de alianzas la define la mesa del PPD , de acuerdo con la institucionalidad partidaria, no cada uno de nosotros en particular \". \" Lo que hemos conocido es la opinión del senador Araya , y no ha sido conversado en la bancada. Mi posición es mantener nuestra relación actual, (aunque) amplia y coordinada con toda la oposición\", remató.",
+            "url": "https://www.cooperativa.cl/noticias/pais/politica/senado/timonel-ppd-desestima-nueva-alianza-sin-el-ps-como-propuso-araya/2026-12-07/152048.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261207/imag/foto_0000000220261207152048.png",
+            "published_raw": "Mon, 07 Dec 2026 15:20:48 -0300",
+            "published_at": "2026-12-07T15:20:48-0300",
             "country": "Chile",
             "region": "Chile",
             "language": "es",
-            "score_institutional": 6,
-            "score_elections": 0,
-            "score_international": 1,
-            "score_conflict": 1,
+            "score_institutional": 5,
+            "score_elections": 1,
+            "score_international": 0,
+            "score_conflict": 0,
             "score_policy": 0,
-            "score_ideology": 1,
-            "score_actor": 6,
+            "score_ideology": 3,
+            "score_actor": 5,
             "score_noise": 0,
             "score_accident": 0,
-            "political_evidence": 15,
+            "political_evidence": 14,
             "primary_topic": "Instituciones y gobierno",
-            "secondary_topic": "Relaciones internacionales",
+            "secondary_topic": "Ideología y competencia política",
             "decision": "ACCEPT",
             "filter_confidence": "high",
             "cluster_id": "PML-EVENT-003"
@@ -616,7 +616,7 @@
         "political_science_fit": {
           "bonus": 9,
           "labels": "Estado e instituciones",
-          "chile_utility": 57.7
+          "chile_utility": 61.2
         },
         "repeated_in_general_top5": false
       }
@@ -625,39 +625,41 @@
   "topics": [
     {
       "topic": "Instituciones y gobierno",
-      "event_count": 20,
-      "maximum_relevance": 63.9,
-      "leading_story": "El Supremo de Brasil avanza hacia la validación de una ley que beneficiaría a Bolsonaro"
+      "event_count": 19,
+      "maximum_relevance": 62.9,
+      "leading_story": "El Parlamento Europeo respalda por amplia mayoría el nombramiento de Hernández de Cos como presidente del BCE"
+    },
+    {
+      "topic": "Economía y políticas públicas",
+      "event_count": 1,
+      "maximum_relevance": 54.8,
+      "leading_story": "El Departamento de Estado de EE UU fue blanco de un ciberataque hace dos semanas"
     },
     {
       "topic": "Conflictos y seguridad",
-      "event_count": 3,
-      "maximum_relevance": 57.6,
+      "event_count": 2,
+      "maximum_relevance": 51.9,
       "leading_story": "La ONU se asoma al vértigo de la ingobernabilidad"
     },
     {
       "topic": "Ideología y competencia política",
-      "event_count": 5,
-      "maximum_relevance": 53.8,
+      "event_count": 4,
+      "maximum_relevance": 48,
       "leading_story": "Feijóo presiona a Abascal para formar una coalición mientras Vox guarda sus cartas"
     },
     {
       "topic": "Elecciones y opinión pública",
       "event_count": 3,
-      "maximum_relevance": 52.5,
+      "maximum_relevance": 45.5,
       "leading_story": "Parisi ante eventual carrera presidencial de Poduje: \"Si va por la derecha, se facilita nuestro horizonte\""
     }
   ],
   "changes_since_yesterday": {
-    "status": "available",
-    "data": {
-      "entered_top5": ["PML-EVENT-017", "PML-EVENT-024", "PML-EVENT-004"],
-      "exited_top5": ["PML-EVENT-007", "PML-EVENT-015", "PML-EVENT-021"],
-      "retained_top5": ["PML-EVENT-016", "PML-EVENT-022"]
-    }
+    "status": "not_available",
+    "data": []
   },
   "sources": {
-    "representative_sources": ["France 24", "EL PAÍS", "Cooperativa"],
+    "representative_sources": ["EL PAÍS", "France 24", "Cooperativa"],
     "source_count": 3
   },
   "system": {
