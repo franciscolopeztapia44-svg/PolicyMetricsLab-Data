@@ -3,52 +3,52 @@
     "product": "PML Morning Brief",
     "version": "0.2.4",
     "status": "validated",
-    "date": "2026-12-08",
-    "data_latest_timestamp": "2026-12-08T15:37:05-0300",
-    "data_age_hours": 8.9,
-    "generated_at": "2026-12-09T00:28:40-0300",
+    "date": "2026-12-09",
+    "data_latest_timestamp": "2026-12-09T15:28:33-0300",
+    "data_age_hours": 1.8,
+    "generated_at": "2026-12-09T17:16:33-0300",
     "timezone": "America/Santiago",
     "relevance_model": "PML Relevance Score v0.3.1",
     "selector_model": "PML Top Stories Selector v0.1",
     "chile_selector_model": "PML Chile Political Science Selector v0.1",
     "top_diversity_fallback": false,
-    "editorial_topic_diversity_met": true
+    "editorial_topic_diversity_met": false
   },
   "summary": {
     "headline": "Panorama Político Diario",
-    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 27 eventos políticos rankeados. El principal evento se concentra en Internacional y pertenece al eje de Instituciones y gobierno.",
-    "diversity": "La selección cubre 3 temas, 3 áreas geográficas y 4 tipos de evento político.",
+    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 29 eventos políticos rankeados. El principal evento se concentra en Internacional y pertenece al eje de Conflictos y seguridad.",
+    "diversity": "La selección cubre 2 temas, 3 áreas geográficas y 2 tipos de evento político.",
     "why_it_matters": null
   },
   "metrics": {
     "key_stories": 5,
-    "ranked_events": 27,
-    "topics": 3,
+    "ranked_events": 29,
+    "topics": 2,
     "geographies": 3,
-    "representative_sources": 3,
-    "average_top5_relevance": 58.3,
-    "maximum_relevance": 67
+    "representative_sources": 2,
+    "average_top5_relevance": 57.4,
+    "maximum_relevance": 59
   },
   "top_stories": [
     {
       "position": 1,
-      "cluster_id": "PML-EVENT-020",
-      "title": "Un nuevo temporal inunda en Gaza las tiendas de campaña de los desplazados por la invasión israelí",
-      "url": "https://elpais.com/internacional/2026-12-08/un-temporal-inunda-de-nuevo-los-refugios-de-los-desplazados-en-la-franja-de-gaza.html",
+      "cluster_id": "PML-EVENT-022",
+      "title": "Hezbolá redobla su desafío al Gobierno de Líbano entre temores de nuevos enfrentamientos violentos",
+      "url": "https://elpais.com/internacional/2026-12-09/hezbola-redobla-su-desafio-al-gobierno-de-libano-entre-temores-de-nuevos-enfrentamientos-violentos.html",
       "representative_source": "EL PAÍS",
-      "topic": "Instituciones y gobierno",
-      "event_type": "CONFLICT_ESCALATION",
+      "topic": "Conflictos y seguridad",
+      "event_type": "GENERAL_POLITICAL_EVENT",
       "geography": {
         "group": "Internacional",
         "country": "No identificado / Internacional"
       },
       "relevance": {
-        "score": 67,
-        "level": "MEDIA-ALTA",
-        "editorial_utility": 67
+        "score": 59,
+        "level": "MEDIA",
+        "editorial_utility": 59
       },
       "selection": {
-        "reason": "PML 67",
+        "reason": "PML 59",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -58,86 +58,13 @@
         "source_count": 1,
         "sources": "EL PAÍS"
       },
-      "first_seen": "2026-12-08T06:08:58-0300",
-      "last_seen": "2026-12-08T06:08:58-0300",
-      "entities": "gaza",
-      "event_terms": [],
+      "first_seen": "2026-12-09T15:28:33-0300",
+      "last_seen": "2026-12-09T15:28:33-0300",
+      "entities": [],
+      "event_terms": "protestas",
       "analysis": {
-        "summary": "Las fuertes lluvias dejan sin cobijo a 144.000 personas. El Ministerio de Sanidad da cuenta de 13 muertos en el último mes por el frío y el agua",
-        "why_it_matters": "Es relevante por sus implicancias para la seguridad, la acción estatal, la diplomacia y las relaciones internacionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / Internacional.",
-        "watch_next": [
-          "Comunicados oficiales, decisiones diplomáticas y medidas anunciadas por los actores directamente involucrados.",
-          "Cambios verificables en la situación de seguridad o en la respuesta de organismos internacionales.",
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "elpais_america",
-          "source": "EL PAÍS",
-          "title": "Un nuevo temporal inunda en Gaza las tiendas de campaña de los desplazados por la invasión israelí",
-          "description": "Las fuertes lluvias dejan sin cobijo a 144.000 personas. El Ministerio de Sanidad da cuenta de 13 muertos en el último mes por el frío y el agua",
-          "url": "https://elpais.com/internacional/2026-12-08/un-temporal-inunda-de-nuevo-los-refugios-de-los-desplazados-en-la-franja-de-gaza.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/RH4JXBAH6BF3FPIB6YHXL3K7NE.JPG?auth=87fec8ceb08518b89472ef518896f7280b8adaa96757c0f5d9a597640baca50c",
-          "published_raw": "Tue, 08 Dec 2026 09:08:58 GMT",
-          "published_at": "2026-12-08T06:08:58-0300",
-          "country": "No identificado",
-          "region": "Internacional",
-          "language": "es",
-          "score_institutional": 1,
-          "score_elections": 1,
-          "score_international": 0,
-          "score_conflict": 1,
-          "score_policy": 0,
-          "score_ideology": 0,
-          "score_actor": 0,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 3,
-          "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Elecciones y opinión pública",
-          "decision": "ACCEPT",
-          "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-020"
-        }
-      ]
-    },
-    {
-      "position": 2,
-      "cluster_id": "PML-EVENT-019",
-      "title": "La ONU pide a Ecuador restituir los derechos políticos de Rafael Correa y revisar su condena",
-      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261208-la-onu-ordena-a-ecuador-restituir-los-derechos-pol%C3%ADticos-de-rafael-correa-y-revisar-su-condena",
-      "representative_source": "France 24",
-      "topic": "Relaciones internacionales",
-      "event_type": "GENERAL_POLITICAL_EVENT",
-      "geography": {
-        "group": "América Latina",
-        "country": "Ecuador / América Latina"
-      },
-      "relevance": {
-        "score": 61.5,
-        "level": "MEDIA",
-        "editorial_utility": 73.5
-      },
-      "selection": {
-        "reason": "PML 61.5; aporta diversidad temática; aporta diversidad geográfica; nuevo tipo de evento",
-        "tier": "STRICT",
-        "strict_eligible": true,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "France 24"
-      },
-      "first_seen": "2026-12-08T15:37:05-0300",
-      "last_seen": "2026-12-08T15:37:05-0300",
-      "entities": "onu",
-      "event_terms": "judicial",
-      "analysis": {
-        "summary": "El Comité de Derechos Humanos de Naciones Unidas concluyó en un dictamen publicado este martes 8 de diciembre que el Estado ecuatoriano vulneró los derechos del expresidente de izquierda Rafael Correa y pidió revisar el proceso judicial por el que fue condenado a ocho años de prisión e inhabilitado políticamente. El organismo también instó a restablecer sus derechos políticos y el pago de su pensión vitalicia.",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Relaciones internacionales y la sitúa en Ecuador / América Latina.",
+        "summary": "Las protestas contra la decisión del Gobierno de juzgar al grupo chií por su actividad militar entran en la segunda semana entre temores de enfrentamientos violentos",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Conflictos y seguridad y la sitúa en No identificado / Internacional.",
         "watch_next": [
           "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
           "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
@@ -147,54 +74,54 @@
       },
       "articles": [
         {
-          "source_id": "france24_latam",
-          "source": "France 24",
-          "title": "La ONU pide a Ecuador restituir los derechos políticos de Rafael Correa y revisar su condena",
-          "description": "El Comité de Derechos Humanos de Naciones Unidas concluyó en un dictamen publicado este martes 8 de diciembre que el Estado ecuatoriano vulneró los derechos del expresidente de izquierda Rafael Correa y pidió revisar el proceso judicial por el que fue condenado a ocho años de prisión e inhabilitado políticamente. El organismo también instó a restablecer sus derechos políticos y el pago de su pensión vitalicia.",
-          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261208-la-onu-ordena-a-ecuador-restituir-los-derechos-pol%C3%ADticos-de-rafael-correa-y-revisar-su-condena",
-          "image_url": "https://s.france24.com/media/display/8888928a-f345-11f1-8d13-7347ce762d59/w:1024/p:16x9/8023736669001w.jpg",
-          "published_raw": "Tue, 08 Dec 2026 18:37:05 GMT",
-          "published_at": "2026-12-08T15:37:05-0300",
-          "country": "Ecuador",
-          "region": "América Latina",
+          "source_id": "elpais_america",
+          "source": "EL PAÍS",
+          "title": "Hezbolá redobla su desafío al Gobierno de Líbano entre temores de nuevos enfrentamientos violentos",
+          "description": "Las protestas contra la decisión del Gobierno de juzgar al grupo chií por su actividad militar entran en la segunda semana entre temores de enfrentamientos violentos",
+          "url": "https://elpais.com/internacional/2026-12-09/hezbola-redobla-su-desafio-al-gobierno-de-libano-entre-temores-de-nuevos-enfrentamientos-violentos.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/GX7HT544QZPGNLQRIM54K2XDBM.jpg?auth=1ea2bd680c2aeaaeead28a995d7f153e79d162a943e51b553b3b8ad900daaaa7",
+          "published_raw": "Wed, 09 Dec 2026 18:28:33 GMT",
+          "published_at": "2026-12-09T15:28:33-0300",
+          "country": "No identificado",
+          "region": "Internacional",
           "language": "es",
-          "score_institutional": 0,
+          "score_institutional": 1,
           "score_elections": 0,
-          "score_international": 2,
-          "score_conflict": 0,
+          "score_international": 0,
+          "score_conflict": 2,
           "score_policy": 0,
-          "score_ideology": 1,
+          "score_ideology": 0,
           "score_actor": 0,
           "score_noise": 0,
           "score_accident": 0,
           "political_evidence": 3,
-          "primary_topic": "Relaciones internacionales",
-          "secondary_topic": "Ideología y competencia política",
+          "primary_topic": "Conflictos y seguridad",
+          "secondary_topic": "Instituciones y gobierno",
           "decision": "ACCEPT",
           "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-019"
+          "cluster_id": "PML-EVENT-022"
         }
       ]
     },
     {
-      "position": 3,
-      "cluster_id": "PML-EVENT-002",
-      "title": "\"Absolutamente descartado\" que libertarios entren al Gobierno, dijo Kaiser tras cita con Kast",
-      "url": "https://www.cooperativa.cl/noticias/pais/politica/absolutamente-descartado-que-libertarios-entren-al-gobierno-dijo/2026-12-08/114215.html",
-      "representative_source": "Cooperativa",
+      "position": 2,
+      "cluster_id": "PML-EVENT-017",
+      "title": "La izquierda colombiana estrecha lazos con Cuba mientras el Gobierno socava sus relaciones diplomáticas con la isla",
+      "url": "https://elpais.com/america-colombia/2026-12-09/la-izquierda-colombiana-estrecha-lazos-con-cuba-mientras-el-gobierno-socava-sus-relaciones-diplomaticas-con-la-isla.html",
+      "representative_source": "EL PAÍS",
       "topic": "Instituciones y gobierno",
-      "event_type": "POLITICAL_STATEMENT",
+      "event_type": "DIPLOMATIC_EVENT",
       "geography": {
-        "group": "Chile",
-        "country": "Chile"
+        "group": "América Latina",
+        "country": "Colombia / América Latina"
       },
       "relevance": {
-        "score": 57.1,
+        "score": 57.8,
         "level": "MEDIA",
-        "editorial_utility": 60.1
+        "editorial_utility": 69.8
       },
       "selection": {
-        "reason": "PML 57.1; aporta diversidad geográfica; nuevo tipo de evento",
+        "reason": "PML 57.8; aporta diversidad temática; aporta diversidad geográfica; nuevo tipo de evento",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -202,14 +129,91 @@
       "coverage": {
         "article_count": 1,
         "source_count": 1,
+        "sources": "EL PAÍS"
+      },
+      "first_seen": "2026-12-09T06:30:00-0300",
+      "last_seen": "2026-12-09T06:30:00-0300",
+      "entities": [],
+      "event_terms": [],
+      "analysis": {
+        "summary": "Una delegación de congresistas del partido de Gustavo Petro se reunió con Miguel Díaz-Canel pese al anuncio del Ejecutivo de romper sus vínculos con La Habana",
+        "why_it_matters": "Es relevante porque involucra relaciones entre gobiernos o instituciones internacionales y puede derivar en nuevas decisiones diplomáticas. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Colombia / América Latina.",
+        "watch_next": [
+          "Comunicados, reuniones o decisiones oficiales posteriores de los gobiernos e instituciones involucradas.",
+          "Acuerdos, sanciones, resoluciones o medidas diplomáticas formalmente anunciadas.",
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "elpais_america",
+          "source": "EL PAÍS",
+          "title": "La izquierda colombiana estrecha lazos con Cuba mientras el Gobierno socava sus relaciones diplomáticas con la isla",
+          "description": "Una delegación de congresistas del partido de Gustavo Petro se reunió con Miguel Díaz-Canel pese al anuncio del Ejecutivo de romper sus vínculos con La Habana",
+          "url": "https://elpais.com/america-colombia/2026-12-09/la-izquierda-colombiana-estrecha-lazos-con-cuba-mientras-el-gobierno-socava-sus-relaciones-diplomaticas-con-la-isla.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/AOQC4ZKX7JH2RD7AFW5M6POTIA.jpg?auth=f350d678c2039e7d34c9ca5fe437b3ff0fb24a0da1a6e709c882296ff87fad07",
+          "published_raw": "Wed, 09 Dec 2026 09:30:00 GMT",
+          "published_at": "2026-12-09T06:30:00-0300",
+          "country": "Colombia",
+          "region": "América Latina",
+          "language": "es",
+          "score_institutional": 1,
+          "score_elections": 0,
+          "score_international": 1,
+          "score_conflict": 0,
+          "score_policy": 0,
+          "score_ideology": 1,
+          "score_actor": 1,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 4,
+          "primary_topic": "Instituciones y gobierno",
+          "secondary_topic": "Relaciones internacionales",
+          "decision": "ACCEPT",
+          "filter_confidence": "medium",
+          "cluster_id": "PML-EVENT-017"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "cluster_id": "PML-EVENT-014",
+      "title": "\"Chile no debe subordinarse a ninguna potencia\": Bachelet y Boric lideraron encuentro sobre geopolítica",
+      "url": "https://www.cooperativa.cl/noticias/pais/michelle-bachelet/chile-no-debe-subordinarse-a-ninguna-potencia-bachelet-y-boric/2026-12-09/143420.html",
+      "representative_source": "Cooperativa",
+      "topic": "Instituciones y gobierno",
+      "event_type": "GENERAL_POLITICAL_EVENT",
+      "geography": {
+        "group": "Chile",
+        "country": "Chile"
+      },
+      "relevance": {
+        "score": 57.8,
+        "level": "MEDIA",
+        "editorial_utility": 57.8
+      },
+      "selection": {
+        "reason": "PML 57.8; fallback editorial controlado; aporta diversidad geográfica",
+        "tier": "FALLBACK",
+        "strict_eligible": false,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
         "sources": "Cooperativa"
       },
-      "first_seen": "2026-12-08T11:42:15-0300",
-      "last_seen": "2026-12-08T11:42:15-0300",
-      "entities": [],
-      "event_terms": "oposicion",
+      "first_seen": "2026-12-09T14:34:20-0300",
+      "last_seen": "2026-12-09T14:34:20-0300",
+      "entities": [
+        "chile",
+        "bachelet",
+        "boric"
+      ],
+      "event_terms": "soberania",
       "analysis": {
-        "summary": "El diputado Johannes Kaiser, presidente del Partido Nacional Libertario (PNL) , se reunió el lunes a solas con el Presidente José Antonio Kast en La Moneda, donde abordaron las diferencias entre la colectividad y el Ejecutivo , y conversaron sobre los motivos detrás de la polémica remoción de Iván Poduje del Ministerio de Vivienda .",
+        "summary": "Los expresidentes Michelle Bachelet y Gabriel Boric participaron este miércoles en un encuentro organizado por centros de pensamiento de izquierda, en el que trataron diversos temas de geopolítica. Al tratar temas como el reordenamiento mundial y la soberanía nacional, Boric destacó la importancia de realizar alianzas con países de similar tamaño y llamó a no confundir afinidad ideológica con interés nacional.",
         "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
         "watch_next": [
           "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
@@ -222,52 +226,52 @@
         {
           "source_id": "cooperativa_politica",
           "source": "Cooperativa",
-          "title": "\"Absolutamente descartado\" que libertarios entren al Gobierno, dijo Kaiser tras cita con Kast",
-          "description": "El diputado Johannes Kaiser, presidente del Partido Nacional Libertario (PNL) , se reunió el lunes a solas con el Presidente José Antonio Kast en La Moneda, donde abordaron las diferencias entre la colectividad y el Ejecutivo , y conversaron sobre los motivos detrás de la polémica remoción de Iván Poduje del Ministerio de Vivienda . Según publicó La Tercera , el encuentro se extendió por casi dos horas, a puertas cerradas, y a la salida Kaiser explicó: \" Conversamos de distintos tópicos, algunos más personales, algunos de interés general, esencialmente desempleo, seguridad y cuál es tanto nuestro interés como el PNL en ciertas iniciativas que se están avanzando, como el propio Ejecutivo. \"Fue una conversación muy grata y que espero sea productiva\", señaló el excandidato presidencial. Esta tarde me reuní con el Presidente del Partido Nacional Libertario, Johannes Kaiser, para conversar sobre diversas materias y los desafíos que tenemos como país. Agradezco el apoyo del PNL a muchos proyectos que hemos impulsado como Gobierno en la búsqueda de más orden y desarrollo para el país. — José Antonio Kast Rist (@PresidenteKast) December 7, 2026 Tras conversar con el Mandatario sobre la polémica salida de Poduje, el timonel libertario aseguró no tener \"la impresión de que le hayan hecho la cama al Presidente\". Diferencias por la hormonización de menores Kaiser también se refirió a los roces de su partido con la ministra de Salud, May Chomali, respecto al debate sobre la hormonización en menores de edad, que derivó en amenazas del PNL con una acusación constitucional luego del rechazo de una indicación que buscaba prohibir el financiamiento público de estos procedimientos . Ante la arremetida libertaria, la titular del Minsal optó por apresurar los cambios que su cartera preparaba para el Programa de Acompañamiento a la Identidad de Género (PAIG) , que busca brindar apoyo psicológico y social a niños, niñas y adolescentes trans y de género diverso. Tras sostener una reunión, desde el PNL señalaron que Chomali tiene hasta el 31 de diciembre para terminar con la hormonización de menores. [Lea también]   May Chomali negó \"compromiso\" con libertarios sobre terapias hormonales: No sé de dónde sale la AC Kaiser afirmó que esta situación fue abordada con el Presidente y reiteró la fecha impuesta por su partido: \"Hasta el día 31, tiene todavía la ministra tiempo, que se asignó ella misma, para tomar ciertas decisiones en materia de directiva del programa de salud trans\" , detalló. Al ser consultado sobre la insistencia de los libertarios para que el Mandatario otorgue indultos a exuniformados condenados por hechos ocurridos en el marco del 18-O, el parlamentario sostuvo que aún \"no ha habido señales\" en esa materia. Kaiser descarta llegada del PNL al Gabinete Finalmente, el timonel libertario afirmó que quedó \"absolutamente descartado\" que su partido integre alguno de los ministerios en el próximo cambio de Gabinete . La tienda que lidera mantiene su postura de ser una \"oposición amistosa\" que pueda marcar diferencias con el Gobierno en ciertas materias, aunque remarcaron que el oficialismo y el propio Ejecutivo han entrado en una actitud \"poco amistosa\" al momento de discutir ciertas iniciativas legales.",
-          "url": "https://www.cooperativa.cl/noticias/pais/politica/absolutamente-descartado-que-libertarios-entren-al-gobierno-dijo/2026-12-08/114215.html",
-          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261208/imag/foto_0000000220261208114215.jpg",
-          "published_raw": "Tue, 08 Dec 2026 11:42:15 -0300",
-          "published_at": "2026-12-08T11:42:15-0300",
+          "title": "\"Chile no debe subordinarse a ninguna potencia\": Bachelet y Boric lideraron encuentro sobre geopolítica",
+          "description": "Los expresidentes Michelle Bachelet y Gabriel Boric participaron este miércoles en un encuentro organizado por centros de pensamiento de izquierda, en el que trataron diversos temas de geopolítica. Al tratar temas como el reordenamiento mundial y la soberanía nacional, Boric destacó la importancia de realizar alianzas con países de similar tamaño y llamó a no confundir afinidad ideológica con interés nacional. El exmandatario recordó que \"nos criticaron mucho a la Presidenta Bachelet y a mí por firmar esta carta a propósito de la incorporación de Chile al Escudo de las Américas. El problema es que rompe la política de Estado que había tenido Chile\". \"Acá tenemos una situación, un problema, donde un país declaradamente está llevando una política hegemonista en el territorio del cual somos parte y nos está presionando para actuar de una u otra manera , porque el Escudo de las Américas no se trata solo ni principalmente del combate a las organizaciones narco, tiene mucho que ver con el control sobre los minerales estratégicos\", destacó. Boric cuestionó: \"¿Qué significa soberanía continental cuando se impone desde Estados Unidos? Lo que se propone por parte del mundo progresista es que Chile no tiene que subordinarse a ninguna potencia\". Por su parte, Bachelet planteó que \"cuando uno habla de un millón de desempleados y ahora con la cantidad de personas a contrata, que no son gente contratada por razones políticas, que ya les dijeron que a partir del 1 de enero en distintos ministerios no van a tener contrato, va a aumentar el número de cesantes\". \"Entonces, esos cambios se suman además a cambios de democracias que no dan el ancho, por decirlo así. No dan el ancho desde el punto de vista que los controles democráticos, para que los liderazgos no se vayan con ambiciones personales y dejen de pensar en la ciudadanía, pero por otro lado una democracia que no cumple, no entrega los resultados que la gente creyó \", indicó. La expresidenta sentenció que \"es súper importante que cualquier persona que sea candidato no haga promesas que saben que no va a cumplir\".",
+          "url": "https://www.cooperativa.cl/noticias/pais/michelle-bachelet/chile-no-debe-subordinarse-a-ninguna-potencia-bachelet-y-boric/2026-12-09/143420.html",
+          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261209/imag/foto_0000000220261209143420.jpg",
+          "published_raw": "Wed, 09 Dec 2026 14:34:20 -0300",
+          "published_at": "2026-12-09T14:34:20-0300",
           "country": "Chile",
           "region": "Chile",
           "language": "es",
-          "score_institutional": 6,
-          "score_elections": 0,
+          "score_institutional": 1,
+          "score_elections": 1,
           "score_international": 0,
-          "score_conflict": 1,
-          "score_policy": 3,
-          "score_ideology": 0,
-          "score_actor": 5,
+          "score_conflict": 0,
+          "score_policy": 0,
+          "score_ideology": 1,
+          "score_actor": 2,
           "score_noise": 0,
           "score_accident": 0,
-          "political_evidence": 15,
+          "political_evidence": 5,
           "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Economía y políticas públicas",
+          "secondary_topic": "Elecciones y opinión pública",
           "decision": "ACCEPT",
           "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-002"
+          "cluster_id": "PML-EVENT-014"
         }
       ]
     },
     {
       "position": 4,
-      "cluster_id": "PML-EVENT-013",
-      "title": "La extrema derecha llega al poder en Alemania por primera vez desde 1945 al obtener AfD la presidencia de Sajonia-Anhalt",
-      "url": "https://elpais.com/internacional/2026-12-08/la-extrema-derecha-alemana-pierde-la-primera-votacion-en-el-parlamento-para-elegir-al-presidente-de-sajonia-anhalt.html",
+      "cluster_id": "PML-EVENT-011",
+      "title": "Eisenkot sella un pacto con un partido ultraortodoxo que aumenta sus opciones de desbancar este jueves a Netanyahu",
+      "url": "https://elpais.com/internacional/2026-12-09/el-parlamento-de-israel-votara-este-jueves-el-gobierno-de-eisenkot-que-desbancaria-a-netanyahu.html",
       "representative_source": "EL PAÍS",
-      "topic": "Ideología y competencia política",
+      "topic": "Instituciones y gobierno",
       "event_type": "GENERAL_POLITICAL_EVENT",
       "geography": {
-        "group": "Internacional",
+        "group": "No identificado",
         "country": "No identificado / Internacional"
       },
       "relevance": {
-        "score": 55.8,
+        "score": 56.5,
         "level": "MEDIA",
-        "editorial_utility": 59.8
+        "editorial_utility": 50.5
       },
       "selection": {
-        "reason": "PML 55.8; fallback editorial controlado; aporta diversidad temática",
+        "reason": "PML 56.5; fallback editorial controlado; diversidad relajada para completar el brief",
         "tier": "FALLBACK",
         "strict_eligible": false,
         "selector": "PML Top Stories Selector v0.3"
@@ -277,16 +281,16 @@
         "source_count": 1,
         "sources": "EL PAÍS"
       },
-      "first_seen": "2026-12-08T11:15:42-0300",
-      "last_seen": "2026-12-08T11:15:42-0300",
-      "entities": [
-        "alemania",
-        "siegmund"
+      "first_seen": "2026-12-09T14:11:01-0300",
+      "last_seen": "2026-12-09T14:11:01-0300",
+      "entities": [],
+      "event_terms": [
+        "judicial",
+        "protestas"
       ],
-      "event_terms": [],
       "analysis": {
-        "summary": "El candidato radical Ulrich Siegmund formará Gobierno en ese ‘land’, al fallar el cordón sanitario del resto de los partidos",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Ideología y competencia política y la sitúa en No identificado / Internacional.",
+        "summary": "El acuerdo da en principio al ex jefe del Estado Mayor la mayoría simple que necesita en la votación de confianza en el Parlamento israelí. La Cámara deroga una ley clave de la controvertida reforma judicial que motivó las mayores protestas de la historia del país",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / Internacional.",
         "watch_next": [
           "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
           "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
@@ -298,17 +302,90 @@
         {
           "source_id": "elpais_america",
           "source": "EL PAÍS",
-          "title": "La extrema derecha llega al poder en Alemania por primera vez desde 1945 al obtener AfD la presidencia de Sajonia-Anhalt",
-          "description": "El candidato radical Ulrich Siegmund formará Gobierno en ese ‘land’, al fallar el cordón sanitario del resto de los partidos",
-          "url": "https://elpais.com/internacional/2026-12-08/la-extrema-derecha-alemana-pierde-la-primera-votacion-en-el-parlamento-para-elegir-al-presidente-de-sajonia-anhalt.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/GPUWRIDRY5AI3GHJF4VVVPPWLE.jpg?auth=6951da6dfe4a3b7625c1162e553fff592597397a06da482622e0a0ce3bec8b1a",
-          "published_raw": "Tue, 08 Dec 2026 14:15:42 GMT",
-          "published_at": "2026-12-08T11:15:42-0300",
+          "title": "Eisenkot sella un pacto con un partido ultraortodoxo que aumenta sus opciones de desbancar este jueves a Netanyahu",
+          "description": "El acuerdo da en principio al ex jefe del Estado Mayor la mayoría simple que necesita en la votación de confianza en el Parlamento israelí. La Cámara deroga una ley clave de la controvertida reforma judicial que motivó las mayores protestas de la historia del país",
+          "url": "https://elpais.com/internacional/2026-12-09/el-parlamento-de-israel-votara-este-jueves-el-gobierno-de-eisenkot-que-desbancaria-a-netanyahu.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/AAL4TNJXLNJBLK6BRL4YQWMPVI.jpg?auth=7e4a24cb29b94c63bd3f5989964c3c06f65537954bde4531d584f38c322131d6",
+          "published_raw": "Wed, 09 Dec 2026 17:11:01 GMT",
+          "published_at": "2026-12-09T14:11:01-0300",
           "country": "No identificado",
           "region": "Internacional",
           "language": "es",
-          "score_institutional": 1,
+          "score_institutional": 4,
           "score_elections": 1,
+          "score_international": 0,
+          "score_conflict": 1,
+          "score_policy": 0,
+          "score_ideology": 0,
+          "score_actor": 1,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 7,
+          "primary_topic": "Instituciones y gobierno",
+          "secondary_topic": "Elecciones y opinión pública",
+          "decision": "ACCEPT",
+          "filter_confidence": "high",
+          "cluster_id": "PML-EVENT-011"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "cluster_id": "PML-EVENT-012",
+      "title": "La fundación de Abascal anticipa que Vox entrará en el Gobierno de coalición con el PP",
+      "url": "https://elpais.com/espana/2026-12-09/la-fundacion-de-abascal-anticipa-que-vox-entrara-en-el-gobierno-de-coalicion-con-el-pp.html",
+      "representative_source": "EL PAÍS",
+      "topic": "Instituciones y gobierno",
+      "event_type": "GENERAL_POLITICAL_EVENT",
+      "geography": {
+        "group": "No identificado",
+        "country": "No identificado / Internacional"
+      },
+      "relevance": {
+        "score": 56,
+        "level": "MEDIA",
+        "editorial_utility": 47
+      },
+      "selection": {
+        "reason": "PML 56; fallback editorial controlado; diversidad relajada para completar el brief",
+        "tier": "FALLBACK",
+        "strict_eligible": false,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "EL PAÍS"
+      },
+      "first_seen": "2026-12-09T15:03:14-0300",
+      "last_seen": "2026-12-09T15:03:14-0300",
+      "entities": [],
+      "event_terms": [],
+      "analysis": {
+        "summary": "El PP prefiere que la extrema derecha entre en el Consejo de Ministros aunque hay dudas sobre el encaje del líder de Vox. “España tiene una oportunidad histórica, y solo una coalición sabrá aprovecharla”, sostiene Disenso",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / Internacional.",
+        "watch_next": [
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
+          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
+          null
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "elpais_america",
+          "source": "EL PAÍS",
+          "title": "La fundación de Abascal anticipa que Vox entrará en el Gobierno de coalición con el PP",
+          "description": "El PP prefiere que la extrema derecha entre en el Consejo de Ministros aunque hay dudas sobre el encaje del líder de Vox. “España tiene una oportunidad histórica, y solo una coalición sabrá aprovecharla”, sostiene Disenso",
+          "url": "https://elpais.com/espana/2026-12-09/la-fundacion-de-abascal-anticipa-que-vox-entrara-en-el-gobierno-de-coalicion-con-el-pp.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/6W3LULQR25EG7BZXD5Q3ETE5CU.jpg?auth=8e168e791de42aaecc0a60bff128c89d20b32629ae4f7dc7aed7327365740d4e",
+          "published_raw": "Wed, 09 Dec 2026 18:03:14 GMT",
+          "published_at": "2026-12-09T15:03:14-0300",
+          "country": "No identificado",
+          "region": "Internacional",
+          "language": "es",
+          "score_institutional": 3,
+          "score_elections": 0,
           "score_international": 0,
           "score_conflict": 0,
           "score_policy": 0,
@@ -316,93 +393,12 @@
           "score_actor": 1,
           "score_noise": 0,
           "score_accident": 0,
-          "political_evidence": 5,
-          "primary_topic": "Ideología y competencia política",
-          "secondary_topic": "Instituciones y gobierno",
+          "political_evidence": 6,
+          "primary_topic": "Instituciones y gobierno",
+          "secondary_topic": "Ideología y competencia política",
           "decision": "ACCEPT",
           "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-013"
-        }
-      ]
-    },
-    {
-      "position": 5,
-      "cluster_id": "PML-EVENT-016",
-      "title": "El Supremo de Brasil avanza hacia la validación de una ley que beneficiaría a Bolsonaro",
-      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261206-el-supremo-de-brasil-avanza-hacia-la-validaci%C3%B3n-de-una-ley-que-beneficiar%C3%ADa-a-bolsonaro",
-      "representative_source": "France 24",
-      "topic": "Instituciones y gobierno",
-      "event_type": "INSTITUTIONAL_DECISION",
-      "geography": {
-        "group": "América Latina",
-        "country": "Brasil / América Latina"
-      },
-      "relevance": {
-        "score": 50.1,
-        "level": "BAJA",
-        "editorial_utility": 46.1
-      },
-      "selection": {
-        "reason": "PML 50.1; diversidad relajada para completar el brief; nuevo tipo de evento",
-        "tier": "STRICT",
-        "strict_eligible": true,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "France 24"
-      },
-      "first_seen": "2026-12-06T12:41:27-0300",
-      "last_seen": "2026-12-06T12:41:27-0300",
-      "entities": [
-        "supremo",
-        "brasil",
-        "bolsonaro",
-        "lula"
-      ],
-      "event_terms": [
-        "supremo",
-        "tribunal"
-      ],
-      "analysis": {
-        "summary": "El Supremo Tribunal de Brasil alcanzó este domingo una mayoría favorable a la ley que reduce las penas por la trama golpista contra Lula y que podría beneficiar al expresidente Jair Bolsonaro, condenado a 27 años de cárcel. La votación seguirá abierta hasta el 15 de diciembre y los magistrados aún pueden modificar sus posiciones. La eventual reducción de la condena de Bolsonaro todavía no está determinada.",
-        "why_it_matters": "Es relevante porque involucra una decisión institucional que puede modificar reglas, prioridades o el desarrollo de la agenda pública. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Brasil / América Latina.",
-        "watch_next": [
-          "Las siguientes etapas formales de la decisión y su implementación por las instituciones involucradas.",
-          "Nuevas resoluciones, actos administrativos o pronunciamientos oficiales vinculados al proceso.",
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "france24_latam",
-          "source": "France 24",
-          "title": "El Supremo de Brasil avanza hacia la validación de una ley que beneficiaría a Bolsonaro",
-          "description": "El Supremo Tribunal de Brasil alcanzó este domingo una mayoría favorable a la ley que reduce las penas por la trama golpista contra Lula y que podría beneficiar al expresidente Jair Bolsonaro, condenado a 27 años de cárcel. La votación seguirá abierta hasta el 15 de diciembre y los magistrados aún pueden modificar sus posiciones. La eventual reducción de la condena de Bolsonaro todavía no está determinada.",
-          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261206-el-supremo-de-brasil-avanza-hacia-la-validaci%C3%B3n-de-una-ley-que-beneficiar%C3%ADa-a-bolsonaro",
-          "image_url": "https://s.france24.com/media/display/7f7f73fe-f18b-11f1-ada4-dbc46eed09f8/w:1024/p:16x9/9fc52107d4f8f56a4d3019a2b91a77b204c4dbae.jpg",
-          "published_raw": "Sun, 06 Dec 2026 15:41:27 GMT",
-          "published_at": "2026-12-06T12:41:27-0300",
-          "country": "Brasil",
-          "region": "América Latina",
-          "language": "es",
-          "score_institutional": 3,
-          "score_elections": 1,
-          "score_international": 0,
-          "score_conflict": 0,
-          "score_policy": 0,
-          "score_ideology": 0,
-          "score_actor": 0,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 4,
-          "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Elecciones y opinión pública",
-          "decision": "ACCEPT",
-          "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-016"
+          "cluster_id": "PML-EVENT-012"
         }
       ]
     }
@@ -415,7 +411,76 @@
     "stories": [
       {
         "position": 1,
-        "cluster_id": "PML-EVENT-011",
+        "cluster_id": "PML-EVENT-002",
+        "title": "\"Absolutamente descartado\" que libertarios entren al Gobierno, dijo Kaiser tras cita con Kast",
+        "topic": "Instituciones y gobierno",
+        "event_type": "POLITICAL_STATEMENT",
+        "representative_source": "Cooperativa",
+        "url": "https://www.cooperativa.cl/noticias/pais/politica/absolutamente-descartado-que-libertarios-entren-al-gobierno-dijo/2026-12-08/114215.html",
+        "geography": {
+          "country": "Chile",
+          "region": "Chile"
+        },
+        "relevance": {
+          "score": 48.9,
+          "level": "BAJA",
+          "components": {
+            "political_impact": 53,
+            "freshness": 62,
+            "source_count": 30,
+            "geographic_scope": 55,
+            "continuity": 32
+          }
+        },
+        "coverage": {
+          "article_count": 1,
+          "source_count": 1,
+          "sources": "Cooperativa"
+        },
+        "first_seen": "2026-12-08T11:42:15-0300",
+        "last_seen": "2026-12-08T11:42:15-0300",
+        "articles": [
+          {
+            "source_id": "cooperativa_politica",
+            "source": "Cooperativa",
+            "title": "\"Absolutamente descartado\" que libertarios entren al Gobierno, dijo Kaiser tras cita con Kast",
+            "description": "El diputado Johannes Kaiser, presidente del Partido Nacional Libertario (PNL) , se reunió el lunes a solas con el Presidente José Antonio Kast en La Moneda, donde abordaron las diferencias entre la colectividad y el Ejecutivo , y conversaron sobre los motivos detrás de la polémica remoción de Iván Poduje del Ministerio de Vivienda . Según publicó La Tercera , el encuentro se extendió por casi dos horas, a puertas cerradas, y a la salida Kaiser explicó: \" Conversamos de distintos tópicos, algunos más personales, algunos de interés general, esencialmente desempleo, seguridad y cuál es tanto nuestro interés como el PNL en ciertas iniciativas que se están avanzando, como el propio Ejecutivo. \"Fue una conversación muy grata y que espero sea productiva\", señaló el excandidato presidencial. Esta tarde me reuní con el Presidente del Partido Nacional Libertario, Johannes Kaiser, para conversar sobre diversas materias y los desafíos que tenemos como país. Agradezco el apoyo del PNL a muchos proyectos que hemos impulsado como Gobierno en la búsqueda de más orden y desarrollo para el país. — José Antonio Kast Rist (@PresidenteKast) December 7, 2026 Tras conversar con el Mandatario sobre la polémica salida de Poduje, el timonel libertario aseguró no tener \"la impresión de que le hayan hecho la cama al Presidente\". Diferencias por la hormonización de menores Kaiser también se refirió a los roces de su partido con la ministra de Salud, May Chomali, respecto al debate sobre la hormonización en menores de edad, que derivó en amenazas del PNL con una acusación constitucional luego del rechazo de una indicación que buscaba prohibir el financiamiento público de estos procedimientos . Ante la arremetida libertaria, la titular del Minsal optó por apresurar los cambios que su cartera preparaba para el Programa de Acompañamiento a la Identidad de Género (PAIG) , que busca brindar apoyo psicológico y social a niños, niñas y adolescentes trans y de género diverso. Tras sostener una reunión, desde el PNL señalaron que Chomali tiene hasta el 31 de diciembre para terminar con la hormonización de menores. [Lea también]   May Chomali negó \"compromiso\" con libertarios sobre terapias hormonales: No sé de dónde sale la AC Kaiser afirmó que esta situación fue abordada con el Presidente y reiteró la fecha impuesta por su partido: \"Hasta el día 31, tiene todavía la ministra tiempo, que se asignó ella misma, para tomar ciertas decisiones en materia de directiva del programa de salud trans\" , detalló. Al ser consultado sobre la insistencia de los libertarios para que el Mandatario otorgue indultos a exuniformados condenados por hechos ocurridos en el marco del 18-O, el parlamentario sostuvo que aún \"no ha habido señales\" en esa materia. Kaiser descarta llegada del PNL al Gabinete Finalmente, el timonel libertario afirmó que quedó \"absolutamente descartado\" que su partido integre alguno de los ministerios en el próximo cambio de Gabinete . La tienda que lidera mantiene su postura de ser una \"oposición amistosa\" que pueda marcar diferencias con el Gobierno en ciertas materias, aunque remarcaron que el oficialismo y el propio Ejecutivo han entrado en una actitud \"poco amistosa\" al momento de discutir ciertas iniciativas legales.",
+            "url": "https://www.cooperativa.cl/noticias/pais/politica/absolutamente-descartado-que-libertarios-entren-al-gobierno-dijo/2026-12-08/114215.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261208/imag/foto_0000000220261208114215.jpg",
+            "published_raw": "Tue, 08 Dec 2026 11:42:15 -0300",
+            "published_at": "2026-12-08T11:42:15-0300",
+            "country": "Chile",
+            "region": "Chile",
+            "language": "es",
+            "score_institutional": 6,
+            "score_elections": 0,
+            "score_international": 0,
+            "score_conflict": 1,
+            "score_policy": 3,
+            "score_ideology": 0,
+            "score_actor": 5,
+            "score_noise": 0,
+            "score_accident": 0,
+            "political_evidence": 15,
+            "primary_topic": "Instituciones y gobierno",
+            "secondary_topic": "Economía y políticas públicas",
+            "decision": "ACCEPT",
+            "filter_confidence": "high",
+            "cluster_id": "PML-EVENT-002"
+          }
+        ],
+        "article_count": 1,
+        "unique_sources": 1,
+        "political_science_fit": {
+          "bonus": 9,
+          "labels": "Estado e instituciones",
+          "chile_utility": 57.9
+        },
+        "repeated_in_general_top5": false
+      },
+      {
+        "position": 2,
+        "cluster_id": "PML-EVENT-010",
         "title": "Desbordes plantea cierre perimetral del Parque Forestal tras caso de estudiantes UC",
         "topic": "Instituciones y gobierno",
         "event_type": "GENERAL_POLITICAL_EVENT",
@@ -426,11 +491,11 @@
           "region": "Chile"
         },
         "relevance": {
-          "score": 55.6,
-          "level": "MEDIA",
+          "score": 46.1,
+          "level": "BAJA",
           "components": {
             "political_impact": 52,
-            "freshness": 100,
+            "freshness": 62,
             "source_count": 30,
             "geographic_scope": 40,
             "continuity": 30
@@ -470,7 +535,7 @@
             "secondary_topic": "Conflictos y seguridad",
             "decision": "ACCEPT",
             "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-011"
+            "cluster_id": "PML-EVENT-010"
           }
         ],
         "article_count": 1,
@@ -478,13 +543,13 @@
         "political_science_fit": {
           "bonus": 9,
           "labels": "Estado e instituciones",
-          "chile_utility": 64.6
+          "chile_utility": 55.1
         },
         "repeated_in_general_top5": false
       },
       {
-        "position": 2,
-        "cluster_id": "PML-EVENT-006",
+        "position": 3,
+        "cluster_id": "PML-EVENT-003",
         "title": "Guillermo Rolando, el exsubsecretario de Piñera que reemplazaría a Poduje en el Minvu",
         "topic": "Instituciones y gobierno",
         "event_type": "GENERAL_POLITICAL_EVENT",
@@ -495,11 +560,11 @@
           "region": "Chile"
         },
         "relevance": {
-          "score": 53.8,
-          "level": "MEDIA",
+          "score": 45.5,
+          "level": "BAJA",
           "components": {
             "political_impact": 50,
-            "freshness": 95,
+            "freshness": 62,
             "source_count": 30,
             "geographic_scope": 40,
             "continuity": 30
@@ -517,7 +582,7 @@
             "source_id": "cooperativa_politica",
             "source": "Cooperativa",
             "title": "Guillermo Rolando, el exsubsecretario de Piñera que reemplazaría a Poduje en el Minvu",
-            "description": "El ingeniero civil Guillermo Rolando (independiente) se posiciona como reemplazante del exministro Iván Poduje en la cartera de Vivienda y Urbanismo , en una eventual decisión del Presidente José Antonio Kast que apunta a mantener el diseño político de su Gobierno. Pese a que la ceremonia de cambio de Gabinete está programada para este miércoles a las 08:00 de la mañana, La Tercera reveló que el Mandatario optó por el exsubsecretario de Vivienda de Sebastián Piñera para liderar el Minvu , luego de la bullada salida del arquitecto. Rolando estuvo en el cargo durante los cuatro años del segundo Gobierno del expresidente (2018-2022) , por lo que conoce de cerca el ministerio que liderará. Su vínculo con la cartera viene desde el año 2010 , cuando formó parte del equipo que elaboró el plan de reconstrucción tras el terremoto del 27-F, y también fue partícipe de la creación del subsidio para la clase media y del primer programa de apoyo al arriendo, destacó el diario. El profesional también entregó asesorías en política habitacional en distintas administraciones, fue consultor del Banco Mundial y del Banco Interamericano de Desarrollo (BID),  coordinador de organizaciones como TECHO y director ejecutivo de América Solidaria. Hoy ocupa el cargo de director ejecutivo de la ong Fútbol Más Global , que usa el deporte para promover el bienestar en contextos vulnerables. Sin alterar el diseño político del Gobierno Luego de la polémica salida de Iván Poduje , que fue removido el viernes ante reiterados conflictos con otros integrantes del Gabinete, como el ministro Jorge Quiroz (Hacienda) , y sus últimas críticas al trabajo realizado por la Dirección de Presupuestos (Dipres) , el Mandatario buscó un reemplazante que no altere el diseño político de su Gobierno: un equipo ministerial de mayoría independiente, con perfiles profesionales y técnicos, evitando que los partidos tomen control de los nombramientos. Si bien se especuló con la figura del exministro del Minvu de Sebastián Piñera Cristián Monckeberg como posible carta de reemplazo, la decisión del Ejecutivo apuntaba a un perfil técnico de \"un profesional destacado\" , como detalló este lunes el subsecretario vocero, Gonzalo Arenas. [Lea también] Gobierno respondió por qué salió Poduje y no Rabat del gabinete La figura de Guillermo Rolando también trasciende en medios como Ex-Ante , que destacó que su eventual nombramiento buscaría reparar los nexos del Gobierno con el Congreso y el mundo gremial , entre ellos la Cámara Chilena de la Construcción, que supuestamente quedaron dañados durante la gestión de Poduje. El Mercurio también destacó que el nombre del ingeniero \"cobró fuerza\" para llegar al Minvu; mientras que el periodista Christian Pino , esposo de la exvocera de Gobierno de Piñera Karla Rubilar, adelantó que -al \"cotejar\" con sus fuentes- Rolando \"sería el reemplazante de Iván Poduje\". ASÍ ADELANTÉ EN EXCLUSIVA PARA @lametrocl QUE GUILLERMO ROLANDO SERÍA EL REEMPLAZANTE DE @ipodujec Estaba en #Antofagasta cuando empezaron los llamados. Durante el día cotejé con mis fuentes los nombres que sonaban para el @Minvu. La llamada decisiva vino de #LaMoneda. «Está cerrado. El @PresidenteKast se decidió. Es @GuilleRolando», me dijo una fuente. — Christian Pino Lanata 🌲♥️🇨🇱 (@christianpino) December 8, 2026 Desde RN piden \"hacer una cirugía mayor\" Desde el oficialismo, el diputado Juan Carlos Beltrán (RN) sostuvo que, si bien nombrar y remover ministros \"es facultad\" del Mandatario, afirmó que actualmente se requiere \"hacer una cirugía mayor para poder recuperar la credibilidad de los habitantes en el Presidente, en nuestro actual Gobierno \". \"Nunca, hasta donde yo recuerdo, habíamos visto que la gente saliera espontáneamente a apoyar a un ministro que le acaban de pedir la renuncia. Esa es una señal clara\" , manifestó el legislador por La Araucanía tras la remoción de Poduje. El parlamentario tiene \"la fe y la confianza en que el Presidente va a salir adelante\", subrayó que éste \"también debe escuchar las señales: que debiera hacerse un cambio de Gabinete de cirugía mayor\". \"La gente no es tanto que necesite alguien que sea político, sino que haga las cosas, que pueda realizar el trabajo en forma rápida, ejecutiva, que le solucionen los problemas a los habitantes. Eso es lo que se requiere\" , enfatizó. Oposición coincide en la idea de \"un cambio mayor\" Desde la oposición, el diputado Raúl Leiva (PS) cuestionó que el cambio de Gabinete se limite exclusivamente a Vivienda: \"La persona que va a asumir, de ser Guillermo Rolando, tiene un perfil claramente técnico, alejado de lo performático del exministro Poduje, y que su énfasis va a ser la gestión presupuestaria\". \"A nuestro entender, y también lo señaló el propio oficialismo, debe haber un cambio mayor. Debe haber una mejor coordinación, un componente político que permita articular de mejor manera el desarrollo de las políticas públicas propuestas por el Gobierno y una adecuada articulación con la oposición, que es muy necesaria\", subrayó.",
+            "description": "El ingeniero civil Guillermo Rolando (independiente) se posiciona como reemplazante del exministro Iván Poduje en la cartera de Vivienda y Urbanismo , en una eventual decisión del Presidente José Antonio Kast que apunta a mantener el diseño político de su Gobierno. Pese a que la ceremonia de cambio de Gabinete está programada para este miércoles a las 08:00 de la mañana, La Tercera reveló que el Mandatario optó por el exsubsecretario de Vivienda de Sebastián Piñera para liderar el Minvu , luego de la bullada salida del arquitecto. Rolando estuvo en el cargo durante los cuatro años del segundo Gobierno del expresidente (2018-2022) , por lo que conoce de cerca el ministerio que liderará. Su vínculo con la cartera viene desde el año 2010 , cuando formó parte del equipo que elaboró el plan de reconstrucción tras el terremoto del 27-F, y también fue partícipe de la creación del subsidio para la clase media y del primer programa de apoyo al arriendo, destacó el diario. El profesional también entregó asesorías en política habitacional en distintas administraciones, fue consultor del Banco Mundial y del Banco Interamericano de Desarrollo (BID),  coordinador de organizaciones como TECHO y director ejecutivo de América Solidaria. Hoy ocupa el cargo de director ejecutivo de la ong Fútbol Más Global , que usa el deporte para promover el bienestar en contextos vulnerables. Sin alterar el diseño político del Gobierno Luego de la polémica salida de Iván Poduje , que fue removido el viernes ante reiterados conflictos con otros integrantes del Gabinete, como el ministro Jorge Quiroz (Hacienda) , y sus últimas críticas al trabajo realizado por la Dirección de Presupuestos (Dipres) , el Mandatario buscó un reemplazante que no altere el diseño político de su Gobierno: un equipo ministerial de mayoría independiente, con perfiles profesionales y técnicos, evitando que los partidos tomen control de los nombramientos. Si bien se especuló con la figura del exministro del Minvu de Sebastián Piñera Cristián Monckeberg como posible carta de reemplazo, la decisión del Ejecutivo apuntaba a un perfil técnico de \"un profesional destacado\" , como detalló este lunes el subsecretario vocero, Gonzalo Arenas. [Lea también] Gobierno respondió por qué salió Poduje y no Rabat del gabinete La figura de Guillermo Rolando también trasciende en medios como Ex-Ante , que destacó que su eventual nombramiento buscaría reparar los nexos del Gobierno con el Congreso y el mundo gremial , entre ellos la Cámara Chilena de la Construcción, que supuestamente quedaron dañados durante la gestión de Poduje. El Mercurio también destacó que el nombre del ingeniero \"cobró fuerza\" para llegar al Minvu; mientras que el periodista Christian Pino , esposo de la exvocera de Gobierno de Piñera Karla Rubilar, adelantó que -al \"cotejar\" con sus fuentes- Rolando \"sería el reemplazante de Iván Poduje\". ASÍ ADELANTÉ EN EXCLUSIVA PARA @lametrocl QUE GUILLERMO ROLANDO SERÍA EL REEMPLAZANTE DE @ipodujec Estaba en #Antofagasta cuando empezaron los llamados. Durante el día cotejé con mis fuentes los nombres que sonaban para el @Minvu. La llamada decisiva vino de #LaMoneda. «Está cerrado. El @PresidenteKast se decidió. Es @GuilleRolando», me dijo una fuente. — Christian Pino Lanata 🌲♥️🇨🇱 (@christianpino) December 8, 2026 Desde RN piden \"hacer una cirugía mayor\" Desde el oficialismo, el diputado Juan Carlos Beltrán (RN) sostuvo que, si bien nombrar y remover ministros \"es facultad\" del Mandatario, afirmó que actualmente se requiere \"hacer una cirugía mayor para poder recuperar la credibilidad de los habitantes en el Presidente, en nuestro actual Gobierno \". \"Nunca, hasta donde yo recuerdo, habíamos visto que la gente saliera espontáneamente a apoyar a un ministro que le acaban de pedir la renuncia. Esa es una señal clara\" , manifestó el legislador por La Araucanía tras la remoción de Poduje. El parlamentario tiene \"la fe y la confianza en que el Presidente va a salir adelante\", subrayó que éste \"también debe escuchar las señales: que debiera hacerse un cambio de Gabinete de cirugía mayor\". \"La gente no es tanto que necesite alguien que sea político, sino que haga las cosas, que pueda realizar el trabajo en forma rápida, ejecutiva, que le solucionen los problemas a los habitantes. Eso es lo que se requiere\" , enfatizó. Mientras que su par del Partido Republicano Agustín Romero señaló que \" los nombres en un cambio de gabinete son facultad exclusiva del Presidente de la República , y yo jamás voy a darme esa atribución de andar pauteándolo sobre si tiene o no que hacerle cirugía. Lo importante es que el equipo que salga esté cohesionado y con el foco en la gestión \". Oposición coincide en la idea de \"un cambio mayor\" Desde la oposición, el diputado Raúl Leiva (PS) cuestionó que el cambio de Gabinete se limite exclusivamente a Vivienda: \"La persona que va a asumir, de ser Guillermo Rolando, tiene un perfil claramente técnico, alejado de lo performático del exministro Poduje, y que su énfasis va a ser la gestión presupuestaria\". \"A nuestro entender, y también lo señaló el propio oficialismo, debe haber un cambio mayor. Debe haber una mejor coordinación, un componente político que permita articular de mejor manera el desarrollo de las políticas públicas propuestas por el Gobierno y una adecuada articulación con la oposición, que es muy necesaria\", subrayó. Por su parte, la diputada frenteamplista Emilia Schneider afirmó que \" el desastre político y de gestión que tiene hoy el gobierno del Presidente Kast no se va a solucionar ni sacando al exministro Poduje ni buscándole un reemplazo solamente\". En su opinión, \"se necesita un cambio mucho más profundo, una cirugía mayor, partiendo por asumir y hacerse cargo de la falta de liderazgo del Presidente Kast, que ha sido incapaz de ordenar a su gabinete , que los ministros lo contradicen \".",
             "url": "https://www.cooperativa.cl/noticias/pais/vivienda/guillermo-rolando-el-exsubsecretario-de-pinera-que-reemplazaria-a/2026-12-08/103252.html",
             "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261208/imag/foto_0000000220261208103252.jpg",
             "published_raw": "Tue, 08 Dec 2026 10:32:52 -0300",
@@ -531,81 +596,12 @@
             "score_conflict": 0,
             "score_policy": 1,
             "score_ideology": 0,
-            "score_actor": 5,
+            "score_actor": 6,
             "score_noise": 1,
-            "score_accident": 0,
-            "political_evidence": 13,
-            "primary_topic": "Instituciones y gobierno",
-            "secondary_topic": "Economía y políticas públicas",
-            "decision": "ACCEPT",
-            "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-006"
-          }
-        ],
-        "article_count": 1,
-        "unique_sources": 1,
-        "political_science_fit": {
-          "bonus": 9,
-          "labels": "Estado e instituciones",
-          "chile_utility": 62.8
-        },
-        "repeated_in_general_top5": false
-      },
-      {
-        "position": 3,
-        "cluster_id": "PML-EVENT-003",
-        "title": "Timonel PPD desestima nueva alianza sin el PS, como propuso Araya",
-        "topic": "Instituciones y gobierno",
-        "event_type": "GENERAL_POLITICAL_EVENT",
-        "representative_source": "Cooperativa",
-        "url": "https://www.cooperativa.cl/noticias/pais/politica/senado/timonel-ppd-desestima-nueva-alianza-sin-el-ps-como-propuso-araya/2026-12-07/152048.html",
-        "geography": {
-          "country": "Chile",
-          "region": "Chile"
-        },
-        "relevance": {
-          "score": 45.7,
-          "level": "BAJA",
-          "components": {
-            "political_impact": 50,
-            "freshness": 62,
-            "source_count": 30,
-            "geographic_scope": 40,
-            "continuity": 32
-          }
-        },
-        "coverage": {
-          "article_count": 1,
-          "source_count": 1,
-          "sources": "Cooperativa"
-        },
-        "first_seen": "2026-12-07T15:20:48-0300",
-        "last_seen": "2026-12-07T15:20:48-0300",
-        "articles": [
-          {
-            "source_id": "cooperativa_politica",
-            "source": "Cooperativa",
-            "title": "Timonel PPD desestima nueva alianza sin el PS, como propuso Araya",
-            "description": "El diputado y timonel del PPD, Raúl Soto, salió a desestimar el llamado del senador de esa tienda Pedro Araya , en cuanto a explorar la posibilidad de una nueva alianza con la Democracia Cristiana (DC) y el Partido Liberal (PL), pero sin el Partido Socialista (PS). Las últimas declaraciones de Araya vuelven a hacer notar los roces al interior del Socialismo Democrático , que comenzaron cuando el PS decidió remover a ese parlamentario de la presidencia de la Comisión de Constitución y, semanas después, se profundizaron cuando él mismo destapó el llamado Caso Firmas , que mantiene como imputado al jefe del comité, Juan Luis Castro . Frente a la sugerencia de Araya, el diputado Soto subrayó : \"El PPD tiene una buena relación a nivel institucional con la DC, y también con el PS y el Frente Amplio. Tenemos una coordinación con el conjunto del progresismo y toda la oposición que queremos cuidar , sobre la base del principio de unidad en la diversidad. Eso es algo que debe continuar \". \"Si hay un problema que está radicado exclusivamente en el Senado, espero que los senadores conversen y eso se pueda resolver a la brevedad posible \", puntualizó el líder del PPD, aunque independiente de este acuerdo administrativo, anticipó que el bloque definirá un eventual pacto electoral \"más adelante\" . En la misma línea, la senadora y presidenta del PS, Paulina Vodanovic - que también se ha visto golpeada por el Caso Firmas -, reiteró: \" La situación con el PPD está radicada en un acuerdo en el Senado, y es allí donde la vamos a resolver dentro de un tiempo razonable , y también con el PL, porque los tres partidos conformamos el comité. Pero existe un buen ánimo de todos en orden a subsanar la situación que está pendiente\". En el largo plazo , en tanto, la legisladora subrayó que \" tenemos que buscar la mayor unidad posible dentro del progresismo . Nadie sobra, todos somos necesarios, porque lo que está en juego en Chile es bastante dramático: los derechos de las personas están en riesgo por este Gobierno. Por lo tanto, la obligación moral que nos asiste como oposición es el buscar las instancias de máxima unidad\". La insistencia de Araya A pesar de la negativa desde la mesa de su partido, el senador Araya insistió en que, al menos, se fomente una mayor coordinación en el Congreso entre el PPD y otras fuerzas distintas al PS. \"Sin duda, las alianzas políticas las definen las directivas de los partidos. En el Congreso Nacional, creo que deberíamos avanzar en una mayor coordinación con la DC, el PL y otras fuerzas políticas \", observó. Dicho esto, Araya consideró que \"lo más importante es el trabajo con la ciudadanía: el PPD tiene que tomar la iniciativa para articular una oposición amplia de centroizquierda , que convoque a quienes quieren una alternativa a la polarización, militen o no en un partido\". Frente a la tozudez de su colega, el senador y vicepresidente del PPD, Ricardo Celis , recordó que \"el PPD y el PS han mantenido una relación política de larga data, y la política de alianzas la define la mesa del PPD , de acuerdo con la institucionalidad partidaria, no cada uno de nosotros en particular \". \" Lo que hemos conocido es la opinión del senador Araya , y no ha sido conversado en la bancada. Mi posición es mantener nuestra relación actual, (aunque) amplia y coordinada con toda la oposición\", remató.",
-            "url": "https://www.cooperativa.cl/noticias/pais/politica/senado/timonel-ppd-desestima-nueva-alianza-sin-el-ps-como-propuso-araya/2026-12-07/152048.html",
-            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261207/imag/foto_0000000220261207152048.png",
-            "published_raw": "Mon, 07 Dec 2026 15:20:48 -0300",
-            "published_at": "2026-12-07T15:20:48-0300",
-            "country": "Chile",
-            "region": "Chile",
-            "language": "es",
-            "score_institutional": 5,
-            "score_elections": 1,
-            "score_international": 0,
-            "score_conflict": 0,
-            "score_policy": 0,
-            "score_ideology": 3,
-            "score_actor": 5,
-            "score_noise": 0,
             "score_accident": 0,
             "political_evidence": 14,
             "primary_topic": "Instituciones y gobierno",
-            "secondary_topic": "Ideología y competencia política",
+            "secondary_topic": "Economía y políticas públicas",
             "decision": "ACCEPT",
             "filter_confidence": "high",
             "cluster_id": "PML-EVENT-003"
@@ -616,7 +612,7 @@
         "political_science_fit": {
           "bonus": 9,
           "labels": "Estado e instituciones",
-          "chile_utility": 54.7
+          "chile_utility": 54.5
         },
         "repeated_in_general_top5": false
       }
@@ -624,42 +620,46 @@
   },
   "topics": [
     {
+      "topic": "Conflictos y seguridad",
+      "event_count": 3,
+      "maximum_relevance": 59,
+      "leading_story": "Hezbolá redobla su desafío al Gobierno de Líbano entre temores de nuevos enfrentamientos violentos"
+    },
+    {
       "topic": "Instituciones y gobierno",
-      "event_count": 17,
-      "maximum_relevance": 67,
-      "leading_story": "Un nuevo temporal inunda en Gaza las tiendas de campaña de los desplazados por la invasión israelí"
+      "event_count": 19,
+      "maximum_relevance": 57.8,
+      "leading_story": "La izquierda colombiana estrecha lazos con Cuba mientras el Gobierno socava sus relaciones diplomáticas con la isla"
     },
     {
       "topic": "Relaciones internacionales",
       "event_count": 1,
-      "maximum_relevance": 61.5,
+      "maximum_relevance": 54.5,
       "leading_story": "La ONU pide a Ecuador restituir los derechos políticos de Rafael Correa y revisar su condena"
     },
     {
-      "topic": "Ideología y competencia política",
-      "event_count": 3,
-      "maximum_relevance": 55.8,
-      "leading_story": "La extrema derecha llega al poder en Alemania por primera vez desde 1945 al obtener AfD la presidencia de Sajonia-Anhalt"
-    },
-    {
-      "topic": "Conflictos y seguridad",
-      "event_count": 3,
-      "maximum_relevance": 52.3,
-      "leading_story": "Más de 30 hombres armados asaltan una clínica en Bolivia para intentar liberar a un capo brasileño"
-    },
-    {
       "topic": "Elecciones y opinión pública",
-      "event_count": 3,
-      "maximum_relevance": 38.8,
-      "leading_story": "Parisi ante eventual carrera presidencial de Poduje: \"Si va por la derecha, se facilita nuestro horizonte\""
+      "event_count": 5,
+      "maximum_relevance": 50.5,
+      "leading_story": "Con Alexandria Ocasio-Cortez fuera de la carrera, los progresistas demócratas buscan candidato para la Casa Blanca"
+    },
+    {
+      "topic": "Ideología y competencia política",
+      "event_count": 1,
+      "maximum_relevance": 35.4,
+      "leading_story": "Boric en encuentro progresista: \"Nuestro principal deber es ofrecer una alternativa\""
     }
   ],
   "changes_since_yesterday": {
-    "status": "not_available",
-    "data": []
+    "status": "available",
+    "data": {
+      "entered_top5": ["PML-EVENT-022", "PML-EVENT-017", "PML-EVENT-014", "PML-EVENT-011", "PML-EVENT-012"],
+      "exited_top5": ["PML-EVENT-020", "PML-EVENT-019", "PML-EVENT-002", "PML-EVENT-013", "PML-EVENT-016"],
+      "retained_top5": []
+    }
   },
   "sources": {
-    "representative_sources": ["EL PAÍS", "France 24", "Cooperativa"],
+    "representative_sources": ["EL PAÍS", "Cooperativa", "France 24"],
     "source_count": 3
   },
   "system": {
