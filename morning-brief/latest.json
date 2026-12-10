@@ -3,10 +3,10 @@
     "product": "PML Morning Brief",
     "version": "0.2.4",
     "status": "validated",
-    "date": "2026-12-09",
-    "data_latest_timestamp": "2026-12-09T15:28:33-0300",
-    "data_age_hours": 1.8,
-    "generated_at": "2026-12-09T17:16:33-0300",
+    "date": "2026-12-10",
+    "data_latest_timestamp": "2026-12-10T00:04:04-0300",
+    "data_age_hours": 6.2,
+    "generated_at": "2026-12-10T06:16:58-0300",
     "timezone": "America/Santiago",
     "relevance_model": "PML Relevance Score v0.3.1",
     "selector_model": "PML Top Stories Selector v0.1",
@@ -16,23 +16,96 @@
   },
   "summary": {
     "headline": "Panorama Político Diario",
-    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 29 eventos políticos rankeados. El principal evento se concentra en Internacional y pertenece al eje de Conflictos y seguridad.",
+    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 31 eventos políticos rankeados. El principal evento se concentra en América Latina y pertenece al eje de Instituciones y gobierno.",
     "diversity": "La selección cubre 2 temas, 3 áreas geográficas y 2 tipos de evento político.",
     "why_it_matters": null
   },
   "metrics": {
     "key_stories": 5,
-    "ranked_events": 29,
+    "ranked_events": 31,
     "topics": 2,
     "geographies": 3,
     "representative_sources": 2,
-    "average_top5_relevance": 57.4,
-    "maximum_relevance": 59
+    "average_top5_relevance": 58.9,
+    "maximum_relevance": 66.7
   },
   "top_stories": [
     {
       "position": 1,
-      "cluster_id": "PML-EVENT-022",
+      "cluster_id": "PML-EVENT-018",
+      "title": "Milei presenta su reforma del Banco Central al grito de “los kukas no paran de llorar”",
+      "url": "https://elpais.com/argentina/2026-12-10/milei-presenta-su-reforma-del-banco-central-al-grito-de-los-kukas-no-paran-de-llorar.html",
+      "representative_source": "EL PAÍS",
+      "topic": "Instituciones y gobierno",
+      "event_type": "INSTITUTIONAL_DECISION",
+      "geography": {
+        "group": "América Latina",
+        "country": "Argentina / América Latina"
+      },
+      "relevance": {
+        "score": 66.7,
+        "level": "MEDIA-ALTA",
+        "editorial_utility": 66.7
+      },
+      "selection": {
+        "reason": "PML 66.7",
+        "tier": "STRICT",
+        "strict_eligible": true,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "EL PAÍS"
+      },
+      "first_seen": "2026-12-09T21:34:51-0300",
+      "last_seen": "2026-12-09T21:34:51-0300",
+      "entities": "milei",
+      "event_terms": [],
+      "analysis": {
+        "summary": "El presidente monta un mitin libertario frente al edificio de la entidad, que ya no podrá financiar al sector público",
+        "why_it_matters": "Es relevante porque involucra una decisión institucional que puede modificar reglas, prioridades o el desarrollo de la agenda pública. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Argentina / América Latina.",
+        "watch_next": [
+          "Las siguientes etapas formales de la decisión y su implementación por las instituciones involucradas.",
+          "Nuevas resoluciones, actos administrativos o pronunciamientos oficiales vinculados al proceso.",
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "elpais_america",
+          "source": "EL PAÍS",
+          "title": "Milei presenta su reforma del Banco Central al grito de “los kukas no paran de llorar”",
+          "description": "El presidente monta un mitin libertario frente al edificio de la entidad, que ya no podrá financiar al sector público",
+          "url": "https://elpais.com/argentina/2026-12-10/milei-presenta-su-reforma-del-banco-central-al-grito-de-los-kukas-no-paran-de-llorar.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/UDTMRBR3A5M2JIAYONTVZZVA3I.jpg?auth=b61fab39b08987777fd19a6d2299f0e58f600a0eb4cdffda894e769638aaa66a",
+          "published_raw": "Thu, 10 Dec 2026 00:34:51 GMT",
+          "published_at": "2026-12-09T21:34:51-0300",
+          "country": "Argentina",
+          "region": "América Latina",
+          "language": "es",
+          "score_institutional": 2,
+          "score_elections": 0,
+          "score_international": 0,
+          "score_conflict": 0,
+          "score_policy": 1,
+          "score_ideology": 0,
+          "score_actor": 1,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 4,
+          "primary_topic": "Instituciones y gobierno",
+          "secondary_topic": "Economía y políticas públicas",
+          "decision": "ACCEPT",
+          "filter_confidence": "medium",
+          "cluster_id": "PML-EVENT-018"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "cluster_id": "PML-EVENT-024",
       "title": "Hezbolá redobla su desafío al Gobierno de Líbano entre temores de nuevos enfrentamientos violentos",
       "url": "https://elpais.com/internacional/2026-12-09/hezbola-redobla-su-desafio-al-gobierno-de-libano-entre-temores-de-nuevos-enfrentamientos-violentos.html",
       "representative_source": "EL PAÍS",
@@ -43,14 +116,14 @@
         "country": "No identificado / Internacional"
       },
       "relevance": {
-        "score": 59,
+        "score": 56,
         "level": "MEDIA",
-        "editorial_utility": 59
+        "editorial_utility": 68
       },
       "selection": {
-        "reason": "PML 59",
-        "tier": "STRICT",
-        "strict_eligible": true,
+        "reason": "PML 56; fallback editorial controlado; aporta diversidad temática; aporta diversidad geográfica; nuevo tipo de evento",
+        "tier": "FALLBACK",
+        "strict_eligible": false,
         "selector": "PML Top Stories Selector v0.3"
       },
       "coverage": {
@@ -99,29 +172,29 @@
           "secondary_topic": "Instituciones y gobierno",
           "decision": "ACCEPT",
           "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-022"
+          "cluster_id": "PML-EVENT-024"
         }
       ]
     },
     {
-      "position": 2,
-      "cluster_id": "PML-EVENT-017",
-      "title": "La izquierda colombiana estrecha lazos con Cuba mientras el Gobierno socava sus relaciones diplomáticas con la isla",
-      "url": "https://elpais.com/america-colombia/2026-12-09/la-izquierda-colombiana-estrecha-lazos-con-cuba-mientras-el-gobierno-socava-sus-relaciones-diplomaticas-con-la-isla.html",
+      "position": 3,
+      "cluster_id": "PML-EVENT-019",
+      "title": "La Cámara de Representantes aprueba un plan de presupuesto para evitar un cierre del Gobierno de EE UU",
+      "url": "https://elpais.com/us/2026-12-09/la-camara-de-representantes-aprueba-un-plan-de-presupuesto-para-evitar-un-cierre-del-gobierno-de-ee-uu.html",
       "representative_source": "EL PAÍS",
       "topic": "Instituciones y gobierno",
-      "event_type": "DIPLOMATIC_EVENT",
+      "event_type": "INSTITUTIONAL_DECISION",
       "geography": {
-        "group": "América Latina",
-        "country": "Colombia / América Latina"
+        "group": "No identificado",
+        "country": "No identificado / Internacional"
       },
       "relevance": {
-        "score": 57.8,
+        "score": 61.7,
         "level": "MEDIA",
-        "editorial_utility": 69.8
+        "editorial_utility": 57.7
       },
       "selection": {
-        "reason": "PML 57.8; aporta diversidad temática; aporta diversidad geográfica; nuevo tipo de evento",
+        "reason": "PML 61.7",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -131,16 +204,16 @@
         "source_count": 1,
         "sources": "EL PAÍS"
       },
-      "first_seen": "2026-12-09T06:30:00-0300",
-      "last_seen": "2026-12-09T06:30:00-0300",
-      "entities": [],
+      "first_seen": "2026-12-09T16:10:32-0300",
+      "last_seen": "2026-12-09T16:10:32-0300",
+      "entities": "senado",
       "event_terms": [],
       "analysis": {
-        "summary": "Una delegación de congresistas del partido de Gustavo Petro se reunió con Miguel Díaz-Canel pese al anuncio del Ejecutivo de romper sus vínculos con La Habana",
-        "why_it_matters": "Es relevante porque involucra relaciones entre gobiernos o instituciones internacionales y puede derivar en nuevas decisiones diplomáticas. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Colombia / América Latina.",
+        "summary": "Sin embargo, el proyecto debe recibir el visto bueno del Senado, donde se negocia una propuesta distinta",
+        "why_it_matters": "Es relevante porque involucra una decisión institucional que puede modificar reglas, prioridades o el desarrollo de la agenda pública. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / Internacional.",
         "watch_next": [
-          "Comunicados, reuniones o decisiones oficiales posteriores de los gobiernos e instituciones involucradas.",
-          "Acuerdos, sanciones, resoluciones o medidas diplomáticas formalmente anunciadas.",
+          "Las siguientes etapas formales de la decisión y su implementación por las instituciones involucradas.",
+          "Nuevas resoluciones, actos administrativos o pronunciamientos oficiales vinculados al proceso.",
           "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
         ],
         "status": "ready"
@@ -149,27 +222,100 @@
         {
           "source_id": "elpais_america",
           "source": "EL PAÍS",
-          "title": "La izquierda colombiana estrecha lazos con Cuba mientras el Gobierno socava sus relaciones diplomáticas con la isla",
-          "description": "Una delegación de congresistas del partido de Gustavo Petro se reunió con Miguel Díaz-Canel pese al anuncio del Ejecutivo de romper sus vínculos con La Habana",
-          "url": "https://elpais.com/america-colombia/2026-12-09/la-izquierda-colombiana-estrecha-lazos-con-cuba-mientras-el-gobierno-socava-sus-relaciones-diplomaticas-con-la-isla.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/AOQC4ZKX7JH2RD7AFW5M6POTIA.jpg?auth=f350d678c2039e7d34c9ca5fe437b3ff0fb24a0da1a6e709c882296ff87fad07",
-          "published_raw": "Wed, 09 Dec 2026 09:30:00 GMT",
-          "published_at": "2026-12-09T06:30:00-0300",
+          "title": "La Cámara de Representantes aprueba un plan de presupuesto para evitar un cierre del Gobierno de EE UU",
+          "description": "Sin embargo, el proyecto debe recibir el visto bueno del Senado, donde se negocia una propuesta distinta",
+          "url": "https://elpais.com/us/2026-12-09/la-camara-de-representantes-aprueba-un-plan-de-presupuesto-para-evitar-un-cierre-del-gobierno-de-ee-uu.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/KEOSDVUGV5L57KVJD63BFPLTMI.jpg?auth=9978c2bcbe17e8e7018455b388f9d3cbea52b7f0b7e088d922812f5fdfa72c44",
+          "published_raw": "Wed, 09 Dec 2026 19:10:32 GMT",
+          "published_at": "2026-12-09T16:10:32-0300",
+          "country": "No identificado",
+          "region": "Internacional",
+          "language": "es",
+          "score_institutional": 3,
+          "score_elections": 0,
+          "score_international": 0,
+          "score_conflict": 0,
+          "score_policy": 1,
+          "score_ideology": 0,
+          "score_actor": 0,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 4,
+          "primary_topic": "Instituciones y gobierno",
+          "secondary_topic": "Economía y políticas públicas",
+          "decision": "ACCEPT",
+          "filter_confidence": "medium",
+          "cluster_id": "PML-EVENT-019"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "cluster_id": "PML-EVENT-017",
+      "title": "Abelardo de la Espriella denuncia un fallido atentado en su contra",
+      "url": "https://elpais.com/america-colombia/2026-12-09/abelardo-de-la-espriella-denuncia-un-fallido-atentado-en-su-contra.html",
+      "representative_source": "EL PAÍS",
+      "topic": "Conflictos y seguridad",
+      "event_type": "GENERAL_POLITICAL_EVENT",
+      "geography": {
+        "group": "América Latina",
+        "country": "Colombia / América Latina"
+      },
+      "relevance": {
+        "score": 55.1,
+        "level": "MEDIA",
+        "editorial_utility": 50.1
+      },
+      "selection": {
+        "reason": "PML 55.1; fallback editorial controlado",
+        "tier": "FALLBACK",
+        "strict_eligible": false,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "EL PAÍS"
+      },
+      "first_seen": "2026-12-10T00:04:04-0300",
+      "last_seen": "2026-12-10T00:04:04-0300",
+      "entities": [],
+      "event_terms": [],
+      "analysis": {
+        "summary": "El presidente colombiano asegura que un dron con explosivos, que dejó una mujer muerta, iba dirigido contra el helicóptero con el que aterrizó en Pasto y ordenó militarizar la ciudad",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Conflictos y seguridad y la sitúa en Colombia / América Latina.",
+        "watch_next": [
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
+          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
+          null
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "elpais_america",
+          "source": "EL PAÍS",
+          "title": "Abelardo de la Espriella denuncia un fallido atentado en su contra",
+          "description": "El presidente colombiano asegura que un dron con explosivos, que dejó una mujer muerta, iba dirigido contra el helicóptero con el que aterrizó en Pasto y ordenó militarizar la ciudad",
+          "url": "https://elpais.com/america-colombia/2026-12-09/abelardo-de-la-espriella-denuncia-un-fallido-atentado-en-su-contra.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/B7RNESFCGZBYFKIPRWSB6PML5U.jpg?auth=04748f33fa62b9aa3072321260fc16efba9efffca2e6acb54246ed5c489f948d",
+          "published_raw": "Thu, 10 Dec 2026 03:04:04 GMT",
+          "published_at": "2026-12-10T00:04:04-0300",
           "country": "Colombia",
           "region": "América Latina",
           "language": "es",
           "score_institutional": 1,
           "score_elections": 0,
-          "score_international": 1,
-          "score_conflict": 0,
+          "score_international": 0,
+          "score_conflict": 2,
           "score_policy": 0,
-          "score_ideology": 1,
+          "score_ideology": 0,
           "score_actor": 1,
           "score_noise": 0,
           "score_accident": 0,
           "political_evidence": 4,
-          "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Relaciones internacionales",
+          "primary_topic": "Conflictos y seguridad",
+          "secondary_topic": "Instituciones y gobierno",
           "decision": "ACCEPT",
           "filter_confidence": "medium",
           "cluster_id": "PML-EVENT-017"
@@ -177,10 +323,10 @@
       ]
     },
     {
-      "position": 3,
-      "cluster_id": "PML-EVENT-014",
-      "title": "\"Chile no debe subordinarse a ninguna potencia\": Bachelet y Boric lideraron encuentro sobre geopolítica",
-      "url": "https://www.cooperativa.cl/noticias/pais/michelle-bachelet/chile-no-debe-subordinarse-a-ninguna-potencia-bachelet-y-boric/2026-12-09/143420.html",
+      "position": 5,
+      "cluster_id": "PML-EVENT-003",
+      "title": "Rubilar a Quiroz: \"Demasiada gente se levanta temprano y se acuesta tarde y no llega a fin de mes\"",
+      "url": "https://www.cooperativa.cl/noticias/pais/politica/rubilar-a-quiroz-demasiada-gente-se-levanta-temprano-y-se-acuesta/2026-12-09/212435.html",
       "representative_source": "Cooperativa",
       "topic": "Instituciones y gobierno",
       "event_type": "GENERAL_POLITICAL_EVENT",
@@ -189,12 +335,12 @@
         "country": "Chile"
       },
       "relevance": {
-        "score": 57.8,
+        "score": 55,
         "level": "MEDIA",
-        "editorial_utility": 57.8
+        "editorial_utility": 49
       },
       "selection": {
-        "reason": "PML 57.8; fallback editorial controlado; aporta diversidad geográfica",
+        "reason": "PML 55; fallback editorial controlado; diversidad relajada para completar el brief; aporta diversidad geográfica",
         "tier": "FALLBACK",
         "strict_eligible": false,
         "selector": "PML Top Stories Selector v0.3"
@@ -204,16 +350,12 @@
         "source_count": 1,
         "sources": "Cooperativa"
       },
-      "first_seen": "2026-12-09T14:34:20-0300",
-      "last_seen": "2026-12-09T14:34:20-0300",
-      "entities": [
-        "chile",
-        "bachelet",
-        "boric"
-      ],
-      "event_terms": "soberania",
+      "first_seen": "2026-12-09T21:24:35-0300",
+      "last_seen": "2026-12-09T21:24:35-0300",
+      "entities": "congreso",
+      "event_terms": "oposicion",
       "analysis": {
-        "summary": "Los expresidentes Michelle Bachelet y Gabriel Boric participaron este miércoles en un encuentro organizado por centros de pensamiento de izquierda, en el que trataron diversos temas de geopolítica. Al tratar temas como el reordenamiento mundial y la soberanía nacional, Boric destacó la importancia de realizar alianzas con países de similar tamaño y llamó a no confundir afinidad ideológica con interés nacional.",
+        "summary": "Una serie de reacciones políticas surgieron  luego de que el ministro de Hacienda, Jorge Quiroz ,   señalara que el complejo escenario económico del país  mejorará \"levantándose temprano a trabajar\" y haciéndolo hasta tarde. Los dichos del jefe de la billetera fiscal se dieron este miércoles  durante una actividad del Gobierno en la comuna de La Florida : un curso para capacitar a personas mayores de 65 años que deseen solicitar la exención de pago de las contribuciones de…",
         "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
         "watch_next": [
           "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
@@ -226,179 +368,30 @@
         {
           "source_id": "cooperativa_politica",
           "source": "Cooperativa",
-          "title": "\"Chile no debe subordinarse a ninguna potencia\": Bachelet y Boric lideraron encuentro sobre geopolítica",
-          "description": "Los expresidentes Michelle Bachelet y Gabriel Boric participaron este miércoles en un encuentro organizado por centros de pensamiento de izquierda, en el que trataron diversos temas de geopolítica. Al tratar temas como el reordenamiento mundial y la soberanía nacional, Boric destacó la importancia de realizar alianzas con países de similar tamaño y llamó a no confundir afinidad ideológica con interés nacional. El exmandatario recordó que \"nos criticaron mucho a la Presidenta Bachelet y a mí por firmar esta carta a propósito de la incorporación de Chile al Escudo de las Américas. El problema es que rompe la política de Estado que había tenido Chile\". \"Acá tenemos una situación, un problema, donde un país declaradamente está llevando una política hegemonista en el territorio del cual somos parte y nos está presionando para actuar de una u otra manera , porque el Escudo de las Américas no se trata solo ni principalmente del combate a las organizaciones narco, tiene mucho que ver con el control sobre los minerales estratégicos\", destacó. Boric cuestionó: \"¿Qué significa soberanía continental cuando se impone desde Estados Unidos? Lo que se propone por parte del mundo progresista es que Chile no tiene que subordinarse a ninguna potencia\". Por su parte, Bachelet planteó que \"cuando uno habla de un millón de desempleados y ahora con la cantidad de personas a contrata, que no son gente contratada por razones políticas, que ya les dijeron que a partir del 1 de enero en distintos ministerios no van a tener contrato, va a aumentar el número de cesantes\". \"Entonces, esos cambios se suman además a cambios de democracias que no dan el ancho, por decirlo así. No dan el ancho desde el punto de vista que los controles democráticos, para que los liderazgos no se vayan con ambiciones personales y dejen de pensar en la ciudadanía, pero por otro lado una democracia que no cumple, no entrega los resultados que la gente creyó \", indicó. La expresidenta sentenció que \"es súper importante que cualquier persona que sea candidato no haga promesas que saben que no va a cumplir\".",
-          "url": "https://www.cooperativa.cl/noticias/pais/michelle-bachelet/chile-no-debe-subordinarse-a-ninguna-potencia-bachelet-y-boric/2026-12-09/143420.html",
-          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261209/imag/foto_0000000220261209143420.jpg",
-          "published_raw": "Wed, 09 Dec 2026 14:34:20 -0300",
-          "published_at": "2026-12-09T14:34:20-0300",
+          "title": "Rubilar a Quiroz: \"Demasiada gente se levanta temprano y se acuesta tarde y no llega a fin de mes\"",
+          "description": "Una serie de reacciones políticas surgieron  luego de que el ministro de Hacienda, Jorge Quiroz ,   señalara que el complejo escenario económico del país  mejorará \"levantándose temprano a trabajar\" y haciéndolo hasta tarde. Los dichos del jefe de la billetera fiscal se dieron este miércoles  durante una actividad del Gobierno en la comuna de La Florida : un curso para capacitar a personas mayores de 65 años que deseen solicitar la exención de pago de las contribuciones de su primera vivienda; medida contemplada en la megarreforma.  \"Vamos sin estridencias, pero paso a paso. A veces cuesta lograr que las cosas cambien. Pero las cosas van a cambiar y van a seguir cambiando si uno emprende los caminos con seriedad, disciplina, se levanta temprano a trabajar y se va tarde , (permaneciendo) hasta que la pega queda hecha \", prometió Quiroz. Ver esta publicación en Instagram Una publicación compartida por Cooperativa (@cooperativa) La frase no le gustó a Karla Rubilar, intendenta y luego vocera del Gobierno de Sebastián Piñera en los días del estallido social. \"Hay demasiada gente que se levanta temprano y se acuesta tarde, y aun así no llega a fin de mes ; sin contar a quienes buscan trabajo y no lo encuentran\", reflexionó Rubilar en Twitter. \"Así se rompe el pacto social del mérito: cuando el esfuerzo deja de traducirse en progreso. ¿Hacienda no lo ve?\" ,   se preguntó la también exdiputada y exmilitante de RN. Hay demasiada gente que se levanta temprano y se acuesta tarde, y aun así NO llega a fin de mes. Sin contar a quienes buscan trabajo y no lo encuentran. Así se rompe el pacto social del mérito: cuando el esfuerzo deja de traducirse en progreso. ¿Hacienda no lo ve? 😞 https://t.co/TRPc9cVirI — Karla Rubilar Barahona (@KarlaEnAccion) December 9, 2026 La semana pasada, en El Primer Café de Cooperativa , Rubilar advirtió que \" la paciencia de la ciudadanía se está llevando a un límite \" en este Gobierno . Opinó que a la gente \"no le calza el eslogan (kastiano) de ' todo va a estar bien ' con lo que hoy está viviendo\" en materia económica y de empleo, y llamó a \"ser muy cuidadosos\" a la hora de hacer esta clase de planteamientos. \"Zurdos de mala fe\" Hizo, en cambio, una férrea defensa del ministro el diputado republicano Agustín Romero  en la misma red social: \"Otra vez los zurdos armando una polémica de mala fe\". En la interpretación del parlamentario, \"el ministro habló de cómo trabaja él. El ejemplo parte desde Hacienda y el llamado a hacer la pega nos incluye a todos en el Congreso\". \"A los que tanto les molestó la frase, posiblemente es porque nunca le han trabajado un peso a nadie, y les vendría harto bien madrugar un poco y ponerse a trabajar \", disparó Romero. Otra vez los zurdos armando una polémica de mala fe. El Ministro Quiroz habló de cómo trabaja él. El ejemplo parte desde Hacienda y el llamado a hacer la pega nos incluye a todos en el Congreso. A los que tanto les molestó la frase, posiblemente es porque nunca le han trabajado un peso a nadie, y les vendría harto bien madrugar un poco y ponerse a trabajar. — Agustín Romero Diputado🖐 🇨🇱 (@agustinromerole) December 9, 2026 Cicardini sacó a colación la esclavitud Desde la oposición, en tanto, la senadora socialista Daniella Cicardini ironizó señalando:  \"De los creadores de 'el pobre es pobre porque quiere' , llega el ministro Quiroz diciendo que lo que le falta a la gente para tener éxito es madrugar más e irse tarde de la pega\". \"Millones de chilenos y chilenas ya lo hacen, ministro, y aún así no son capaces de llegar a fin de mes. Decirles que les falta esfuerzo es una indolencia brutal y un desconocimiento, sobre todo cuando su Gobierno les carga la mochila con recortes sociales y el bencinazo\",  fustigó. \"Esto deja en evidencia que, para el ministro y sus verdaderos jefes, el mundo laboral ideal sería uno en que volvamos a la esclavitud\" , reflexionó, para cerrar con una advertencia: \" Ministro Quiroz, no siga toreando a los trabajadores y trabajadoras que sostienen al país\". En la misma línea, el diputado socialista Juan Santana  señaló que \"en La Florida la gente sale a las 06:00 de la mañana y vuelve de noche hace años, y con la inflación en 4,8% igual no le alcanza (el sueldo). Lo que no se levanta es la economía, y eso le toca al ministro\". Remembranza de Fontaine, hoy \"candidato\" al Banco Central La frase de Jorge Quiroz guarda alguna similitud con la expresada el 7 de octubre de 2019  por Juan Andrés Fontaine , hoy \"candidato\" a la presidencia del Banco Central . Tras el alza de 30 pesos del Metro, Fontaine -que  entonces era ministro de Economía de Piñera II- sostuvo que \"quien madrugue pueda ser ayudado a través de una tarifa más baja\" ,   lo que generó amplio rechazo ciudadano. Según ha trascendido, Fontaine es la principal carta de la Administración Kast para suceder a Rosanna Costa en el liderato del instituto emisor.",
+          "url": "https://www.cooperativa.cl/noticias/pais/politica/rubilar-a-quiroz-demasiada-gente-se-levanta-temprano-y-se-acuesta/2026-12-09/212435.html",
+          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261209/imag/foto_0000000220261209212435.png",
+          "published_raw": "Wed, 09 Dec 2026 21:24:35 -0300",
+          "published_at": "2026-12-09T21:24:35-0300",
           "country": "Chile",
           "region": "Chile",
-          "language": "es",
-          "score_institutional": 1,
-          "score_elections": 1,
-          "score_international": 0,
-          "score_conflict": 0,
-          "score_policy": 0,
-          "score_ideology": 1,
-          "score_actor": 2,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 5,
-          "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Elecciones y opinión pública",
-          "decision": "ACCEPT",
-          "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-014"
-        }
-      ]
-    },
-    {
-      "position": 4,
-      "cluster_id": "PML-EVENT-011",
-      "title": "Eisenkot sella un pacto con un partido ultraortodoxo que aumenta sus opciones de desbancar este jueves a Netanyahu",
-      "url": "https://elpais.com/internacional/2026-12-09/el-parlamento-de-israel-votara-este-jueves-el-gobierno-de-eisenkot-que-desbancaria-a-netanyahu.html",
-      "representative_source": "EL PAÍS",
-      "topic": "Instituciones y gobierno",
-      "event_type": "GENERAL_POLITICAL_EVENT",
-      "geography": {
-        "group": "No identificado",
-        "country": "No identificado / Internacional"
-      },
-      "relevance": {
-        "score": 56.5,
-        "level": "MEDIA",
-        "editorial_utility": 50.5
-      },
-      "selection": {
-        "reason": "PML 56.5; fallback editorial controlado; diversidad relajada para completar el brief",
-        "tier": "FALLBACK",
-        "strict_eligible": false,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "EL PAÍS"
-      },
-      "first_seen": "2026-12-09T14:11:01-0300",
-      "last_seen": "2026-12-09T14:11:01-0300",
-      "entities": [],
-      "event_terms": [
-        "judicial",
-        "protestas"
-      ],
-      "analysis": {
-        "summary": "El acuerdo da en principio al ex jefe del Estado Mayor la mayoría simple que necesita en la votación de confianza en el Parlamento israelí. La Cámara deroga una ley clave de la controvertida reforma judicial que motivó las mayores protestas de la historia del país",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / Internacional.",
-        "watch_next": [
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
-          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
-          null
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "elpais_america",
-          "source": "EL PAÍS",
-          "title": "Eisenkot sella un pacto con un partido ultraortodoxo que aumenta sus opciones de desbancar este jueves a Netanyahu",
-          "description": "El acuerdo da en principio al ex jefe del Estado Mayor la mayoría simple que necesita en la votación de confianza en el Parlamento israelí. La Cámara deroga una ley clave de la controvertida reforma judicial que motivó las mayores protestas de la historia del país",
-          "url": "https://elpais.com/internacional/2026-12-09/el-parlamento-de-israel-votara-este-jueves-el-gobierno-de-eisenkot-que-desbancaria-a-netanyahu.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/AAL4TNJXLNJBLK6BRL4YQWMPVI.jpg?auth=7e4a24cb29b94c63bd3f5989964c3c06f65537954bde4531d584f38c322131d6",
-          "published_raw": "Wed, 09 Dec 2026 17:11:01 GMT",
-          "published_at": "2026-12-09T14:11:01-0300",
-          "country": "No identificado",
-          "region": "Internacional",
           "language": "es",
           "score_institutional": 4,
           "score_elections": 1,
           "score_international": 0,
-          "score_conflict": 1,
-          "score_policy": 0,
-          "score_ideology": 0,
-          "score_actor": 1,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 7,
-          "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Elecciones y opinión pública",
-          "decision": "ACCEPT",
-          "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-011"
-        }
-      ]
-    },
-    {
-      "position": 5,
-      "cluster_id": "PML-EVENT-012",
-      "title": "La fundación de Abascal anticipa que Vox entrará en el Gobierno de coalición con el PP",
-      "url": "https://elpais.com/espana/2026-12-09/la-fundacion-de-abascal-anticipa-que-vox-entrara-en-el-gobierno-de-coalicion-con-el-pp.html",
-      "representative_source": "EL PAÍS",
-      "topic": "Instituciones y gobierno",
-      "event_type": "GENERAL_POLITICAL_EVENT",
-      "geography": {
-        "group": "No identificado",
-        "country": "No identificado / Internacional"
-      },
-      "relevance": {
-        "score": 56,
-        "level": "MEDIA",
-        "editorial_utility": 47
-      },
-      "selection": {
-        "reason": "PML 56; fallback editorial controlado; diversidad relajada para completar el brief",
-        "tier": "FALLBACK",
-        "strict_eligible": false,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "EL PAÍS"
-      },
-      "first_seen": "2026-12-09T15:03:14-0300",
-      "last_seen": "2026-12-09T15:03:14-0300",
-      "entities": [],
-      "event_terms": [],
-      "analysis": {
-        "summary": "El PP prefiere que la extrema derecha entre en el Consejo de Ministros aunque hay dudas sobre el encaje del líder de Vox. “España tiene una oportunidad histórica, y solo una coalición sabrá aprovecharla”, sostiene Disenso",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / Internacional.",
-        "watch_next": [
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
-          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
-          null
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "elpais_america",
-          "source": "EL PAÍS",
-          "title": "La fundación de Abascal anticipa que Vox entrará en el Gobierno de coalición con el PP",
-          "description": "El PP prefiere que la extrema derecha entre en el Consejo de Ministros aunque hay dudas sobre el encaje del líder de Vox. “España tiene una oportunidad histórica, y solo una coalición sabrá aprovecharla”, sostiene Disenso",
-          "url": "https://elpais.com/espana/2026-12-09/la-fundacion-de-abascal-anticipa-que-vox-entrara-en-el-gobierno-de-coalicion-con-el-pp.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/6W3LULQR25EG7BZXD5Q3ETE5CU.jpg?auth=8e168e791de42aaecc0a60bff128c89d20b32629ae4f7dc7aed7327365740d4e",
-          "published_raw": "Wed, 09 Dec 2026 18:03:14 GMT",
-          "published_at": "2026-12-09T15:03:14-0300",
-          "country": "No identificado",
-          "region": "Internacional",
-          "language": "es",
-          "score_institutional": 3,
-          "score_elections": 0,
-          "score_international": 0,
           "score_conflict": 0,
-          "score_policy": 0,
-          "score_ideology": 2,
-          "score_actor": 1,
-          "score_noise": 0,
+          "score_policy": 4,
+          "score_ideology": 1,
+          "score_actor": 5,
+          "score_noise": 1,
           "score_accident": 0,
-          "political_evidence": 6,
+          "political_evidence": 14,
           "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Ideología y competencia política",
+          "secondary_topic": "Economía y políticas públicas",
           "decision": "ACCEPT",
           "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-012"
+          "cluster_id": "PML-EVENT-003"
         }
       ]
     }
@@ -406,30 +399,30 @@
   "chile_brief": {
     "country": "Chile",
     "title": "Chile | Política e instituciones",
-    "story_count": 3,
+    "story_count": 2,
     "selector_model": "PML Chile Political Science Selector v0.1",
     "stories": [
       {
         "position": 1,
-        "cluster_id": "PML-EVENT-002",
-        "title": "\"Absolutamente descartado\" que libertarios entren al Gobierno, dijo Kaiser tras cita con Kast",
+        "cluster_id": "PML-EVENT-001",
+        "title": "\"Chile no debe subordinarse a ninguna potencia\": Bachelet y Boric lideraron encuentro sobre geopolítica",
         "topic": "Instituciones y gobierno",
-        "event_type": "POLITICAL_STATEMENT",
+        "event_type": "GENERAL_POLITICAL_EVENT",
         "representative_source": "Cooperativa",
-        "url": "https://www.cooperativa.cl/noticias/pais/politica/absolutamente-descartado-que-libertarios-entren-al-gobierno-dijo/2026-12-08/114215.html",
+        "url": "https://www.cooperativa.cl/noticias/pais/michelle-bachelet/chile-no-debe-subordinarse-a-ninguna-potencia-bachelet-y-boric/2026-12-09/143420.html",
         "geography": {
           "country": "Chile",
           "region": "Chile"
         },
         "relevance": {
-          "score": 48.9,
-          "level": "BAJA",
+          "score": 54.9,
+          "level": "MEDIA",
           "components": {
-            "political_impact": 53,
-            "freshness": 62,
+            "political_impact": 51,
+            "freshness": 88,
             "source_count": 30,
             "geographic_scope": 55,
-            "continuity": 32
+            "continuity": 34
           }
         },
         "coverage": {
@@ -437,36 +430,36 @@
           "source_count": 1,
           "sources": "Cooperativa"
         },
-        "first_seen": "2026-12-08T11:42:15-0300",
-        "last_seen": "2026-12-08T11:42:15-0300",
+        "first_seen": "2026-12-09T14:34:20-0300",
+        "last_seen": "2026-12-09T14:34:20-0300",
         "articles": [
           {
             "source_id": "cooperativa_politica",
             "source": "Cooperativa",
-            "title": "\"Absolutamente descartado\" que libertarios entren al Gobierno, dijo Kaiser tras cita con Kast",
-            "description": "El diputado Johannes Kaiser, presidente del Partido Nacional Libertario (PNL) , se reunió el lunes a solas con el Presidente José Antonio Kast en La Moneda, donde abordaron las diferencias entre la colectividad y el Ejecutivo , y conversaron sobre los motivos detrás de la polémica remoción de Iván Poduje del Ministerio de Vivienda . Según publicó La Tercera , el encuentro se extendió por casi dos horas, a puertas cerradas, y a la salida Kaiser explicó: \" Conversamos de distintos tópicos, algunos más personales, algunos de interés general, esencialmente desempleo, seguridad y cuál es tanto nuestro interés como el PNL en ciertas iniciativas que se están avanzando, como el propio Ejecutivo. \"Fue una conversación muy grata y que espero sea productiva\", señaló el excandidato presidencial. Esta tarde me reuní con el Presidente del Partido Nacional Libertario, Johannes Kaiser, para conversar sobre diversas materias y los desafíos que tenemos como país. Agradezco el apoyo del PNL a muchos proyectos que hemos impulsado como Gobierno en la búsqueda de más orden y desarrollo para el país. — José Antonio Kast Rist (@PresidenteKast) December 7, 2026 Tras conversar con el Mandatario sobre la polémica salida de Poduje, el timonel libertario aseguró no tener \"la impresión de que le hayan hecho la cama al Presidente\". Diferencias por la hormonización de menores Kaiser también se refirió a los roces de su partido con la ministra de Salud, May Chomali, respecto al debate sobre la hormonización en menores de edad, que derivó en amenazas del PNL con una acusación constitucional luego del rechazo de una indicación que buscaba prohibir el financiamiento público de estos procedimientos . Ante la arremetida libertaria, la titular del Minsal optó por apresurar los cambios que su cartera preparaba para el Programa de Acompañamiento a la Identidad de Género (PAIG) , que busca brindar apoyo psicológico y social a niños, niñas y adolescentes trans y de género diverso. Tras sostener una reunión, desde el PNL señalaron que Chomali tiene hasta el 31 de diciembre para terminar con la hormonización de menores. [Lea también]   May Chomali negó \"compromiso\" con libertarios sobre terapias hormonales: No sé de dónde sale la AC Kaiser afirmó que esta situación fue abordada con el Presidente y reiteró la fecha impuesta por su partido: \"Hasta el día 31, tiene todavía la ministra tiempo, que se asignó ella misma, para tomar ciertas decisiones en materia de directiva del programa de salud trans\" , detalló. Al ser consultado sobre la insistencia de los libertarios para que el Mandatario otorgue indultos a exuniformados condenados por hechos ocurridos en el marco del 18-O, el parlamentario sostuvo que aún \"no ha habido señales\" en esa materia. Kaiser descarta llegada del PNL al Gabinete Finalmente, el timonel libertario afirmó que quedó \"absolutamente descartado\" que su partido integre alguno de los ministerios en el próximo cambio de Gabinete . La tienda que lidera mantiene su postura de ser una \"oposición amistosa\" que pueda marcar diferencias con el Gobierno en ciertas materias, aunque remarcaron que el oficialismo y el propio Ejecutivo han entrado en una actitud \"poco amistosa\" al momento de discutir ciertas iniciativas legales.",
-            "url": "https://www.cooperativa.cl/noticias/pais/politica/absolutamente-descartado-que-libertarios-entren-al-gobierno-dijo/2026-12-08/114215.html",
-            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261208/imag/foto_0000000220261208114215.jpg",
-            "published_raw": "Tue, 08 Dec 2026 11:42:15 -0300",
-            "published_at": "2026-12-08T11:42:15-0300",
+            "title": "\"Chile no debe subordinarse a ninguna potencia\": Bachelet y Boric lideraron encuentro sobre geopolítica",
+            "description": "Los expresidentes Michelle Bachelet y Gabriel Boric participaron este miércoles en un encuentro organizado por centros de pensamiento de izquierda, en el que trataron diversos temas de geopolítica. Al tratar temas como el reordenamiento mundial y la soberanía nacional, Boric destacó la importancia de realizar alianzas con países de similar tamaño y llamó a no confundir afinidad ideológica con interés nacional. El exmandatario recordó que \"nos criticaron mucho a la Presidenta Bachelet y a mí por firmar esta carta a propósito de la incorporación de Chile al Escudo de las Américas. El problema es que rompe la política de Estado que había tenido Chile\". \"Acá tenemos una situación, un problema, donde un país declaradamente está llevando una política hegemonista en el territorio del cual somos parte y nos está presionando para actuar de una u otra manera , porque el Escudo de las Américas no se trata solo ni principalmente del combate a las organizaciones narco, tiene mucho que ver con el control sobre los minerales estratégicos\", destacó. Boric cuestionó: \"¿Qué significa soberanía continental cuando se impone desde Estados Unidos? Lo que se propone por parte del mundo progresista es que Chile no tiene que subordinarse a ninguna potencia\". Por su parte, Bachelet planteó que \"cuando uno habla de un millón de desempleados y ahora con la cantidad de personas a contrata, que no son gente contratada por razones políticas, que ya les dijeron que a partir del 1 de enero en distintos ministerios no van a tener contrato, va a aumentar el número de cesantes\". \"Entonces, esos cambios se suman además a cambios de democracias que no dan el ancho, por decirlo así. No dan el ancho desde el punto de vista que los controles democráticos, para que los liderazgos no se vayan con ambiciones personales y dejen de pensar en la ciudadanía, pero por otro lado una democracia que no cumple, no entrega los resultados que la gente creyó \", indicó. La expresidenta sentenció que \"es súper importante que cualquier persona que sea candidato no haga promesas que saben que no va a cumplir\". Vallejo advirtió sobre \"agenda Jaime Guzmán 2.0\" Tras participar en el panel \"Las claves del nuevo escenario\", la exministra secretaria general de Gobierno de Boric, Camila Vallejo (Partido Comunista), conversó con los medios y se refirió a la crisis de desempleo que vive Chile. \"Muy en contradicción de lo que sostiene (el presidente Javier) Milei en Argentina —que dice que los zurdos son empobrecedores—, hemos visto que la extrema derecha es la que empobrece; la que genera desempleo; la que hoy día busca, a través de la necesidad de la gente por acceder a empleo, flexibilizar las relaciones laborales\", planteó la otrora diputada. \"Eso es un problema de disciplinamiento y es parte de la matriz ideológica de la extrema derecha. Creo que eso es lo grave que estamos viviendo, porque es la agenda de Jaime Guzmán y que está replicando, como (en una versión) 2.0 , el ministro (de Hacienda, Jorge) Quiroz, que es el verdadero ministro con poder en este Gobierno\", advirtió Vallejo. Boric y Bachelet coincidirán el viernes en la CUT Boric y Bachelet se van a volver a reunir este viernes 10 de diciembre en la sede de la Central Unitaria de Trabajadores (CUT) , en Santiago Centro, en el marco de un encuentro organizado por las directivas de los partidos de oposición. Según explicó el secretario general del PPD, Sebastián Vergara , el evento tendrá dos objetivos principales: \"Analizar nuestro comportamiento como oposición en lo que va del Gobierno del Presidente Kast y generar aquellos acuerdos necesarios para tener una oposición más unida en aquellos temas que son de relevancia para la ciudadanía para el 2027\". \"La idea de invitar a los expresidentes Boric y Bachelet es conocer su opinión acerca de los temas que ellos consideran importantes que como oposición podamos colocar en el Parlamento y conocer también la opinión de ellos acerca de cómo lo hemos realizado siendo oposición\", agregó el dirigente.",
+            "url": "https://www.cooperativa.cl/noticias/pais/michelle-bachelet/chile-no-debe-subordinarse-a-ninguna-potencia-bachelet-y-boric/2026-12-09/143420.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261209/imag/foto_0000000220261209143420.jpg",
+            "published_raw": "Wed, 09 Dec 2026 14:34:20 -0300",
+            "published_at": "2026-12-09T14:34:20-0300",
             "country": "Chile",
             "region": "Chile",
             "language": "es",
             "score_institutional": 6,
-            "score_elections": 0,
+            "score_elections": 1,
             "score_international": 0,
-            "score_conflict": 1,
-            "score_policy": 3,
-            "score_ideology": 0,
-            "score_actor": 5,
+            "score_conflict": 0,
+            "score_policy": 2,
+            "score_ideology": 4,
+            "score_actor": 7,
             "score_noise": 0,
             "score_accident": 0,
-            "political_evidence": 15,
+            "political_evidence": 20,
             "primary_topic": "Instituciones y gobierno",
-            "secondary_topic": "Economía y políticas públicas",
+            "secondary_topic": "Ideología y competencia política",
             "decision": "ACCEPT",
             "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-002"
+            "cluster_id": "PML-EVENT-001"
           }
         ],
         "article_count": 1,
@@ -474,28 +467,28 @@
         "political_science_fit": {
           "bonus": 9,
           "labels": "Estado e instituciones",
-          "chile_utility": 57.9
+          "chile_utility": 63.9
         },
         "repeated_in_general_top5": false
       },
       {
         "position": 2,
-        "cluster_id": "PML-EVENT-010",
-        "title": "Desbordes plantea cierre perimetral del Parque Forestal tras caso de estudiantes UC",
+        "cluster_id": "PML-EVENT-003",
+        "title": "Rubilar a Quiroz: \"Demasiada gente se levanta temprano y se acuesta tarde y no llega a fin de mes\"",
         "topic": "Instituciones y gobierno",
         "event_type": "GENERAL_POLITICAL_EVENT",
         "representative_source": "Cooperativa",
-        "url": "https://www.cooperativa.cl/noticias/pais/policial/robos/desbordes-plantea-cierre-perimetral-del-parque-forestal-tras-caso-de/2026-12-08/141644.html",
+        "url": "https://www.cooperativa.cl/noticias/pais/politica/rubilar-a-quiroz-demasiada-gente-se-levanta-temprano-y-se-acuesta/2026-12-09/212435.html",
         "geography": {
           "country": "Chile",
           "region": "Chile"
         },
         "relevance": {
-          "score": 46.1,
-          "level": "BAJA",
+          "score": 55,
+          "level": "MEDIA",
           "components": {
-            "political_impact": 52,
-            "freshness": 62,
+            "political_impact": 50,
+            "freshness": 100,
             "source_count": 30,
             "geographic_scope": 40,
             "continuity": 30
@@ -506,97 +499,28 @@
           "source_count": 1,
           "sources": "Cooperativa"
         },
-        "first_seen": "2026-12-08T14:16:44-0300",
-        "last_seen": "2026-12-08T14:16:44-0300",
+        "first_seen": "2026-12-09T21:24:35-0300",
+        "last_seen": "2026-12-09T21:24:35-0300",
         "articles": [
           {
             "source_id": "cooperativa_politica",
             "source": "Cooperativa",
-            "title": "Desbordes plantea cierre perimetral del Parque Forestal tras caso de estudiantes UC",
-            "description": "El alcalde de Santiago, Mario Desbordes (RN), planteó la idea de instalar un cierre perimetral completo en el Parque Forestal  tras el fatal robo que sufrieron tres estudiantes de derecho de la Universidad Católica (UC) , que terminó con la vida de Maximiano Rosas , cuyo último registro fue en ese lugar. En medio del debate de seguridad por reiterados delitos que ocurren de noche en ese sector, el jefe comunal destacó que en \"el Parque Forestal los delitos han disminuido de manera importante desde el 2024 a la fecha\" , pero admitió que aún \"falta mucho por hacer, no hay duda, y tenemos que avanzar\" . \"Por eso hemos planteado, para evitar la vandalización de la Fuente Alemana , que ya está en licitación la reja patrimonial que la va a resguardar durante la noche. Viene un proyecto ahora -de mil millones (de pesos)- que va a arreglar el parque en términos de riego y ornamentación. Vamos a agregar cámaras de televigilancia en la medida de nuestras capacidades y postes inteligentes \", detalló. Asimismo, el exdiputado adelantó que, \"por último, el proyecto más grande, pero que por ahora no es posible para nosotros por los montos involucrados, sería el cierre completo del parque\" . En línea con el balance de Desbordes, el ministro de Seguridad, Martín Arrau, afirmó -en entrevista con TVN - que las \"cifras de delitos cometidos en el Barrio Bellavista, en todo ese polígono, han ido mejorando detrás de un enorme esfuerzo de los municipios, las policías y el Ministerio Público, (pero) son insuficientes\" frente a delitos de gravedad. Expertos advierten riesgos por eventual cierre No obstante, el urbanista de la UC Ricardo Hurtubia advirtió que cerrar este tipo de lugares conlleva a otro tipo de riesgos: \"Cuando tú le pones reja a un parque, probablemente tienes más control de lo que ocurre dentro de él, pero lo que ocurre fuera del perímetro enrejado es que la seguridad empeora . Se generan espacios residuales , y eso es más complejo y no es tan permeable el espacio, la gente no puede pasar\", puntualizó. El experto señaló que los \"lugares de los bordes, alrededor (del parque), se vuelven más peligrosos. Entonces, la solución va más por el lado de asegurarnos que haya vigilancia si es que el lugar está complicado, pero para que un lugar no sea complicado lo que tú necesitas es que la gente lo use\". Búsqueda de los sospechosos: Los hermanos Ñanco La discusión sobre el sector surgió en paralelo a las diligencias de la PDI y la Fiscalía Supraterritorial  para dar con el paradero de los hermanos Camilo y Johnny Ñanco Pérez , imputados como presuntos autores del asalto contra los tres jóvenes que venían de una fiesta en el Barrio Bellavista. [Lea también]   \"¿Si tomamos una cerveza?\": cómo captaban a sus víctimas los acusados del crimen de Maximiliano Rosas Sobre ambos sujetos pesan dos órdenes de detención vigentes, además de existir una tercera persona bajo investigación, por los delitos de robo con retención, robo con homicidio, infracción a la ley de drogas y delitos relacionados con el uso de tarjetas bancarias. Según los antecedentes del caso, su modus operandi consistía en abordar a jóvenes a la salida de discotecas, principalmente en Bellavista y Plaza Italia , mediante conversaciones amistosas y el ofrecimiento de bebidas alcohólicas para ganarse su confianza. 🎥 Nuevos videos y testimonios revelan cómo operaban los hermanos Ñanco, sospechosos del homicidio de Maximiliano Rosas, en el sector de Plaza Baquedano. Según los antecedentes de la investigación, los sujetos se acercaban a personas simulando celebrar cumpleaños para ganarse su confianza. Luego, les ofrecían alcohol o trasladarlos a otro lugar. El registro muestra un diálogo que parece aprendido de memoria, con el que buscaban convencer a sus potenciales víctimas. Estas imágenes se convirtieron en una de las principales pruebas reunidas por los investigadores. 🔎 Los hermanos mantienen órdenes de detención vigentes y son buscados por su presunta participación en el crimen del estudiante de Derecho de la Universidad Católica. #CHVNoticias #CHVNacional #CHVPolicial — CHV Noticias (@chvnoticias) December 8, 2026 Querella bajo reserva La abogada María Elena Santibáñez, representante de las víctimas,  informó que las acciones presentadas fueron declaradas admisibles el domingo por la mañana y que el tribunal acogió la solicitud de mantener bajo secreto tanto la querella como las diligencias requeridas . \"Solicitamos más diligencias vinculadas a las distintas transferencias , a los lugares, a las personas que intervinieron en relación también con otros hechos similares, como de esas características. La Fiscalía ha tomado cartas en el asunto y se ha designado una persona especial de la Fiscalía Centro Norte \", aseveró. La jurista destacó que, a su parecer, \"esa es la forma de investigar, que tiene que ver más con dar una mayor inteligencia a las investigaciones cuando hay un mismo modus operandi (en diferentes casos)\". [Lea también]   \"Era todo igual\": Jóvenes denunciaron el mismo robo que estudiantes UC, pero no fueron escuchados",
-            "url": "https://www.cooperativa.cl/noticias/pais/policial/robos/desbordes-plantea-cierre-perimetral-del-parque-forestal-tras-caso-de/2026-12-08/141644.html",
-            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261208/imag/foto_0000000220261208141644.jpg",
-            "published_raw": "Tue, 08 Dec 2026 14:16:44 -0300",
-            "published_at": "2026-12-08T14:16:44-0300",
+            "title": "Rubilar a Quiroz: \"Demasiada gente se levanta temprano y se acuesta tarde y no llega a fin de mes\"",
+            "description": "Una serie de reacciones políticas surgieron  luego de que el ministro de Hacienda, Jorge Quiroz ,   señalara que el complejo escenario económico del país  mejorará \"levantándose temprano a trabajar\" y haciéndolo hasta tarde. Los dichos del jefe de la billetera fiscal se dieron este miércoles  durante una actividad del Gobierno en la comuna de La Florida : un curso para capacitar a personas mayores de 65 años que deseen solicitar la exención de pago de las contribuciones de su primera vivienda; medida contemplada en la megarreforma.  \"Vamos sin estridencias, pero paso a paso. A veces cuesta lograr que las cosas cambien. Pero las cosas van a cambiar y van a seguir cambiando si uno emprende los caminos con seriedad, disciplina, se levanta temprano a trabajar y se va tarde , (permaneciendo) hasta que la pega queda hecha \", prometió Quiroz. Ver esta publicación en Instagram Una publicación compartida por Cooperativa (@cooperativa) La frase no le gustó a Karla Rubilar, intendenta y luego vocera del Gobierno de Sebastián Piñera en los días del estallido social. \"Hay demasiada gente que se levanta temprano y se acuesta tarde, y aun así no llega a fin de mes ; sin contar a quienes buscan trabajo y no lo encuentran\", reflexionó Rubilar en Twitter. \"Así se rompe el pacto social del mérito: cuando el esfuerzo deja de traducirse en progreso. ¿Hacienda no lo ve?\" ,   se preguntó la también exdiputada y exmilitante de RN. Hay demasiada gente que se levanta temprano y se acuesta tarde, y aun así NO llega a fin de mes. Sin contar a quienes buscan trabajo y no lo encuentran. Así se rompe el pacto social del mérito: cuando el esfuerzo deja de traducirse en progreso. ¿Hacienda no lo ve? 😞 https://t.co/TRPc9cVirI — Karla Rubilar Barahona (@KarlaEnAccion) December 9, 2026 La semana pasada, en El Primer Café de Cooperativa , Rubilar advirtió que \" la paciencia de la ciudadanía se está llevando a un límite \" en este Gobierno . Opinó que a la gente \"no le calza el eslogan (kastiano) de ' todo va a estar bien ' con lo que hoy está viviendo\" en materia económica y de empleo, y llamó a \"ser muy cuidadosos\" a la hora de hacer esta clase de planteamientos. \"Zurdos de mala fe\" Hizo, en cambio, una férrea defensa del ministro el diputado republicano Agustín Romero  en la misma red social: \"Otra vez los zurdos armando una polémica de mala fe\". En la interpretación del parlamentario, \"el ministro habló de cómo trabaja él. El ejemplo parte desde Hacienda y el llamado a hacer la pega nos incluye a todos en el Congreso\". \"A los que tanto les molestó la frase, posiblemente es porque nunca le han trabajado un peso a nadie, y les vendría harto bien madrugar un poco y ponerse a trabajar \", disparó Romero. Otra vez los zurdos armando una polémica de mala fe. El Ministro Quiroz habló de cómo trabaja él. El ejemplo parte desde Hacienda y el llamado a hacer la pega nos incluye a todos en el Congreso. A los que tanto les molestó la frase, posiblemente es porque nunca le han trabajado un peso a nadie, y les vendría harto bien madrugar un poco y ponerse a trabajar. — Agustín Romero Diputado🖐 🇨🇱 (@agustinromerole) December 9, 2026 Cicardini sacó a colación la esclavitud Desde la oposición, en tanto, la senadora socialista Daniella Cicardini ironizó señalando:  \"De los creadores de 'el pobre es pobre porque quiere' , llega el ministro Quiroz diciendo que lo que le falta a la gente para tener éxito es madrugar más e irse tarde de la pega\". \"Millones de chilenos y chilenas ya lo hacen, ministro, y aún así no son capaces de llegar a fin de mes. Decirles que les falta esfuerzo es una indolencia brutal y un desconocimiento, sobre todo cuando su Gobierno les carga la mochila con recortes sociales y el bencinazo\",  fustigó. \"Esto deja en evidencia que, para el ministro y sus verdaderos jefes, el mundo laboral ideal sería uno en que volvamos a la esclavitud\" , reflexionó, para cerrar con una advertencia: \" Ministro Quiroz, no siga toreando a los trabajadores y trabajadoras que sostienen al país\". En la misma línea, el diputado socialista Juan Santana  señaló que \"en La Florida la gente sale a las 06:00 de la mañana y vuelve de noche hace años, y con la inflación en 4,8% igual no le alcanza (el sueldo). Lo que no se levanta es la economía, y eso le toca al ministro\". Remembranza de Fontaine, hoy \"candidato\" al Banco Central La frase de Jorge Quiroz guarda alguna similitud con la expresada el 7 de octubre de 2019  por Juan Andrés Fontaine , hoy \"candidato\" a la presidencia del Banco Central . Tras el alza de 30 pesos del Metro, Fontaine -que  entonces era ministro de Economía de Piñera II- sostuvo que \"quien madrugue pueda ser ayudado a través de una tarifa más baja\" ,   lo que generó amplio rechazo ciudadano. Según ha trascendido, Fontaine es la principal carta de la Administración Kast para suceder a Rosanna Costa en el liderato del instituto emisor.",
+            "url": "https://www.cooperativa.cl/noticias/pais/politica/rubilar-a-quiroz-demasiada-gente-se-levanta-temprano-y-se-acuesta/2026-12-09/212435.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261209/imag/foto_0000000220261209212435.png",
+            "published_raw": "Wed, 09 Dec 2026 21:24:35 -0300",
+            "published_at": "2026-12-09T21:24:35-0300",
             "country": "Chile",
             "region": "Chile",
             "language": "es",
             "score_institutional": 4,
-            "score_elections": 0,
-            "score_international": 0,
-            "score_conflict": 2,
-            "score_policy": 0,
-            "score_ideology": 0,
-            "score_actor": 2,
-            "score_noise": 0,
-            "score_accident": 0,
-            "political_evidence": 8,
-            "primary_topic": "Instituciones y gobierno",
-            "secondary_topic": "Conflictos y seguridad",
-            "decision": "ACCEPT",
-            "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-010"
-          }
-        ],
-        "article_count": 1,
-        "unique_sources": 1,
-        "political_science_fit": {
-          "bonus": 9,
-          "labels": "Estado e instituciones",
-          "chile_utility": 55.1
-        },
-        "repeated_in_general_top5": false
-      },
-      {
-        "position": 3,
-        "cluster_id": "PML-EVENT-003",
-        "title": "Guillermo Rolando, el exsubsecretario de Piñera que reemplazaría a Poduje en el Minvu",
-        "topic": "Instituciones y gobierno",
-        "event_type": "GENERAL_POLITICAL_EVENT",
-        "representative_source": "Cooperativa",
-        "url": "https://www.cooperativa.cl/noticias/pais/vivienda/guillermo-rolando-el-exsubsecretario-de-pinera-que-reemplazaria-a/2026-12-08/103252.html",
-        "geography": {
-          "country": "Chile",
-          "region": "Chile"
-        },
-        "relevance": {
-          "score": 45.5,
-          "level": "BAJA",
-          "components": {
-            "political_impact": 50,
-            "freshness": 62,
-            "source_count": 30,
-            "geographic_scope": 40,
-            "continuity": 30
-          }
-        },
-        "coverage": {
-          "article_count": 1,
-          "source_count": 1,
-          "sources": "Cooperativa"
-        },
-        "first_seen": "2026-12-08T10:32:52-0300",
-        "last_seen": "2026-12-08T10:32:52-0300",
-        "articles": [
-          {
-            "source_id": "cooperativa_politica",
-            "source": "Cooperativa",
-            "title": "Guillermo Rolando, el exsubsecretario de Piñera que reemplazaría a Poduje en el Minvu",
-            "description": "El ingeniero civil Guillermo Rolando (independiente) se posiciona como reemplazante del exministro Iván Poduje en la cartera de Vivienda y Urbanismo , en una eventual decisión del Presidente José Antonio Kast que apunta a mantener el diseño político de su Gobierno. Pese a que la ceremonia de cambio de Gabinete está programada para este miércoles a las 08:00 de la mañana, La Tercera reveló que el Mandatario optó por el exsubsecretario de Vivienda de Sebastián Piñera para liderar el Minvu , luego de la bullada salida del arquitecto. Rolando estuvo en el cargo durante los cuatro años del segundo Gobierno del expresidente (2018-2022) , por lo que conoce de cerca el ministerio que liderará. Su vínculo con la cartera viene desde el año 2010 , cuando formó parte del equipo que elaboró el plan de reconstrucción tras el terremoto del 27-F, y también fue partícipe de la creación del subsidio para la clase media y del primer programa de apoyo al arriendo, destacó el diario. El profesional también entregó asesorías en política habitacional en distintas administraciones, fue consultor del Banco Mundial y del Banco Interamericano de Desarrollo (BID),  coordinador de organizaciones como TECHO y director ejecutivo de América Solidaria. Hoy ocupa el cargo de director ejecutivo de la ong Fútbol Más Global , que usa el deporte para promover el bienestar en contextos vulnerables. Sin alterar el diseño político del Gobierno Luego de la polémica salida de Iván Poduje , que fue removido el viernes ante reiterados conflictos con otros integrantes del Gabinete, como el ministro Jorge Quiroz (Hacienda) , y sus últimas críticas al trabajo realizado por la Dirección de Presupuestos (Dipres) , el Mandatario buscó un reemplazante que no altere el diseño político de su Gobierno: un equipo ministerial de mayoría independiente, con perfiles profesionales y técnicos, evitando que los partidos tomen control de los nombramientos. Si bien se especuló con la figura del exministro del Minvu de Sebastián Piñera Cristián Monckeberg como posible carta de reemplazo, la decisión del Ejecutivo apuntaba a un perfil técnico de \"un profesional destacado\" , como detalló este lunes el subsecretario vocero, Gonzalo Arenas. [Lea también] Gobierno respondió por qué salió Poduje y no Rabat del gabinete La figura de Guillermo Rolando también trasciende en medios como Ex-Ante , que destacó que su eventual nombramiento buscaría reparar los nexos del Gobierno con el Congreso y el mundo gremial , entre ellos la Cámara Chilena de la Construcción, que supuestamente quedaron dañados durante la gestión de Poduje. El Mercurio también destacó que el nombre del ingeniero \"cobró fuerza\" para llegar al Minvu; mientras que el periodista Christian Pino , esposo de la exvocera de Gobierno de Piñera Karla Rubilar, adelantó que -al \"cotejar\" con sus fuentes- Rolando \"sería el reemplazante de Iván Poduje\". ASÍ ADELANTÉ EN EXCLUSIVA PARA @lametrocl QUE GUILLERMO ROLANDO SERÍA EL REEMPLAZANTE DE @ipodujec Estaba en #Antofagasta cuando empezaron los llamados. Durante el día cotejé con mis fuentes los nombres que sonaban para el @Minvu. La llamada decisiva vino de #LaMoneda. «Está cerrado. El @PresidenteKast se decidió. Es @GuilleRolando», me dijo una fuente. — Christian Pino Lanata 🌲♥️🇨🇱 (@christianpino) December 8, 2026 Desde RN piden \"hacer una cirugía mayor\" Desde el oficialismo, el diputado Juan Carlos Beltrán (RN) sostuvo que, si bien nombrar y remover ministros \"es facultad\" del Mandatario, afirmó que actualmente se requiere \"hacer una cirugía mayor para poder recuperar la credibilidad de los habitantes en el Presidente, en nuestro actual Gobierno \". \"Nunca, hasta donde yo recuerdo, habíamos visto que la gente saliera espontáneamente a apoyar a un ministro que le acaban de pedir la renuncia. Esa es una señal clara\" , manifestó el legislador por La Araucanía tras la remoción de Poduje. El parlamentario tiene \"la fe y la confianza en que el Presidente va a salir adelante\", subrayó que éste \"también debe escuchar las señales: que debiera hacerse un cambio de Gabinete de cirugía mayor\". \"La gente no es tanto que necesite alguien que sea político, sino que haga las cosas, que pueda realizar el trabajo en forma rápida, ejecutiva, que le solucionen los problemas a los habitantes. Eso es lo que se requiere\" , enfatizó. Mientras que su par del Partido Republicano Agustín Romero señaló que \" los nombres en un cambio de gabinete son facultad exclusiva del Presidente de la República , y yo jamás voy a darme esa atribución de andar pauteándolo sobre si tiene o no que hacerle cirugía. Lo importante es que el equipo que salga esté cohesionado y con el foco en la gestión \". Oposición coincide en la idea de \"un cambio mayor\" Desde la oposición, el diputado Raúl Leiva (PS) cuestionó que el cambio de Gabinete se limite exclusivamente a Vivienda: \"La persona que va a asumir, de ser Guillermo Rolando, tiene un perfil claramente técnico, alejado de lo performático del exministro Poduje, y que su énfasis va a ser la gestión presupuestaria\". \"A nuestro entender, y también lo señaló el propio oficialismo, debe haber un cambio mayor. Debe haber una mejor coordinación, un componente político que permita articular de mejor manera el desarrollo de las políticas públicas propuestas por el Gobierno y una adecuada articulación con la oposición, que es muy necesaria\", subrayó. Por su parte, la diputada frenteamplista Emilia Schneider afirmó que \" el desastre político y de gestión que tiene hoy el gobierno del Presidente Kast no se va a solucionar ni sacando al exministro Poduje ni buscándole un reemplazo solamente\". En su opinión, \"se necesita un cambio mucho más profundo, una cirugía mayor, partiendo por asumir y hacerse cargo de la falta de liderazgo del Presidente Kast, que ha sido incapaz de ordenar a su gabinete , que los ministros lo contradicen \".",
-            "url": "https://www.cooperativa.cl/noticias/pais/vivienda/guillermo-rolando-el-exsubsecretario-de-pinera-que-reemplazaria-a/2026-12-08/103252.html",
-            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261208/imag/foto_0000000220261208103252.jpg",
-            "published_raw": "Tue, 08 Dec 2026 10:32:52 -0300",
-            "published_at": "2026-12-08T10:32:52-0300",
-            "country": "Chile",
-            "region": "Chile",
-            "language": "es",
-            "score_institutional": 8,
-            "score_elections": 0,
+            "score_elections": 1,
             "score_international": 0,
             "score_conflict": 0,
-            "score_policy": 1,
-            "score_ideology": 0,
-            "score_actor": 6,
+            "score_policy": 4,
+            "score_ideology": 1,
+            "score_actor": 5,
             "score_noise": 1,
             "score_accident": 0,
             "political_evidence": 14,
@@ -612,35 +536,35 @@
         "political_science_fit": {
           "bonus": 9,
           "labels": "Estado e instituciones",
-          "chile_utility": 54.5
+          "chile_utility": 54
         },
-        "repeated_in_general_top5": false
+        "repeated_in_general_top5": true
       }
     ]
   },
   "topics": [
     {
-      "topic": "Conflictos y seguridad",
-      "event_count": 3,
-      "maximum_relevance": 59,
-      "leading_story": "Hezbolá redobla su desafío al Gobierno de Líbano entre temores de nuevos enfrentamientos violentos"
+      "topic": "Instituciones y gobierno",
+      "event_count": 20,
+      "maximum_relevance": 66.7,
+      "leading_story": "Milei presenta su reforma del Banco Central al grito de “los kukas no paran de llorar”"
     },
     {
-      "topic": "Instituciones y gobierno",
-      "event_count": 19,
-      "maximum_relevance": 57.8,
-      "leading_story": "La izquierda colombiana estrecha lazos con Cuba mientras el Gobierno socava sus relaciones diplomáticas con la isla"
+      "topic": "Conflictos y seguridad",
+      "event_count": 4,
+      "maximum_relevance": 56,
+      "leading_story": "Hezbolá redobla su desafío al Gobierno de Líbano entre temores de nuevos enfrentamientos violentos"
     },
     {
       "topic": "Relaciones internacionales",
       "event_count": 1,
-      "maximum_relevance": 54.5,
+      "maximum_relevance": 49.5,
       "leading_story": "La ONU pide a Ecuador restituir los derechos políticos de Rafael Correa y revisar su condena"
     },
     {
       "topic": "Elecciones y opinión pública",
       "event_count": 5,
-      "maximum_relevance": 50.5,
+      "maximum_relevance": 48.5,
       "leading_story": "Con Alexandria Ocasio-Cortez fuera de la carrera, los progresistas demócratas buscan candidato para la Casa Blanca"
     },
     {
@@ -653,8 +577,8 @@
   "changes_since_yesterday": {
     "status": "available",
     "data": {
-      "entered_top5": ["PML-EVENT-022", "PML-EVENT-017", "PML-EVENT-014", "PML-EVENT-011", "PML-EVENT-012"],
-      "exited_top5": ["PML-EVENT-020", "PML-EVENT-019", "PML-EVENT-002", "PML-EVENT-013", "PML-EVENT-016"],
+      "entered_top5": ["PML-EVENT-018", "PML-EVENT-024", "PML-EVENT-019", "PML-EVENT-017", "PML-EVENT-003"],
+      "exited_top5": ["PML-EVENT-022", "PML-EVENT-016", "PML-EVENT-001", "PML-EVENT-011", "PML-EVENT-021"],
       "retained_top5": []
     }
   },
