@@ -4,9 +4,9 @@
     "version": "0.2.4",
     "status": "validated",
     "date": "2026-12-10",
-    "data_latest_timestamp": "2026-12-10T00:04:04-0300",
-    "data_age_hours": 6.2,
-    "generated_at": "2026-12-10T06:16:58-0300",
+    "data_latest_timestamp": "2026-12-10T23:55:19-0300",
+    "data_age_hours": 2.6,
+    "generated_at": "2026-12-11T02:33:33-0300",
     "timezone": "America/Santiago",
     "relevance_model": "PML Relevance Score v0.3.1",
     "selector_model": "PML Top Stories Selector v0.1",
@@ -16,23 +16,23 @@
   },
   "summary": {
     "headline": "Panorama Político Diario",
-    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 31 eventos políticos rankeados. El principal evento se concentra en América Latina y pertenece al eje de Instituciones y gobierno.",
-    "diversity": "La selección cubre 2 temas, 3 áreas geográficas y 2 tipos de evento político.",
+    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 28 eventos políticos rankeados. El principal evento se concentra en América Latina y pertenece al eje de Instituciones y gobierno.",
+    "diversity": "La selección cubre 1 temas, 3 áreas geográficas y 2 tipos de evento político.",
     "why_it_matters": null
   },
   "metrics": {
     "key_stories": 5,
-    "ranked_events": 31,
-    "topics": 2,
+    "ranked_events": 28,
+    "topics": 1,
     "geographies": 3,
     "representative_sources": 2,
-    "average_top5_relevance": 58.9,
-    "maximum_relevance": 66.7
+    "average_top5_relevance": 54.9,
+    "maximum_relevance": 57.2
   },
   "top_stories": [
     {
       "position": 1,
-      "cluster_id": "PML-EVENT-018",
+      "cluster_id": "PML-EVENT-019",
       "title": "Milei presenta su reforma del Banco Central al grito de “los kukas no paran de llorar”",
       "url": "https://elpais.com/argentina/2026-12-10/milei-presenta-su-reforma-del-banco-central-al-grito-de-los-kukas-no-paran-de-llorar.html",
       "representative_source": "EL PAÍS",
@@ -43,12 +43,12 @@
         "country": "Argentina / América Latina"
       },
       "relevance": {
-        "score": 66.7,
-        "level": "MEDIA-ALTA",
-        "editorial_utility": 66.7
+        "score": 57.2,
+        "level": "MEDIA",
+        "editorial_utility": 57.2
       },
       "selection": {
-        "reason": "PML 66.7",
+        "reason": "PML 57.2",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -99,234 +99,15 @@
           "secondary_topic": "Economía y políticas públicas",
           "decision": "ACCEPT",
           "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-018"
-        }
-      ]
-    },
-    {
-      "position": 2,
-      "cluster_id": "PML-EVENT-024",
-      "title": "Hezbolá redobla su desafío al Gobierno de Líbano entre temores de nuevos enfrentamientos violentos",
-      "url": "https://elpais.com/internacional/2026-12-09/hezbola-redobla-su-desafio-al-gobierno-de-libano-entre-temores-de-nuevos-enfrentamientos-violentos.html",
-      "representative_source": "EL PAÍS",
-      "topic": "Conflictos y seguridad",
-      "event_type": "GENERAL_POLITICAL_EVENT",
-      "geography": {
-        "group": "Internacional",
-        "country": "No identificado / Internacional"
-      },
-      "relevance": {
-        "score": 56,
-        "level": "MEDIA",
-        "editorial_utility": 68
-      },
-      "selection": {
-        "reason": "PML 56; fallback editorial controlado; aporta diversidad temática; aporta diversidad geográfica; nuevo tipo de evento",
-        "tier": "FALLBACK",
-        "strict_eligible": false,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "EL PAÍS"
-      },
-      "first_seen": "2026-12-09T15:28:33-0300",
-      "last_seen": "2026-12-09T15:28:33-0300",
-      "entities": [],
-      "event_terms": "protestas",
-      "analysis": {
-        "summary": "Las protestas contra la decisión del Gobierno de juzgar al grupo chií por su actividad militar entran en la segunda semana entre temores de enfrentamientos violentos",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Conflictos y seguridad y la sitúa en No identificado / Internacional.",
-        "watch_next": [
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
-          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
-          null
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "elpais_america",
-          "source": "EL PAÍS",
-          "title": "Hezbolá redobla su desafío al Gobierno de Líbano entre temores de nuevos enfrentamientos violentos",
-          "description": "Las protestas contra la decisión del Gobierno de juzgar al grupo chií por su actividad militar entran en la segunda semana entre temores de enfrentamientos violentos",
-          "url": "https://elpais.com/internacional/2026-12-09/hezbola-redobla-su-desafio-al-gobierno-de-libano-entre-temores-de-nuevos-enfrentamientos-violentos.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/GX7HT544QZPGNLQRIM54K2XDBM.jpg?auth=1ea2bd680c2aeaaeead28a995d7f153e79d162a943e51b553b3b8ad900daaaa7",
-          "published_raw": "Wed, 09 Dec 2026 18:28:33 GMT",
-          "published_at": "2026-12-09T15:28:33-0300",
-          "country": "No identificado",
-          "region": "Internacional",
-          "language": "es",
-          "score_institutional": 1,
-          "score_elections": 0,
-          "score_international": 0,
-          "score_conflict": 2,
-          "score_policy": 0,
-          "score_ideology": 0,
-          "score_actor": 0,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 3,
-          "primary_topic": "Conflictos y seguridad",
-          "secondary_topic": "Instituciones y gobierno",
-          "decision": "ACCEPT",
-          "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-024"
-        }
-      ]
-    },
-    {
-      "position": 3,
-      "cluster_id": "PML-EVENT-019",
-      "title": "La Cámara de Representantes aprueba un plan de presupuesto para evitar un cierre del Gobierno de EE UU",
-      "url": "https://elpais.com/us/2026-12-09/la-camara-de-representantes-aprueba-un-plan-de-presupuesto-para-evitar-un-cierre-del-gobierno-de-ee-uu.html",
-      "representative_source": "EL PAÍS",
-      "topic": "Instituciones y gobierno",
-      "event_type": "INSTITUTIONAL_DECISION",
-      "geography": {
-        "group": "No identificado",
-        "country": "No identificado / Internacional"
-      },
-      "relevance": {
-        "score": 61.7,
-        "level": "MEDIA",
-        "editorial_utility": 57.7
-      },
-      "selection": {
-        "reason": "PML 61.7",
-        "tier": "STRICT",
-        "strict_eligible": true,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "EL PAÍS"
-      },
-      "first_seen": "2026-12-09T16:10:32-0300",
-      "last_seen": "2026-12-09T16:10:32-0300",
-      "entities": "senado",
-      "event_terms": [],
-      "analysis": {
-        "summary": "Sin embargo, el proyecto debe recibir el visto bueno del Senado, donde se negocia una propuesta distinta",
-        "why_it_matters": "Es relevante porque involucra una decisión institucional que puede modificar reglas, prioridades o el desarrollo de la agenda pública. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / Internacional.",
-        "watch_next": [
-          "Las siguientes etapas formales de la decisión y su implementación por las instituciones involucradas.",
-          "Nuevas resoluciones, actos administrativos o pronunciamientos oficiales vinculados al proceso.",
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "elpais_america",
-          "source": "EL PAÍS",
-          "title": "La Cámara de Representantes aprueba un plan de presupuesto para evitar un cierre del Gobierno de EE UU",
-          "description": "Sin embargo, el proyecto debe recibir el visto bueno del Senado, donde se negocia una propuesta distinta",
-          "url": "https://elpais.com/us/2026-12-09/la-camara-de-representantes-aprueba-un-plan-de-presupuesto-para-evitar-un-cierre-del-gobierno-de-ee-uu.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/KEOSDVUGV5L57KVJD63BFPLTMI.jpg?auth=9978c2bcbe17e8e7018455b388f9d3cbea52b7f0b7e088d922812f5fdfa72c44",
-          "published_raw": "Wed, 09 Dec 2026 19:10:32 GMT",
-          "published_at": "2026-12-09T16:10:32-0300",
-          "country": "No identificado",
-          "region": "Internacional",
-          "language": "es",
-          "score_institutional": 3,
-          "score_elections": 0,
-          "score_international": 0,
-          "score_conflict": 0,
-          "score_policy": 1,
-          "score_ideology": 0,
-          "score_actor": 0,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 4,
-          "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Economía y políticas públicas",
-          "decision": "ACCEPT",
-          "filter_confidence": "medium",
           "cluster_id": "PML-EVENT-019"
         }
       ]
     },
     {
-      "position": 4,
-      "cluster_id": "PML-EVENT-017",
-      "title": "Abelardo de la Espriella denuncia un fallido atentado en su contra",
-      "url": "https://elpais.com/america-colombia/2026-12-09/abelardo-de-la-espriella-denuncia-un-fallido-atentado-en-su-contra.html",
-      "representative_source": "EL PAÍS",
-      "topic": "Conflictos y seguridad",
-      "event_type": "GENERAL_POLITICAL_EVENT",
-      "geography": {
-        "group": "América Latina",
-        "country": "Colombia / América Latina"
-      },
-      "relevance": {
-        "score": 55.1,
-        "level": "MEDIA",
-        "editorial_utility": 50.1
-      },
-      "selection": {
-        "reason": "PML 55.1; fallback editorial controlado",
-        "tier": "FALLBACK",
-        "strict_eligible": false,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "EL PAÍS"
-      },
-      "first_seen": "2026-12-10T00:04:04-0300",
-      "last_seen": "2026-12-10T00:04:04-0300",
-      "entities": [],
-      "event_terms": [],
-      "analysis": {
-        "summary": "El presidente colombiano asegura que un dron con explosivos, que dejó una mujer muerta, iba dirigido contra el helicóptero con el que aterrizó en Pasto y ordenó militarizar la ciudad",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Conflictos y seguridad y la sitúa en Colombia / América Latina.",
-        "watch_next": [
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
-          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
-          null
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "elpais_america",
-          "source": "EL PAÍS",
-          "title": "Abelardo de la Espriella denuncia un fallido atentado en su contra",
-          "description": "El presidente colombiano asegura que un dron con explosivos, que dejó una mujer muerta, iba dirigido contra el helicóptero con el que aterrizó en Pasto y ordenó militarizar la ciudad",
-          "url": "https://elpais.com/america-colombia/2026-12-09/abelardo-de-la-espriella-denuncia-un-fallido-atentado-en-su-contra.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/B7RNESFCGZBYFKIPRWSB6PML5U.jpg?auth=04748f33fa62b9aa3072321260fc16efba9efffca2e6acb54246ed5c489f948d",
-          "published_raw": "Thu, 10 Dec 2026 03:04:04 GMT",
-          "published_at": "2026-12-10T00:04:04-0300",
-          "country": "Colombia",
-          "region": "América Latina",
-          "language": "es",
-          "score_institutional": 1,
-          "score_elections": 0,
-          "score_international": 0,
-          "score_conflict": 2,
-          "score_policy": 0,
-          "score_ideology": 0,
-          "score_actor": 1,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 4,
-          "primary_topic": "Conflictos y seguridad",
-          "secondary_topic": "Instituciones y gobierno",
-          "decision": "ACCEPT",
-          "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-017"
-        }
-      ]
-    },
-    {
-      "position": 5,
-      "cluster_id": "PML-EVENT-003",
-      "title": "Rubilar a Quiroz: \"Demasiada gente se levanta temprano y se acuesta tarde y no llega a fin de mes\"",
-      "url": "https://www.cooperativa.cl/noticias/pais/politica/rubilar-a-quiroz-demasiada-gente-se-levanta-temprano-y-se-acuesta/2026-12-09/212435.html",
+      "position": 2,
+      "cluster_id": "PML-EVENT-011",
+      "title": "Parisi sugiere usar recursos del Fondo de Cesantía para ayudar a desempleados",
+      "url": "https://www.cooperativa.cl/noticias/pais/trabajo/cesantia/parisi-sugiere-usar-recursos-del-fondo-de-cesantia-para-ayudar-a/2026-12-10/235519.html",
       "representative_source": "Cooperativa",
       "topic": "Instituciones y gobierno",
       "event_type": "GENERAL_POLITICAL_EVENT",
@@ -335,12 +116,12 @@
         "country": "Chile"
       },
       "relevance": {
-        "score": 55,
+        "score": 55.5,
         "level": "MEDIA",
-        "editorial_utility": 49
+        "editorial_utility": 58.5
       },
       "selection": {
-        "reason": "PML 55; fallback editorial controlado; diversidad relajada para completar el brief; aporta diversidad geográfica",
+        "reason": "PML 55.5; fallback editorial controlado; aporta diversidad geográfica; nuevo tipo de evento",
         "tier": "FALLBACK",
         "strict_eligible": false,
         "selector": "PML Top Stories Selector v0.3"
@@ -350,12 +131,12 @@
         "source_count": 1,
         "sources": "Cooperativa"
       },
-      "first_seen": "2026-12-09T21:24:35-0300",
-      "last_seen": "2026-12-09T21:24:35-0300",
-      "entities": "congreso",
-      "event_terms": "oposicion",
+      "first_seen": "2026-12-10T23:55:19-0300",
+      "last_seen": "2026-12-10T23:55:19-0300",
+      "entities": "chile",
+      "event_terms": "crisis",
       "analysis": {
-        "summary": "Una serie de reacciones políticas surgieron  luego de que el ministro de Hacienda, Jorge Quiroz ,   señalara que el complejo escenario económico del país  mejorará \"levantándose temprano a trabajar\" y haciéndolo hasta tarde. Los dichos del jefe de la billetera fiscal se dieron este miércoles  durante una actividad del Gobierno en la comuna de La Florida : un curso para capacitar a personas mayores de 65 años que deseen solicitar la exención de pago de las contribuciones de…",
+        "summary": "Tras el portazo del Gobierno a la idea de un retiro extraordinario de dineros de las AFP orientado a personas desempleadas, impulsada por el Partido de la Gente (PDG), el fundador de esa colectividad, Franco Parisi , pidió a evaluar una propuesta similar en base a recursos del Fondo de Cesantía .",
         "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
         "watch_next": [
           "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
@@ -368,30 +149,253 @@
         {
           "source_id": "cooperativa_politica",
           "source": "Cooperativa",
-          "title": "Rubilar a Quiroz: \"Demasiada gente se levanta temprano y se acuesta tarde y no llega a fin de mes\"",
-          "description": "Una serie de reacciones políticas surgieron  luego de que el ministro de Hacienda, Jorge Quiroz ,   señalara que el complejo escenario económico del país  mejorará \"levantándose temprano a trabajar\" y haciéndolo hasta tarde. Los dichos del jefe de la billetera fiscal se dieron este miércoles  durante una actividad del Gobierno en la comuna de La Florida : un curso para capacitar a personas mayores de 65 años que deseen solicitar la exención de pago de las contribuciones de su primera vivienda; medida contemplada en la megarreforma.  \"Vamos sin estridencias, pero paso a paso. A veces cuesta lograr que las cosas cambien. Pero las cosas van a cambiar y van a seguir cambiando si uno emprende los caminos con seriedad, disciplina, se levanta temprano a trabajar y se va tarde , (permaneciendo) hasta que la pega queda hecha \", prometió Quiroz. Ver esta publicación en Instagram Una publicación compartida por Cooperativa (@cooperativa) La frase no le gustó a Karla Rubilar, intendenta y luego vocera del Gobierno de Sebastián Piñera en los días del estallido social. \"Hay demasiada gente que se levanta temprano y se acuesta tarde, y aun así no llega a fin de mes ; sin contar a quienes buscan trabajo y no lo encuentran\", reflexionó Rubilar en Twitter. \"Así se rompe el pacto social del mérito: cuando el esfuerzo deja de traducirse en progreso. ¿Hacienda no lo ve?\" ,   se preguntó la también exdiputada y exmilitante de RN. Hay demasiada gente que se levanta temprano y se acuesta tarde, y aun así NO llega a fin de mes. Sin contar a quienes buscan trabajo y no lo encuentran. Así se rompe el pacto social del mérito: cuando el esfuerzo deja de traducirse en progreso. ¿Hacienda no lo ve? 😞 https://t.co/TRPc9cVirI — Karla Rubilar Barahona (@KarlaEnAccion) December 9, 2026 La semana pasada, en El Primer Café de Cooperativa , Rubilar advirtió que \" la paciencia de la ciudadanía se está llevando a un límite \" en este Gobierno . Opinó que a la gente \"no le calza el eslogan (kastiano) de ' todo va a estar bien ' con lo que hoy está viviendo\" en materia económica y de empleo, y llamó a \"ser muy cuidadosos\" a la hora de hacer esta clase de planteamientos. \"Zurdos de mala fe\" Hizo, en cambio, una férrea defensa del ministro el diputado republicano Agustín Romero  en la misma red social: \"Otra vez los zurdos armando una polémica de mala fe\". En la interpretación del parlamentario, \"el ministro habló de cómo trabaja él. El ejemplo parte desde Hacienda y el llamado a hacer la pega nos incluye a todos en el Congreso\". \"A los que tanto les molestó la frase, posiblemente es porque nunca le han trabajado un peso a nadie, y les vendría harto bien madrugar un poco y ponerse a trabajar \", disparó Romero. Otra vez los zurdos armando una polémica de mala fe. El Ministro Quiroz habló de cómo trabaja él. El ejemplo parte desde Hacienda y el llamado a hacer la pega nos incluye a todos en el Congreso. A los que tanto les molestó la frase, posiblemente es porque nunca le han trabajado un peso a nadie, y les vendría harto bien madrugar un poco y ponerse a trabajar. — Agustín Romero Diputado🖐 🇨🇱 (@agustinromerole) December 9, 2026 Cicardini sacó a colación la esclavitud Desde la oposición, en tanto, la senadora socialista Daniella Cicardini ironizó señalando:  \"De los creadores de 'el pobre es pobre porque quiere' , llega el ministro Quiroz diciendo que lo que le falta a la gente para tener éxito es madrugar más e irse tarde de la pega\". \"Millones de chilenos y chilenas ya lo hacen, ministro, y aún así no son capaces de llegar a fin de mes. Decirles que les falta esfuerzo es una indolencia brutal y un desconocimiento, sobre todo cuando su Gobierno les carga la mochila con recortes sociales y el bencinazo\",  fustigó. \"Esto deja en evidencia que, para el ministro y sus verdaderos jefes, el mundo laboral ideal sería uno en que volvamos a la esclavitud\" , reflexionó, para cerrar con una advertencia: \" Ministro Quiroz, no siga toreando a los trabajadores y trabajadoras que sostienen al país\". En la misma línea, el diputado socialista Juan Santana  señaló que \"en La Florida la gente sale a las 06:00 de la mañana y vuelve de noche hace años, y con la inflación en 4,8% igual no le alcanza (el sueldo). Lo que no se levanta es la economía, y eso le toca al ministro\". Remembranza de Fontaine, hoy \"candidato\" al Banco Central La frase de Jorge Quiroz guarda alguna similitud con la expresada el 7 de octubre de 2019  por Juan Andrés Fontaine , hoy \"candidato\" a la presidencia del Banco Central . Tras el alza de 30 pesos del Metro, Fontaine -que  entonces era ministro de Economía de Piñera II- sostuvo que \"quien madrugue pueda ser ayudado a través de una tarifa más baja\" ,   lo que generó amplio rechazo ciudadano. Según ha trascendido, Fontaine es la principal carta de la Administración Kast para suceder a Rosanna Costa en el liderato del instituto emisor.",
-          "url": "https://www.cooperativa.cl/noticias/pais/politica/rubilar-a-quiroz-demasiada-gente-se-levanta-temprano-y-se-acuesta/2026-12-09/212435.html",
-          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261209/imag/foto_0000000220261209212435.png",
-          "published_raw": "Wed, 09 Dec 2026 21:24:35 -0300",
-          "published_at": "2026-12-09T21:24:35-0300",
+          "title": "Parisi sugiere usar recursos del Fondo de Cesantía para ayudar a desempleados",
+          "description": "Tras el portazo del Gobierno a la idea de un retiro extraordinario de dineros de las AFP orientado a personas desempleadas, impulsada por el Partido de la Gente (PDG), el fundador de esa colectividad, Franco Parisi , pidió a evaluar una propuesta similar en base a recursos del Fondo de Cesantía . Más temprano, el ministro de Hacienda, Jorge Quiroz, recordó \"las consecuencias en la inflación\" que tendría una iniciativa como esta, y si bien ha generado rechazo en distintas fuerzas políticas , estas coinciden en la necesidad de brindar ayudas a los afectados en el corto plazo . Por tanto, el actual secretario general del PDG hizo un llamado directo al Mandatario: \" Presidente Kast: yo sé que usted va a pasar una muy buena Navidad , al igual que sus ministros y subsecretarios. Pero ¿qué ha hecho por el millón de personas que están desempleadas ? \". \"Una solución inmediata (podría ser que) del Fondo de Cesantía tome 380 millones de pesos, y se los dé a 250 mil personas con pagos por seis meses . Las medidas que usted ha implementado son de largo plazo, y la gente (necesita) comer en el corto plazo . Nosotros proponemos y usted dispone, pero disponga para la gente, no para los amigos \", cerró el excandidato presidencial. En la misma línea, la diputada Zandra Parisi,  hermana del fundador del PDG , emplazó al ministro Quiroz a presentar \"alternativas concretas\" para enfrentar la crisis del empleo en lo inmediato , frente a su negativa a la idea de un retiro previsional. \"Entendemos la preocupación por la inflación y las futuras pensiones, pero ¿qué respuesta les damos a esas familias que hoy no tienen cómo pagar sus cuentas, alimentar a sus hijos o enfrentar los gastos que pronto se vienen en marzo? (...) Todos queremos reactivar la economía, recuperar la inversión y generar empleo , pero sabemos que eso requiere tiempo y las necesidades de las familias no pueden esperar\", relevó la parlamentaria. Por lo pronto, fuentes de La Moneda dicen que las autoridades estudian aplicar ayudas de corto plazo , pero que éstas serían complementarias al plan Chile Despega que ya está en curso.",
+          "url": "https://www.cooperativa.cl/noticias/pais/trabajo/cesantia/parisi-sugiere-usar-recursos-del-fondo-de-cesantia-para-ayudar-a/2026-12-10/235519.html",
+          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261210/imag/foto_0000000220261210235519.jpg",
+          "published_raw": "Thu, 10 Dec 2026 23:55:19 -0300",
+          "published_at": "2026-12-10T23:55:19-0300",
           "country": "Chile",
           "region": "Chile",
           "language": "es",
           "score_institutional": 4,
-          "score_elections": 1,
+          "score_elections": 0,
           "score_international": 0,
           "score_conflict": 0,
-          "score_policy": 4,
-          "score_ideology": 1,
-          "score_actor": 5,
-          "score_noise": 1,
+          "score_policy": 3,
+          "score_ideology": 0,
+          "score_actor": 4,
+          "score_noise": 0,
           "score_accident": 0,
-          "political_evidence": 14,
+          "political_evidence": 11,
           "primary_topic": "Instituciones y gobierno",
           "secondary_topic": "Economía y políticas públicas",
           "decision": "ACCEPT",
           "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-003"
+          "cluster_id": "PML-EVENT-011"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "cluster_id": "PML-EVENT-012",
+      "title": "Faltan 90 días para el \"cambio radical en la calidad de vida\" de los chilenos",
+      "url": "https://www.cooperativa.cl/noticias/pais/presidente-kast/faltan-90-dias-para-el-cambio-radical-en-la-calidad-de-vida-de-los/2026-12-10/203419.html",
+      "representative_source": "Cooperativa",
+      "topic": "Instituciones y gobierno",
+      "event_type": "GENERAL_POLITICAL_EVENT",
+      "geography": {
+        "group": "Chile",
+        "country": "Chile"
+      },
+      "relevance": {
+        "score": 54.1,
+        "level": "MEDIA",
+        "editorial_utility": 49.1
+      },
+      "selection": {
+        "reason": "PML 54.1; fallback editorial controlado; diversidad relajada para completar el brief",
+        "tier": "FALLBACK",
+        "strict_eligible": false,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "Cooperativa"
+      },
+      "first_seen": "2026-12-10T20:34:19-0300",
+      "last_seen": "2026-12-10T20:34:19-0300",
+      "entities": "chile",
+      "event_terms": "oposicion",
+      "analysis": {
+        "summary": "Noventa días exactos faltan este viernes, 11 de diciembre, para que se cumpla el primer año de la Presidencia de José Antonio Kast . El lunes 23 de noviembre, luego de encabezar un consejo de gabinete en el Palacio de La Moneda, el Mandatario anunció una cuenta regresiva y un compromiso : que el 11 de marzo de 2027 rendiría cuenta al país sobre un \"cambio radical en calidad de vida\" de los chilenos ; con especial foco en la mejora de las cifras de empleo .",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
+        "watch_next": [
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
+          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
+          null
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "cooperativa_politica",
+          "source": "Cooperativa",
+          "title": "Faltan 90 días para el \"cambio radical en la calidad de vida\" de los chilenos",
+          "description": "Noventa días exactos faltan este viernes, 11 de diciembre, para que se cumpla el primer año de la Presidencia de José Antonio Kast . El lunes 23 de noviembre, luego de encabezar un consejo de gabinete en el Palacio de La Moneda, el Mandatario anunció una cuenta regresiva y un compromiso : que el 11 de marzo de 2027 rendiría cuenta al país sobre un \"cambio radical en calidad de vida\" de los chilenos ; con especial foco en la mejora de las cifras de empleo . En una cadena nacional, el miércoles 25 de noviembre, Kast reafirmó dicho  plazo autoimpuesto para \"llegar con más empleo, con la economía recuperando el crecimiento y con un país mucho más ordenado \". Y lo dijo una vez más, en Osorno , el viernes 27, mismo día en que la cesantía cruzó la \"barrera sicológica\" del 10 por ciento : \"Fijamos ciertas urgencias cuando estábamos en campaña, y el 11 de marzo, en base a las urgencias que planteamos, vamos a rendir cuentas y vamos a tener buenas cosas que plantearle a la ciudadanía\".  Coro de voces Curiosamente, y notoriamente también, el ministro de Hacienda, Jorge Quiroz , no se enteró del compromiso presidencial, aunque estuvo presente en el referido consejo de gabinete y en el momento del anuncio : \"No sé cuándo puede haber dicho exactamente (José Antonio Kast) eso del 11 de marzo\" , señaló el domingo 29 de noviembre en \"Mesa Central\", de Canal 13. Adicionalmente, quitó valor o realismo al anuncio, desautorizando públicamente -a juicio de varios analistas- al propio Mandatario: \"En economía las cosas no ocurren así (en 100 días) ; van de a poco\" . La nueva cuenta regresiva de Kast, que ya transcurrió en una décima parte, ha sido recibida con resquemor por voces de Chile Vamos , especialmente de Renovación Nacional , y con críticas frontales de la oposición. El referente obvio es que la anterior, de la campaña y previa al 11 de marzo de 2026, sobre la expulsión de 300 mil extranjeros irregulares en Chile, quedó en nada.  El propio Mandatario la reveló luego como \"una metáfora\" incomprendida , o más bien, en una segunda explicación, como \"una hipérbole\" . Sin embargo, el Presidente de la República también advirtió solemnemente, hace pocos días, que \" (no hay) nada peor que prometer algo que no se va a cumplir , ni nada peor que ilusionar a las personas de que con una ley se soluciona todo como por obra mágica\". En este contexto, el último fin de semana, el ministro del Trabajo, Tomás Rau , declaró a La Tercera : \" El desempleo va a empezar a bajar cuando la economía empiece a crecer. ¿Cuándo va a ser ese punto de inflexión? No lo sabemos . Esperamos que sea pronto\". En tanto, el vocero Gonzalo Arenas señaló a Chilevisión que \"en ese (11 de marzo de) primer año de Gobierno vamos a mostrar cambios radicales que se han dado en muchas materias. Y en el tema económico vamos a mostrar que hay una tendencia a la recuperación económica y mejores cifras en 2027\". Por lo demás,  \"los chilenos ya han empezado a sentir cambios radicales para bien\" , opinó el exsubsecretario, ahora ascendido a ministro.",
+          "url": "https://www.cooperativa.cl/noticias/pais/presidente-kast/faltan-90-dias-para-el-cambio-radical-en-la-calidad-de-vida-de-los/2026-12-10/203419.html",
+          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261210/imag/foto_0000000220261210203419.jpg",
+          "published_raw": "Thu, 10 Dec 2026 20:34:19 -0300",
+          "published_at": "2026-12-10T20:34:19-0300",
+          "country": "Chile",
+          "region": "Chile",
+          "language": "es",
+          "score_institutional": 5,
+          "score_elections": 1,
+          "score_international": 0,
+          "score_conflict": 0,
+          "score_policy": 2,
+          "score_ideology": 0,
+          "score_actor": 3,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 11,
+          "primary_topic": "Instituciones y gobierno",
+          "secondary_topic": "Economía y políticas públicas",
+          "decision": "ACCEPT",
+          "filter_confidence": "high",
+          "cluster_id": "PML-EVENT-012"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "cluster_id": "PML-EVENT-023",
+      "title": "Eisenkot logra la investidura como primer ministro de Israel y desbanca a Netanyahu",
+      "url": "https://elpais.com/internacional/2026-12-10/eisenkot-logra-la-investidura-como-primer-ministro-de-israel-y-desbanca-a-netanyahu.html",
+      "representative_source": "EL PAÍS",
+      "topic": "Instituciones y gobierno",
+      "event_type": "GENERAL_POLITICAL_EVENT",
+      "geography": {
+        "group": "Internacional",
+        "country": "No identificado / Internacional"
+      },
+      "relevance": {
+        "score": 54,
+        "level": "MEDIA",
+        "editorial_utility": 46
+      },
+      "selection": {
+        "reason": "PML 54; fallback editorial controlado; diversidad relajada para completar el brief; aporta diversidad geográfica",
+        "tier": "FALLBACK",
+        "strict_eligible": false,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "EL PAÍS"
+      },
+      "first_seen": "2026-12-10T17:32:16-0300",
+      "last_seen": "2026-12-10T17:32:16-0300",
+      "entities": "israel",
+      "event_terms": [],
+      "analysis": {
+        "summary": "El exjefe del Estado Mayor supera el voto de confianza en el Parlamento con 58 votos a favor, por 50 en contra, y gobernará en minoría",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / Internacional.",
+        "watch_next": [
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
+          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
+          null
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "elpais_america",
+          "source": "EL PAÍS",
+          "title": "Eisenkot logra la investidura como primer ministro de Israel y desbanca a Netanyahu",
+          "description": "El exjefe del Estado Mayor supera el voto de confianza en el Parlamento con 58 votos a favor, por 50 en contra, y gobernará en minoría",
+          "url": "https://elpais.com/internacional/2026-12-10/eisenkot-logra-la-investidura-como-primer-ministro-de-israel-y-desbanca-a-netanyahu.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/27MQ3267GFCDBAAE3RQHAK7WIQ.jpg?auth=9777e84604d0835f2412005560ee48ed7cecc235a3a679fe9bf0797000620a4f",
+          "published_raw": "Thu, 10 Dec 2026 20:32:16 GMT",
+          "published_at": "2026-12-10T17:32:16-0300",
+          "country": "No identificado",
+          "region": "Internacional",
+          "language": "es",
+          "score_institutional": 2,
+          "score_elections": 0,
+          "score_international": 0,
+          "score_conflict": 0,
+          "score_policy": 0,
+          "score_ideology": 0,
+          "score_actor": 1,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 3,
+          "primary_topic": "Instituciones y gobierno",
+          "secondary_topic": null,
+          "decision": "ACCEPT",
+          "filter_confidence": "medium",
+          "cluster_id": "PML-EVENT-023"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "cluster_id": "PML-EVENT-004",
+      "title": "Senado sesionará en Cancillería por ingresos irregulares de militares en Campos de Hielo Sur",
+      "url": "https://www.cooperativa.cl/noticias/pais/politica/senado/senado-sesionara-en-cancilleria-por-ingresos-irregulares-de-militares-en/2026-12-10/123011.html",
+      "representative_source": "Cooperativa",
+      "topic": "Instituciones y gobierno",
+      "event_type": "GENERAL_POLITICAL_EVENT",
+      "geography": {
+        "group": "Chile",
+        "country": "Chile"
+      },
+      "relevance": {
+        "score": 53.7,
+        "level": "MEDIA",
+        "editorial_utility": 42.7
+      },
+      "selection": {
+        "reason": "PML 53.7; fallback editorial controlado; diversidad relajada para completar el brief",
+        "tier": "FALLBACK",
+        "strict_eligible": false,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "Cooperativa"
+      },
+      "first_seen": "2026-12-10T12:30:11-0300",
+      "last_seen": "2026-12-10T12:30:11-0300",
+      "entities": [
+        "senado",
+        "argentina",
+        "chile"
+      ],
+      "event_terms": "soberania",
+      "analysis": {
+        "summary": "El Senado realizará una sesión especial en la Cancillería para analizar los acontecimientos ocurridos en Campos de Hielo Sur, tras registrarse ingresos no autorizados a territorio chileno tanto de efectivos militares extranjeros como de operadores turísticos . En detalle, la instancia revisará la entrada a suelo nacional de soldados argentinos e italianos durante el desarrollo de ejercicios militares -episodio que habría ocurrido el año pasado-, además del paso de operadores…",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
+        "watch_next": [
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
+          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
+          null
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "cooperativa_politica",
+          "source": "Cooperativa",
+          "title": "Senado sesionará en Cancillería por ingresos irregulares de militares en Campos de Hielo Sur",
+          "description": "El Senado realizará una sesión especial en la Cancillería para analizar los acontecimientos ocurridos en Campos de Hielo Sur, tras registrarse ingresos no autorizados a territorio chileno tanto de efectivos militares extranjeros como de operadores turísticos . En detalle, la instancia revisará la entrada a suelo nacional de soldados argentinos e italianos durante el desarrollo de ejercicios militares -episodio que habría ocurrido el año pasado-, además del paso de operadores turísticos sin autorización y sin advertir que ya se encontraban en territorio chileno . La convocatoria corresponde a la Comisión Especial de Zonas Extremas de la Cámara Alta , presidida por el senador independiente Enrique Lee , quien adelantó que la instancia sesionará en la sede del Ministerio de Relaciones Exteriores posiblemente la semana subsiguiente. La semana pasada, el propio ministro de Defensa, Fernando Barros , abordó lo ocurrido en el refugio Eduardo García Soto ante la mentada instancia: \" Se vende, se promueve y llega gente a través de un paso que no tiene control por el lado chileno, y se presenta como parte del territorio del país vecino. Incluso, hemos tenido conocimiento de algunos ejercicios militares... Es un tema de preocupación \", admitió. Frente al ingreso de uniformados argentinos e italianos, el Gobierno chileno ya expresó formalmente su reclamo ante su par argentino . En paralelo, y con el objetivo de reforzar el control del paso de turistas en la zona, Carabineros instalará un equipo modular en la frontera . El senador Miguel Ángel Calisto valoró \"la decisión que ha tomado el gobierno a propósito de la instalación de puntos de control en Campos de Hielo, sin embargo esto no soluciona el problema\". \"Hay que considerar que en Argentina, en la zona de El Chalten hay más de 50 mil habitantes y nosotros tenemos 500 habitantes, y va a la baja, particularmente porque los costos de vida son muy altos y las autoridades centrales de Santiago no entienden la importancia de apoyar a las personas que viven en zonas extremas, que cumplen un rol de soberanía\", lamentó. El diputado Carlos Cuadrado (PPD) aseveró que \"lo ocurrido en Campos de Hielo Sur es grave. Si el Estado de Chile no es capaz de advertir el ingreso de fuerzas militares extranjeras a nuestro territorio nacional, cómo pretende el ministro Arrau controlar la migración irregular\". \"La soberanía se defiende con inteligencia, vigilancia, presencia del Estado y capacidad efectiva de control territorial\", recalcó. Llamado a la cautela desde el Senado En medio de las reacciones generadas por estos episodios, el vicepresidente del Senado e integrante de la Comisión de Relaciones Exteriores de la Cámara Alta, Iván Moreira (UDI) , llamó a sus pares a no escalar innecesariamente la situación. \"La Cancillería ya manifestó su formal reclamo por el ingreso de tropas argentinas. No seamos ingenuos en escalar la situación , porque puede llevar a un escenario muy inconveniente a Chile\", sostuvo. Asimismo, el parlamentario instó a sus colegas a mantener la cautela y a considerar que el próximo año corresponde a un periodo de elecciones en Argentina , contexto en el que podrían repetirse situaciones como estas.",
+          "url": "https://www.cooperativa.cl/noticias/pais/politica/senado/senado-sesionara-en-cancilleria-por-ingresos-irregulares-de-militares-en/2026-12-10/123011.html",
+          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261210/imag/foto_0000000220261210123011.png",
+          "published_raw": "Thu, 10 Dec 2026 12:30:11 -0300",
+          "published_at": "2026-12-10T12:30:11-0300",
+          "country": "Chile",
+          "region": "Chile",
+          "language": "es",
+          "score_institutional": 6,
+          "score_elections": 1,
+          "score_international": 2,
+          "score_conflict": 2,
+          "score_policy": 0,
+          "score_ideology": 0,
+          "score_actor": 3,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 14,
+          "primary_topic": "Instituciones y gobierno",
+          "secondary_topic": "Relaciones internacionales",
+          "decision": "ACCEPT",
+          "filter_confidence": "high",
+          "cluster_id": "PML-EVENT-004"
         }
       ]
     }
@@ -399,30 +403,30 @@
   "chile_brief": {
     "country": "Chile",
     "title": "Chile | Política e instituciones",
-    "story_count": 2,
+    "story_count": 3,
     "selector_model": "PML Chile Political Science Selector v0.1",
     "stories": [
       {
         "position": 1,
-        "cluster_id": "PML-EVENT-001",
-        "title": "\"Chile no debe subordinarse a ninguna potencia\": Bachelet y Boric lideraron encuentro sobre geopolítica",
+        "cluster_id": "PML-EVENT-009",
+        "title": "Quiroz aclara frase sobre \"levantarse temprano a trabajar\": Se refería al Ministerio de Hacienda",
         "topic": "Instituciones y gobierno",
         "event_type": "GENERAL_POLITICAL_EVENT",
         "representative_source": "Cooperativa",
-        "url": "https://www.cooperativa.cl/noticias/pais/michelle-bachelet/chile-no-debe-subordinarse-a-ninguna-potencia-bachelet-y-boric/2026-12-09/143420.html",
+        "url": "https://www.cooperativa.cl/noticias/pais/politica/quiroz-aclara-frase-sobre-levantarse-temprano-a-trabajar-se-referia/2026-12-10/113745.html",
         "geography": {
           "country": "Chile",
           "region": "Chile"
         },
         "relevance": {
-          "score": 54.9,
-          "level": "MEDIA",
+          "score": 49.8,
+          "level": "BAJA",
           "components": {
-            "political_impact": 51,
-            "freshness": 88,
+            "political_impact": 50,
+            "freshness": 80,
             "source_count": 30,
-            "geographic_scope": 55,
-            "continuity": 34
+            "geographic_scope": 40,
+            "continuity": 28
           }
         },
         "coverage": {
@@ -430,33 +434,105 @@
           "source_count": 1,
           "sources": "Cooperativa"
         },
-        "first_seen": "2026-12-09T14:34:20-0300",
-        "last_seen": "2026-12-09T14:34:20-0300",
+        "first_seen": "2026-12-10T11:37:45-0300",
+        "last_seen": "2026-12-10T11:37:45-0300",
         "articles": [
           {
             "source_id": "cooperativa_politica",
             "source": "Cooperativa",
-            "title": "\"Chile no debe subordinarse a ninguna potencia\": Bachelet y Boric lideraron encuentro sobre geopolítica",
-            "description": "Los expresidentes Michelle Bachelet y Gabriel Boric participaron este miércoles en un encuentro organizado por centros de pensamiento de izquierda, en el que trataron diversos temas de geopolítica. Al tratar temas como el reordenamiento mundial y la soberanía nacional, Boric destacó la importancia de realizar alianzas con países de similar tamaño y llamó a no confundir afinidad ideológica con interés nacional. El exmandatario recordó que \"nos criticaron mucho a la Presidenta Bachelet y a mí por firmar esta carta a propósito de la incorporación de Chile al Escudo de las Américas. El problema es que rompe la política de Estado que había tenido Chile\". \"Acá tenemos una situación, un problema, donde un país declaradamente está llevando una política hegemonista en el territorio del cual somos parte y nos está presionando para actuar de una u otra manera , porque el Escudo de las Américas no se trata solo ni principalmente del combate a las organizaciones narco, tiene mucho que ver con el control sobre los minerales estratégicos\", destacó. Boric cuestionó: \"¿Qué significa soberanía continental cuando se impone desde Estados Unidos? Lo que se propone por parte del mundo progresista es que Chile no tiene que subordinarse a ninguna potencia\". Por su parte, Bachelet planteó que \"cuando uno habla de un millón de desempleados y ahora con la cantidad de personas a contrata, que no son gente contratada por razones políticas, que ya les dijeron que a partir del 1 de enero en distintos ministerios no van a tener contrato, va a aumentar el número de cesantes\". \"Entonces, esos cambios se suman además a cambios de democracias que no dan el ancho, por decirlo así. No dan el ancho desde el punto de vista que los controles democráticos, para que los liderazgos no se vayan con ambiciones personales y dejen de pensar en la ciudadanía, pero por otro lado una democracia que no cumple, no entrega los resultados que la gente creyó \", indicó. La expresidenta sentenció que \"es súper importante que cualquier persona que sea candidato no haga promesas que saben que no va a cumplir\". Vallejo advirtió sobre \"agenda Jaime Guzmán 2.0\" Tras participar en el panel \"Las claves del nuevo escenario\", la exministra secretaria general de Gobierno de Boric, Camila Vallejo (Partido Comunista), conversó con los medios y se refirió a la crisis de desempleo que vive Chile. \"Muy en contradicción de lo que sostiene (el presidente Javier) Milei en Argentina —que dice que los zurdos son empobrecedores—, hemos visto que la extrema derecha es la que empobrece; la que genera desempleo; la que hoy día busca, a través de la necesidad de la gente por acceder a empleo, flexibilizar las relaciones laborales\", planteó la otrora diputada. \"Eso es un problema de disciplinamiento y es parte de la matriz ideológica de la extrema derecha. Creo que eso es lo grave que estamos viviendo, porque es la agenda de Jaime Guzmán y que está replicando, como (en una versión) 2.0 , el ministro (de Hacienda, Jorge) Quiroz, que es el verdadero ministro con poder en este Gobierno\", advirtió Vallejo. Boric y Bachelet coincidirán el viernes en la CUT Boric y Bachelet se van a volver a reunir este viernes 10 de diciembre en la sede de la Central Unitaria de Trabajadores (CUT) , en Santiago Centro, en el marco de un encuentro organizado por las directivas de los partidos de oposición. Según explicó el secretario general del PPD, Sebastián Vergara , el evento tendrá dos objetivos principales: \"Analizar nuestro comportamiento como oposición en lo que va del Gobierno del Presidente Kast y generar aquellos acuerdos necesarios para tener una oposición más unida en aquellos temas que son de relevancia para la ciudadanía para el 2027\". \"La idea de invitar a los expresidentes Boric y Bachelet es conocer su opinión acerca de los temas que ellos consideran importantes que como oposición podamos colocar en el Parlamento y conocer también la opinión de ellos acerca de cómo lo hemos realizado siendo oposición\", agregó el dirigente.",
-            "url": "https://www.cooperativa.cl/noticias/pais/michelle-bachelet/chile-no-debe-subordinarse-a-ninguna-potencia-bachelet-y-boric/2026-12-09/143420.html",
-            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261209/imag/foto_0000000220261209143420.jpg",
-            "published_raw": "Wed, 09 Dec 2026 14:34:20 -0300",
-            "published_at": "2026-12-09T14:34:20-0300",
+            "title": "Quiroz aclara frase sobre \"levantarse temprano a trabajar\": Se refería al Ministerio de Hacienda",
+            "description": "El ministro de Hacienda, Jorge Quiroz, salió al paso de las críticas sobre su frase en que llamó a \"levantarse temprano a trabajar\" y quedarse hasta tarde , asegurando que se refería a las acciones realizadas por su cartera. En medio de las críticas surgidas desde el mismo oficialismo, Quiroz sostuvo que nunca quiso entregar un mensaje a la ciudadanía y que \"fue sacado de contexto, la verdad es que más que sacado de contexto no se pusieron las frases completas. Lo que yo dije es que acá en el Ministerio de Hacienda nos levantamos temprano y trabajamos hasta tarde , porque estamos ocupados en sacar los temas\". \"Esto significó, por ejemplo, liberar a los adultos mayores del pago de contribuciones, que se sacó en tiempo récord y levantándonos en el Ministerio de Hacienda a las seis de la mañana y acostándonos a las 10, 11 de la noche todos los días\", recordó. El ministro insistió en que \"somos primero que nada absolutos creyentes en la libertad económica y esa libertad incluye que cada uno tiene el derecho, el gusto, de levantarse o acostarse cuando le parezca \". El vocero de Gobierno, Gonzalo Arenas , reiteró que su par de Hacienda \" fue totalmente sacado de contexto . Yo estaba en ese discurso, y él se refería expresamente al trabajo del Ministerio, a su trabajo y a los funcionarios. Así que decir que él se refirió a todos los chilenos es una falsedad; es utilizar una frase de mala fe \". Rechazo desde el mundo político Pese a esta aclaración, el alcalde de Independencia, Agustín Iglesias (ind-Chile Vamos), volvió a llamar a que el ministro dé un paso al costado, recalcando que \"mi preocupación tiene que ver con algo más profundo: la forma en que ha ejercido su cargo le hace un profundo daño al gobierno \". \"Quiero que al Presidente le vaya bien, y por lo mismo me parece insostenible tener un ministro que lo desdice y que la opinión pública percibe que es el que verdaderamente gobierna. Los ministros deben contribuir a fortalecer su liderazgo, no al revés\", escribió en su cuenta de X. Más tarde, la autoridad oficialista volvió a cuestionar \"sus dichos, su actitud, y la manera en que ha abordado su cargo\" , y aseveró que los modos de Quiroz \"molestan a la ciudadanía\". \"No está alineado con el proyecto que impulsa el Presidente Kast. Creo que eso es grave, y ha dañado la credibilidad de este Gobierno , (llevándolo a) los niveles de aprobación que hoy tiene\", remató Iglesias. El ministro Quiroz ha explicado el sentido de su frase, y que su opinión tenía que ver con el gobierno y no con la gente. Mi preocupación tiene que ver con algo más profundo: la forma en que ha ejercido su cargo le hace un profundo daño al gobierno. Quiero que al presidente le vaya bien, y por lo mismo me parece insostenible tener un ministro que lo desdice y que la opinión pública percibe que es el que verdaderamente gobierna. Los ministros deben contribuir a fortalecer su liderazgo, no al revés. Son muchos los errores que ha cometido, la gobernabilidad debe estar por delante. — Agustin Iglesias (@aiiglesiasm) December 10, 2026 A su vez, la diputada frenteamplista Tatiana Urrutia admitió que \"desconozco a quién se refería el ministro, (pero) creo que no era el momento. O sea, si quiere hablar de su equipo, me imagino que podrá llamarlos a una reunión y hacerlo en el Ministerio\". Desestima propuesta del PDG sobre retiros El ministro también se refirió a una propuesta presentada por el Partido de la Gente, que buscaba permitir un retiro extraordinario de dineros de las AFP para personas en un prolongado escenario de cesantía. \"Sabemos cuáles son las consecuencias de la inflación\", sostuvo Quiroz, cerrando la puerta a esta iniciativa. Desde el PDG, el diputado Patricio Briones aseveró que \"conocemos las consecuencias de los retiros anteriores, pero también debemos hacernos cargo de las consecuencias del desempleo. En julio pasado usted hablaba de una recuperación durante el segundo semestre y ahora nos habla que desde marzo\". \"¿Qué respuesta le entrega a las familias que no tienen cómo llegar a fin de mes? Nuestras propuestas son excepcionales y transitorias\", recalcó. La diputada Urrutia (FA) también rechazó esta propuesta y dijo que \"hemos propuesto un IFE para cesantes, creemos que esa es la medida y por supuesto invertir en empleo y eso significa también aumentar la inversión pública\". \"Malentendido\" con la UDI por medidas pro-empleo En materia laboral, en tanto, el diputado y presidente de la UDI, Guillermo Ramírez , adelantó en T13 Radio que Hacienda alista anuncios pro-empleo , después de que el gremialismo entregase una serie de propuestas en esta materia al Gobierno. Sin embargo, el ministro Quiroz precisó más tarde : \"Creo que hubo un malentendido. La UDI hizo una propuesta de subsidio al empleo , y yo conversé con su presidente, y le señalé que todas esas medidas tienen que ser miradas en su conjunto \". \"Por lo tanto, siempre estaremos reforzando medidas dentro del mismo plan Chile Despega, y esa es una de ellas, pero no es que haya un hito de nuevas medidas , porque esto es un tema continuo. La economía toma tiempo\", puntualizó el jefe de la billetera fiscal. Posteriormente, el diputado Ramírez subrayó que \" no hay polémica alguna con el ministro Quiroz , con quien converso prácticamente todos los días. Los dos estamos de acuerdo en que no hay ningún plan nuevo de empleo , porque está el plan (Chile) Despega\". Con todo, el timonel UDI añadió que el resultado de los diálogos con La Moneda se verá \"después de tramitar el reajuste al sector público\" , y que sus propuestas son complementarias al programa en curso.",
+            "url": "https://www.cooperativa.cl/noticias/pais/politica/quiroz-aclara-frase-sobre-levantarse-temprano-a-trabajar-se-referia/2026-12-10/113745.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261210/imag/foto_0000000220261210113745.jpg",
+            "published_raw": "Thu, 10 Dec 2026 11:37:45 -0300",
+            "published_at": "2026-12-10T11:37:45-0300",
             "country": "Chile",
             "region": "Chile",
             "language": "es",
-            "score_institutional": 6,
-            "score_elections": 1,
+            "score_institutional": 5,
+            "score_elections": 0,
             "score_international": 0,
             "score_conflict": 0,
-            "score_policy": 2,
-            "score_ideology": 4,
-            "score_actor": 7,
+            "score_policy": 3,
+            "score_ideology": 0,
+            "score_actor": 6,
+            "score_noise": 1,
+            "score_accident": 0,
+            "political_evidence": 13,
+            "primary_topic": "Instituciones y gobierno",
+            "secondary_topic": "Economía y políticas públicas",
+            "decision": "ACCEPT",
+            "filter_confidence": "high",
+            "cluster_id": "PML-EVENT-009"
+          }
+        ],
+        "article_count": 1,
+        "unique_sources": 1,
+        "political_science_fit": {
+          "bonus": 18,
+          "labels": [
+            "Estado e instituciones",
+            "Economía y políticas públicas"
+          ],
+          "chile_utility": 67.8
+        },
+        "repeated_in_general_top5": false
+      },
+      {
+        "position": 2,
+        "cluster_id": "PML-EVENT-001",
+        "title": "Vocero Arenas: Con Mirosevic, los inmigrantes ilegales pueden dormir en paz",
+        "topic": "Instituciones y gobierno",
+        "event_type": "GENERAL_POLITICAL_EVENT",
+        "representative_source": "Cooperativa",
+        "url": "https://www.cooperativa.cl/noticias/pais/poblacion/inmigrantes/vocero-arenas-con-mirosevic-los-inmigrantes-ilegales-pueden-dormir-en-paz/2026-12-10/153552.html",
+        "geography": {
+          "country": "Chile",
+          "region": "Chile"
+        },
+        "relevance": {
+          "score": 53.7,
+          "level": "MEDIA",
+          "components": {
+            "political_impact": 53,
+            "freshness": 88,
+            "source_count": 30,
+            "geographic_scope": 40,
+            "continuity": 38
+          }
+        },
+        "coverage": {
+          "article_count": 1,
+          "source_count": 1,
+          "sources": "Cooperativa"
+        },
+        "first_seen": "2026-12-10T15:35:52-0300",
+        "last_seen": "2026-12-10T15:35:52-0300",
+        "articles": [
+          {
+            "source_id": "cooperativa_politica",
+            "source": "Cooperativa",
+            "title": "Vocero Arenas: Con Mirosevic, los inmigrantes ilegales pueden dormir en paz",
+            "description": "El Gobierno insistió en su ofensiva contra el presidente de la Comisión de Constitución del Senado, Vlado Mirosevic (Partido Liberal), a quien acusa de \"obstruir\" la agenda de seguridad . Ayer, el  Presidente José Antonio Kast volvió a emplazar al parlamentario por Arica y Parinacota para agilizar la discusión de las iniciativas en la instancia que lidera, particularmente el proyecto que amplía el plazo de detención de migrantes. \"Les pido: por favor, reúnanse la próxima semana, emitan el informe y que se vote\", urgió Kast. En respuesta, Mirosevic acusó que \" el Presidente Kast , como candidato , hizo una promesa engañosa al país: prometió expulsar 300 mil migrantes \". \"Hoy, en el primer año de gobierno, no cumple ni siquiera con el 1% de esa cifra . Lo dijimos en campaña, era una promesa engañosa \", arremetió el legislador, que rechazó los intentos por endosar responsabilidades al Poder Legislativo y emplazó al mandatario. \" Es completamente injusto que se responsabilice al Congreso , a la oposición o a mí de no cumplir esa meta presidencial . Presidente, cumpla con su compromiso que le hizo al país y no busque responsables donde no lo hay\", recalcó el senador. Ver esta publicación en Instagram Una publicación compartida por Vlado Mirosevic (@vladomirosevic) Consultado por estas declaraciones, el flamante ministro de la Secretaría General de Gobierno (Segegob), Gonzalo Arenas , respondió hoy que \"el senador Vlado Mirosevic ha hecho un ejercicio constante de atacar al Gobierno y tratar de eludir sus responsabilidades como presidente de la Comisión de Constitución de Senado\". Como ejemplo, el vocero de La Moneda señaló que \"lleva casi dos meses en la comisión el proyecto de ley que extiende el plazo de detención para los inmigrantes ilegales. Se han presentado cinco veces la discusión inmediata y el senador Vlado Mirosevic ha sido incapaz de tratar ese tema \". \"Lo único que podemos concluir es que  mientras el senador Vlado Mirosevic sea el presidente de la Comisión, en Chile todos los inmigrantes ilegales pueden dormir en paz , porque (el parlamentario) no tiene ninguna voluntad política de avanzar en temas que son fundamentales para todos los chilenos\", aseveró Arenas. Escenario en el Senado para el proyecto de migración La iniciativa aludida por el Ejecutivo busca ampliar de 5 hasta 90 días el plazo de detención de migrantes irregulares con fines de expulsión , texto que ya sufrió un revés al ser rechazado previamente por la Cámara Baja. Para rehabilitar su tramitación legislativa, el Gobierno necesita reunir el visto bueno de al menos 29 senadores , lo que obliga al oficialismo a contar con el respaldo de sectores de la oposición. Aunque el proyecto fue remitido a la Comisión de Constitución de la Cámara Alta , dicha instancia solo elaborará un informe de legislación comparada de carácter no vinculante. En ese marco, la presidenta del Senado , Paulina Núñez (RN) , cuenta con la facultad reglamentaria para someter la iniciativa a votación en la Sala sin esperar ese documento, y ya abogó por la construcción de un acuerdo que evite un nuevo rechazo . Cuatro proyectos de seguridad en tabla para la próxima semana En paralelo al cruce de declaraciones, la Comisión de Constitución que encabeza Mirosevic ya tiene listas las tablas de sus sesiones para la próxima semana , instancia en la que abordará cuatro iniciativas pertenecientes a la agenda de seguridad del Ejecutivo. De acuerdo con la programación de la instancia legislativa, el lunes se revisará el proyecto que tipifica como delito el reclutamiento de niños , niñas o adolescentes para cometer ilícitos . Para el martes quedó agendado el proyecto que deroga la ley que permite rebajas de condenas por comportamiento sobresaliente . Finalmente, el miércoles la comisión analizará dos iniciativas: un proyecto orientado a eximir a Carabineros de la obligación de realizar notificaciones judiciales y una reforma constitucional que permite a integrantes de las Fuerzas Armadas efectuar controles de identidad en zonas que tienen estado de excepción constitucional. Vodanovic responde al Gobierno: \"No culpen al Congreso de lo que es culpable el Gobierno\" La senadora Paulina Vodanovic, presidenta del Partido Socialista (PS) e integrante de la Comisión de Constitución de la Cámara Alta , respondió las críticas formuladas por el ministro vocero Arenas y apuntó al Gobierno por sus compromisos de campaña en materia migratoria. \"Los inmigrantes ilegales en Chile, desde el 11 de marzo de 2026, duermen muy tranquilos, porque el Presidente Kast dijo que finalmente su promesa de expulsar 300 mil inmigrantes era una metáfora \", fustigó la timonel PS. La legisladora de oposición reiteró que es \"el Gobierno el que no ha cumplido sus promesas y el que no ha puesto en ejercicio su facultad única y exclusiva de ejercer la autoridad y la potestad administrativa , haciendo efectivas esas expulsiones. No culpen al Congreso de lo que es culpable el Gobierno.",
+            "url": "https://www.cooperativa.cl/noticias/pais/poblacion/inmigrantes/vocero-arenas-con-mirosevic-los-inmigrantes-ilegales-pueden-dormir-en-paz/2026-12-10/153552.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261210/imag/foto_0000000220261210153552.jpg",
+            "published_raw": "Thu, 10 Dec 2026 15:35:52 -0300",
+            "published_at": "2026-12-10T15:35:52-0300",
+            "country": "Chile",
+            "region": "Chile",
+            "language": "es",
+            "score_institutional": 10,
+            "score_elections": 3,
+            "score_international": 0,
+            "score_conflict": 2,
+            "score_policy": 0,
+            "score_ideology": 2,
+            "score_actor": 8,
             "score_noise": 0,
             "score_accident": 0,
-            "political_evidence": 20,
+            "political_evidence": 25,
             "primary_topic": "Instituciones y gobierno",
-            "secondary_topic": "Ideología y competencia política",
+            "secondary_topic": "Elecciones y opinión pública",
             "decision": "ACCEPT",
             "filter_confidence": "high",
             "cluster_id": "PML-EVENT-001"
@@ -467,31 +543,31 @@
         "political_science_fit": {
           "bonus": 9,
           "labels": "Estado e instituciones",
-          "chile_utility": 63.9
+          "chile_utility": 62.7
         },
         "repeated_in_general_top5": false
       },
       {
-        "position": 2,
-        "cluster_id": "PML-EVENT-003",
-        "title": "Rubilar a Quiroz: \"Demasiada gente se levanta temprano y se acuesta tarde y no llega a fin de mes\"",
+        "position": 3,
+        "cluster_id": "PML-EVENT-013",
+        "title": "Rebajas de penas: libertarios presentarán en enero acusaciones constitucionales a jueces de la Suprema",
         "topic": "Instituciones y gobierno",
         "event_type": "GENERAL_POLITICAL_EVENT",
         "representative_source": "Cooperativa",
-        "url": "https://www.cooperativa.cl/noticias/pais/politica/rubilar-a-quiroz-demasiada-gente-se-levanta-temprano-y-se-acuesta/2026-12-09/212435.html",
+        "url": "https://www.cooperativa.cl/noticias/pais/judicial/rebajas-de-penas-libertarios-presentaran-en-enero-acusaciones/2026-12-10/143245.html",
         "geography": {
           "country": "Chile",
           "region": "Chile"
         },
         "relevance": {
-          "score": 55,
+          "score": 52.7,
           "level": "MEDIA",
           "components": {
-            "political_impact": 50,
-            "freshness": 100,
+            "political_impact": 51,
+            "freshness": 88,
             "source_count": 30,
             "geographic_scope": 40,
-            "continuity": 30
+            "continuity": 34
           }
         },
         "coverage": {
@@ -499,36 +575,36 @@
           "source_count": 1,
           "sources": "Cooperativa"
         },
-        "first_seen": "2026-12-09T21:24:35-0300",
-        "last_seen": "2026-12-09T21:24:35-0300",
+        "first_seen": "2026-12-10T14:32:45-0300",
+        "last_seen": "2026-12-10T14:32:45-0300",
         "articles": [
           {
             "source_id": "cooperativa_politica",
             "source": "Cooperativa",
-            "title": "Rubilar a Quiroz: \"Demasiada gente se levanta temprano y se acuesta tarde y no llega a fin de mes\"",
-            "description": "Una serie de reacciones políticas surgieron  luego de que el ministro de Hacienda, Jorge Quiroz ,   señalara que el complejo escenario económico del país  mejorará \"levantándose temprano a trabajar\" y haciéndolo hasta tarde. Los dichos del jefe de la billetera fiscal se dieron este miércoles  durante una actividad del Gobierno en la comuna de La Florida : un curso para capacitar a personas mayores de 65 años que deseen solicitar la exención de pago de las contribuciones de su primera vivienda; medida contemplada en la megarreforma.  \"Vamos sin estridencias, pero paso a paso. A veces cuesta lograr que las cosas cambien. Pero las cosas van a cambiar y van a seguir cambiando si uno emprende los caminos con seriedad, disciplina, se levanta temprano a trabajar y se va tarde , (permaneciendo) hasta que la pega queda hecha \", prometió Quiroz. Ver esta publicación en Instagram Una publicación compartida por Cooperativa (@cooperativa) La frase no le gustó a Karla Rubilar, intendenta y luego vocera del Gobierno de Sebastián Piñera en los días del estallido social. \"Hay demasiada gente que se levanta temprano y se acuesta tarde, y aun así no llega a fin de mes ; sin contar a quienes buscan trabajo y no lo encuentran\", reflexionó Rubilar en Twitter. \"Así se rompe el pacto social del mérito: cuando el esfuerzo deja de traducirse en progreso. ¿Hacienda no lo ve?\" ,   se preguntó la también exdiputada y exmilitante de RN. Hay demasiada gente que se levanta temprano y se acuesta tarde, y aun así NO llega a fin de mes. Sin contar a quienes buscan trabajo y no lo encuentran. Así se rompe el pacto social del mérito: cuando el esfuerzo deja de traducirse en progreso. ¿Hacienda no lo ve? 😞 https://t.co/TRPc9cVirI — Karla Rubilar Barahona (@KarlaEnAccion) December 9, 2026 La semana pasada, en El Primer Café de Cooperativa , Rubilar advirtió que \" la paciencia de la ciudadanía se está llevando a un límite \" en este Gobierno . Opinó que a la gente \"no le calza el eslogan (kastiano) de ' todo va a estar bien ' con lo que hoy está viviendo\" en materia económica y de empleo, y llamó a \"ser muy cuidadosos\" a la hora de hacer esta clase de planteamientos. \"Zurdos de mala fe\" Hizo, en cambio, una férrea defensa del ministro el diputado republicano Agustín Romero  en la misma red social: \"Otra vez los zurdos armando una polémica de mala fe\". En la interpretación del parlamentario, \"el ministro habló de cómo trabaja él. El ejemplo parte desde Hacienda y el llamado a hacer la pega nos incluye a todos en el Congreso\". \"A los que tanto les molestó la frase, posiblemente es porque nunca le han trabajado un peso a nadie, y les vendría harto bien madrugar un poco y ponerse a trabajar \", disparó Romero. Otra vez los zurdos armando una polémica de mala fe. El Ministro Quiroz habló de cómo trabaja él. El ejemplo parte desde Hacienda y el llamado a hacer la pega nos incluye a todos en el Congreso. A los que tanto les molestó la frase, posiblemente es porque nunca le han trabajado un peso a nadie, y les vendría harto bien madrugar un poco y ponerse a trabajar. — Agustín Romero Diputado🖐 🇨🇱 (@agustinromerole) December 9, 2026 Cicardini sacó a colación la esclavitud Desde la oposición, en tanto, la senadora socialista Daniella Cicardini ironizó señalando:  \"De los creadores de 'el pobre es pobre porque quiere' , llega el ministro Quiroz diciendo que lo que le falta a la gente para tener éxito es madrugar más e irse tarde de la pega\". \"Millones de chilenos y chilenas ya lo hacen, ministro, y aún así no son capaces de llegar a fin de mes. Decirles que les falta esfuerzo es una indolencia brutal y un desconocimiento, sobre todo cuando su Gobierno les carga la mochila con recortes sociales y el bencinazo\",  fustigó. \"Esto deja en evidencia que, para el ministro y sus verdaderos jefes, el mundo laboral ideal sería uno en que volvamos a la esclavitud\" , reflexionó, para cerrar con una advertencia: \" Ministro Quiroz, no siga toreando a los trabajadores y trabajadoras que sostienen al país\". En la misma línea, el diputado socialista Juan Santana  señaló que \"en La Florida la gente sale a las 06:00 de la mañana y vuelve de noche hace años, y con la inflación en 4,8% igual no le alcanza (el sueldo). Lo que no se levanta es la economía, y eso le toca al ministro\". Remembranza de Fontaine, hoy \"candidato\" al Banco Central La frase de Jorge Quiroz guarda alguna similitud con la expresada el 7 de octubre de 2019  por Juan Andrés Fontaine , hoy \"candidato\" a la presidencia del Banco Central . Tras el alza de 30 pesos del Metro, Fontaine -que  entonces era ministro de Economía de Piñera II- sostuvo que \"quien madrugue pueda ser ayudado a través de una tarifa más baja\" ,   lo que generó amplio rechazo ciudadano. Según ha trascendido, Fontaine es la principal carta de la Administración Kast para suceder a Rosanna Costa en el liderato del instituto emisor.",
-            "url": "https://www.cooperativa.cl/noticias/pais/politica/rubilar-a-quiroz-demasiada-gente-se-levanta-temprano-y-se-acuesta/2026-12-09/212435.html",
-            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261209/imag/foto_0000000220261209212435.png",
-            "published_raw": "Wed, 09 Dec 2026 21:24:35 -0300",
-            "published_at": "2026-12-09T21:24:35-0300",
+            "title": "Rebajas de penas: libertarios presentarán en enero acusaciones constitucionales a jueces de la Suprema",
+            "description": "El Partido Nacional Libertario (PNL) anunció este jueves que durante la primera semana de enero comenzará la presentación de acusaciones constitucionales individuales contra ministros de la Segunda Sala de la Corte Suprema , por la rebaja de condenas a condenados por delitos sexuales contra menores de edad . El anuncio fue realizado por el timonel de la colectividad, el exdiputado Johannes Kaiser , durante una conferencia de prensa en la sede de la tienda. \"No queremos que se olvide que tenemos un tema abierto con las rebajas de pena. El solo hecho de que el ministro (de Justicia, Fernando) Rabat haya, en este caso, zafado en una acusación constitucional no significa que el problema de las rebajas de pena para violadores esté fuera de la mesa o se haya resuelto \", señaló el otrora candidato presidencial. Kaiser sostuvo que, a juicio del PNL, \"hay un conflicto constitucional no menor  generado desde las decisiones de la Segunda Sala\".  \"No estamos hablando del contenido de los fallos, pero sí porque se han arrogado los magistrados facultades que no les correspondían \", afirmó. \"No puede ser que aquí no haya nadie que termine siendo responsable, siendo que existe aquí una vulneración de la Constitución y de las leyes . Y nosotros sí podemos probar el caso, porque esto no es un tema político; esto tiene que ver con lo que es la organización del Estado y la exorbitación de esta Sala\", aseguró. Según detalló, los libelos serán individuales y durante enero se dará a conocer el nombre del primer magistrado que será objeto de la acusación.",
+            "url": "https://www.cooperativa.cl/noticias/pais/judicial/rebajas-de-penas-libertarios-presentaran-en-enero-acusaciones/2026-12-10/143245.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261210/imag/foto_0000000220261210143245.jpg",
+            "published_raw": "Thu, 10 Dec 2026 14:32:45 -0300",
+            "published_at": "2026-12-10T14:32:45-0300",
             "country": "Chile",
             "region": "Chile",
             "language": "es",
-            "score_institutional": 4,
+            "score_institutional": 3,
             "score_elections": 1,
             "score_international": 0,
-            "score_conflict": 0,
-            "score_policy": 4,
-            "score_ideology": 1,
-            "score_actor": 5,
-            "score_noise": 1,
+            "score_conflict": 1,
+            "score_policy": 0,
+            "score_ideology": 0,
+            "score_actor": 3,
+            "score_noise": 0,
             "score_accident": 0,
-            "political_evidence": 14,
+            "political_evidence": 8,
             "primary_topic": "Instituciones y gobierno",
-            "secondary_topic": "Economía y políticas públicas",
+            "secondary_topic": "Elecciones y opinión pública",
             "decision": "ACCEPT",
             "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-003"
+            "cluster_id": "PML-EVENT-013"
           }
         ],
         "article_count": 1,
@@ -536,51 +612,47 @@
         "political_science_fit": {
           "bonus": 9,
           "labels": "Estado e instituciones",
-          "chile_utility": 54
+          "chile_utility": 61.7
         },
-        "repeated_in_general_top5": true
+        "repeated_in_general_top5": false
       }
     ]
   },
   "topics": [
     {
       "topic": "Instituciones y gobierno",
-      "event_count": 20,
-      "maximum_relevance": 66.7,
+      "event_count": 21,
+      "maximum_relevance": 57.2,
       "leading_story": "Milei presenta su reforma del Banco Central al grito de “los kukas no paran de llorar”"
     },
     {
       "topic": "Conflictos y seguridad",
-      "event_count": 4,
-      "maximum_relevance": 56,
-      "leading_story": "Hezbolá redobla su desafío al Gobierno de Líbano entre temores de nuevos enfrentamientos violentos"
+      "event_count": 3,
+      "maximum_relevance": 51.5,
+      "leading_story": "Nariño, de laboratorio de paz territorial a foco del conflicto armado"
+    },
+    {
+      "topic": "Ideología y competencia política",
+      "event_count": 2,
+      "maximum_relevance": 50,
+      "leading_story": "Alemania busca a los cinco “traidores” que dieron el poder a la extrema derecha en Sajonia-Anhalt"
     },
     {
       "topic": "Relaciones internacionales",
       "event_count": 1,
-      "maximum_relevance": 49.5,
+      "maximum_relevance": 42.8,
       "leading_story": "La ONU pide a Ecuador restituir los derechos políticos de Rafael Correa y revisar su condena"
     },
     {
       "topic": "Elecciones y opinión pública",
-      "event_count": 5,
-      "maximum_relevance": 48.5,
-      "leading_story": "Con Alexandria Ocasio-Cortez fuera de la carrera, los progresistas demócratas buscan candidato para la Casa Blanca"
-    },
-    {
-      "topic": "Ideología y competencia política",
       "event_count": 1,
-      "maximum_relevance": 35.4,
-      "leading_story": "Boric en encuentro progresista: \"Nuestro principal deber es ofrecer una alternativa\""
+      "maximum_relevance": 34.4,
+      "leading_story": "Tensiones políticas marcan el primer acto público de María Corina Machado y Edmundo González"
     }
   ],
   "changes_since_yesterday": {
-    "status": "available",
-    "data": {
-      "entered_top5": ["PML-EVENT-018", "PML-EVENT-024", "PML-EVENT-019", "PML-EVENT-017", "PML-EVENT-003"],
-      "exited_top5": ["PML-EVENT-022", "PML-EVENT-016", "PML-EVENT-001", "PML-EVENT-011", "PML-EVENT-021"],
-      "retained_top5": []
-    }
+    "status": "not_available",
+    "data": []
   },
   "sources": {
     "representative_sources": ["EL PAÍS", "Cooperativa", "France 24"],
