@@ -3,111 +3,38 @@
     "product": "PML Morning Brief",
     "version": "0.2.4",
     "status": "validated",
-    "date": "2026-12-11",
-    "data_latest_timestamp": "2026-12-11T16:26:22-0300",
-    "data_age_hours": 3.6,
-    "generated_at": "2026-12-11T20:02:49-0300",
+    "date": "2026-12-12",
+    "data_latest_timestamp": "2026-12-12T09:48:20-0300",
+    "data_age_hours": 1.4,
+    "generated_at": "2026-12-12T11:09:51-0300",
     "timezone": "America/Santiago",
     "relevance_model": "PML Relevance Score v0.3.1",
     "selector_model": "PML Top Stories Selector v0.1",
     "chile_selector_model": "PML Chile Political Science Selector v0.1",
     "top_diversity_fallback": false,
-    "editorial_topic_diversity_met": true
+    "editorial_topic_diversity_met": false
   },
   "summary": {
     "headline": "Panorama Político Diario",
-    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 31 eventos políticos rankeados. El principal evento se concentra en América Latina y pertenece al eje de Elecciones y opinión pública.",
-    "diversity": "La selección cubre 3 temas, 2 áreas geográficas y 4 tipos de evento político.",
+    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 26 eventos políticos rankeados. El principal evento se concentra en Chile y pertenece al eje de Instituciones y gobierno.",
+    "diversity": "La selección cubre 2 temas, 3 áreas geográficas y 3 tipos de evento político.",
     "why_it_matters": null
   },
   "metrics": {
     "key_stories": 5,
-    "ranked_events": 31,
-    "topics": 3,
-    "geographies": 2,
+    "ranked_events": 26,
+    "topics": 2,
+    "geographies": 3,
     "representative_sources": 3,
-    "average_top5_relevance": 59.2,
-    "maximum_relevance": 63.3
+    "average_top5_relevance": 59.6,
+    "maximum_relevance": 66.3
   },
   "top_stories": [
     {
       "position": 1,
-      "cluster_id": "PML-EVENT-017",
-      "title": "Las peleas en el Pacto Histórico empañan el acuerdo de la izquierda y la centroizquierda de cara a las elecciones regionales de 2027",
-      "url": "https://elpais.com/america-colombia/2026-12-11/las-peleas-en-el-pacto-historico-empanan-el-acuerdo-de-la-izquierda-y-la-centroizquierda-de-cara-a-las-elecciones-regionales-de-2027.html",
-      "representative_source": "EL PAÍS",
-      "topic": "Elecciones y opinión pública",
-      "event_type": "ELECTORAL_EVENT",
-      "geography": {
-        "group": "América Latina",
-        "country": "Colombia / América Latina"
-      },
-      "relevance": {
-        "score": 63.3,
-        "level": "MEDIA-ALTA",
-        "editorial_utility": 63.3
-      },
-      "selection": {
-        "reason": "PML 63.3",
-        "tier": "STRICT",
-        "strict_eligible": true,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "EL PAÍS"
-      },
-      "first_seen": "2026-12-11T06:30:00-0300",
-      "last_seen": "2026-12-11T06:30:00-0300",
-      "entities": [],
-      "event_terms": "eleccion",
-      "analysis": {
-        "summary": "Congresistas del partido del expresidente Gustavo Petro desconocen la alianza electoral con figuras como Juan Fernando Cristo, Claudia López o Roy Barreras",
-        "why_it_matters": "Es relevante porque forma parte de un proceso electoral y puede afectar su calendario, reglas, candidaturas, alianzas o resultados oficiales. En esta edición, PML la clasifica dentro de Elecciones y opinión pública y la sitúa en Colombia / América Latina.",
-        "watch_next": [
-          "Anuncios oficiales sobre calendario, candidaturas, reglas o resultados del proceso electoral.",
-          "Decisiones de autoridades electorales o judiciales que modifiquen aspectos formales del proceso.",
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "elpais_america",
-          "source": "EL PAÍS",
-          "title": "Las peleas en el Pacto Histórico empañan el acuerdo de la izquierda y la centroizquierda de cara a las elecciones regionales de 2027",
-          "description": "Congresistas del partido del expresidente Gustavo Petro desconocen la alianza electoral con figuras como Juan Fernando Cristo, Claudia López o Roy Barreras",
-          "url": "https://elpais.com/america-colombia/2026-12-11/las-peleas-en-el-pacto-historico-empanan-el-acuerdo-de-la-izquierda-y-la-centroizquierda-de-cara-a-las-elecciones-regionales-de-2027.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/TYHQBIIVNFDSXG5LIXRR2ACW7Y.jpeg?auth=a46fc5d7016e3e65e174d8959adb8410d7f932bfc537e32b88d051def1007ece",
-          "published_raw": "Fri, 11 Dec 2026 09:30:00 GMT",
-          "published_at": "2026-12-11T06:30:00-0300",
-          "country": "Colombia",
-          "region": "América Latina",
-          "language": "es",
-          "score_institutional": 0,
-          "score_elections": 2,
-          "score_international": 0,
-          "score_conflict": 0,
-          "score_policy": 0,
-          "score_ideology": 2,
-          "score_actor": 1,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 5,
-          "primary_topic": "Elecciones y opinión pública",
-          "secondary_topic": "Ideología y competencia política",
-          "decision": "ACCEPT",
-          "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-017"
-        }
-      ]
-    },
-    {
-      "position": 2,
-      "cluster_id": "PML-EVENT-015",
-      "title": "Corte Suprema dejó firme la condena al alcalde Cicardini por pagos irregulares en aseo",
-      "url": "https://www.cooperativa.cl/noticias/pais/judicial/corte-suprema-dejo-firme-la-condena-al-alcalde-cicardini-por-pagos/2026-12-11/162622.html",
+      "cluster_id": "PML-EVENT-008",
+      "title": "Analista: Chile Vamos quiere que el Gobierno entienda que no está controlando crisis del desempleo",
+      "url": "https://www.cooperativa.cl/noticias/pais/politica/chile-vamos/analista-chile-vamos-quiere-que-el-gobierno-entienda-que-no-esta/2026-12-12/094820.html",
       "representative_source": "Cooperativa",
       "topic": "Instituciones y gobierno",
       "event_type": "INSTITUTIONAL_CRISIS",
@@ -116,12 +43,12 @@
         "country": "Chile"
       },
       "relevance": {
-        "score": 62.4,
+        "score": 66.3,
         "level": "MEDIA-ALTA",
-        "editorial_utility": 74.4
+        "editorial_utility": 66.3
       },
       "selection": {
-        "reason": "PML 62.4; aporta diversidad temática; aporta diversidad geográfica; nuevo tipo de evento",
+        "reason": "PML 66.3",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -131,15 +58,19 @@
         "source_count": 1,
         "sources": "Cooperativa"
       },
-      "first_seen": "2026-12-11T16:26:22-0300",
-      "last_seen": "2026-12-11T16:26:22-0300",
-      "entities": [],
+      "first_seen": "2026-12-12T09:48:20-0300",
+      "last_seen": "2026-12-12T09:48:20-0300",
+      "entities": [
+        "chile",
+        "bachelet",
+        "boric"
+      ],
       "event_terms": [
-        "judicial",
-        "tribunal"
+        "crisis",
+        "oposicion"
       ],
       "analysis": {
-        "summary": "La Corte Suprema dejó firme la condena contra el alcalde de Copiapó, Maglio Cicardini (independiente, exPS), por irregularidades vinculadas a la contratación de servicios de recolección de residuos domiciliarios. La resolución obliga al jefe comunal — padre de la actual senadora socialista Daniella Cicardini —  y a otros funcionarios a pagar más de 668 millones de pesos , informó La Tercera este viernes.",
+        "summary": "Alejandro Olivares, director del posgrado de la Facultad de Gobierno de la Universidad de Chile, abordó en Cooperativa l a presión que ha surgido desde Chile Vamos hacia el Ministerio de Hacienda para impulsar un plan proempleo distinto y de carácter urgente frente al alza de la desocupación .",
         "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
         "watch_next": [
           "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
@@ -152,35 +83,35 @@
         {
           "source_id": "cooperativa_politica",
           "source": "Cooperativa",
-          "title": "Corte Suprema dejó firme la condena al alcalde Cicardini por pagos irregulares en aseo",
-          "description": "La Corte Suprema dejó firme la condena contra el alcalde de Copiapó, Maglio Cicardini (independiente, exPS), por irregularidades vinculadas a la contratación de servicios de recolección de residuos domiciliarios. La resolución obliga al jefe comunal — padre de la actual senadora socialista Daniella Cicardini —  y a otros funcionarios a pagar más de 668 millones de pesos , informó La Tercera este viernes. Según recapituló el diario, el caso se origina en mayo de 2012 , cuando la Municipalidad de Copiapó, durante el primer periodo del alcalde (2008-2016; el segundo comenzó en 2024), suscribió un contrato con la empresa Cosemar S.A. para la prestación del servicio integral de recolección. Posteriormente, mediante decretos alcaldicios dictados en 2014 y 2016, se modificaron la cobertura y frecuencia del servicio, generando pagos adicionales por 413 millones de pesos. Según la Contraloría, estos incrementos no contaban con certificados de las unidades técnicas que acreditaran su necesidad y justificación. A estos antecedentes se sumó un segundo reparo por 303.258 pesos - de acuerdo con  La Tercera- , relacionado con beneficios financiados mediante recursos transferidos por la Subsecretaría de Desarrollo Regional (Subdere) , respecto de los cuales seis beneficiarios no contaban con documentación suficiente para respaldar la entrega de los recursos. En 2017, la Contraloría Regional de Atacama emitió el informe final de auditoría que detectó las irregularidades. Posteriormente, en noviembre de 2018, formuló un reparo por 9.179,96 UTM , equivalente entonces a 413,5 millones de pesos y actualizado a 668.319.448. La controversia judicial se extendió durante los años siguientes. En mayo de 2022, Maglio Cicardini fue notificado mediante avisos publicados los días 3, 4 y 5 de ese mes, situación que posteriormente fue cuestionada por su defensa , que alegó irregularidades en el procedimiento de notificación y la prescripción de las faltas. En noviembre de 2025, el Juzgado de Cuentas acogió parcialmente el reparo de Contraloría y condenó solidariamente a los responsables al pago de los montos observados. La sentencia fue confirmada el 5 de junio de 2026 por el Tribunal de Cuentas de Segunda Instancia. Finalmente, el pasado 12 de noviembre, la Tercera Sala de la Corte Suprema rechazó el recurso de queja presentado por Cicardini y otros tres funcionarios , dejando firme la resolución. Fallo descartó excusa del aluvión de Atacama El máximo tribunal sostuvo que \"el mérito de los antecedentes no permite concluir que los jueces recurridos -al decidir como lo hicieron- hayan ejecutado alguna de las conductas que la ley reprueba\" . La defensa también había argumentado que el aluvión que afectó a la Región de Atacama en 2015 destruyó documentación municipal que habría permitido justificar las modificaciones contractuales. Con el rechazo del recurso de queja, deberá iniciarse el procedimiento de cobranza de los montos establecidos por el Tribunal de Cuentas. Los recurrentes, además, deberán pagar las costas del proceso.",
-          "url": "https://www.cooperativa.cl/noticias/pais/judicial/corte-suprema-dejo-firme-la-condena-al-alcalde-cicardini-por-pagos/2026-12-11/162622.html",
-          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261211/imag/foto_0000000220261211162622.jpg",
-          "published_raw": "Fri, 11 Dec 2026 16:26:22 -0300",
-          "published_at": "2026-12-11T16:26:22-0300",
+          "title": "Analista: Chile Vamos quiere que el Gobierno entienda que no está controlando crisis del desempleo",
+          "description": "Alejandro Olivares, director del posgrado de la Facultad de Gobierno de la Universidad de Chile, abordó en Cooperativa l a presión que ha surgido desde Chile Vamos hacia el Ministerio de Hacienda para impulsar un plan proempleo distinto y de carácter urgente frente al alza de la desocupación . En conversación con El Diario de Cooperativa , el analista político explicó que la coalición que reúne a RN, la UDI y Evópoli \"está pidiendo un poco más de acción política y mejora en la comunicación\" por parte del Ejecutivo. [Lea también]   UDI presiona al Gobierno para adoptar medidas \"radicales\" contra el desempleo El profesor explicó que la Administración del Presidente Kast \"hasta ahora ha apostado políticamente por favorecer a las grandes empresas, hacer disminuciones de impuestos y otros elementos que, en teoría, debiesen generar mayor inversión y empleo, pero eso no está ocurriendo\". \"Entonces, el llamado de Chile Vamos es que el Gobierno tome acciones para demostrar cómo las diferentes políticas públicas que ha impulsado hasta ahora van a tener pronto un impacto, y al mismo tiempo que entienda de que está en una crisis que no está controlando de desempleo y que es necesario que tome medidas que sean mucho más eficientes y de corto plazo : subsidios y demás que funcionan ahora\", aseveró. Para el experto, otra diferencia importante se debe a que \"quienes están en el Ejecutivo no creen en el Estado como motor de la economía  en estos contextos de crisis . Pero Chile Vamos entiende que cuando hay situaciones como la que estamos viviendo hoy día, el Estado tiene que jugar un rol fundamental en la promoción y generación de empleo\". El rol de Bachelet y Boric para construir un relato a largo plazo en la oposición Al analizar el cónclave realizado con la presencia de los expresidentes Bachelet y Boric -en medio de tensiones internas por el denominado \"caso firmas \"-, Olivares recalcó que \"ser oposición siempre es difícil\" debido a que no existe \"un elemento aglutinador, el que se debe construir con un relato de un pasado o de un futuro mejor, y en eso está hoy día la oposición\". [Lea también]   Boric en encuentro progresista: \"Nuestro principal deber es ofrecer una alternativa\" \"Por eso es que la expresidenta Bachelet está jugando un rol muy importante, el expresidente Boric se ha acercado a ella, y ha habido reuniones de alcaldes, cónclaves y demás para tratar de ordenar, construir un relato a futuro para cinco o diez años. Eso es muy importante hacerlo porque es la única forma de generar cohesión y de ser oposición\" , resaltó el académico. El profesor sostuvo que \"cuando la oposición comienza a mirar solo el corto plazo se pierde el elemento de cohesión futuro y eso significa que comienza a dividirse , a actuar mal, y a hacer cualquier cosa como lo que vimos del caso firmas o algunas otras divisiones . Por eso es fundamental el rol de los grandes liderazgos: la presidenta Bachelet y el presidente Boric\".",
+          "url": "https://www.cooperativa.cl/noticias/pais/politica/chile-vamos/analista-chile-vamos-quiere-que-el-gobierno-entienda-que-no-esta/2026-12-12/094820.html",
+          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261212/imag/foto_0000000220261212094820.jpeg",
+          "published_raw": "Sat, 12 Dec 2026 09:48:20 -0300",
+          "published_at": "2026-12-12T09:48:20-0300",
           "country": "Chile",
           "region": "Chile",
           "language": "es",
-          "score_institutional": 3,
+          "score_institutional": 5,
           "score_elections": 0,
           "score_international": 0,
           "score_conflict": 0,
-          "score_policy": 0,
-          "score_ideology": 1,
-          "score_actor": 2,
+          "score_policy": 3,
+          "score_ideology": 0,
+          "score_actor": 3,
           "score_noise": 0,
           "score_accident": 0,
-          "political_evidence": 6,
+          "political_evidence": 11,
           "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Ideología y competencia política",
+          "secondary_topic": "Economía y políticas públicas",
           "decision": "ACCEPT",
           "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-015"
+          "cluster_id": "PML-EVENT-008"
         }
       ]
     },
     {
-      "position": 3,
+      "position": 2,
       "cluster_id": "PML-EVENT-012",
       "title": "A 20 años de la 'guerra contra el narco' en México, las estrategias cambian pero la violencia persiste",
       "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261211-a-20-a%C3%B1os-de-la-guerra-contra-el-narco-en-m%C3%A9xico-las-estrategias-cambian-pero-la-violencia-persiste",
@@ -192,14 +123,14 @@
         "country": "México / América Latina"
       },
       "relevance": {
-        "score": 60.5,
+        "score": 55.5,
         "level": "MEDIA",
         "editorial_utility": 67.5
       },
       "selection": {
-        "reason": "PML 60.5; aporta diversidad temática; nuevo tipo de evento",
-        "tier": "STRICT",
-        "strict_eligible": true,
+        "reason": "PML 55.5; fallback editorial controlado; aporta diversidad temática; aporta diversidad geográfica; nuevo tipo de evento",
+        "tier": "FALLBACK",
+        "strict_eligible": false,
         "selector": "PML Top Stories Selector v0.3"
       },
       "coverage": {
@@ -253,100 +184,24 @@
       ]
     },
     {
-      "position": 4,
-      "cluster_id": "PML-EVENT-016",
-      "title": "El Gobierno de Milei deporta a un diputado español tras impedirle entrar a Argentina",
-      "url": "https://elpais.com/argentina/2026-12-11/el-gobierno-de-milei-deporta-a-un-diputado-espanol-tras-impedirle-entrar-a-argentina.html",
-      "representative_source": "EL PAÍS",
-      "topic": "Instituciones y gobierno",
-      "event_type": "GENERAL_POLITICAL_EVENT",
-      "geography": {
-        "group": "América Latina",
-        "country": "Argentina / América Latina"
-      },
-      "relevance": {
-        "score": 58.2,
-        "level": "MEDIA",
-        "editorial_utility": 54.2
-      },
-      "selection": {
-        "reason": "PML 58.2",
-        "tier": "STRICT",
-        "strict_eligible": true,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "EL PAÍS"
-      },
-      "first_seen": "2026-12-11T14:39:37-0300",
-      "last_seen": "2026-12-11T14:39:37-0300",
-      "entities": [
-        "milei",
-        "argentina"
-      ],
-      "event_terms": [],
-      "analysis": {
-        "summary": "Enrique Santiago, secretario general del Partido Comunista de España, iba a participar de la cumbre del Grupo de Puebla y denuncia que fue expulsado por razones políticas",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Argentina / América Latina.",
-        "watch_next": [
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
-          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
-          null
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "elpais_america",
-          "source": "EL PAÍS",
-          "title": "El Gobierno de Milei deporta a un diputado español tras impedirle entrar a Argentina",
-          "description": "Enrique Santiago, secretario general del Partido Comunista de España, iba a participar de la cumbre del Grupo de Puebla y denuncia que fue expulsado por razones políticas",
-          "url": "https://elpais.com/argentina/2026-12-11/el-gobierno-de-milei-deporta-a-un-diputado-espanol-tras-impedirle-entrar-a-argentina.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/AOCY72U22RPHDB2W2M5IL7VVZI.jpg?auth=bdc6de12706dcd9d3fec5a42b9ca3860310ce7cd668a3be54b7d1792ef1504db",
-          "published_raw": "Fri, 11 Dec 2026 17:39:37 GMT",
-          "published_at": "2026-12-11T14:39:37-0300",
-          "country": "Argentina",
-          "region": "América Latina",
-          "language": "es",
-          "score_institutional": 2,
-          "score_elections": 0,
-          "score_international": 1,
-          "score_conflict": 0,
-          "score_policy": 0,
-          "score_ideology": 1,
-          "score_actor": 2,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 6,
-          "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Relaciones internacionales",
-          "decision": "ACCEPT",
-          "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-016"
-        }
-      ]
-    },
-    {
-      "position": 5,
-      "cluster_id": "PML-EVENT-020",
-      "title": "Milei presenta su reforma del Banco Central al grito de “los kukas no paran de llorar”",
-      "url": "https://elpais.com/argentina/2026-12-10/milei-presenta-su-reforma-del-banco-central-al-grito-de-los-kukas-no-paran-de-llorar.html",
+      "position": 3,
+      "cluster_id": "PML-EVENT-018",
+      "title": "El Senado aprueba una ley de financiación provisional para evitar un cierre parcial del Gobierno de EE UU",
+      "url": "https://elpais.com/us/2026-12-12/el-senado-aprueba-un-financiamiento-de-corto-plazo-y-evita-un-cierre-parcial-del-gobierno-de-ee-uu.html",
       "representative_source": "EL PAÍS",
       "topic": "Instituciones y gobierno",
       "event_type": "INSTITUTIONAL_DECISION",
       "geography": {
-        "group": "América Latina",
-        "country": "Argentina / América Latina"
+        "group": "Chile",
+        "country": "No identificado / Internacional"
       },
       "relevance": {
-        "score": 51.7,
-        "level": "BAJA",
-        "editorial_utility": 47.7
+        "score": 62.9,
+        "level": "MEDIA-ALTA",
+        "editorial_utility": 60.9
       },
       "selection": {
-        "reason": "PML 51.7; diversidad relajada para completar el brief; nuevo tipo de evento",
+        "reason": "PML 62.9; nuevo tipo de evento",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -356,13 +211,13 @@
         "source_count": 1,
         "sources": "EL PAÍS"
       },
-      "first_seen": "2026-12-09T21:34:51-0300",
-      "last_seen": "2026-12-09T21:34:51-0300",
-      "entities": "milei",
+      "first_seen": "2026-12-11T22:59:42-0300",
+      "last_seen": "2026-12-11T22:59:42-0300",
+      "entities": "senado",
       "event_terms": [],
       "analysis": {
-        "summary": "El presidente monta un mitin libertario frente al edificio de la entidad, que ya no podrá financiar al sector público",
-        "why_it_matters": "Es relevante porque involucra una decisión institucional que puede modificar reglas, prioridades o el desarrollo de la agenda pública. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Argentina / América Latina.",
+        "summary": "Los senadores dan luz verde al mismo plan aprobado hace unos días en la Cámara de Representantes",
+        "why_it_matters": "Es relevante porque involucra una decisión institucional que puede modificar reglas, prioridades o el desarrollo de la agenda pública. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / Internacional.",
         "watch_next": [
           "Las siguientes etapas formales de la decisión y su implementación por las instituciones involucradas.",
           "Nuevas resoluciones, actos administrativos o pronunciamientos oficiales vinculados al proceso.",
@@ -374,30 +229,179 @@
         {
           "source_id": "elpais_america",
           "source": "EL PAÍS",
-          "title": "Milei presenta su reforma del Banco Central al grito de “los kukas no paran de llorar”",
-          "description": "El presidente monta un mitin libertario frente al edificio de la entidad, que ya no podrá financiar al sector público",
-          "url": "https://elpais.com/argentina/2026-12-10/milei-presenta-su-reforma-del-banco-central-al-grito-de-los-kukas-no-paran-de-llorar.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/UDTMRBR3A5M2JIAYONTVZZVA3I.jpg?auth=b61fab39b08987777fd19a6d2299f0e58f600a0eb4cdffda894e769638aaa66a",
-          "published_raw": "Thu, 10 Dec 2026 00:34:51 GMT",
-          "published_at": "2026-12-09T21:34:51-0300",
-          "country": "Argentina",
-          "region": "América Latina",
+          "title": "El Senado aprueba una ley de financiación provisional para evitar un cierre parcial del Gobierno de EE UU",
+          "description": "Los senadores dan luz verde al mismo plan aprobado hace unos días en la Cámara de Representantes",
+          "url": "https://elpais.com/us/2026-12-12/el-senado-aprueba-un-financiamiento-de-corto-plazo-y-evita-un-cierre-parcial-del-gobierno-de-ee-uu.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/ONNRAO3QYNPWVFFJEZQZBS3TE4.jpg?auth=8157cc3b1db78488378fc6adb1094da94538b4728df72513347b35da93e4f533",
+          "published_raw": "Sat, 12 Dec 2026 01:59:42 GMT",
+          "published_at": "2026-12-11T22:59:42-0300",
+          "country": "No identificado",
+          "region": "Internacional",
           "language": "es",
-          "score_institutional": 2,
+          "score_institutional": 4,
           "score_elections": 0,
           "score_international": 0,
           "score_conflict": 0,
-          "score_policy": 1,
+          "score_policy": 0,
           "score_ideology": 0,
           "score_actor": 1,
           "score_noise": 0,
           "score_accident": 0,
-          "political_evidence": 4,
+          "political_evidence": 5,
           "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Economía y políticas públicas",
+          "secondary_topic": null,
           "decision": "ACCEPT",
-          "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-020"
+          "filter_confidence": "high",
+          "cluster_id": "PML-EVENT-018"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "cluster_id": "PML-EVENT-014",
+      "title": "Corte Suprema dejó firme la condena al alcalde Cicardini por pagos irregulares en aseo",
+      "url": "https://www.cooperativa.cl/noticias/pais/judicial/corte-suprema-dejo-firme-la-condena-al-alcalde-cicardini-por-pagos/2026-12-11/162622.html",
+      "representative_source": "Cooperativa",
+      "topic": "Instituciones y gobierno",
+      "event_type": "INSTITUTIONAL_CRISIS",
+      "geography": {
+        "group": "Chile",
+        "country": "Chile"
+      },
+      "relevance": {
+        "score": 57.4,
+        "level": "MEDIA",
+        "editorial_utility": 52.4
+      },
+      "selection": {
+        "reason": "PML 57.4; diversidad relajada para completar el brief",
+        "tier": "STRICT",
+        "strict_eligible": true,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "Cooperativa"
+      },
+      "first_seen": "2026-12-11T16:26:22-0300",
+      "last_seen": "2026-12-11T16:26:22-0300",
+      "entities": [],
+      "event_terms": [
+        "judicial",
+        "tribunal"
+      ],
+      "analysis": {
+        "summary": "La Corte Suprema dejó firme la condena contra el alcalde de Copiapó, Maglio Cicardini (independiente, exPS), por irregularidades vinculadas a la contratación de servicios de recolección de residuos domiciliarios. La resolución obliga al jefe comunal — padre de la actual senadora socialista Daniella Cicardini —  y a otros funcionarios a pagar más de 668 millones de pesos , informó La Tercera este viernes.",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
+        "watch_next": [
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
+          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
+          null
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "cooperativa_politica",
+          "source": "Cooperativa",
+          "title": "Corte Suprema dejó firme la condena al alcalde Cicardini por pagos irregulares en aseo",
+          "description": "La Corte Suprema dejó firme la condena contra el alcalde de Copiapó, Maglio Cicardini (independiente, exPS), por irregularidades vinculadas a la contratación de servicios de recolección de residuos domiciliarios. La resolución obliga al jefe comunal — padre de la actual senadora socialista Daniella Cicardini —  y a otros funcionarios a pagar más de 668 millones de pesos , informó La Tercera este viernes. Según recapituló el diario, el caso se origina en mayo de 2012 , cuando la Municipalidad de Copiapó, durante el primer periodo del alcalde (2008-2016; el segundo comenzó en 2024), suscribió un contrato con la empresa Cosemar S.A. para la prestación del servicio integral de recolección. Posteriormente, mediante decretos alcaldicios dictados en 2014 y 2016, se modificaron la cobertura y frecuencia del servicio, generando pagos adicionales por 413 millones de pesos. Según la Contraloría, estos incrementos no contaban con certificados de las unidades técnicas que acreditaran su necesidad y justificación. A estos antecedentes se sumó un segundo reparo por 303.258 pesos - de acuerdo con  La Tercera- , relacionado con beneficios financiados mediante recursos transferidos por la Subsecretaría de Desarrollo Regional (Subdere) , respecto de los cuales seis beneficiarios no contaban con documentación suficiente para respaldar la entrega de los recursos. En 2017, la Contraloría Regional de Atacama emitió el informe final de auditoría que detectó las irregularidades. Posteriormente, en noviembre de 2018, formuló un reparo por 9.179,96 UTM , equivalente entonces a 413,5 millones de pesos y actualizado a 668.319.448. La controversia judicial se extendió durante los años siguientes. En mayo de 2022, Maglio Cicardini fue notificado mediante avisos publicados los días 3, 4 y 5 de ese mes, situación que posteriormente fue cuestionada por su defensa , que alegó irregularidades en el procedimiento de notificación y la prescripción de las faltas. En noviembre de 2025, el Juzgado de Cuentas acogió parcialmente el reparo de Contraloría y condenó solidariamente a los responsables al pago de los montos observados. La sentencia fue confirmada el 5 de junio de 2026 por el Tribunal de Cuentas de Segunda Instancia. Finalmente, el pasado 12 de noviembre, la Tercera Sala de la Corte Suprema rechazó el recurso de queja presentado por Cicardini y otros tres funcionarios , dejando firme la resolución. Fallo descartó excusa del aluvión de Atacama El máximo tribunal sostuvo que \"el mérito de los antecedentes no permite concluir que los jueces recurridos -al decidir como lo hicieron- hayan ejecutado alguna de las conductas que la ley reprueba\" . La defensa también había argumentado que el aluvión que afectó a la Región de Atacama en 2015 destruyó documentación municipal que habría permitido justificar las modificaciones contractuales. Con el rechazo del recurso de queja, deberá iniciarse el procedimiento de cobranza de los montos establecidos por el Tribunal de Cuentas. Los recurrentes, además, deberán pagar las costas del proceso.",
+          "url": "https://www.cooperativa.cl/noticias/pais/judicial/corte-suprema-dejo-firme-la-condena-al-alcalde-cicardini-por-pagos/2026-12-11/162622.html",
+          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261211/imag/foto_0000000220261211162622.jpg",
+          "published_raw": "Fri, 11 Dec 2026 16:26:22 -0300",
+          "published_at": "2026-12-11T16:26:22-0300",
+          "country": "Chile",
+          "region": "Chile",
+          "language": "es",
+          "score_institutional": 3,
+          "score_elections": 0,
+          "score_international": 0,
+          "score_conflict": 0,
+          "score_policy": 0,
+          "score_ideology": 1,
+          "score_actor": 2,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 6,
+          "primary_topic": "Instituciones y gobierno",
+          "secondary_topic": "Ideología y competencia política",
+          "decision": "ACCEPT",
+          "filter_confidence": "high",
+          "cluster_id": "PML-EVENT-014"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "cluster_id": "PML-EVENT-017",
+      "title": "Estados Unidos vuelve a proyectar el fantasma de la intervención militar y la sombra de Maduro sobre Cuba",
+      "url": "https://elpais.com/us/2026-12-12/estados-unidos-vuelve-a-proyectar-el-fantasma-de-la-intervencion-militar-y-la-sombra-de-maduro-sobre-cuba.html",
+      "representative_source": "EL PAÍS",
+      "topic": "Instituciones y gobierno",
+      "event_type": "GENERAL_POLITICAL_EVENT",
+      "geography": {
+        "group": "Estados Unidos",
+        "country": "No identificado / Internacional"
+      },
+      "relevance": {
+        "score": 55.8,
+        "level": "MEDIA",
+        "editorial_utility": 48.8
+      },
+      "selection": {
+        "reason": "PML 55.8; fallback editorial controlado; diversidad relajada para completar el brief; aporta diversidad geográfica",
+        "tier": "FALLBACK",
+        "strict_eligible": false,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "EL PAÍS"
+      },
+      "first_seen": "2026-12-12T06:30:00-0300",
+      "last_seen": "2026-12-12T06:30:00-0300",
+      "entities": "congreso",
+      "event_terms": [],
+      "analysis": {
+        "summary": "A punto de cumplirse el aniversario de la captura del presidente venezolano, y antes del cambio en el control del Congreso, Washington arrecia la presión en busca del fin del castrismo",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / Internacional.",
+        "watch_next": [
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
+          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
+          null
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "elpais_america",
+          "source": "EL PAÍS",
+          "title": "Estados Unidos vuelve a proyectar el fantasma de la intervención militar y la sombra de Maduro sobre Cuba",
+          "description": "A punto de cumplirse el aniversario de la captura del presidente venezolano, y antes del cambio en el control del Congreso, Washington arrecia la presión en busca del fin del castrismo",
+          "url": "https://elpais.com/us/2026-12-12/estados-unidos-vuelve-a-proyectar-el-fantasma-de-la-intervencion-militar-y-la-sombra-de-maduro-sobre-cuba.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/3I42WUYXCFKGBELFCCXBM3WK4M.jpg?auth=c976b10d1c1ce9f5df0e545df9b86d859de05aedc3693f51d539f06f6e0c756f",
+          "published_raw": "Sat, 12 Dec 2026 09:30:00 GMT",
+          "published_at": "2026-12-12T06:30:00-0300",
+          "country": "No identificado",
+          "region": "Internacional",
+          "language": "es",
+          "score_institutional": 2,
+          "score_elections": 0,
+          "score_international": 1,
+          "score_conflict": 1,
+          "score_policy": 0,
+          "score_ideology": 0,
+          "score_actor": 1,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 5,
+          "primary_topic": "Instituciones y gobierno",
+          "secondary_topic": "Relaciones internacionales",
+          "decision": "ACCEPT",
+          "filter_confidence": "high",
+          "cluster_id": "PML-EVENT-017"
         }
       ]
     }
@@ -421,14 +425,14 @@
           "region": "Chile"
         },
         "relevance": {
-          "score": 57.3,
+          "score": 52,
           "level": "MEDIA",
           "components": {
-            "political_impact": 51,
-            "freshness": 95,
+            "political_impact": 52,
+            "freshness": 72,
             "source_count": 32,
             "geographic_scope": 55,
-            "continuity": 36
+            "continuity": 38
           }
         },
         "coverage": {
@@ -443,7 +447,7 @@
             "source_id": "cooperativa_politica",
             "source": "Cooperativa",
             "title": "Oposición arremete contra Arrau por dichos sobre \"recuperar ese Chile de los años 80\"",
-            "description": "La oposición arremetió contra el ministro de Seguridad, Martín Arrau , quien afirmó que aún \"queda un largo camino para recuperar ese Chile de los años 80 y 90, bastante más tranquilo\" , refiriéndose a la situación de seguridad que actualmente vive el país. Al realizar un balance en entrevista con 24 Horas , el secretario de Estado aseguró que \"hay un buen ánimo, hay un cambio de tendencias, pero yo por eso soy muy cauto , nos queda un largo camino por delante para recuperar ese Chile de los años 80, 90, un Chile bastante más tranquilo\". Posteriormente, Arrau explicó que sus dichos se referían a \"las tasas de homicidio\" que se registraban en esos años: \"Me refiero a que en los años 80, 90 y en los 2000 -para salir de los contextos de la gente que lleva todo a la lógica política, que yo lo lamento- la gente podía caminar tranquila por las calles \", aseveró. \"Todos tenemos la añoranza de un país que era mucho más tranquilo , donde había respeto a la autoridad policial, a los carabineros, donde había respeto a los profesores en la sala de clases. Nos hablaban de secuestro y creíamos que era algo que pasaba solo en ciertas partes de otros países \", argumentó el titular de Seguridad. PS califica dichos de \"aberrantes\" Las críticas a los dichos de Arrau no se hicieron esperar y desde el Partido Socialista (PS) recordaron que, si bien en los años 80 no existía el fenómeno del secuestro extorsivo como en la actualidad, sí se ejecutaron secuestros de Estado en contra de opositores a la dictadura militar. El exministro del Interior Álvaro Elizalde (PS)  afirmó que el ministro \"olvida que en los 80 en Chile se secuestraba y eran agentes del propio Estado los que lo hacían. Además torturaban, asesinaban y hacían desaparecer a compatriotas\". \"Chile enfrenta hoy nuevas expresiones delictivas asociadas al crimen organizado que debemos combatir con toda la fuerza de la ley. Pero una cosa es reconocer la transformación del fenómeno delictivo y otra muy distinta desconocer nuestra propia historia\" , agregó el expresidente del Senado, consignó The Clinic . Elizalde también criticó el momento elegido por Arrau para formular estos dichos, advirtiendo que se produjeron justamente en la conmemoración del Día de los Derechos Humanos y al cumplirse 20 años de la muerte del dictador Augusto Pinochet. Por su parte, la senadora Paulina Vodanovic, presidenta del PS, calificó de \"aberrante\" las declaraciones del secretario de Estado al plantear \"que volvamos al pasado para que tengamos reales condiciones de seguridad en nuestro país\" . \"La verdad es que esto es aberrante . En los años 80, vivíamos en la dictadura. Las condiciones de seguridad eran complejas, s obre todo para quienes eran parte de la oposición. En ese tiempo, no había secuestros extorsivos, existían secuestros por parte del Estado \", fustigó la legisladora. \"Una provocación\", dice el PC \"No me sorprende para nada\" , afirmó, desde el Partido Comunista (PC), la diputada Daniela Serrano , quien sostuvo que Arrau \"habla desde su sinceridad\" y \"ya ni siquiera se arruga\". \"Él cree que la política de seguridad, de exterminar al adversario político, es parte de un plan que constantemente instalan de una manera negacionista en la Cámara y también lo hacen abiertamente cuando en estos momentos tenemos diferencias con el Gobierno\", acusó la parlamentaria. \"No solamente es una provocación a la oposición; creo que es una provocación a todos los chilenos y chilenas , cuando sabemos que, en materia de seguridad y de empleo, ellos (el Ejecutivo) no han cumplido ninguna de las promesas de campaña\", agregó Serrano.",
+            "description": "La oposición arremetió contra el ministro de Seguridad, Martín Arrau , quien afirmó que aún \"queda un largo camino para recuperar ese Chile de los años 80 y 90, bastante más tranquilo\" , refiriéndose a la situación de seguridad que actualmente vive el país. Al realizar un balance en entrevista con 24 Horas , el secretario de Estado aseguró que \"hay un buen ánimo, hay un cambio de tendencias, pero yo por eso soy muy cauto , nos queda un largo camino por delante para recuperar ese Chile de los años 80, 90, un Chile bastante más tranquilo\". Posteriormente, Arrau explicó que sus dichos se referían a \"las tasas de homicidio\" que se registraban en esos años: \"Me refiero a que en los años 80, 90 y en los 2000 -para salir de los contextos de la gente que lleva todo a la lógica política, que yo lo lamento- la gente podía caminar tranquila por las calles \", aseveró. \"Todos tenemos la añoranza de un país que era mucho más tranquilo , donde había respeto a la autoridad policial, a los carabineros, donde había respeto a los profesores en la sala de clases. Nos hablaban de secuestro y creíamos que era algo que pasaba solo en ciertas partes de otros países \", argumentó el titular de Seguridad. PS califica dichos de \"aberrantes\" Las críticas a los dichos de Arrau no se hicieron esperar y desde el Partido Socialista (PS) recordaron que, si bien en los años 80 no existía el fenómeno del secuestro extorsivo como en la actualidad, sí se ejecutaron secuestros de Estado en contra de opositores a la dictadura militar. El exministro del Interior Álvaro Elizalde (PS)  afirmó que el ministro \"olvida que en los 80 en Chile se secuestraba y eran agentes del propio Estado los que lo hacían. Además torturaban, asesinaban y hacían desaparecer a compatriotas\". \"Chile enfrenta hoy nuevas expresiones delictivas asociadas al crimen organizado que debemos combatir con toda la fuerza de la ley. Pero una cosa es reconocer la transformación del fenómeno delictivo y otra muy distinta desconocer nuestra propia historia\" , agregó el expresidente del Senado, consignó The Clinic . Elizalde también criticó el momento elegido por Arrau para formular estos dichos, advirtiendo que se produjeron justamente en la conmemoración del Día de los Derechos Humanos y al cumplirse 20 años de la muerte del dictador Augusto Pinochet. Por su parte, la senadora Paulina Vodanovic, presidenta del PS, calificó de \"aberrante\" las declaraciones del secretario de Estado al plantear \"que volvamos al pasado para que tengamos reales condiciones de seguridad en nuestro país\" . \"La verdad es que esto es aberrante . En los años 80, vivíamos en la dictadura. Las condiciones de seguridad eran complejas, s obre todo para quienes eran parte de la oposición. En ese tiempo, no había secuestros extorsivos, existían secuestros por parte del Estado \", fustigó la legisladora. \"Una provocación\", dice el PC \"No me sorprende para nada\" , afirmó, desde el Partido Comunista (PC), la diputada Daniela Serrano , quien sostuvo que Arrau \"habla desde su sinceridad\" y \"ya ni siquiera se arruga\". \"Él cree que la política de seguridad, de exterminar al adversario político, es parte de un plan que constantemente instalan de una manera negacionista en la Cámara y también lo hacen abiertamente cuando en estos momentos tenemos diferencias con el Gobierno\", acusó la parlamentaria. \"No solamente es una provocación a la oposición; creo que es una provocación a todos los chilenos y chilenas , cuando sabemos que, en materia de seguridad y de empleo, ellos (el Ejecutivo) no han cumplido ninguna de las promesas de campaña\", agregó Serrano. Arrau replica: \"Hay gente obsesionada con ciertas cosas\" Consultado al respecto durante una actividad en el Biobío, el ministro de Seguridad Pública remarcó: \" Este país sufre una crisis de inseguridad , (y a eso me refiero) cuando planteo que nos queda un largo camino por delante de trabajo legislativo, de trabajo -sobre todo- de las policías, del Ministerio Público y temas presupuestarios para recuperar la tranquilidad que teníamos hace 10, 20 o 30 años \". Arrau aseveró que tal idea fue \"sacada de contexto, politizando totalmente esa afirmación\" , por lo que llamó a quienes lo criticaron a \"caminar por la calle y preguntarle a la población en general si Chile no era un país más tranquilo\". En cuanto al reclamo particular del exministro Elizalde , la autoridad estimó que \" hay gente que tiene una obsesión con ciertas cosas . Mi única obsesión es combatir el delito, y compararnos con cuando este país era más tranquilo\", en que ni los secuestros extorsivos ni el crimen organizado -por ejemplo- eran comunes. \"Ese es el sentido de esa frase: Chile era un país más tranquilo y cualquier cifra que ustedes revisen les va a decir que es así (...) No voy a caer en esa obsesión de cierto sector político; si ellos quieren seguir pegados en una discusión de hace 40 o 50 años, no van a tener contraparte \", remató.",
             "url": "https://www.cooperativa.cl/noticias/pais/gobierno/oposicion-arremete-contra-arrau-por-dichos-sobre-recuperar-ese-chile-de/2026-12-11/081314.html",
             "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261211/imag/foto_0000000220261211081314.jpg",
             "published_raw": "Fri, 11 Dec 2026 08:13:14 -0300",
@@ -451,7 +455,7 @@
             "country": "Chile",
             "region": "Chile",
             "language": "es",
-            "score_institutional": 7,
+            "score_institutional": 8,
             "score_elections": 1,
             "score_international": 0,
             "score_conflict": 4,
@@ -460,7 +464,7 @@
             "score_actor": 6,
             "score_noise": 0,
             "score_accident": 0,
-            "political_evidence": 21,
+            "political_evidence": 22,
             "primary_topic": "Instituciones y gobierno",
             "secondary_topic": "Conflictos y seguridad",
             "decision": "ACCEPT",
@@ -504,13 +508,13 @@
             "Estado e instituciones",
             "Congreso y proceso legislativo"
           ],
-          "chile_utility": 78.3
+          "chile_utility": 73
         },
         "repeated_in_general_top5": false
       },
       {
         "position": 2,
-        "cluster_id": "PML-EVENT-014",
+        "cluster_id": "PML-EVENT-016",
         "title": "Experto propone un \"gatillo económico\" para postergar la llegada de las 40 horas laborales",
         "topic": "Economía y políticas públicas",
         "event_type": "GENERAL_POLITICAL_EVENT",
@@ -521,14 +525,14 @@
           "region": "Chile"
         },
         "relevance": {
-          "score": 52.7,
-          "level": "MEDIA",
+          "score": 46,
+          "level": "BAJA",
           "components": {
             "political_impact": 51,
-            "freshness": 88,
+            "freshness": 62,
             "source_count": 30,
             "geographic_scope": 40,
-            "continuity": 34
+            "continuity": 32
           }
         },
         "coverage": {
@@ -543,7 +547,7 @@
             "source_id": "cooperativa_politica",
             "source": "Cooperativa",
             "title": "Experto propone un \"gatillo económico\" para postergar la llegada de las 40 horas laborales",
-            "description": "Ante una economía estancada que apunta a cerrar 2026 con cifras negativas y una tasa de desocupación del 10% , el economista Raphael Bergoeing planteó este viernes en Cooperativa la necesidad de adoptar medidas enfocadas en la recuperación del empleo , incluyendo la eventual postergación condicionada de la rebaja final de la jornada laboral a 40 horas . El académico de la Universidad Adolfo Ibáñez señaló que el mercado laboral atraviesa una emergencia que requiere decisiones incómodas pero necesarias . \"El problema que tiene hoy Chile es de desempleo, entre otras cosas, pero ese es el problema , yo diría , número uno en términos de drama socioeconómico que estamos enfrentando , con 10% de desempleo (...) y llevábamos 48 meses seguidos con un desempleo sobre el 8% \", advirtió Bergoeing en entrevista El Diario de Cooperativa . Frente a este estancamiento, Bergoeing propuso estudiar un mecanismo europeo conocido como \"gatillo económico\" para evitar mayores pérdidas de puestos de trabajo. (FOTO: Universidad Adolfo Ibáñez) El \"gatillo económico\" europeo y la rebaja de 42 a 40 horas Para evitar que el desempleo siga escalando, el economista propuso abrir el debate sobre una herramienta utilizada en países como Alemania y Francia: el denominado \"gatillo económico\" . Según explicó, este mecanismo busca evitar que mejoras en las condiciones laborales terminen destruyendo empleo cuando se aplican en un contexto de fuerte desaceleración . \"En los países europeos, en muchos de ellos –como Alemania y Francia-, existe una herramienta que ellos llaman un 'gatillo económico', que consiste en que cuando ellos van a implementar políticas que buscan mejorar las condiciones laborales , pero las condiciones laborales mejoran y el contexto es muy malo , eso muchas veces tiene el problema de que encarece el costo de la mano de obra\", explicó Bergoeing. El académico ejemplificó esta tensión con la implementación gradual de la jornada laboral en Chile, que ya bajó de 45 a 42 horas semanales y tiene comprometido su último recorte a 40 horas para el año 2028 . \"No es que lo vamos a revertir, pero lo vamos a postergar\", explicó Bergoeing al detallar cómo se aplicaría la medida mientras el desempleo siga sobre el 8%. (FOTO: ATON) \"Si yo no cambio nada más y solo bajo las horas trabajadas y el resto de la economía sigue igual, nos guste o no nos guste, desde la perspectiva de una empresa, especialmente mediana y pequeña, que es donde hay más gente que trabaja más horas, eso encarece el costo de la mano de obra , porque tú tienes que pagar el mismo sueldo por menos horas trabajadas\" , arremetió el académico. En esta línea, señaló que \" hay un peligro de que si tú sigues encareciendo la mano de obra , las empresas, que voluntariamente no las puedes obligar a contratar gente, decidan contratar incluso menos gente que la que hay . Entonces tú proteges al que está trabajando , pero perjudicas al que no encuentra trabajo porque le haces más difícil encontrar trabajo \". Postergar por ley hasta recuperar tasas sanas de empleo Bergoeing enfatizó que la aplicación de un gatillo no quedaría a discreción de los empleadores, sino que debería estar establecida en la legislación y sujeta a indicadores objetivos definidos por expertos técnicos . \"Lo que hacen los europeos es que dicen: 'Mira, voy a seguir bajando la jornada laboral , que es el objetivo de fondo de la economía y con lo que nos comprometimos , pero voy a condicionarlo a que el contexto lo permita' \", aseveró el economista. Según advirtió el exdirector de la Comisión de Productividad, encarecer la mano de obra en medio de la recesión puede llevar a las empresas a contratar menos personal. (FOTO: ATON) \"No se trata de que un empresario decida eso, se trata de que la legislación dice: 'Mira, vamos a postergar, por ejemplo, la reducción de 42 horas a 40. Sabemos que esto a los que están trabajando los va a perjudicar, pero en pos de que mientras la economía siga cayendo año a año y el desempleo esté sobre 8% , la jornada todavía no va a seguir bajando a 40' . No es que lo vamos a revertir , pero lo vamos a postergar , por eso se habla de un gatillo \", añadió. Finalmente, el especialista planteó que \"cuando la economía chilena recupere tasas más sanas de empleo, un desempleo por ejemplo por debajo del 8% , r etomamos la reducción de las 42 a las 40 , que hoy están comprometidas para el 2028 -ojalá eso pase el 2029 o el 2030- . Es desagradable, pero quizás es algo incómodo pero necesario para que Chile no tenga tasas de desempleo incluso más altas en el futuro\". \"El Banco Central está en una especie de zapato chino\" Por otro lado, el economista también advirtió sobre el complejo escenario que enfrenta el Banco Central . El Consejo del ente emisor tiene prevista su reunión de política monetaria para el próximo martes y las expectativas apuntan a mantener la tasa de interés en 4,5% . \"En Chile, el Banco Central está en una especie de zapato chino : le importa la inflación, pero entiende que, como hay muy poca actividad económica en Chile y una economía que va a caer por primera vez sin crisis en 40 años, etcétera, el Banco Central dice: 'Bueno, yo estoy viendo inflación y el dólar está alto, pero, si esto no se mantiene, la actividad va a presionar para abajo los precios... Quizás no me debería apurar\", sostuvo Bergoeing. El dólar revirtió parcialmente el fuerte incremento de la jornada anterior, cuando subió más de 16 pesos y alcanzó los 1.040 pesos . Durante las últimas horas, la divisa estadounidense retrocedió hasta situarse cerca de los 1.026. En tanto, el precio internacional del petróleo registró retrocesos ante señales de una eventual resolución del conflicto entre Estados Unidos, Israel e Irán. La caída podría traducirse en una disminución de los combustibles en Chile antes de Navidad. Durante la jornada, el barril de Brent se cotizó en torno a los 85 dólares, mientras que el WTI alcanzó aproximadamente los 77 dólares. El movimiento respondió a expectativas de distensión geopolítica.",
+            "description": "Ante una economía estancada que apunta a cerrar 2026 con cifras negativas y una tasa de desocupación del 10% , el economista Raphael Bergoeing planteó este viernes en Cooperativa la necesidad de adoptar medidas enfocadas en la recuperación del empleo , incluyendo la eventual postergación condicionada de la rebaja final de la jornada laboral a 40 horas . El académico de la Universidad Adolfo Ibáñez señaló que el mercado laboral atraviesa una emergencia que requiere decisiones incómodas pero necesarias . \"El problema que tiene hoy Chile es de desempleo, entre otras cosas, pero ese es el problema , yo diría , número uno en términos de drama socioeconómico que estamos enfrentando , con 10% de desempleo (...) y llevábamos 48 meses seguidos con un desempleo sobre el 8% \", advirtió Bergoeing en entrevista El Diario de Cooperativa . Frente a este estancamiento, Bergoeing propuso estudiar un mecanismo europeo conocido como \"gatillo económico\" para evitar mayores pérdidas de puestos de trabajo. (FOTO: Universidad Adolfo Ibáñez) El \"gatillo económico\" europeo y la rebaja de 42 a 40 horas Para evitar que el desempleo siga escalando, el economista propuso abrir el debate sobre una herramienta utilizada en países como Alemania y Francia: el denominado \"gatillo económico\" . Según explicó, este mecanismo busca evitar que mejoras en las condiciones laborales terminen destruyendo empleo cuando se aplican en un contexto de fuerte desaceleración . \"En los países europeos, en muchos de ellos –como Alemania y Francia-, existe una herramienta que ellos llaman un 'gatillo económico', que consiste en que cuando ellos van a implementar políticas que buscan mejorar las condiciones laborales , pero las condiciones laborales mejoran y el contexto es muy malo , eso muchas veces tiene el problema de que encarece el costo de la mano de obra\", explicó Bergoeing. El académico ejemplificó esta tensión con la implementación gradual de la jornada laboral en Chile, que ya bajó de 45 a 42 horas semanales y tiene comprometido su último recorte a 40 horas para el año 2028 . \"No es que lo vamos a revertir, pero lo vamos a postergar\", explicó Bergoeing al detallar cómo se aplicaría la medida mientras el desempleo siga sobre el 8%. (FOTO: ATON) \"Si yo no cambio nada más y solo bajo las horas trabajadas y el resto de la economía sigue igual, nos guste o no nos guste, desde la perspectiva de una empresa, especialmente mediana y pequeña, que es donde hay más gente que trabaja más horas, eso encarece el costo de la mano de obra , porque tú tienes que pagar el mismo sueldo por menos horas trabajadas\" , arremetió el académico. En esta línea, señaló que \" hay un peligro de que si tú sigues encareciendo la mano de obra , las empresas, que voluntariamente no las puedes obligar a contratar gente, decidan contratar incluso menos gente que la que hay . Entonces tú proteges al que está trabajando , pero perjudicas al que no encuentra trabajo porque le haces más difícil encontrar trabajo \". Postergar por ley hasta recuperar tasas sanas de empleo Bergoeing enfatizó que la aplicación de un gatillo no quedaría a discreción de los empleadores, sino que debería estar establecida en la legislación y sujeta a indicadores objetivos definidos por expertos técnicos . \"Lo que hacen los europeos es que dicen: 'Mira, voy a seguir bajando la jornada laboral , que es el objetivo de fondo de la economía y con lo que nos comprometimos , pero voy a condicionarlo a que el contexto lo permita' \", aseveró el economista. Según advirtió el exdirector de la Comisión de Productividad, encarecer la mano de obra en medio de la recesión puede llevar a las empresas a contratar menos personal. (FOTO: ATON) \"No se trata de que un empresario decida eso, se trata de que la legislación dice: 'Mira, vamos a postergar, por ejemplo, la reducción de 42 horas a 40. Sabemos que esto a los que están trabajando los va a perjudicar, pero en pos de que mientras la economía siga cayendo año a año y el desempleo esté sobre 8% , la jornada todavía no va a seguir bajando a 40' . No es que lo vamos a revertir , pero lo vamos a postergar , por eso se habla de un gatillo \", añadió. Finalmente, el especialista planteó que \"cuando la economía chilena recupere tasas más sanas de empleo, un desempleo por ejemplo por debajo del 8% , r etomamos la reducción de las 42 a las 40 , que hoy están comprometidas para el 2028 -ojalá eso pase el 2029 o el 2030- . Es desagradable, pero quizás es algo incómodo pero necesario para que Chile no tenga tasas de desempleo incluso más altas en el futuro\". \"El Banco Central está en una especie de zapato chino\" Por otro lado, el economista también advirtió sobre el complejo escenario que enfrenta el Banco Central . El Consejo del ente emisor tiene prevista su reunión de política monetaria para el próximo martes y las expectativas apuntan a mantener la tasa de interés en 4,5% . \"En Chile, el Banco Central está en una especie de zapato chino : le importa la inflación, pero entiende que, como hay muy poca actividad económica en Chile y una economía que va a caer por primera vez sin crisis en 40 años, etcétera, el Banco Central dice: 'Bueno, yo estoy viendo inflación y el dólar está alto, pero, si esto no se mantiene, la actividad va a presionar para abajo los precios... Quizás no me debería apurar\", sostuvo Bergoeing. En tanto, el dólar revirtió parcialmente el fuerte incremento de la jornada anterior, cuando subió más de 16 pesos y alcanzó los 1.040 pesos . Durante las últimas horas, la divisa estadounidense retrocedió hasta situarse cerca de los 1.026. Al respecto,  Rodrigo Valdés Salazar , decano de la Facultad de Ciencias Económicas y Administrativas de la Universidad Católica de Valparaíso, estimó que \" si el Banco Central decide mantener su Tasa de Política Monetaria en 4,5%, no deberíamos tener un gran impacto en el tipo de cambio \". \"En su actual formación está dado, en gran porcentaje, por factores que son altamente exógenos a nuestro país y, lógicamente, el Banco Central puede tomar algunas medidas o dar algunas señales, pero en términos muy, muy generales, hay una diferencia de tasas bien importante entre Chile y EE.UU., y eso está gatillando el actual comportamiento del tipo de cambio\".",
             "url": "https://www.cooperativa.cl/noticias/pais/trabajo/cesantia/experto-propone-un-gatillo-economico-para-postergar-la-llegada-de-las/2026-12-11/093213.html",
             "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261211/imag/foto_0000000620261211093213.jpg",
             "published_raw": "Fri, 11 Dec 2026 09:32:13 -0300",
@@ -554,18 +558,18 @@
             "score_institutional": 1,
             "score_elections": 0,
             "score_international": 0,
-            "score_conflict": 1,
+            "score_conflict": 0,
             "score_policy": 5,
             "score_ideology": 0,
             "score_actor": 0,
             "score_noise": 0,
             "score_accident": 0,
-            "political_evidence": 7,
+            "political_evidence": 6,
             "primary_topic": "Economía y políticas públicas",
             "secondary_topic": "Instituciones y gobierno",
             "decision": "ACCEPT",
             "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-014"
+            "cluster_id": "PML-EVENT-016"
           }
         ],
         "article_count": 1,
@@ -573,7 +577,7 @@
         "political_science_fit": {
           "bonus": 9,
           "labels": "Economía y políticas públicas",
-          "chile_utility": 61.7
+          "chile_utility": 55
         },
         "repeated_in_general_top5": false
       },
@@ -590,11 +594,11 @@
           "region": "Chile"
         },
         "relevance": {
-          "score": 54.8,
-          "level": "MEDIA",
+          "score": 49,
+          "level": "BAJA",
           "components": {
             "political_impact": 54,
-            "freshness": 95,
+            "freshness": 72,
             "source_count": 30,
             "geographic_scope": 40,
             "continuity": 28
@@ -645,7 +649,7 @@
             "Estado e instituciones",
             "Economía y políticas públicas"
           ],
-          "chile_utility": 72.8
+          "chile_utility": 67
         },
         "repeated_in_general_top5": false
       }
@@ -653,27 +657,21 @@
   },
   "topics": [
     {
-      "topic": "Elecciones y opinión pública",
-      "event_count": 3,
-      "maximum_relevance": 63.3,
-      "leading_story": "Las peleas en el Pacto Histórico empañan el acuerdo de la izquierda y la centroizquierda de cara a las elecciones regionales de 2027"
-    },
-    {
       "topic": "Instituciones y gobierno",
-      "event_count": 22,
-      "maximum_relevance": 62.4,
-      "leading_story": "Corte Suprema dejó firme la condena al alcalde Cicardini por pagos irregulares en aseo"
+      "event_count": 19,
+      "maximum_relevance": 66.3,
+      "leading_story": "Analista: Chile Vamos quiere que el Gobierno entienda que no está controlando crisis del desempleo"
     },
     {
       "topic": "Conflictos y seguridad",
       "event_count": 4,
-      "maximum_relevance": 60.5,
+      "maximum_relevance": 55.5,
       "leading_story": "A 20 años de la 'guerra contra el narco' en México, las estrategias cambian pero la violencia persiste"
     },
     {
       "topic": "Economía y políticas públicas",
       "event_count": 1,
-      "maximum_relevance": 52.7,
+      "maximum_relevance": 46,
       "leading_story": "Experto propone un \"gatillo económico\" para postergar la llegada de las 40 horas laborales"
     },
     {
@@ -681,18 +679,24 @@
       "event_count": 1,
       "maximum_relevance": 39,
       "leading_story": "La ONU pide a Ecuador restituir los derechos políticos de Rafael Correa y revisar su condena"
+    },
+    {
+      "topic": "Elecciones y opinión pública",
+      "event_count": 1,
+      "maximum_relevance": 34.4,
+      "leading_story": "Tensiones políticas marcan el primer acto público de María Corina Machado y Edmundo González"
     }
   ],
   "changes_since_yesterday": {
     "status": "available",
     "data": {
-      "entered_top5": ["PML-EVENT-017", "PML-EVENT-015", "PML-EVENT-016", "PML-EVENT-020"],
-      "exited_top5": ["PML-EVENT-019", "PML-EVENT-011", "PML-EVENT-023", "PML-EVENT-004"],
-      "retained_top5": "PML-EVENT-012"
+      "entered_top5": ["PML-EVENT-008", "PML-EVENT-018"],
+      "exited_top5": ["PML-EVENT-015", "PML-EVENT-020"],
+      "retained_top5": ["PML-EVENT-012", "PML-EVENT-014", "PML-EVENT-017"]
     }
   },
   "sources": {
-    "representative_sources": ["EL PAÍS", "Cooperativa", "France 24"],
+    "representative_sources": ["Cooperativa", "EL PAÍS", "France 24"],
     "source_count": 3
   },
   "system": {
