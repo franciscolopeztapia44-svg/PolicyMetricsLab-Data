@@ -3,10 +3,10 @@
     "product": "PML Morning Brief",
     "version": "0.2.4",
     "status": "validated",
-    "date": "2026-12-14",
-    "data_latest_timestamp": "2026-12-14T09:53:40-0300",
-    "data_age_hours": 0.3,
-    "generated_at": "2026-12-14T10:11:59-0300",
+    "date": "2026-12-15",
+    "data_latest_timestamp": "2026-12-15T08:17:21-0300",
+    "data_age_hours": 0.6,
+    "generated_at": "2026-12-15T08:54:11-0300",
     "timezone": "America/Santiago",
     "relevance_model": "PML Relevance Score v0.3.1",
     "selector_model": "PML Top Stories Selector v0.1",
@@ -16,62 +16,62 @@
   },
   "summary": {
     "headline": "Panorama Político Diario",
-    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 30 eventos políticos rankeados. El principal evento se concentra en Internacional y pertenece al eje de Instituciones y gobierno.",
-    "diversity": "La selección cubre 2 temas, 3 áreas geográficas y 4 tipos de evento político.",
+    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 25 eventos políticos rankeados. El principal evento se concentra en América Latina y pertenece al eje de Instituciones y gobierno.",
+    "diversity": "La selección cubre 2 temas, 3 áreas geográficas y 2 tipos de evento político.",
     "why_it_matters": null
   },
   "metrics": {
     "key_stories": 5,
-    "ranked_events": 30,
+    "ranked_events": 25,
     "topics": 2,
     "geographies": 3,
-    "representative_sources": 2,
-    "average_top5_relevance": 62,
-    "maximum_relevance": 70.2
+    "representative_sources": 3,
+    "average_top5_relevance": 62.2,
+    "maximum_relevance": 65
   },
   "top_stories": [
     {
       "position": 1,
-      "cluster_id": "PML-EVENT-017",
-      "title": "El nuevo Gobierno de Israel aprueba la comisión de investigación que impidió Netanyahu sobre el ataque de Hamás",
-      "url": "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html",
+      "cluster_id": "PML-EVENT-023",
+      "title": "Delcy Rodríguez anuncia el indulto de más de 1.000 “personas vinculadas al conflicto político” en Venezuela",
+      "url": "https://elpais.com/america/2026-12-14/delcy-rodriguez-anuncia-un-indulto-para-mas-de-1000-personas-vinculadas-al-conflicto-politico-en-venezuela.html",
       "representative_source": "EL PAÍS",
       "topic": "Instituciones y gobierno",
-      "event_type": "CONFLICT_ESCALATION",
+      "event_type": "GENERAL_POLITICAL_EVENT",
       "geography": {
-        "group": "Internacional",
-        "country": "No identificado / Internacional"
+        "group": "América Latina",
+        "country": "No identificado / América Latina / Venezuela"
       },
       "relevance": {
-        "score": 70.2,
+        "score": 65,
         "level": "MEDIA-ALTA",
-        "editorial_utility": 70.2
+        "editorial_utility": 69
       },
       "selection": {
-        "reason": "PML 70.2",
+        "reason": "PML 65; multifuente",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
       },
       "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "EL PAÍS"
+        "article_count": 2,
+        "source_count": 2,
+        "sources": [
+          "EL PAÍS",
+          "France 24"
+        ]
       },
-      "first_seen": "2026-12-14T08:41:23-0300",
-      "last_seen": "2026-12-14T08:41:23-0300",
-      "entities": "israel",
-      "event_terms": [
-        "ataque",
-        "eleccion"
-      ],
+      "first_seen": "2026-12-14T20:29:10-0300",
+      "last_seen": "2026-12-14T22:07:07-0300",
+      "entities": "venezuela",
+      "event_terms": [],
       "analysis": {
-        "summary": "El primer ministro, Gadi Eisenkot, cumple así su promesa electoral tras la salida del cargo de su antecesor el pasado jueves",
-        "why_it_matters": "Es relevante por sus implicancias para la seguridad, la acción estatal, la diplomacia y las relaciones internacionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / Internacional.",
+        "summary": "La presidenta encargada ha definido la medida de gracia como la “más grande de la historia” del país sudamericano",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / América Latina / Venezuela.",
         "watch_next": [
-          "Comunicados oficiales, decisiones diplomáticas y medidas anunciadas por los actores directamente involucrados.",
-          "Cambios verificables en la situación de seguridad o en la respuesta de organismos internacionales.",
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
+          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
+          null
         ],
         "status": "ready"
       },
@@ -79,52 +79,80 @@
         {
           "source_id": "elpais_america",
           "source": "EL PAÍS",
-          "title": "El nuevo Gobierno de Israel aprueba la comisión de investigación que impidió Netanyahu sobre el ataque de Hamás",
-          "description": "El primer ministro, Gadi Eisenkot, cumple así su promesa electoral tras la salida del cargo de su antecesor el pasado jueves",
-          "url": "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/Y6U2VZ32RZA4NDRRI47LPZ2P5U.jpg?auth=20d35e7650a63f315cfdd968fe6683fedee38e51b7dd73b36cbfeb0dafa22667",
-          "published_raw": "Mon, 14 Dec 2026 11:41:23 GMT",
-          "published_at": "2026-12-14T08:41:23-0300",
+          "title": "Delcy Rodríguez anuncia el indulto de más de 1.000 “personas vinculadas al conflicto político” en Venezuela",
+          "description": "La presidenta encargada ha definido la medida de gracia como la “más grande de la historia” del país sudamericano",
+          "url": "https://elpais.com/america/2026-12-14/delcy-rodriguez-anuncia-un-indulto-para-mas-de-1000-personas-vinculadas-al-conflicto-politico-en-venezuela.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/NFZ6HMYYRFFDTHM7JZIMOX3BMI.jpg?auth=616034b820aaf4b9b58e9b9d7fab18468ce9f1ec0bbbf4f653188b457615f242",
+          "published_raw": "Tue, 15 Dec 2026 01:07:07 GMT",
+          "published_at": "2026-12-14T22:07:07-0300",
           "country": "No identificado",
-          "region": "Internacional",
+          "region": "América Latina",
           "language": "es",
-          "score_institutional": 2,
-          "score_elections": 1,
+          "score_institutional": 1,
+          "score_elections": 0,
           "score_international": 0,
-          "score_conflict": 0,
+          "score_conflict": 1,
           "score_policy": 0,
           "score_ideology": 0,
           "score_actor": 1,
           "score_noise": 0,
           "score_accident": 0,
-          "political_evidence": 4,
+          "political_evidence": 3,
           "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Elecciones y opinión pública",
+          "secondary_topic": "Conflictos y seguridad",
           "decision": "ACCEPT",
           "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-017"
+          "cluster_id": "PML-EVENT-023"
+        },
+        {
+          "source_id": "france24_latam",
+          "source": "France 24",
+          "title": "Delcy Rodríguez anuncia indultos para más de 1.000 detenidos en Venezuela y comienzan las excarcelaciones",
+          "description": "La presidenta encargada de Venezuela, Delcy Rodríguez, anunció el lunes 14 de diciembre un indulto presidencial para más de 1.000 personas que, según dijo, habían sido procesadas o condenadas por actos de \"violencia política y desestabilización\". Oenegés y familiares reportaron que poco después se iniciaron las excarcelaciones. Entre quienes fueron liberados está el abogado de María Corina Machado.",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261214-delcy-rodr%C3%ADguez-anuncia-indultos-para-m%C3%A1s-de-1-000-detenidos-en-venezuela",
+          "image_url": "https://s.france24.com/media/display/b24fa220-f098-11f1-9272-7347ce762d59/w:1024/p:16x9/173b97a9c1a1eab8a945ee6db6de1cb4a1427966.jpg",
+          "published_raw": "Mon, 14 Dec 2026 23:29:10 GMT",
+          "published_at": "2026-12-14T20:29:10-0300",
+          "country": "Venezuela",
+          "region": "América Latina",
+          "language": "es",
+          "score_institutional": 1,
+          "score_elections": 0,
+          "score_international": 0,
+          "score_conflict": 1,
+          "score_policy": 0,
+          "score_ideology": 0,
+          "score_actor": 1,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 3,
+          "primary_topic": "Instituciones y gobierno",
+          "secondary_topic": "Conflictos y seguridad",
+          "decision": "ACCEPT",
+          "filter_confidence": "medium",
+          "cluster_id": "PML-EVENT-023"
         }
       ]
     },
     {
       "position": 2,
-      "cluster_id": "PML-EVENT-025",
-      "title": "Bruselas pospone la votación sobre la prórroga de sanciones contra líderes venezolanos a petición de España",
-      "url": "https://elpais.com/espana/2026-12-14/bruselas-acepta-la-peticion-de-espana-de-posponer-la-votacion-sobre-las-sanciones-contra-delcy-rodriguez.html",
+      "cluster_id": "PML-EVENT-020",
+      "title": "Ucrania y Rusia llevan a cabo el mayor intercambio de prisioneros de la guerra: 3.400 soldados",
+      "url": "https://elpais.com/internacional/2026-12-15/ucrania-y-rusia-llevan-a-cabo-el-mayor-intercambio-de-prisioneros-de-la-guerra-3400-soldados.html",
       "representative_source": "EL PAÍS",
-      "topic": "Relaciones internacionales",
-      "event_type": "DIPLOMATIC_EVENT",
+      "topic": "Conflictos y seguridad",
+      "event_type": "GENERAL_POLITICAL_EVENT",
       "geography": {
-        "group": "No identificado",
+        "group": "Internacional",
         "country": "No identificado / Internacional"
       },
       "relevance": {
-        "score": 64.2,
+        "score": 63,
         "level": "MEDIA-ALTA",
-        "editorial_utility": 72.2
+        "editorial_utility": 72
       },
       "selection": {
-        "reason": "PML 64.2; aporta diversidad temática; nuevo tipo de evento",
+        "reason": "PML 63; aporta diversidad temática; aporta diversidad geográfica",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -134,17 +162,20 @@
         "source_count": 1,
         "sources": "EL PAÍS"
       },
-      "first_seen": "2026-12-14T09:53:40-0300",
-      "last_seen": "2026-12-14T09:53:40-0300",
-      "entities": [],
-      "event_terms": "sanciones",
+      "first_seen": "2026-12-15T08:04:20-0300",
+      "last_seen": "2026-12-15T08:04:20-0300",
+      "entities": [
+        "ucrania",
+        "rusia"
+      ],
+      "event_terms": "guerra",
       "analysis": {
-        "summary": "El PP fuerza el aplazamiento de la decisión, que incluía el levantamiento de los castigos a Delcy Rodríguez. Las medidas punitivas al régimen chavista quedarán sin efecto el 10 de enero, si no se llega a un acuerdo antes",
-        "why_it_matters": "Es relevante porque involucra relaciones entre gobiernos o instituciones internacionales y puede derivar en nuevas decisiones diplomáticas. En esta edición, PML la clasifica dentro de Relaciones internacionales y la sitúa en No identificado / Internacional.",
+        "summary": "Los militares de ambos bandos serán liberados a lo largo de dos días en Bielorrusia, país que ha acogido unos 80 canjes desde que comenzó el conflicto en 2022",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Conflictos y seguridad y la sitúa en No identificado / Internacional.",
         "watch_next": [
-          "Comunicados, reuniones o decisiones oficiales posteriores de los gobiernos e instituciones involucradas.",
-          "Acuerdos, sanciones, resoluciones o medidas diplomáticas formalmente anunciadas.",
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
+          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
+          null
         ],
         "status": "ready"
       },
@@ -152,52 +183,52 @@
         {
           "source_id": "elpais_america",
           "source": "EL PAÍS",
-          "title": "Bruselas pospone la votación sobre la prórroga de sanciones contra líderes venezolanos a petición de España",
-          "description": "El PP fuerza el aplazamiento de la decisión, que incluía el levantamiento de los castigos a Delcy Rodríguez. Las medidas punitivas al régimen chavista quedarán sin efecto el 10 de enero, si no se llega a un acuerdo antes",
-          "url": "https://elpais.com/espana/2026-12-14/bruselas-acepta-la-peticion-de-espana-de-posponer-la-votacion-sobre-las-sanciones-contra-delcy-rodriguez.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/X46VMH4EUZF7TEGGPJMDS7S3SQ.JPG?auth=f741864d914ee6962b19627290a91a1bb69e2f83102b47a4302f29eab6b57ec8",
-          "published_raw": "Mon, 14 Dec 2026 12:53:40 GMT",
-          "published_at": "2026-12-14T09:53:40-0300",
+          "title": "Ucrania y Rusia llevan a cabo el mayor intercambio de prisioneros de la guerra: 3.400 soldados",
+          "description": "Los militares de ambos bandos serán liberados a lo largo de dos días en Bielorrusia, país que ha acogido unos 80 canjes desde que comenzó el conflicto en 2022",
+          "url": "https://elpais.com/internacional/2026-12-15/ucrania-y-rusia-llevan-a-cabo-el-mayor-intercambio-de-prisioneros-de-la-guerra-3400-soldados.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/POINDAI6DRC2LKBAPWWFSJ6EU4.jpg?auth=9546b678713fc4926d34a4ebbd9105e5ba52142c7aa8b11a69f3c6a27479d6b0",
+          "published_raw": "Tue, 15 Dec 2026 11:04:20 GMT",
+          "published_at": "2026-12-15T08:04:20-0300",
           "country": "No identificado",
           "region": "Internacional",
           "language": "es",
           "score_institutional": 0,
-          "score_elections": 1,
-          "score_international": 2,
-          "score_conflict": 0,
+          "score_elections": 0,
+          "score_international": 0,
+          "score_conflict": 3,
           "score_policy": 0,
           "score_ideology": 0,
           "score_actor": 0,
           "score_noise": 0,
           "score_accident": 0,
           "political_evidence": 3,
-          "primary_topic": "Relaciones internacionales",
-          "secondary_topic": "Elecciones y opinión pública",
+          "primary_topic": "Conflictos y seguridad",
+          "secondary_topic": null,
           "decision": "ACCEPT",
           "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-025"
+          "cluster_id": "PML-EVENT-020"
         }
       ]
     },
     {
       "position": 3,
-      "cluster_id": "PML-EVENT-021",
-      "title": "Una jueza bloquea indefinidamente la reforma de Trump en un campo de golf en Washington",
-      "url": "https://elpais.com/us/2026-12-13/una-jueza-bloquea-indefinidamente-la-reforma-de-trump-en-un-campo-de-golf-en-washington.html",
-      "representative_source": "EL PAÍS",
+      "cluster_id": "PML-EVENT-003",
+      "title": "Cámara aprobó IFE para cesantes y Gobierno hizo reserva de constitucionalidad",
+      "url": "https://www.cooperativa.cl/noticias/pais/trabajo/cesantia/camara-aprobo-ife-para-cesantes-y-gobierno-hizo-reserva-de/2026-12-15/000411.html",
+      "representative_source": "Cooperativa",
       "topic": "Instituciones y gobierno",
       "event_type": "INSTITUTIONAL_DECISION",
       "geography": {
-        "group": "Estados Unidos",
-        "country": "No identificado / Internacional"
+        "group": "Chile",
+        "country": "Chile"
       },
       "relevance": {
-        "score": 59.9,
-        "level": "MEDIA",
-        "editorial_utility": 62.9
+        "score": 62.2,
+        "level": "MEDIA-ALTA",
+        "editorial_utility": 65.2
       },
       "selection": {
-        "reason": "PML 59.9; aporta diversidad geográfica; nuevo tipo de evento",
+        "reason": "PML 62.2; aporta diversidad geográfica; nuevo tipo de evento",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -205,15 +236,15 @@
       "coverage": {
         "article_count": 1,
         "source_count": 1,
-        "sources": "EL PAÍS"
+        "sources": "Cooperativa"
       },
-      "first_seen": "2026-12-13T11:37:35-0300",
-      "last_seen": "2026-12-13T11:37:35-0300",
-      "entities": "trump",
-      "event_terms": "judicial",
+      "first_seen": "2026-12-15T00:04:11-0300",
+      "last_seen": "2026-12-15T00:04:11-0300",
+      "entities": "senado",
+      "event_terms": "tribunal",
       "analysis": {
-        "summary": "La decisión de la magistrada llega tras una batalla judicial de varios meses por los planes del presidente para convertir el East Potomac Park, uno de los históricos campos públicos de golf de la capital de EE UU, en un campo de élite",
-        "why_it_matters": "Es relevante porque involucra una decisión institucional que puede modificar reglas, prioridades o el desarrollo de la agenda pública. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / Internacional.",
+        "summary": "La Sala de la Cámara de Diputadas y Diputados aprobó este lunes, por mayoría, dos indicaciones parlamentarias incluidas en el proyecto de reajuste al sector público , que obligarían al Gobierno a pagar un Ingreso Familiar de Emergencia (IFE) a personas que lleven varios meses sin trabajo .",
+        "why_it_matters": "Es relevante porque involucra una decisión institucional que puede modificar reglas, prioridades o el desarrollo de la agenda pública. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
         "watch_next": [
           "Las siguientes etapas formales de la decisión y su implementación por las instituciones involucradas.",
           "Nuevas resoluciones, actos administrativos o pronunciamientos oficiales vinculados al proceso.",
@@ -223,54 +254,54 @@
       },
       "articles": [
         {
-          "source_id": "elpais_america",
-          "source": "EL PAÍS",
-          "title": "Una jueza bloquea indefinidamente la reforma de Trump en un campo de golf en Washington",
-          "description": "La decisión de la magistrada llega tras una batalla judicial de varios meses por los planes del presidente para convertir el East Potomac Park, uno de los históricos campos públicos de golf de la capital de EE UU, en un campo de élite",
-          "url": "https://elpais.com/us/2026-12-13/una-jueza-bloquea-indefinidamente-la-reforma-de-trump-en-un-campo-de-golf-en-washington.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/LCBVSWHPVVILTMA5HI4BBKL7QQ.jpg?auth=da0c5dc237758c93bafeda81f268438d856b4ea1c9b00c2a0f7e956dff9882ef",
-          "published_raw": "Sun, 13 Dec 2026 14:37:35 GMT",
-          "published_at": "2026-12-13T11:37:35-0300",
-          "country": "No identificado",
-          "region": "Internacional",
+          "source_id": "cooperativa_politica",
+          "source": "Cooperativa",
+          "title": "Cámara aprobó IFE para cesantes y Gobierno hizo reserva de constitucionalidad",
+          "description": "La Sala de la Cámara de Diputadas y Diputados aprobó este lunes, por mayoría, dos indicaciones parlamentarias incluidas en el proyecto de reajuste al sector público , que obligarían al Gobierno a pagar un Ingreso Familiar de Emergencia (IFE) a personas que lleven varios meses sin trabajo . Ambas mociones, que fueron impulsadas por el Frente Amplio y el Partido Comunista , recibieron más de 80 votos a favor : la primera consiste en la entrega de un IFE de 250 mil pesos mensuales durante tres meses consecutivos . La segunda indicación contempla el pago de un IFE de 200 mil pesos mensuales durante seis meses , destinado a personas que a su vez se encuentren desempleadas por un periodo prolongado. Inmediatamente después de su aprobación en Sala, el ministro de Hacienda, Jorge Quiroz, hizo reserva de constitucionalidad respecto de ambas propuestas argumentando que, al comprometer recursos fiscales, la creación de tal beneficio es de atribución exclusiva del Presidente de la República . Si bien adelantó que el Gobierno pretende que ambas mociones se caigan en su segundo trámite en el Senado, alertó que la controversia podría terminar en el Tribunal Constitucional (TC), retrasando la tramitación de la ley de reajuste hasta enero o febrero. \" Es algo que les advertí a distintas personas , y les solicité (no votar a favor). Pero bueno, la votación es la que fue, pero desde el Ejecutivo haremos siempre todo lo que está a nuestro alcance para cumplir lo que se prometió: que el bono de fin de año (incluido en la norma) se pague en diciembre, y para eso usaremos todos los recursos que la ley y la Constitución nos permite \", profundizó Quiroz.",
+          "url": "https://www.cooperativa.cl/noticias/pais/trabajo/cesantia/camara-aprobo-ife-para-cesantes-y-gobierno-hizo-reserva-de/2026-12-15/000411.html",
+          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261215/imag/foto_0000000220261215000411.jpg",
+          "published_raw": "Tue, 15 Dec 2026 00:04:11 -0300",
+          "published_at": "2026-12-15T00:04:11-0300",
+          "country": "Chile",
+          "region": "Chile",
           "language": "es",
-          "score_institutional": 2,
-          "score_elections": 0,
-          "score_international": 1,
+          "score_institutional": 9,
+          "score_elections": 1,
+          "score_international": 0,
           "score_conflict": 0,
           "score_policy": 0,
-          "score_ideology": 0,
-          "score_actor": 1,
+          "score_ideology": 1,
+          "score_actor": 4,
           "score_noise": 0,
           "score_accident": 0,
-          "political_evidence": 4,
+          "political_evidence": 15,
           "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Relaciones internacionales",
+          "secondary_topic": "Elecciones y opinión pública",
           "decision": "ACCEPT",
-          "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-021"
+          "filter_confidence": "high",
+          "cluster_id": "PML-EVENT-003"
         }
       ]
     },
     {
       "position": 4,
-      "cluster_id": "PML-EVENT-004",
-      "title": "A un año del triunfo de Kast, Gobierno realiza cónclave en Cerro Castillo para ordenar el puzzle",
-      "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/a-un-ano-del-triunfo-de-kast-gobierno-realiza-conclave-en-cerro/2026-12-14/080309.html",
+      "cluster_id": "PML-EVENT-011",
+      "title": "\"Hagan la pega\": Senador Flores arremetió contra Gobierno por retraso en decreto de Ley de Fentanilo",
+      "url": "https://www.cooperativa.cl/noticias/pais/politica/agenda-legislativa/hagan-la-pega-senador-flores-arremetio-contra-gobierno-por-retraso-en/2026-12-14/201907.html",
       "representative_source": "Cooperativa",
       "topic": "Instituciones y gobierno",
-      "event_type": "GENERAL_POLITICAL_EVENT",
+      "event_type": "INSTITUTIONAL_DECISION",
       "geography": {
         "group": "Chile",
         "country": "Chile"
       },
       "relevance": {
-        "score": 59.4,
-        "level": "MEDIA",
-        "editorial_utility": 55.4
+        "score": 62,
+        "level": "MEDIA-ALTA",
+        "editorial_utility": 57
       },
       "selection": {
-        "reason": "PML 59.4; diversidad relajada para completar el brief; aporta diversidad geográfica; nuevo tipo de evento",
+        "reason": "PML 62; diversidad relajada para completar el brief",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -280,20 +311,17 @@
         "source_count": 1,
         "sources": "Cooperativa"
       },
-      "first_seen": "2026-12-14T08:03:09-0300",
-      "last_seen": "2026-12-14T08:03:09-0300",
+      "first_seen": "2026-12-14T20:19:07-0300",
+      "last_seen": "2026-12-14T20:19:07-0300",
       "entities": "congreso",
-      "event_terms": [
-        "eleccion",
-        "hospitales"
-      ],
+      "event_terms": [],
       "analysis": {
-        "summary": "A un año del triunfo de José Antonio Kast en la segunda vuelta presidencial del 14 de diciembre de 2025 , el Gobierno realizará este lunes un comité político ampliado -a partir de las 11:30 horas- y un cónclave oficialista en Cerro Castillo , con el objetivo de ordenar las prioridades y proyectar el segundo año de Administración .",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
+        "summary": "El senador de la Democracia Cristiana (DC) Iván Flores arremetió este lunes contra el Gobierno por dejar vencer el plazo legal para publicar el decreto que permite poner en ejecución la ley que persigue y sanciona el tráfico de fentanilo y otras sustancias altamente dañinas. Según reprochó el parlamentario, el Ejecutivo mantiene detenida la aplicación de una normativa ya promulgada por no haber concluido ese trámite administrativo .",
+        "why_it_matters": "Es relevante porque involucra una decisión institucional que puede modificar reglas, prioridades o el desarrollo de la agenda pública. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
         "watch_next": [
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
-          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
-          null
+          "Las siguientes etapas formales de la decisión y su implementación por las instituciones involucradas.",
+          "Nuevas resoluciones, actos administrativos o pronunciamientos oficiales vinculados al proceso.",
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
         ],
         "status": "ready"
       },
@@ -301,68 +329,71 @@
         {
           "source_id": "cooperativa_politica",
           "source": "Cooperativa",
-          "title": "A un año del triunfo de Kast, Gobierno realiza cónclave en Cerro Castillo para ordenar el puzzle",
-          "description": "A un año del triunfo de José Antonio Kast en la segunda vuelta presidencial del 14 de diciembre de 2025 , el Gobierno realizará este lunes un comité político ampliado -a partir de las 11:30 horas- y un cónclave oficialista en Cerro Castillo , con el objetivo de ordenar las prioridades y proyectar el segundo año de Administración . La cumbre se organizó en medio de la baja aprobación del Mandatario , las tensiones al interior del gabinete y los cuestionamientos por la falta de coordinación política . \"El encuentro en Cerro Castillo a un año de la elección es un buen momento para ver todo lo que se ha avanzado y principalmente para proyectar lo que viene \", afirmó el senador  Arturo Squella , presidente del Partido Republicano. El congresista señaló que \"gran parte de los cambios estructurales en economía, en migración ilegal y en seguridad que se lograron durante este primer año empezarán a ver sus frutos en esta segunda etapa\". \"Para el año dos del Gobierno empieza a tener mayor relevancia la política, teniendo en cuenta que todo lo construido no valdría absolutamente nada si es que en el año 2030 llega nuevamente la izquierda a echar abajo los avances o, peor aún, se le abre paso a un Gobierno populista, y esa amenaza hoy hay que tenerla más presente que nunca\", advirtió Squella. Según las últimas mediciones, la aprobación de Kast alcanza un 22% en Cadem y un 19% en Criterio, mientras que la desaprobación llega al 73% y 72%, respectivamente . En este escenario, los partidos oficialistas plantean la necesidad de fortalecer el peso político del gabinete y mejorar la coordinación con sus aliados en el Congreso. Tensión legislativa por seguridad Otro foco de preocupación es el avance de la agenda de seguridad . El Ejecutivo ha puesto suma urgencia a ocho iniciativas y ha cuestionado las demoras legislativas. En ese contexto, el senador opositor Vlado Mirosevic (Partido Liberal), presidente de la Comisión de Constitución de la Cámara Alta, rechazó nuevamente las acusaciones de entrabar los proyectos y cuestionó las metas fijadas por el Gobierno. \"Esa promesa del Presidente -que la dijo en agosto- respecto de cumplir con estos 30 proyectos aprobados en diciembre es una promesa engañosa o ingenua , porque no es realista. Entonces, ¿se intentó engañar o derechamente no supieron calcular bien cómo se tramita en el Congreso? No hay ninguna posibilidad que esos 30 proyectos salgan aprobados de aquí a fines de diciembre; de hecho, solo hay cinco de los 30 aprobados \", expuso el parlamentario.  \"Yo llevo poco tiempo en esta comisión; por lo tanto, responsabilizarme a mí de que no hayan cumplido con su meta es realmente ridículo, mentiroso. Ya hemos demostrado que la evidencia muestra que tenemos más sesiones en esta comisión que cualquier otra en el Congreso\", enfatizó.  En paralelo, el Ministerio de Salud entregó un balance sobre el aumento de consultas y cirugías en hospitales públicos, proyectando que los recintos llegarán a enero sin deuda de arrastre. Además, el Colegio Médico manifestó su preocupación por los episodios de violencia en centros asistenciales y anunció gestiones con las autoridades para evaluar medidas de seguridad para los funcionarios.",
-          "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/a-un-ano-del-triunfo-de-kast-gobierno-realiza-conclave-en-cerro/2026-12-14/080309.html",
-          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261214/imag/foto_0000001320261214080309.jpg",
-          "published_raw": "Mon, 14 Dec 2026 08:03:09 -0300",
-          "published_at": "2026-12-14T08:03:09-0300",
+          "title": "\"Hagan la pega\": Senador Flores arremetió contra Gobierno por retraso en decreto de Ley de Fentanilo",
+          "description": "El senador de la Democracia Cristiana (DC) Iván Flores arremetió este lunes contra el Gobierno por dejar vencer el plazo legal para publicar el decreto que permite poner en ejecución la ley que persigue y sanciona el tráfico de fentanilo y otras sustancias altamente dañinas. Según reprochó el parlamentario, el Ejecutivo mantiene detenida la aplicación de una normativa ya promulgada por no haber concluido ese trámite administrativo . El cuestionamiento del legislador surge en medio del debate sobre los plazos y las urgencias legislativas que el Gobierno exige al Congreso para sacar adelante su agenda de seguridad . En ese contexto, Flores apuntó a la responsabilidad de La Moneda y del Ministerio de Seguridad Pública en el cumplimiento de sus propios tiempos . \" Dos miligramos de fentanilo matan a un adulto de 70 kilos sano . Y dejaron vencer el plazo, sencillamente, todavía están estudiando el borrador. Entonces, no sigan echándole la culpa a los demás y asuman la propia responsabilidad y hagan la pega , por Dios \", cuestionó el legislador. \" Ese proyecto nos costó harto sacarlo y sacarlo lo sacamos rápido y bien . Y ahora el Gobierno deja vencer el plazo\", puntualizó. Un decreto pendiente desde el 23 de noviembre La ley cuestionada ya se encuentra aprobada y fue publicada en mayo pasado, estableciendo un plazo de seis meses para que el Ministerio de Seguridad Pública dictara el decreto correspondiente . Dicho documento resulta fundamental para que la normativa pueda ser implementada y entre en ejecución efectiva . Sin embargo, el plazo terminó el pasado 23 de noviembre sin que el decreto fuera publicado, lo que en los hechos impide aplicar la ley para perseguir el tráfico de fentanilo . La demora deja abierta la interrogante hacia el ministro de Seguridad Pública, Martín Arrau , respecto de cuándo se concretará la publicación del documento pendiente.",
+          "url": "https://www.cooperativa.cl/noticias/pais/politica/agenda-legislativa/hagan-la-pega-senador-flores-arremetio-contra-gobierno-por-retraso-en/2026-12-14/201907.html",
+          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261214/imag/foto_0000000220261214201907.png",
+          "published_raw": "Mon, 14 Dec 2026 20:19:07 -0300",
+          "published_at": "2026-12-14T20:19:07-0300",
           "country": "Chile",
           "region": "Chile",
           "language": "es",
           "score_institutional": 6,
-          "score_elections": 2,
-          "score_international": 1,
-          "score_conflict": 2,
-          "score_policy": 1,
-          "score_ideology": 3,
-          "score_actor": 3,
+          "score_elections": 0,
+          "score_international": 0,
+          "score_conflict": 1,
+          "score_policy": 0,
+          "score_ideology": 0,
+          "score_actor": 2,
           "score_noise": 0,
           "score_accident": 0,
-          "political_evidence": 18,
+          "political_evidence": 9,
           "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Ideología y competencia política",
+          "secondary_topic": "Conflictos y seguridad",
           "decision": "ACCEPT",
           "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-004"
+          "cluster_id": "PML-EVENT-011"
         }
       ]
     },
     {
       "position": 5,
-      "cluster_id": "PML-EVENT-007",
-      "title": "Timonel RN: Claramente hay desafección en muchas de las personas que votaron por el Presidente",
-      "url": "https://www.cooperativa.cl/noticias/pais/presidente-kast/timonel-rn-claramente-hay-desafeccion-en-muchas-de-las-personas-que/2026-12-14/085809.html",
-      "representative_source": "Cooperativa",
+      "cluster_id": "PML-EVENT-022",
+      "title": "El presidente de Colombia anuncia la ruptura de relaciones con Cuba y Nicaragua",
+      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261215-el-presidente-de-colombia-anuncia-la-ruptura-de-relaciones-con-cuba-y-nicaragua",
+      "representative_source": "France 24",
       "topic": "Instituciones y gobierno",
       "event_type": "GENERAL_POLITICAL_EVENT",
       "geography": {
-        "group": "Chile",
-        "country": "Chile"
+        "group": "América Latina",
+        "country": "Colombia / América Latina"
       },
       "relevance": {
-        "score": 56.5,
+        "score": 58.7,
         "level": "MEDIA",
-        "editorial_utility": 49.5
+        "editorial_utility": 50.7
       },
       "selection": {
-        "reason": "PML 56.5; fallback editorial controlado; diversidad relajada para completar el brief",
-        "tier": "FALLBACK",
-        "strict_eligible": false,
+        "reason": "PML 58.7; diversidad relajada para completar el brief",
+        "tier": "STRICT",
+        "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
       },
       "coverage": {
         "article_count": 1,
         "source_count": 1,
-        "sources": "Cooperativa"
+        "sources": "France 24"
       },
-      "first_seen": "2026-12-14T08:58:09-0300",
-      "last_seen": "2026-12-14T08:58:09-0300",
-      "entities": "chile",
-      "event_terms": "victoria",
+      "first_seen": "2026-12-14T23:22:37-0300",
+      "last_seen": "2026-12-14T23:22:37-0300",
+      "entities": [
+        "colombia",
+        "nicaragua"
+      ],
+      "event_terms": [],
       "analysis": {
-        "summary": "La senadora y timonel de Renovación Nacional (RN), Andrea Balladares , reconoció este lunes, en El Diario de Cooperativa , que existe \"desafección\" entre quienes respaldaron al Presidente José Antonio Kast , al cumplirse un año de su victoria en la segunda vuelta de las elecciones de 2025 . \"Yo creo que hoy día claramente hay desafección en muchas de las personas que votaron por el Presidente José Antonio Kast\", afirmó la dirigenta de Chile Vamos.",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
+        "summary": "Abelardo de la Espriella anunció este lunes 14 de diciembre la ruptura formal de las relaciones diplomáticas con Cuba y Nicaragua y dio un plazo de 24 horas al personal diplomático de ambos países acreditado ante Bogotá para abandonar el país.",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Colombia / América Latina.",
         "watch_next": [
           "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
           "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
@@ -372,32 +403,32 @@
       },
       "articles": [
         {
-          "source_id": "cooperativa_politica",
-          "source": "Cooperativa",
-          "title": "Timonel RN: Claramente hay desafección en muchas de las personas que votaron por el Presidente",
-          "description": "La senadora y timonel de Renovación Nacional (RN), Andrea Balladares , reconoció este lunes, en El Diario de Cooperativa , que existe \"desafección\" entre quienes respaldaron al Presidente José Antonio Kast , al cumplirse un año de su victoria en la segunda vuelta de las elecciones de 2025 . \"Yo creo que hoy día claramente hay desafección en muchas de las personas que votaron por el Presidente José Antonio Kast\", afirmó la dirigenta de Chile Vamos. No obstante, destacó que \"el Presidente es alguien que durante mucho mucho tiempo ha sabido lidiar con encuestas malas y reponerse\". \"Le pasó de candidato y creo que ahí él tiene una fortaleza ; que va a ser capaz de mirar hoy día cuál es el escenario saber escuchar y ver dónde se ponen las prioridades, de aquí en adelante, para efectivamente recuperar esa confianza. Recordar que el Presidente, cuando le tocó ser candidato, pasó por varios puestos en las encuestas y, después de haber estado muy abajo en las encuestas, logró ganar\", señaló Balladares. Según las últimas mediciones, la aprobación de Kast alcanza un 22% en Cadem y un 19% en Criterio, mientras que la desaprobación llega al 73% y 72%, respectivamente. De cara a la reunión oficialista de este lunes en Cerro Castillo , Balladares planteó que desde RN \"le hemos planteado al Presidente -ya hace hace tiempo- mejorar la coordinación política y mejorar las comunicaciones\" del Ejecutivo. \"A la vista está que el Presidente ha ido escuchando eso y, por ejemplo, ya ha nombrado como ministro a Gonzalo Arenas (Segegob). Creo que hay un tema de poder transmitir las cosas buenas que se han hecho y creo que ese es el mismo sentido del Presidente en imprimirles a sus ministros, con fuerza, el poder llegar con una agenda marcada de aquí al 11 de marzo, cuando se cumple un año (de Gobierno) , que creo que es un tiempo prudente para ya estar afiatados, donde cada uno de los ministros conozca sus carteras, donde claramente se vea la tendencia de cambio en cada uno de los distintos sectores\", añadió la senadora.  Asimismo, enfatizó que, \"hoy día más que nunca , la unidad del sector es muy importante  para volver a retomar aquello a lo que el Presidente nos convocó: el Presidente nos convocó a un Gobierno de emergencia y a un Gobierno de unidad nacional \".  \"Mientras mantengamos cifras de desempleo como las tenemos hoy día, todo el esfuerzo debe ser para disminuirlo\" En materia laboral, la presidenta de Renovación Nacional insistió en que el empleo debe convertirse en una prioridad del Gobierno y respaldó la necesidad de \"ser mucho más intensos en las medidas y en la urgencia (para enfrentar la cesantía) , porque de aquí a que las buenas medidas que se han ido tomando generen un efecto faltan algunos meses y las familias no pueden seguir esperando\".  \"Mientras mantengamos cifras de desempleo como las tenemos hoy día, creo que toda nuestra concentración y todo el esfuerzo tiene que ser en cómo se buscan distintas herramientas para ir cada vez disminuyendo de manera significativa ese desempleo que hoy día vive el país \", sostuvo. La parlamentaria recordó que RN ha propuesto ampliar el subsidio al empleo, con un apoyo de un año de duración, además de implementar un Fogape que permita entregar liquidez a las pequeñas y medianas empresas. En esa línea, Balladares subrayó que  \"no hay mejor política social que usted tenga un trabajo estable ; que usted sepa que tiene o su sueldo le alcanza; que tiene ese trabajo; que ese trabajo va a durar y así usted puede proyectar a su familia\".",
-          "url": "https://www.cooperativa.cl/noticias/pais/presidente-kast/timonel-rn-claramente-hay-desafeccion-en-muchas-de-las-personas-que/2026-12-14/085809.html",
-          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261214/imag/foto_0000000220261214085809.jpg",
-          "published_raw": "Mon, 14 Dec 2026 08:58:09 -0300",
-          "published_at": "2026-12-14T08:58:09-0300",
-          "country": "Chile",
-          "region": "Chile",
+          "source_id": "france24_latam",
+          "source": "France 24",
+          "title": "El presidente de Colombia anuncia la ruptura de relaciones con Cuba y Nicaragua",
+          "description": "Abelardo de la Espriella anunció este lunes 14 de diciembre la ruptura formal de las relaciones diplomáticas con Cuba y Nicaragua y dio un plazo de 24 horas al personal diplomático de ambos países acreditado ante Bogotá para abandonar el país.",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261215-el-presidente-de-colombia-anuncia-la-ruptura-de-relaciones-con-cuba-y-nicaragua",
+          "image_url": "https://s.france24.com/media/display/9701be3e-f82e-11f1-ba18-a9ed2c28c102/w:1024/p:16x9/d0fdeb585bf1097b0d3385c94b6582490e269603.jpg",
+          "published_raw": "Tue, 15 Dec 2026 02:22:37 GMT",
+          "published_at": "2026-12-14T23:22:37-0300",
+          "country": "Colombia",
+          "region": "América Latina",
           "language": "es",
-          "score_institutional": 4,
-          "score_elections": 3,
-          "score_international": 0,
+          "score_institutional": 1,
+          "score_elections": 0,
+          "score_international": 1,
           "score_conflict": 0,
-          "score_policy": 2,
+          "score_policy": 0,
           "score_ideology": 0,
-          "score_actor": 5,
+          "score_actor": 1,
           "score_noise": 0,
           "score_accident": 0,
-          "political_evidence": 14,
+          "political_evidence": 3,
           "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Elecciones y opinión pública",
+          "secondary_topic": "Relaciones internacionales",
           "decision": "ACCEPT",
-          "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-007"
+          "filter_confidence": "medium",
+          "cluster_id": "PML-EVENT-022"
         }
       ]
     }
@@ -410,25 +441,25 @@
     "stories": [
       {
         "position": 1,
-        "cluster_id": "PML-EVENT-005",
-        "title": "Voluntad para Chile busca constituirse como partido y acusa \"incoherencia\" de los gobiernos de izquierda",
+        "cluster_id": "PML-EVENT-013",
+        "title": "Tras Caso Firmas: Senador Castro dejó jefatura del comité del Socialismo Democrático",
         "topic": "Instituciones y gobierno",
         "event_type": "GENERAL_POLITICAL_EVENT",
         "representative_source": "Cooperativa",
-        "url": "https://www.cooperativa.cl/noticias/pais/politica/voluntad-para-chile-busca-constituirse-como-partido-y-acusa/2026-12-13/140718.html",
+        "url": "https://www.cooperativa.cl/noticias/pais/politica/senado/tras-caso-firmas-senador-castro-dejo-jefatura-del-comite-del-socialismo/2026-12-14/233205.html",
         "geography": {
           "country": "Chile",
           "region": "Chile"
         },
         "relevance": {
-          "score": 51.9,
-          "level": "BAJA",
+          "score": 53,
+          "level": "MEDIA",
           "components": {
             "political_impact": 52,
-            "freshness": 72,
+            "freshness": 88,
             "source_count": 30,
-            "geographic_scope": 55,
-            "continuity": 40
+            "geographic_scope": 40,
+            "continuity": 34
           }
         },
         "coverage": {
@@ -436,142 +467,70 @@
           "source_count": 1,
           "sources": "Cooperativa"
         },
-        "first_seen": "2026-12-13T14:07:18-0300",
-        "last_seen": "2026-12-13T14:07:18-0300",
+        "first_seen": "2026-12-14T23:32:05-0300",
+        "last_seen": "2026-12-14T23:32:05-0300",
         "articles": [
           {
             "source_id": "cooperativa_politica",
             "source": "Cooperativa",
-            "title": "Voluntad para Chile busca constituirse como partido y acusa \"incoherencia\" de los gobiernos de izquierda",
-            "description": "En medio de la reorganización que la oposición lleva a cabo para hacer frente al Gobierno de José Antonio Kast, irrumpe un movimiento que estima próximamente  constituirse de manera oficial como partido: Voluntad para Chile.  La agrupación, considerada referente de la \"nueva izquierda\" en el país, surge como una alternativa a la competencia del Frente Amplio y el Partido Comunista,  y tiene el respaldo de diversas figuras políticas como el alcalde de Puente Alto, Matías Toledo, la senadora Fabiola Campillai,  la expresidenta de la Convención Constitucional Elisa Loncón y el gobernador de Valparaíso, Rodrigo Mundaca. Mundaca, que también es vicepresidente del colectivo,  sostuvo que el objetivo es atender las exigencias de la ciudadanía y las promesas incumplidas por Administraciones pasadas. \"Creo que, probablemente, la sensación de hastío que tiene la ciudadanía hoy con los partidos y con quienes nos gobernaron con anterioridad es que muchos hablaron de programas, de grandes transformaciones en materia de fondos de pensiones, en  educación, salud y vivienda, pero fueron completamente incoherentes con lo que declararon\",  señaló. \"Esa es la principal desafección que tiene la ciudadanía con la oposición y con los que están en el Gobierno actual\", sostuvo el fundador y referente de Modatima. En esa línea, la autoridad regional lanzó cuestionamientos al rol que han desempeñado las colectividades opositoras, advirtiendo que \" no han podido aprovechar ni conseguir más piso político :  cada vez que el gobierno se ha equivocado , la oposición se ha equivocado dos veces y ha perdido credibilidad \". \"Hoy la oposición es una diáspora de partidos que básicamente se han preocupado de defender su pecunio; sin embargo, han sido incapaces precisamente de tener unidad de criterio y unidad de acción \", señaló Mundaca. Voluntad para Chile estima que el Servel lo proclame formalmente como partido a fines de diciembre o inicios de enero de 2027,  tras haber recolectado más de 150 firmas e iniciado su trámite de constitución legal el 14 de noviembre. Mundaca considera una posible candidatura presidencial en 2029 y competir en la izquierda con grandes nombres como los expresidentes Gabriel Boric y Michelle Bachelet . Respaldo municipal y desafíos programáticos hacia 2028-2029 Además de su proyección nacional, Voluntad para Chile cuenta con respaldo municipal gracias a la participación del alcalde de Puente Alto, Matías Toledo , y del jefe comunal de La Cisterna, Joel Olmos . Aunque Olmos no descarta competir en una elección municipal bajo el alero de la nueva colectividad, sostuvo que aún falta camino por recorrer antes de tomar esa definición . \"Respecto a elecciones, tanto municipales como presidenciales 28-29, sabemos que necesitamos construir un programa y coordinar equipos preparados tanto con experiencia como con la capacidad técnica necesaria para hacerse cargo de este desafío que es institucional , y en eso ya hemos avanzado desde las experiencias políticas en los gobiernos locales y regionales en los que tenemos presencia, en el Senado también\", puntualizó el alcalde. Pese al despliegue territorial, analistas advierten que el movimiento todavía carece de liderazgos consolidados para disputar la presidencia . Máximo Quitral , historiador y doctor en Ciencia Política de la Universidad Tecnológica Metropolitana (UTEM) , planteó que la nueva izquierda \"prometió una serie de cambios importantes, algunas ideas que iban en apoyo de estudiantes, por ejemplo, el tema del CAE, y retrocedieron en esas ideas y en algunos casos no cumplieron lo que se prometió en el gobierno \". Mulet critica polarización creada con Boric y Kast y busca erigir alternativa \"a los polos\" En tanto, el diputado y timonel FRVS, Jaime Mulet, impulsa la creación de fuerzas no polarizadas entre la DC y el Partido Radical. \"Estamos conversando de qué manera Regionalistas Verdes, las personas que se identifican con claridad con el centro político y otros actores se sumen a una alternativa real, que desde la moderación, pero con claridad, sea una alternativa a los polos\", sostuvo. Esto, ya que -según Mulet- se creó una polarización con los gobiernos de Gabriel Boric y José Antonio Kast, con discursos excluyentes que causaron un cuadro de inestabilidad y frenos en la inversión. Las reestructuraciones se dan en medio de una oposición que también ha estado tensionada por el caso Firmas, además de tambalear la estabilidad de las coaliciones legislativas entre el PS y el PPD. Por ejemplo, la alcaldesa de Quinta Normal y secretaria general del PS, Karina Delfino,  argumentó en el programa Estado Nacional de TVN que el senador Juan Luis Castro, que figura como imputado en una investigación de Fiscalía por posible falsificación de firmas, debiese \"dar un paso al costado\" como jefe del comité mixto del Socialismo Democrático (PS-PPD-PL-PR). \"Creo que él debiera dar un paso al costado y, a mi juicio, debió haberlo dado.  Es una materia que hoy está en discusión en el comité y hay una opinión crítica también respecto a su rol. Entonces, considero que tienen que tomar la decisión\" de apartarlo, expresó.",
-            "url": "https://www.cooperativa.cl/noticias/pais/politica/voluntad-para-chile-busca-constituirse-como-partido-y-acusa/2026-12-13/140718.html",
-            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261213/imag/foto_0000000220261213140718.png",
-            "published_raw": "Sun, 13 Dec 2026 14:07:18 -0300",
-            "published_at": "2026-12-13T14:07:18-0300",
+            "title": "Tras Caso Firmas: Senador Castro dejó jefatura del comité del Socialismo Democrático",
+            "description": "En medio de la controversia por el llamado Caso Firmas , el senador socialista Juan Luis Castro decidió dejar , a partir de este lunes, la jefatura del comité del Socialismo Democrático , instancia que reúne a su colectividad, al PPD y al Partido Liberal. Mediante una carta dirigida al vicepresidente de la bancada, Ricardo Celis (PPD), el legislador señaló que su determinación apunta a \" contribuir a la unidad de la oposición y fortalecer nuestro trabajo para exigir al Gobierno respuestas concretas a los problemas que afectan a las familias chilenas\". Castro también aludió al  complejo escenario que enfrenta el país , al subrayar que \" nuestro esfuerzo debe estar puesto en responder a las preocupaciones de la ciudadanía , especialmente en materia de seguridad y economía\". Al cierre, y agradeciendo la confianza depositada en él mientras lideró la bancada, reafirmó su \" plena disposición a seguir contribuyendo, como integrante de este comité , a la construcción de una oposición con propuestas claras, capacidad de alcanzar acuerdos y firmeza en su labor fiscalizadora\". El senador también hizo pública su decisión a través de su cuenta de X esta noche, en una publicación donde asegura que \"mi compromiso con la unidad de la oposición sigue intacto\" . Castro dio un paso al costado después de que la Fiscalía lo imputara - junto con la timonel socialista, Paulina Vodanovic - por el Caso Firmas, que indaga el retiro de permisos constitucionales de los senadores Ximena Órdenes (ind-PPD) y Fidel Espinoza (PS) mientras participaban de la última gira presidencial por Asia. He decidido dejar la jefatura del Comité del Socialismo Democrático. Hoy nuestros esfuerzos deben estar puestos en exigir al Gobierno respuestas concretas frente a la crisis de seguridad y económica que afecta a las familias. Mi compromiso con la unidad de la oposición sigue intacto. — Senador Juan Luis Castro (@DoctorJLCastro) December 15, 2026 Senador Araya: \"El daño reputacional provocado es enorme\" El senador PPD Pedro Araya, que protagonizó una controversia con Castro en torno a la Comisión de Constitución solo semanas antes de que se destapara el escándalo de las firmas, opinó que su par socialista \"debió haber dado un paso al costado hace bastante tiempo\" . \"Probablemente, si lo hubiese hecho cuando conocimos estos antecedentes, nos habríamos ahorrado buena parte del desgaste político de estas últimas semanas. El daño reputacional que ha provocado el Caso Firmas es enorme \", fustigó. Araya relevó que \"en el Senado, buena parte de los acuerdos se construyen sobre la base de la palabra empeñada, y después de lo que ocurrió, comprenderán que para muchos de nosotros, resulta muy difícil seguir entregando a Juan Luis Castro la responsabilidad de negociar y asumir compromisos en nuestro nombre\". Por otro lado, insistió en que \" hay una conversación que sigue pendiente entre el PS y el PPD respecto de cómo vamos a seguir trabajando juntos . Al menos por mi parte, creo que sería bastante ingenuo pensar que con la salida de Castro, se van a recomponer automáticamente las confianzas que se quebraron\". Uno de los nombres que se perfila para suceder a Castro en el cargo es el senador socialista Gastón Saavedra.",
+            "url": "https://www.cooperativa.cl/noticias/pais/politica/senado/tras-caso-firmas-senador-castro-dejo-jefatura-del-comite-del-socialismo/2026-12-14/233205.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261214/imag/foto_0000000220261214233205.jpg",
+            "published_raw": "Mon, 14 Dec 2026 23:32:05 -0300",
+            "published_at": "2026-12-14T23:32:05-0300",
             "country": "Chile",
             "region": "Chile",
             "language": "es",
-            "score_institutional": 4,
-            "score_elections": 1,
+            "score_institutional": 2,
+            "score_elections": 0,
             "score_international": 0,
-            "score_conflict": 0,
-            "score_policy": 4,
+            "score_conflict": 1,
+            "score_policy": 0,
             "score_ideology": 2,
-            "score_actor": 6,
-            "score_noise": 1,
+            "score_actor": 3,
+            "score_noise": 0,
             "score_accident": 0,
-            "political_evidence": 16,
+            "political_evidence": 8,
             "primary_topic": "Instituciones y gobierno",
-            "secondary_topic": "Economía y políticas públicas",
+            "secondary_topic": "Ideología y competencia política",
             "decision": "ACCEPT",
             "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-005"
+            "cluster_id": "PML-EVENT-013"
           }
         ],
         "article_count": 1,
         "unique_sources": 1,
         "political_science_fit": {
-          "bonus": 19,
+          "bonus": 21,
           "labels": [
             "Estado e instituciones",
-            "Elecciones y opinión pública"
+            "Congreso y proceso legislativo"
           ],
-          "chile_utility": 70.9
+          "chile_utility": 74
         },
         "repeated_in_general_top5": false
       },
       {
         "position": 2,
-        "cluster_id": "PML-EVENT-010",
-        "title": "Analista: Chile Vamos quiere que el Gobierno entienda que no está controlando crisis del desempleo",
-        "topic": "Instituciones y gobierno",
-        "event_type": "INSTITUTIONAL_CRISIS",
-        "representative_source": "Cooperativa",
-        "url": "https://www.cooperativa.cl/noticias/pais/politica/chile-vamos/analista-chile-vamos-quiere-que-el-gobierno-entienda-que-no-esta/2026-12-12/094820.html",
-        "geography": {
-          "country": "Chile",
-          "region": "Chile"
-        },
-        "relevance": {
-          "score": 47.6,
-          "level": "BAJA",
-          "components": {
-            "political_impact": 75,
-            "freshness": 25,
-            "source_count": 30,
-            "geographic_scope": 55,
-            "continuity": 46
-          }
-        },
-        "coverage": {
-          "article_count": 1,
-          "source_count": 1,
-          "sources": "Cooperativa"
-        },
-        "first_seen": "2026-12-12T09:48:20-0300",
-        "last_seen": "2026-12-12T09:48:20-0300",
-        "articles": [
-          {
-            "source_id": "cooperativa_politica",
-            "source": "Cooperativa",
-            "title": "Analista: Chile Vamos quiere que el Gobierno entienda que no está controlando crisis del desempleo",
-            "description": "Alejandro Olivares, director del posgrado de la Facultad de Gobierno de la Universidad de Chile, abordó en Cooperativa l a presión que ha surgido desde Chile Vamos hacia el Ministerio de Hacienda para impulsar un plan proempleo distinto y de carácter urgente frente al alza de la desocupación . En conversación con El Diario de Cooperativa , el analista político explicó que la coalición que reúne a RN, la UDI y Evópoli \"está pidiendo un poco más de acción política y mejora en la comunicación\" por parte del Ejecutivo. [Lea también]   UDI presiona al Gobierno para adoptar medidas \"radicales\" contra el desempleo El profesor explicó que la Administración del Presidente Kast \"hasta ahora ha apostado políticamente por favorecer a las grandes empresas, hacer disminuciones de impuestos y otros elementos que, en teoría, debiesen generar mayor inversión y empleo, pero eso no está ocurriendo\". \"Entonces, el llamado de Chile Vamos es que el Gobierno tome acciones para demostrar cómo las diferentes políticas públicas que ha impulsado hasta ahora van a tener pronto un impacto, y al mismo tiempo que entienda de que está en una crisis que no está controlando de desempleo y que es necesario que tome medidas que sean mucho más eficientes y de corto plazo : subsidios y demás que funcionan ahora\", aseveró. Para el experto, otra diferencia importante se debe a que \"quienes están en el Ejecutivo no creen en el Estado como motor de la economía  en estos contextos de crisis . Pero Chile Vamos entiende que cuando hay situaciones como la que estamos viviendo hoy día, el Estado tiene que jugar un rol fundamental en la promoción y generación de empleo\". El rol de Bachelet y Boric para construir un relato a largo plazo en la oposición Al analizar el cónclave realizado con la presencia de los expresidentes Bachelet y Boric -en medio de tensiones internas por el denominado \"caso firmas \"-, Olivares recalcó que \"ser oposición siempre es difícil\" debido a que no existe \"un elemento aglutinador, el que se debe construir con un relato de un pasado o de un futuro mejor, y en eso está hoy día la oposición\". [Lea también]   Boric en encuentro progresista: \"Nuestro principal deber es ofrecer una alternativa\" \"Por eso es que la expresidenta Bachelet está jugando un rol muy importante, el expresidente Boric se ha acercado a ella, y ha habido reuniones de alcaldes, cónclaves y demás para tratar de ordenar, construir un relato a futuro para cinco o diez años. Eso es muy importante hacerlo porque es la única forma de generar cohesión y de ser oposición\" , resaltó el académico. El profesor sostuvo que \"cuando la oposición comienza a mirar solo el corto plazo se pierde el elemento de cohesión futuro y eso significa que comienza a dividirse , a actuar mal, y a hacer cualquier cosa como lo que vimos del caso firmas o algunas otras divisiones . Por eso es fundamental el rol de los grandes liderazgos: la presidenta Bachelet y el presidente Boric\".",
-            "url": "https://www.cooperativa.cl/noticias/pais/politica/chile-vamos/analista-chile-vamos-quiere-que-el-gobierno-entienda-que-no-esta/2026-12-12/094820.html",
-            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261212/imag/foto_0000000220261212094820.jpeg",
-            "published_raw": "Sat, 12 Dec 2026 09:48:20 -0300",
-            "published_at": "2026-12-12T09:48:20-0300",
-            "country": "Chile",
-            "region": "Chile",
-            "language": "es",
-            "score_institutional": 5,
-            "score_elections": 0,
-            "score_international": 0,
-            "score_conflict": 0,
-            "score_policy": 3,
-            "score_ideology": 0,
-            "score_actor": 3,
-            "score_noise": 0,
-            "score_accident": 0,
-            "political_evidence": 11,
-            "primary_topic": "Instituciones y gobierno",
-            "secondary_topic": "Economía y políticas públicas",
-            "decision": "ACCEPT",
-            "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-010"
-          }
-        ],
-        "article_count": 1,
-        "unique_sources": 1,
-        "political_science_fit": {
-          "bonus": 18,
-          "labels": [
-            "Estado e instituciones",
-            "Economía y políticas públicas"
-          ],
-          "chile_utility": 65.6
-        },
-        "repeated_in_general_top5": false
-      },
-      {
-        "position": 3,
-        "cluster_id": "PML-EVENT-009",
-        "title": "Criteria: Aprobación de Kast cayó a 19% y desaprobación se elevó al 72%",
+        "cluster_id": "PML-EVENT-015",
+        "title": "\"Una grave amenaza\": Comisión del Senado aborda descargas de Los Bronces al Mapocho",
         "topic": "Instituciones y gobierno",
         "event_type": "GENERAL_POLITICAL_EVENT",
         "representative_source": "Cooperativa",
-        "url": "https://www.cooperativa.cl/noticias/pais/politica/encuestas/criteria-aprobacion-de-kast-cayo-a-19-y-desaprobacion-se-elevo-al-72/2026-12-13/162523.html",
+        "url": "https://www.cooperativa.cl/noticias/pais/servicios-basicos/agua/una-grave-amenaza-comision-del-senado-aborda-descargas-de-los-bronces/2026-12-14/152145.html",
         "geography": {
           "country": "Chile",
           "region": "Chile"
         },
         "relevance": {
-          "score": 52.8,
-          "level": "MEDIA",
+          "score": 51.7,
+          "level": "BAJA",
           "components": {
-            "political_impact": 51,
+            "political_impact": 55,
             "freshness": 80,
             "source_count": 30,
-            "geographic_scope": 55,
+            "geographic_scope": 40,
             "continuity": 32
           }
         },
@@ -580,44 +539,119 @@
           "source_count": 1,
           "sources": "Cooperativa"
         },
-        "first_seen": "2026-12-13T16:25:23-0300",
-        "last_seen": "2026-12-13T16:25:23-0300",
+        "first_seen": "2026-12-14T15:21:45-0300",
+        "last_seen": "2026-12-14T15:21:45-0300",
         "articles": [
           {
             "source_id": "cooperativa_politica",
             "source": "Cooperativa",
-            "title": "Criteria: Aprobación de Kast cayó a 19% y desaprobación se elevó al 72%",
-            "description": "La aprobación del Presidente José Antonio Kast cayó al 19% en la última encuesta Criteria , publicada este domingo , anotando cuatro puntos porcentuales (pp) menos respecto a la medición anterior . El sondeo también reveló que la desaprobación del Mandatario aumentó en dos puntos y se elevó al 72%, mientras que un 9% declaró no saber. Evaluación de figuras políticas La encuesta también midió el favoritismo de las personas para elegir al próximo Presidente de Chile, siendo Johannes Kaiser (17%) y Franco Parisi (13%) seguidos de Gabriel Boric, Evelyn Matthei y Michelle Bachelet (12% cada uno), Jeannette Jara (5%), Iván Poduje (4%) y Tomás Vodanovic (2%) quienes concentran las mayores menciones. [Lea también]  Black &amp; White: Aprobación del Gobierno cayó a mínimo histórico del 12% Respecto a la imagen de las figuras políticas, el exministro Iván Poduje (65%), el alcalde Tomás Vodanovic (63%), la exalcaldesa Evelyn Matthei (60%) y la expresidenta Michelle Bachelet (56%) encabezan la evaluación positiva. Les siguen la excandidata presidencial Jeannette Jara (46%) , el otrora Mandatario Gabriel Boric (45%) , el diputado Johannes Kaiser (43%) y el líder del PDG Franco Parisi (40%), cuya imagen negativa supera a la positiva.  Salida de Poduje y cambio de Gabinete La última encuesta Criteria también preguntó por el reciente cambio de Gabinete del Gobierno : un 83% señaló haber escuchado o leído sobre la decisión del Mandatario de solicitar la renuncia al ministro de Vivienda, Iván Poduje . En esa línea, un 65% se mostró contrario a la decisión, el 26% la respaldó y el 9% respondió no tener claro . Por otro lado , el 49% de los encuestados calificaron como muy buena o buena la gestión de Poduje en el Minvu , un 22% como ni buena ni mala, y el 17% como muy mala o mala.",
-            "url": "https://www.cooperativa.cl/noticias/pais/politica/encuestas/criteria-aprobacion-de-kast-cayo-a-19-y-desaprobacion-se-elevo-al-72/2026-12-13/162523.html",
-            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261213/imag/foto_0000000420261213162523.jpg",
-            "published_raw": "Sun, 13 Dec 2026 16:25:23 -0300",
-            "published_at": "2026-12-13T16:25:23-0300",
+            "title": "\"Una grave amenaza\": Comisión del Senado aborda descargas de Los Bronces al Mapocho",
+            "description": "La Comisión de Medio Ambiente del Senado desarrolló este lunes la sesión para abordar las descargas químicas que la mina Los Bronces efectuó hacia el estero San Francisco, afluente del río Mapocho, lo que obligó a paralizar parcialmente el funcionamiento de seis de ocho plantas de Aguas Andinas para el suministro potable de Vitacura, Las Condes y Lo Barnechea.  \" Hay una grave amenaza a la calidad de las aguas , no solo por parte del tratamiento que se tiene que hacer para el agua potable, sino también lo que ocurre aguas abajo del río Mapocho. Esta es una situación grave en que hay que tomar todas las medidas posibles y aplicar el principio de prevención para evitar desastres o enfermedades a la población de la Región Metropolitana\", dijo el senador socialista Alfonso de Urresti . La sesión tuvo lugar en la sede del Congreso en Santiago, con presencia de la Delegación presidencial, organizaciones civiles, la ministra del Medio Ambiente, Francisca Toledo, y representantes de Anglo American . Por lo pronto, la minera ya emitió un comunicado respecto de los antecedentes aportados durante la instancia por el gerente general de Los Bronces, Felipe Rau , quien aseguró que desde el primer momento, la compañía ha trabajado de manera ininterrumpida en la contención de la emergencia y la estabilización de los sistemas. Ver esta publicación en Instagram Una publicación compartida por Anglo American Chile (@angloamericancl) En ese sentido, el ejecutivo aseveró que \"hemos privilegiado la contención de la emergencia por sobre la producción de cobre\" , y que la prioridad operacional es evitar descargas hacia cauces naturales, detectar tempranamente cualquier desviación y responder con medidas de contención y aviso oportuno. \"Estamos maximizando los recursos, la dedicación, el foco y los equipos técnicos necesarios para resolver este problema en los próximos días \", cerró Rau. SMA mantiene monitoreo \"minuto a minuto\" La comisión sesionó en paralelo a la investigación penal que la Fiscalía Oriente lleva a cabo, y los procedimientos que cursa la Superintendencia de Medio Ambiente (SMA) para determinar eventuales incumplimientos de   la empresa. Además, los municipios de Vitacura, Las Condes y Lo Barnechea también evalúan acciones legales conjuntas. El superintendente Emanuel Ibarra  reiteró que \"no hay ningún riesgo para la calidad de las aguas que están tomando las personas el día de hoy\" , y que desde el ente regulador, \"estamos monitoreando minuto a minuto la contingencia con un equipo exclusivo\". Además, \"como ya avisamos, derivamos los antecedentes al Ministerio Público, y vamos a cerrar la investigación dentro de los próximos días \", precisando que al inicio de la próxima semana \"vamos a tener una decisión, y la vamos a comunicar oportunamente\". Junto con las comunas afectadas, también evalúa recurrir a la Justicia por el actuar de Anglo American el delegado metropolitano, Germán Codina : \"Para nosotros, es tremendamente grave. La insistencia es a que la empresa deje de contaminar el río , y entregue el agua en perfectas condiciones, para que las seis plantas de Aguas Andinas (suspendidas) puedan volver a operar\". De hecho, \" consideramos que la información que ha entregado la empresa no ha sido oportuna, y que tampoco ha sido suficiente . No vamos a transar la salud ni la vida de las personas, y no nos interesa si adelante tenemos una empresa grande o pequeña: vamos a hacer valer la ley, el cuidado de la salud y la vida de las personas\", remató la autoridad regional. Aguas Andinas garantiza suministro hasta fin de mes Según la proyección de Aguas Andinas, de aquí al 31 de diciembre no habrá dificultad alguna para el abastecimiento de las comunas afectadas, mas su personal irá chequeando si se pueden retomar las operaciones cada cinco días . \" Tenemos una holgura que nos ha permitido sostener la condición de calidad , en términos de la continuidad del servicio. No hay ningún hogar de estas comunas que haya visto alterada esa continuidad\", subrayó el gerente general de la sanitaria, José Sáez, a pesar de que \" el río está mostrando comportamientos erráticos , que dan cuenta de que distintas variables -entre otras, el manganeso- están muy por sobre los valores que podemos tratar\". \"Si eso es con ocasión de lo que ocurre en la mina, es una probabilidad bastante alta. Lo concreto es que el río no está en condiciones de poder ser utilizado , a lo menos por nosotros, para extraer los volúmenes de agua a los que estamos acostumbrados\", puntualizó el ejecutivo. En definitiva, una vez que el río muestre un 0,6% miligramos con litro de manganeso , se esperará un periodo de tiempo para que el dato se estabilice, y recién entonces se pondrá en marcha la producción de agua potable que, en primera instancia, se devolverá al río por al menos 48 horas, para asegurar que se pueda mantener la operación. Si ello se da de buena manera, el agua potable volverá a la red directamente desde ese cauce. Distintas instituciones del Estado trabajan en acciones contra Anglo American por la contaminación del Río Mapocho. (Foto: ATON) Por su parte, la alcaldesa de Vitacura, Camila Merino , admitió que \" seguimos preocupados, porque el río todavía tiene niveles que están fuera de norma , sigue contaminado, y todavía no tenemos una fecha cierta en que estas descargas van a ser cero, y que se garantice que realmente el río volverá a sus niveles normales\". \"Hay un superávit de oferta de cerca del 30% que permite enfrentar aumentos de demanda, y asegura el mantener los suministros de agua potable en estas tres comunas, y eso nos tranquiliza. Pero claramente, hay que resolver este problema \", emplazó la jefa comunal. ¿Qué efectos tendría el consumir esta agua? Consultado sobre los efectos de un eventual consumo humano del agua contaminada, el infectólogo Ignacio Silva , de la Universidad de Santiago, advirtió que el líquido \" puede generar intoxicación en las personas , y también podría afectar a quienes consumen los cultivos que se riegan con esta agua. Y si se genera un consumo prolongado o persistente, (puede derivar en) enfermedades crónicas, o incluso cáncer \". A su vez, el experto relevó que \" al ponerse en riesgo la disponibilidad de agua potable, se genera que empiece a acumularse, muchas veces en condiciones no seguras ; eso puede conducir a la proliferación de algunos microorganismos, como bacterias, virus o parásitos\" en los contenedores utilizados con ese fin.",
+            "url": "https://www.cooperativa.cl/noticias/pais/servicios-basicos/agua/una-grave-amenaza-comision-del-senado-aborda-descargas-de-los-bronces/2026-12-14/152145.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261214/imag/foto_0000000220261214152145.jpg",
+            "published_raw": "Mon, 14 Dec 2026 15:21:45 -0300",
+            "published_at": "2026-12-14T15:21:45-0300",
             "country": "Chile",
             "region": "Chile",
             "language": "es",
-            "score_institutional": 5,
-            "score_elections": 2,
+            "score_institutional": 4,
+            "score_elections": 0,
             "score_international": 0,
             "score_conflict": 0,
             "score_policy": 1,
-            "score_ideology": 0,
-            "score_actor": 4,
+            "score_ideology": 1,
+            "score_actor": 1,
             "score_noise": 0,
             "score_accident": 0,
-            "political_evidence": 12,
+            "political_evidence": 7,
             "primary_topic": "Instituciones y gobierno",
-            "secondary_topic": "Elecciones y opinión pública",
+            "secondary_topic": "Economía y políticas públicas",
             "decision": "ACCEPT",
             "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-009"
+            "cluster_id": "PML-EVENT-015"
           }
         ],
         "article_count": 1,
         "unique_sources": 1,
         "political_science_fit": {
-          "bonus": 9,
-          "labels": "Estado e instituciones",
-          "chile_utility": 61.8
+          "bonus": 21,
+          "labels": [
+            "Estado e instituciones",
+            "Congreso y proceso legislativo"
+          ],
+          "chile_utility": 72.7
+        },
+        "repeated_in_general_top5": false
+      },
+      {
+        "position": 3,
+        "cluster_id": "PML-EVENT-001",
+        "title": "Pese a \"infame embestida del Gobierno\", Mirosevic mantendrá cronograma de la Comisión de Constitución",
+        "topic": "Instituciones y gobierno",
+        "event_type": "GENERAL_POLITICAL_EVENT",
+        "representative_source": "Cooperativa",
+        "url": "https://www.cooperativa.cl/noticias/pais/politica/senado/pese-a-infame-embestida-del-gobierno-mirosevic-mantendra-cronograma/2026-12-14/140501.html",
+        "geography": {
+          "country": "Chile",
+          "region": "Chile"
+        },
+        "relevance": {
+          "score": 51.5,
+          "level": "BAJA",
+          "components": {
+            "political_impact": 61,
+            "freshness": 72,
+            "source_count": 30,
+            "geographic_scope": 40,
+            "continuity": 32
+          }
+        },
+        "coverage": {
+          "article_count": 1,
+          "source_count": 1,
+          "sources": "Cooperativa"
+        },
+        "first_seen": "2026-12-14T14:05:01-0300",
+        "last_seen": "2026-12-14T14:05:01-0300",
+        "articles": [
+          {
+            "source_id": "cooperativa_politica",
+            "source": "Cooperativa",
+            "title": "Pese a \"infame embestida del Gobierno\", Mirosevic mantendrá cronograma de la Comisión de Constitución",
+            "description": "El senador liberal y presidente de la Comisión de Constitución, Vlado Mirosevic, cargó contra la \"infame\" presión del Gobierno para que acelere la tramitación de la agenda de seguridad en la instancia y, de modo desafiante, anunció que para la semana de Navidad mantendrá en tabla el proyecto que amplía el plazo de retención migrante. La mentada iniciativa busca extender el período por el que extranjeros irregulares permanezcan detenidos por las autoridades policiales para facilitar su posterior expulsión administrativa. Sin embargo, fue rechazada por la Cámara Baja y el Ejecutivo, insistentemente, busca reactivar su tramitación en el Senado. \"Después de la embestida del Gobierno -bastante infame, hay que decirla-, quiero contarles que esta semana (el cronograma de tramitación) va a mantenerse sin alteraciones, porque era lo que habíamos comprometido como comisión respecto a los proyectos a votar y los días a sesionar\", dijo Mirosevic. \"La próxima semana (la del lunes 21) yo tenía calendarizado poder entrar en el debate sobre insistencia migratoria y así va a ser, y no descarto que sea necesario venir a sesionar el (miércoles) 23, (antes de) Navidad\",  anticipó el senador opositor. El proyecto forma parte de otras iniciativas de seguridad que la Administración Kast también ingresó con distintos niveles de urgencia. De hecho, esta semana, la Comisión de Constitución realizará tres sesiones para discutirlas. Esta jornada, por ejemplo, se debatirá la propuesta de tipificar como delito el reclutamiento de menores para cometer ilícitos, que tiene suma urgencia .   Para este martes, en tanto, se fijó el proyecto que deroga la ley que permite la rebaja de condenas,  que está bajo discusión inmediata. Por último, para este miércoles, se tramitarán dos propuestas: el eximir a Carabineros de la obligación de realizar notificaciones judiciales (urgencia simple) y la reforma a las FF.AA para que realicen controles de identidad en zonas bajo estado de excepción (discusión inmediata). [Lea también]  Vlado Mirosevic: El Gobierno ataca a la oposición para no hacerse responsable de sus malos resultados \"No voy a aceptar que el Gobierno cuestione mi compromiso histórico con la seguridad\" En su intervención, Mirosevic también dijo que \" no voy a aceptar que el Gobierno cuestione mi compromiso histórico con la seguridad \", recordando que \"esta semana seguimos sesionando de manera extraordinaria cuatro veces por semana, cuando una comisión normal sesiona una\". Asimismo, reiteró qu e convocará \"de manera extraordinaria, incluso el día 24, el día de Navidad\" . \" Voy a citar al ministro (Claudio) Alvarado y al ministro (Martín) Arrau para que vengan al Congreso a discutir respecto de la insistencia de la ley migratoria . Ese día es necesario que los ministros esta vez sí estén presentes en el Congreso\", puntualizó. Longton cree que no es mucho el trabajo que se requiere, pero secretario niega mero trámite\" El senador RN e integrante de la comisión Andrés Longton,  en tanto, considera que no es mucho el trabajo que la instancia debe hacer para obedecer a la insistencia del Gobierno, e incluso recomendó a Mirosevic \"anteponer siempre (el debate de proyectos bajo) la discusión inmediata\". \"(Se debería priorizar) antes que (las propuestas bajo) las sumas urgencias o la simple urgencia, porque eso te permite sacarlas probablemente antes de los seis días que tiene la discusión inmediata. En el caso del proyecto de migración, no se necesita un informe; por lo tanto, no va a tener discusión en el fondo, porque es una insistencia del Presidente\", aseguró. \"El informe, que me imagino yo tiene que ver con el quórum que se pidió por parte de la mesa, debe estar ya a disposición de ella\", indicó Longton. No obstante, el secretario de la Comisión de Constitución, Rodrigo Pineda, discrepó que reactivar el proyecto de retención migrante se trate de un \"mero trámite\": \"La cuestión tiene que ser resuelta por los integrantes de la comisión, y ahí tiene que haber una votación, por ejemplo, de unanimidad o de mayoría\", sostuvo. \"Supongamos que se acepta la tesis de que el quórum en la insistencia sigue el criterio de los cuatro séptimos, ya que se trata de una reforma constitucional. Junto con informar eso, la Sala tendría que votarlo en general. Todas esas cuestiones no las puede hacer la Secretaría. Y, obviamente, si quieren escuchar a constitucionalistas -porque puede haber discrepancia-, no es una cuestión de mero trámite\",  explicó el abogado. Por mientras, la arremetida oficialista contra Mirosevic -iniciada insólitamente por el propio Presidente Kast-   ha escalado luego que diputados del sector pidieran a los senadores llevar al liberal a la Comisión de Ética por, según acusaron, no respetar las múltiples urgencias que ha puesto el Ejecutivo. Reparos del oficialismo a las prioridades de la comisión Pese al ritmo de sesiones expuesto por Mirosevic, desde el oficialismo insistieron en sus cuestionamientos respecto de la conducción de la instancia y la postergación de iniciativas que ya cuentan con urgencia , particularmente la retención prolongada de migrantes. \"Es cierto, como él ha dicho, que efectivamente tenemos más sesiones que el resto de las comisiones, y es cierto también que gran parte de sus contenidos son de seguridad, pero no son los que ha priorizado el Gobierno \", afirmó el senador republicano Arturo Squella . Según explicó el legislador, el Ejecutivo \"ha sido lo suficientemente claro en la importancia que tiene de avanzar en la insistencia de la reforma constitucional que amplía el plazo de retención , de avanzar en la reforma constitucional para abrir paso a la legislación en materia de crimen organizado y en la derogación de la ley que permite las rebajas de condena\" . Cabe precisar que, respecto de la reforma constitucional para abrir paso a la legislación contra el crimen organizado mencionada por Squella -consensuada entre parlamentarios para reemplazar una propuesta gubernamental que no prosperó-, el Ejecutivo aún no le ha puesto urgencia . En la misma línea crítica hacia el senador liberal, el vocero de Gobierno, Gonzalo Arenas , remarcó que le han \"puesto urgencia a todos los proyectos que son urgentes de aprobarse de la agenda de seguridad , y sesionar mucho no significa avanzar\". \"Lo que esperamos es que ojalá se avance en esa agenda de seguridad que para nosotros es fundamental\", enfatizó.",
+            "url": "https://www.cooperativa.cl/noticias/pais/politica/senado/pese-a-infame-embestida-del-gobierno-mirosevic-mantendra-cronograma/2026-12-14/140501.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261214/imag/foto_0000000220261214140501.png",
+            "published_raw": "Mon, 14 Dec 2026 14:05:01 -0300",
+            "published_at": "2026-12-14T14:05:01-0300",
+            "country": "Chile",
+            "region": "Chile",
+            "language": "es",
+            "score_institutional": 10,
+            "score_elections": 1,
+            "score_international": 0,
+            "score_conflict": 3,
+            "score_policy": 0,
+            "score_ideology": 1,
+            "score_actor": 6,
+            "score_noise": 0,
+            "score_accident": 0,
+            "political_evidence": 21,
+            "primary_topic": "Instituciones y gobierno",
+            "secondary_topic": "Conflictos y seguridad",
+            "decision": "ACCEPT",
+            "filter_confidence": "high",
+            "cluster_id": "PML-EVENT-001"
+          }
+        ],
+        "article_count": 1,
+        "unique_sources": 1,
+        "political_science_fit": {
+          "bonus": 21,
+          "labels": [
+            "Estado e instituciones",
+            "Congreso y proceso legislativo"
+          ],
+          "chile_utility": 72.5
         },
         "repeated_in_general_top5": false
       }
@@ -626,42 +660,32 @@
   "topics": [
     {
       "topic": "Instituciones y gobierno",
-      "event_count": 22,
-      "maximum_relevance": 70.2,
-      "leading_story": "El nuevo Gobierno de Israel aprueba la comisión de investigación que impidió Netanyahu sobre el ataque de Hamás"
-    },
-    {
-      "topic": "Relaciones internacionales",
-      "event_count": 3,
-      "maximum_relevance": 64.2,
-      "leading_story": "Bruselas pospone la votación sobre la prórroga de sanciones contra líderes venezolanos a petición de España"
-    },
-    {
-      "topic": "Economía y políticas públicas",
-      "event_count": 2,
-      "maximum_relevance": 55.8,
-      "leading_story": "La inflación golpea a los más pobres de Perú con lo peor de El Niño aún por llegar"
+      "event_count": 20,
+      "maximum_relevance": 65,
+      "leading_story": "Delcy Rodríguez anuncia el indulto de más de 1.000 “personas vinculadas al conflicto político” en Venezuela"
     },
     {
       "topic": "Conflictos y seguridad",
-      "event_count": 2,
-      "maximum_relevance": 41.8,
-      "leading_story": "A 20 años de la 'guerra contra el narco' en México, las estrategias cambian pero la violencia persiste"
+      "event_count": 3,
+      "maximum_relevance": 63,
+      "leading_story": "Ucrania y Rusia llevan a cabo el mayor intercambio de prisioneros de la guerra: 3.400 soldados"
     },
     {
-      "topic": "Elecciones y opinión pública",
+      "topic": "Ideología y competencia política",
       "event_count": 1,
-      "maximum_relevance": 34.4,
-      "leading_story": "Tensiones políticas marcan el primer acto público de María Corina Machado y Edmundo González"
+      "maximum_relevance": 51.8,
+      "leading_story": "Vox lo cambia todo en el traspaso de poderes"
+    },
+    {
+      "topic": "Relaciones internacionales",
+      "event_count": 1,
+      "maximum_relevance": 39,
+      "leading_story": "La ONU pide a Ecuador restituir los derechos políticos de Rafael Correa y revisar su condena"
     }
   ],
   "changes_since_yesterday": {
-    "status": "available",
-    "data": {
-      "entered_top5": ["PML-EVENT-025", "PML-EVENT-021", "PML-EVENT-004", "PML-EVENT-007"],
-      "exited_top5": ["PML-EVENT-006", "PML-EVENT-003", "PML-EVENT-008", "PML-EVENT-009"],
-      "retained_top5": "PML-EVENT-017"
-    }
+    "status": "not_available",
+    "data": []
   },
   "sources": {
     "representative_sources": ["EL PAÍS", "Cooperativa", "France 24"],
