@@ -4,35 +4,184 @@
     "version": "0.2.4",
     "status": "validated",
     "date": "2026-12-16",
-    "data_latest_timestamp": "2026-12-16T13:35:30-0300",
-    "data_age_hours": 0.3,
-    "generated_at": "2026-12-16T13:53:11-0300",
+    "data_latest_timestamp": "2026-12-16T19:11:05-0300",
+    "data_age_hours": 1.7,
+    "generated_at": "2026-12-16T20:52:39-0300",
     "timezone": "America/Santiago",
     "relevance_model": "PML Relevance Score v0.3.1",
     "selector_model": "PML Top Stories Selector v0.1",
     "chile_selector_model": "PML Chile Political Science Selector v0.1",
     "top_diversity_fallback": false,
-    "editorial_topic_diversity_met": true
+    "editorial_topic_diversity_met": false
   },
   "summary": {
     "headline": "Panorama Político Diario",
-    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 27 eventos políticos rankeados. El principal evento se concentra en Estados Unidos y pertenece al eje de Instituciones y gobierno.",
-    "diversity": "La selección cubre 3 temas, 3 áreas geográficas y 3 tipos de evento político.",
+    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 29 eventos políticos rankeados. El principal evento se concentra en Chile y pertenece al eje de Instituciones y gobierno.",
+    "diversity": "La selección cubre 2 temas, 2 áreas geográficas y 2 tipos de evento político.",
     "why_it_matters": null
   },
   "metrics": {
     "key_stories": 5,
-    "ranked_events": 27,
-    "topics": 3,
-    "geographies": 3,
+    "ranked_events": 29,
+    "topics": 2,
+    "geographies": 2,
     "representative_sources": 2,
-    "average_top5_relevance": 57.5,
-    "maximum_relevance": 63.4
+    "average_top5_relevance": 64.1,
+    "maximum_relevance": 68.6
   },
   "top_stories": [
     {
       "position": 1,
-      "cluster_id": "PML-EVENT-021",
+      "cluster_id": "PML-EVENT-012",
+      "title": "El Congreso argentino aprueba la reforma electoral de Milei: primarias suspendidas y campañas con dinero privado",
+      "url": "https://elpais.com/argentina/2026-12-16/el-congreso-argentino-aprueba-la-reforma-electoral-de-milei-no-mas-primarias-y-campanas-con-dinero-privado.html",
+      "representative_source": "EL PAÍS",
+      "topic": "Instituciones y gobierno",
+      "event_type": "INSTITUTIONAL_DECISION",
+      "geography": {
+        "group": "Chile",
+        "country": "Argentina / América Latina"
+      },
+      "relevance": {
+        "score": 68.6,
+        "level": "MEDIA-ALTA",
+        "editorial_utility": 68.6
+      },
+      "selection": {
+        "reason": "PML 68.6",
+        "tier": "STRICT",
+        "strict_eligible": true,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "EL PAÍS"
+      },
+      "first_seen": "2026-12-16T19:11:05-0300",
+      "last_seen": "2026-12-16T19:11:05-0300",
+      "entities": [
+        "congreso",
+        "milei"
+      ],
+      "event_terms": "eleccion",
+      "analysis": {
+        "summary": "A menos de un año de los comicios, la Cámara de Diputados sanciona con 139 votos a favor y 113 en contra el nuevo régimen impulsado por el presidente ultra",
+        "why_it_matters": "Es relevante porque involucra una decisión institucional que puede modificar reglas, prioridades o el desarrollo de la agenda pública. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Argentina / América Latina.",
+        "watch_next": [
+          "Las siguientes etapas formales de la decisión y su implementación por las instituciones involucradas.",
+          "Nuevas resoluciones, actos administrativos o pronunciamientos oficiales vinculados al proceso.",
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "elpais_america",
+          "source": "EL PAÍS",
+          "title": "El Congreso argentino aprueba la reforma electoral de Milei: primarias suspendidas y campañas con dinero privado",
+          "description": "A menos de un año de los comicios, la Cámara de Diputados sanciona con 139 votos a favor y 113 en contra el nuevo régimen impulsado por el presidente ultra",
+          "url": "https://elpais.com/argentina/2026-12-16/el-congreso-argentino-aprueba-la-reforma-electoral-de-milei-no-mas-primarias-y-campanas-con-dinero-privado.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/CNUFSN3YSZNGHBDYPVPGYC544M.jpg?auth=ebbdac5f74e5d6397ed7f1f0c3402e00978a0c0181b63408eb95326dececc671",
+          "published_raw": "Wed, 16 Dec 2026 22:11:05 GMT",
+          "published_at": "2026-12-16T19:11:05-0300",
+          "country": "Argentina",
+          "region": "América Latina",
+          "language": "es",
+          "score_institutional": 5,
+          "score_elections": 2,
+          "score_international": 0,
+          "score_conflict": 0,
+          "score_policy": 0,
+          "score_ideology": 0,
+          "score_actor": 2,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 9,
+          "primary_topic": "Instituciones y gobierno",
+          "secondary_topic": "Elecciones y opinión pública",
+          "decision": "ACCEPT",
+          "filter_confidence": "high",
+          "cluster_id": "PML-EVENT-012"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "cluster_id": "PML-EVENT-024",
+      "title": "Eisenkot actuará contra las protestas violentas instigadas por Netanyahu",
+      "url": "https://elpais.com/internacional/2026-12-16/eisenkot-actuara-contra-las-protestas-violentas-instigadas-por-netanyahu.html",
+      "representative_source": "EL PAÍS",
+      "topic": "Conflictos y seguridad",
+      "event_type": "INSTITUTIONAL_CRISIS",
+      "geography": {
+        "group": "No identificado",
+        "country": "No identificado / Internacional"
+      },
+      "relevance": {
+        "score": 59.8,
+        "level": "MEDIA",
+        "editorial_utility": 67.8
+      },
+      "selection": {
+        "reason": "PML 59.8; aporta diversidad temática; nuevo tipo de evento",
+        "tier": "STRICT",
+        "strict_eligible": true,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "EL PAÍS"
+      },
+      "first_seen": "2026-12-16T09:37:46-0300",
+      "last_seen": "2026-12-16T09:37:46-0300",
+      "entities": [],
+      "event_terms": "protestas",
+      "analysis": {
+        "summary": "El nuevo Gobierno israelí denuncia la violencia de los manifestantes contra la población árabe",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Conflictos y seguridad y la sitúa en No identificado / Internacional.",
+        "watch_next": [
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
+          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
+          null
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "elpais_america",
+          "source": "EL PAÍS",
+          "title": "Eisenkot actuará contra las protestas violentas instigadas por Netanyahu",
+          "description": "El nuevo Gobierno israelí denuncia la violencia de los manifestantes contra la población árabe",
+          "url": "https://elpais.com/internacional/2026-12-16/eisenkot-actuara-contra-las-protestas-violentas-instigadas-por-netanyahu.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/QILZNG3FX5FHFKJDUF6DNRNGKI.jpg?auth=16690c5ace0b489fb2c059fd63675e7ba52dde28e579e0291154c8ac721b64fb",
+          "published_raw": "Wed, 16 Dec 2026 12:37:46 GMT",
+          "published_at": "2026-12-16T09:37:46-0300",
+          "country": "No identificado",
+          "region": "Internacional",
+          "language": "es",
+          "score_institutional": 1,
+          "score_elections": 0,
+          "score_international": 0,
+          "score_conflict": 2,
+          "score_policy": 0,
+          "score_ideology": 0,
+          "score_actor": 0,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 3,
+          "primary_topic": "Conflictos y seguridad",
+          "secondary_topic": "Instituciones y gobierno",
+          "decision": "ACCEPT",
+          "filter_confidence": "medium",
+          "cluster_id": "PML-EVENT-024"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "cluster_id": "PML-EVENT-023",
       "title": "El Supremo revisará la apelación al veredicto que obliga a Trump pagar 83 millones de dólares a E. Jean Carroll",
       "url": "https://elpais.com/us/2026-12-16/el-supremo-revisara-el-fallo-que-exige-que-trump-pague-una-compensacion-de-83-millones-de-dolares-a-la-columnista-e-jean-carroll.html",
       "representative_source": "EL PAÍS",
@@ -43,12 +192,12 @@
         "country": "No identificado / Internacional"
       },
       "relevance": {
-        "score": 63.4,
+        "score": 62.2,
         "level": "MEDIA-ALTA",
-        "editorial_utility": 63.4
+        "editorial_utility": 62.2
       },
       "selection": {
-        "reason": "PML 63.4",
+        "reason": "PML 62.2; aporta diversidad geográfica",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -102,166 +251,15 @@
           "secondary_topic": null,
           "decision": "ACCEPT",
           "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-021"
-        }
-      ]
-    },
-    {
-      "position": 2,
-      "cluster_id": "PML-EVENT-016",
-      "title": "Sheinbaum insiste en seguir trabajando por un acuerdo comercial con Estados Unidos tras la cumbre del G-20",
-      "url": "https://elpais.com/mexico/2026-12-16/sheinbaum-insiste-en-seguir-trabajando-por-un-acuerdo-comercial-con-estados-unidos-tras-la-cumbre-del-g-20.html",
-      "representative_source": "EL PAÍS",
-      "topic": "Relaciones internacionales",
-      "event_type": "GENERAL_POLITICAL_EVENT",
-      "geography": {
-        "group": "América Latina",
-        "country": "México / América Latina"
-      },
-      "relevance": {
-        "score": 59,
-        "level": "MEDIA",
-        "editorial_utility": 71
-      },
-      "selection": {
-        "reason": "PML 59; aporta diversidad temática; aporta diversidad geográfica; nuevo tipo de evento",
-        "tier": "STRICT",
-        "strict_eligible": true,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "EL PAÍS"
-      },
-      "first_seen": "2026-12-16T12:09:41-0300",
-      "last_seen": "2026-12-16T12:09:41-0300",
-      "entities": [
-        "sheinbaum",
-        "mexico",
-        "trump",
-        "brasil"
-      ],
-      "event_terms": [],
-      "analysis": {
-        "summary": "La presidenta recuerda que el T-MEC todavía estará vigente por 10 años más, que México tiene la relación más favorable con la Administración de Trump y descarta un tratado con Brasil",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Relaciones internacionales y la sitúa en México / América Latina.",
-        "watch_next": [
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
-          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
-          null
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "elpais_america",
-          "source": "EL PAÍS",
-          "title": "Sheinbaum insiste en seguir trabajando por un acuerdo comercial con Estados Unidos tras la cumbre del G-20",
-          "description": "La presidenta recuerda que el T-MEC todavía estará vigente por 10 años más, que México tiene la relación más favorable con la Administración de Trump y descarta un tratado con Brasil",
-          "url": "https://elpais.com/mexico/2026-12-16/sheinbaum-insiste-en-seguir-trabajando-por-un-acuerdo-comercial-con-estados-unidos-tras-la-cumbre-del-g-20.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/AA2UYYWDU5HVHLN5ET3L7Z6PZM.jpg?auth=49b4b4a85df3874f096966ff4937fa7866d7d2a18e85136194398168961cdde7",
-          "published_raw": "Wed, 16 Dec 2026 15:09:41 GMT",
-          "published_at": "2026-12-16T12:09:41-0300",
-          "country": "México",
-          "region": "América Latina",
-          "language": "es",
-          "score_institutional": 1,
-          "score_elections": 0,
-          "score_international": 2,
-          "score_conflict": 0,
-          "score_policy": 0,
-          "score_ideology": 0,
-          "score_actor": 1,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 4,
-          "primary_topic": "Relaciones internacionales",
-          "secondary_topic": "Instituciones y gobierno",
-          "decision": "ACCEPT",
-          "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-016"
-        }
-      ]
-    },
-    {
-      "position": 3,
-      "cluster_id": "PML-EVENT-022",
-      "title": "Eisenkot actuará contra las protestas violentas instigadas por Netanyahu",
-      "url": "https://elpais.com/internacional/2026-12-16/eisenkot-actuara-contra-las-protestas-violentas-instigadas-por-netanyahu.html",
-      "representative_source": "EL PAÍS",
-      "topic": "Conflictos y seguridad",
-      "event_type": "INSTITUTIONAL_CRISIS",
-      "geography": {
-        "group": "No identificado",
-        "country": "No identificado / Internacional"
-      },
-      "relevance": {
-        "score": 61.5,
-        "level": "MEDIA",
-        "editorial_utility": 66.5
-      },
-      "selection": {
-        "reason": "PML 61.5; aporta diversidad temática",
-        "tier": "STRICT",
-        "strict_eligible": true,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "EL PAÍS"
-      },
-      "first_seen": "2026-12-16T09:37:46-0300",
-      "last_seen": "2026-12-16T09:37:46-0300",
-      "entities": [],
-      "event_terms": "protestas",
-      "analysis": {
-        "summary": "El nuevo Gobierno israelí denuncia la violencia de los manifestantes contra la población árabe",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Conflictos y seguridad y la sitúa en No identificado / Internacional.",
-        "watch_next": [
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
-          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
-          null
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "elpais_america",
-          "source": "EL PAÍS",
-          "title": "Eisenkot actuará contra las protestas violentas instigadas por Netanyahu",
-          "description": "El nuevo Gobierno israelí denuncia la violencia de los manifestantes contra la población árabe",
-          "url": "https://elpais.com/internacional/2026-12-16/eisenkot-actuara-contra-las-protestas-violentas-instigadas-por-netanyahu.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/QILZNG3FX5FHFKJDUF6DNRNGKI.jpg?auth=16690c5ace0b489fb2c059fd63675e7ba52dde28e579e0291154c8ac721b64fb",
-          "published_raw": "Wed, 16 Dec 2026 12:37:46 GMT",
-          "published_at": "2026-12-16T09:37:46-0300",
-          "country": "No identificado",
-          "region": "Internacional",
-          "language": "es",
-          "score_institutional": 1,
-          "score_elections": 0,
-          "score_international": 0,
-          "score_conflict": 2,
-          "score_policy": 0,
-          "score_ideology": 0,
-          "score_actor": 0,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 3,
-          "primary_topic": "Conflictos y seguridad",
-          "secondary_topic": "Instituciones y gobierno",
-          "decision": "ACCEPT",
-          "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-022"
+          "cluster_id": "PML-EVENT-023"
         }
       ]
     },
     {
       "position": 4,
-      "cluster_id": "PML-EVENT-006",
-      "title": "Cámara aprobó IFE para cesantes y Gobierno hizo reserva de constitucionalidad",
-      "url": "https://www.cooperativa.cl/noticias/pais/trabajo/cesantia/camara-aprobo-ife-para-cesantes-y-gobierno-hizo-reserva-de/2026-12-15/000411.html",
+      "cluster_id": "PML-EVENT-001",
+      "title": "Cámara Baja despachó proyecto de reforma al sistema de responsabilidad penal adolescente",
+      "url": "https://www.cooperativa.cl/noticias/pais/politica/camara-baja/camara-baja-despacho-proyecto-de-reforma-al-sistema-de-responsabilidad/2026-12-16/152700.html",
       "representative_source": "Cooperativa",
       "topic": "Instituciones y gobierno",
       "event_type": "INSTITUTIONAL_DECISION",
@@ -270,12 +268,12 @@
         "country": "Chile"
       },
       "relevance": {
-        "score": 50.2,
-        "level": "BAJA",
-        "editorial_utility": 53.2
+        "score": 66.4,
+        "level": "MEDIA-ALTA",
+        "editorial_utility": 61.4
       },
       "selection": {
-        "reason": "PML 50.2; aporta diversidad geográfica; nuevo tipo de evento",
+        "reason": "PML 66.4; diversidad relajada para completar el brief",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -285,12 +283,18 @@
         "source_count": 1,
         "sources": "Cooperativa"
       },
-      "first_seen": "2026-12-15T00:04:11-0300",
-      "last_seen": "2026-12-15T00:04:11-0300",
-      "entities": "senado",
-      "event_terms": "tribunal",
+      "first_seen": "2026-12-16T15:27:00-0300",
+      "last_seen": "2026-12-16T15:27:00-0300",
+      "entities": [
+        "chile",
+        "senado"
+      ],
+      "event_terms": [
+        "sanciones",
+        "judicial"
+      ],
       "analysis": {
-        "summary": "La Sala de la Cámara de Diputadas y Diputados aprobó este lunes, por mayoría, dos indicaciones parlamentarias incluidas en el proyecto de reajuste al sector público , que obligarían al Gobierno a pagar un Ingreso Familiar de Emergencia (IFE) a personas que lleven varios meses sin trabajo .",
+        "summary": "La Cámara de Diputadas y Diputados despachó este miércoles el proyecto que modifica el sistema de responsabilidad penal adolescente , que hace más intensas las sanciones aplicables a menores de edad en caso de haber cometido delitos graves. La iniciativa incluida en la agenda de Seguridad del Gobierno de José Antonio Kast eleva a 10 años el límite de las sanciones privativas de libertad a adolescentes de entre 14 y 16 años ; suprime la rebaja obligatoria de un grado en la…",
         "why_it_matters": "Es relevante porque involucra una decisión institucional que puede modificar reglas, prioridades o el desarrollo de la agenda pública. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
         "watch_next": [
           "Las siguientes etapas formales de la decisión y su implementación por las instituciones involucradas.",
@@ -303,52 +307,52 @@
         {
           "source_id": "cooperativa_politica",
           "source": "Cooperativa",
-          "title": "Cámara aprobó IFE para cesantes y Gobierno hizo reserva de constitucionalidad",
-          "description": "La Sala de la Cámara de Diputadas y Diputados aprobó este lunes, por mayoría, dos indicaciones parlamentarias incluidas en el proyecto de reajuste al sector público , que obligarían al Gobierno a pagar un Ingreso Familiar de Emergencia (IFE) a personas que lleven varios meses sin trabajo . Ambas mociones, que fueron impulsadas por el Frente Amplio y el Partido Comunista , recibieron más de 80 votos a favor : la primera consiste en la entrega de un IFE de 250 mil pesos mensuales durante tres meses consecutivos . La segunda indicación contempla el pago de un IFE de 200 mil pesos mensuales durante seis meses , destinado a personas que a su vez se encuentren desempleadas por un periodo prolongado. Inmediatamente después de su aprobación en Sala, el ministro de Hacienda, Jorge Quiroz, hizo reserva de constitucionalidad respecto de ambas propuestas argumentando que, al comprometer recursos fiscales, la creación de tal beneficio es de atribución exclusiva del Presidente de la República . Si bien adelantó que el Gobierno pretende que ambas mociones se caigan en su segundo trámite en el Senado, alertó que la controversia podría terminar en el Tribunal Constitucional (TC), retrasando la tramitación de la ley de reajuste hasta enero o febrero. \" Es algo que les advertí a distintas personas , y les solicité (no votar a favor). Pero bueno, la votación es la que fue, pero desde el Ejecutivo haremos siempre todo lo que está a nuestro alcance para cumplir lo que se prometió: que el bono de fin de año (incluido en la norma) se pague en diciembre, y para eso usaremos todos los recursos que la ley y la Constitución nos permite \", profundizó Quiroz.",
-          "url": "https://www.cooperativa.cl/noticias/pais/trabajo/cesantia/camara-aprobo-ife-para-cesantes-y-gobierno-hizo-reserva-de/2026-12-15/000411.html",
-          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261215/imag/foto_0000000220261215000411.jpg",
-          "published_raw": "Tue, 15 Dec 2026 00:04:11 -0300",
-          "published_at": "2026-12-15T00:04:11-0300",
+          "title": "Cámara Baja despachó proyecto de reforma al sistema de responsabilidad penal adolescente",
+          "description": "La Cámara de Diputadas y Diputados despachó este miércoles el proyecto que modifica el sistema de responsabilidad penal adolescente , que hace más intensas las sanciones aplicables a menores de edad en caso de haber cometido delitos graves. La iniciativa incluida en la agenda de Seguridad del Gobierno de José Antonio Kast eleva a 10 años el límite de las sanciones privativas de libertad a adolescentes de entre 14 y 16 años ; suprime la rebaja obligatoria de un grado en la pena base para los menores de 16 y establece un régimen agravado para los jóvenes que reiteren o reincidan en la comisión de crímenes graves. En ese sentido, se incluye los ilícitos de secuestro, homicidio, violación, robo calificado o con violencia, incendio con resultado de muerte o con personas presentes y la colocación y detonación de artefactos explosivos , entre otros. Por otro lado, fija una obligación para los tribunales de justicia de escuchar a las víctimas al momento de evaluar una eventual sustitución de condena , y dispone que si al momento de cumplir 18 años les restan más de seis meses de pena , deban pasar ese último periodo en una cárcel común . FORTALECIMIENTO 📰 | Cámara despachó a ley cambios al sistema de Responsabilidad Penal Adolescente. https://t.co/GxH36twbCs https://t.co/u3Hfksg2n8 — Diputadas y Diputados de Chile (@Camara_cl) December 16, 2026 El diputado Luis Pardo (RN) señaló durante su intervención que \"si tiene edad para apuntar con un arma, tiene edad para responder por ello . Uno de cada 10 adolescentes que delinquen comete casi la mitad de todos los delitos juveniles del país. Es decir, el problema no son los jóvenes, es un pequeño grupo de reincidentes porque conocen el sistema mejor que muchos abogados \". Ante la aprobación de la iniciativa, su principal impulsor, el senador RN Andrés Longton  -que la ingresó a la Cámara hace cuatro años- celebró: \" Hoy hemos hecho quizás el cambio más significativo, desde el punto de vista punitivo , respecto de los menores de edad que cometen delitos violentos\". El promotor de la norma valoró que ésta \"suba los tramos de pena, elimine la irreprochable conducta anterior, castigue más duramente a los reincidentes, y establezca un mínimo de la pena para que delincuentes peligrosos no vuelvan a las calles a los pocos meses , como ocurre hoy, no reinsertados y más peligrosos\". Opositores hicieron reserva de constitucionalidad Desde la otra vereda, la parlamentaria Ana María Gazmuri (Acción Humanista) cuestionó durante el debate: \"¿Dónde estaba el Estado cuando ese niño dejó de ir a la escuela y nadie fue a buscarlo? ¿Dónde estaba cuando durmió en la calle? ¿Cuándo esperó una atención de salud mental que nunca llegó? ¿Cuándo la única mano que se le tendió en el barrio fue la de una banda criminal? A ese niño llegamos tarde y hoy le ofrecemos por fin un lugar: una celda \". Finalmente, diputados del Partido Comunista y del Frente Amplio hicieron reserva de constitucionalidad , pues estiman que los menores de edad podrían quedar en una situación más desmadrada que los adultos , habiendo cometido el mismo tipo de delitos y habiendo sido condenados a las mismas penas. \" Estas normas equiparan a los adolescentes al régimen penal de adultos , y prescinden de la especialidad que exige la Convención (Internacional de Derechos del Niño); debilitan la defensa y el control judicial, y dejan la determinación de conductas y penas entregadas a la discreción de quien aplica la ley\", fustigó la frenteamplista  Lorena Fries . El comunista Marcos Barraza complementó que artículos visados \"reemplazan la evaluación del juez en el caso concreto por reglas automáticas de mayor encierro, y desconocen el interés superior del niño, y el mandato de que la privación de libertad de un adolescente sea el último recurso , y por el tiempo más breve\". \" Además, infringe la igualdad ante la ley : un adolescente condenado a una pena de tres años y un día, o a cinco años, solo podrá cumplirla privado de libertad, mientras que un adulto con la misma pena puede acceder a la libertad vigilada intensiva. El adolescente queda en peor situación que el adulto; esa diferencia es arbitraria \", criticó. Gobierno ingresó indicación a proyecto que libera a Carabineros de la obligación de realizar notificaciones judiciales En paralelo, el Gobierno presentó ante la Comisión de Constitución del Senado una indicación al proyecto que pretende liberar a Carabineros de la obligación de realizar notificaciones judiciales. El  ministro de Seguridad Pública, Martín Arrau , señaló que, \"siendo el año 2026 parece del todo razonable que en cierto tipo de notificaciones utilicemos los medios digitales y electrónicos , y esa es la gran modificación que incorpora la indicación que hemos introducido\". \"Entonces, cuando haya notificaciones, la primera instancia deberá ser digital, y de ahí correo certificado como es hoy día, y después podrían ser funcionarios municipales habilitados para esa notificación, y se prohíbe, se saca de este circuito de notificación a Carabineros de Chile. Esto es solamente para juzgado policía local, baja cuantía o familia\", agregó. Por lo demás, Arrau destacó que varias iniciativas de la Agenda contra el Crimen Organizado y Terrorismo (ACOT) están en segundo trámite : \"La ley Nain-Retamal 2.0, ley antibarricadas y ley antiencapuchados, y la supresión de parte de las notificaciones por parte de Carabineros están en sus últimas etapas, y esperamos que puedan ser ley antes de fin de año, pero dependemos de las sesiones , y de cómo se vayan tramitando\". A su vez, \" hay proyectos mucho más grandes que están recién ingresando , como la Ley Orgánica Constitucional de Gendarmería -que llegará prontamente-, o la de mejora a la PDI\", añadió el secretario de Estado. Ver esta publicación en Instagram Una publicación compartida por Ministerio de Seguridad Pública de Chile (@minsegpublicacl) Volviendo a la propuesta sobre Carabineros, el  senador Vlado Mirosevic, presidente de la instancia, destacó la indicación y apuntó que \" el 45% menos de notificaciones al año, considerando que son millones de notificaciones, me parece que es una buena noticia ; así lo hemos conversado con el ministro Arrau\". De todas formas, reparó en que \"por supuesto, me hubiese gustado extender esto también a lo penal, pero bueno, entendemos que eso tiene otras dificultades y que se trata de una reforma mayor\". En tanto, para la rehabilitación de la tramitación sobre detención extendida de inmigrantes en situación irregular en la Sala del Senado - comprometido por su presidenta Paulina Núñez -, aún no se define una sesión para poner el proyecto en tabla.",
+          "url": "https://www.cooperativa.cl/noticias/pais/politica/camara-baja/camara-baja-despacho-proyecto-de-reforma-al-sistema-de-responsabilidad/2026-12-16/152700.html",
+          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261216/imag/foto_0000000220261216152700.jpg",
+          "published_raw": "Wed, 16 Dec 2026 15:27:00 -0300",
+          "published_at": "2026-12-16T15:27:00-0300",
           "country": "Chile",
           "region": "Chile",
           "language": "es",
-          "score_institutional": 9,
-          "score_elections": 1,
-          "score_international": 0,
-          "score_conflict": 0,
-          "score_policy": 0,
+          "score_institutional": 11,
+          "score_elections": 0,
+          "score_international": 1,
+          "score_conflict": 5,
+          "score_policy": 1,
           "score_ideology": 1,
-          "score_actor": 4,
+          "score_actor": 6,
           "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 15,
+          "score_accident": 1,
+          "political_evidence": 24,
           "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Elecciones y opinión pública",
+          "secondary_topic": "Conflictos y seguridad",
           "decision": "ACCEPT",
           "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-006"
+          "cluster_id": "PML-EVENT-001"
         }
       ]
     },
     {
       "position": 5,
-      "cluster_id": "PML-EVENT-009",
-      "title": "PC: \"Hay una crisis entre el proyecto de la ultraderecha reaccionaria y las necesidades de la gente\"",
-      "url": "https://www.cooperativa.cl/noticias/pais/presidente-kast/pc-hay-una-crisis-entre-el-proyecto-de-la-ultraderecha-reaccionaria-y/2026-12-15/113504.html",
+      "cluster_id": "PML-EVENT-008",
+      "title": "Lista retadora renunció a competir con Alessandri y Longueira por conducción de la UDI",
+      "url": "https://www.cooperativa.cl/noticias/pais/politica/udi/lista-retadora-renuncio-a-competir-con-alessandri-y-longueira-por/2026-12-16/132411.html",
       "representative_source": "Cooperativa",
       "topic": "Instituciones y gobierno",
-      "event_type": "INSTITUTIONAL_CRISIS",
+      "event_type": "INSTITUTIONAL_DECISION",
       "geography": {
         "group": "Chile",
         "country": "Chile"
       },
       "relevance": {
-        "score": 53.6,
-        "level": "MEDIA",
-        "editorial_utility": 47.6
+        "score": 63.6,
+        "level": "MEDIA-ALTA",
+        "editorial_utility": 55.6
       },
       "selection": {
-        "reason": "PML 53.6; diversidad relajada para completar el brief",
+        "reason": "PML 63.6; diversidad relajada para completar el brief",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -358,20 +362,17 @@
         "source_count": 1,
         "sources": "Cooperativa"
       },
-      "first_seen": "2026-12-15T11:35:04-0300",
-      "last_seen": "2026-12-15T11:35:04-0300",
-      "entities": [],
-      "event_terms": [
-        "crisis",
-        "eleccion"
-      ],
+      "first_seen": "2026-12-16T13:24:11-0300",
+      "last_seen": "2026-12-16T13:24:11-0300",
+      "entities": "chile",
+      "event_terms": "eleccion",
       "analysis": {
-        "summary": "Duros cuestionamientos al Gobierno de José Antonio Kast formularon en El Primer Café el timonel comunista, Lautaro Carmona , y su par del PPD, Raúl Soto , en medio del complejo escenario político que enfrenta el Ejecutivo , marcado por el desplome de su aprobación ciudadana y la  paupérrima situación económica del país .",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
+        "summary": "Apenas tres semanas después de conocerse públicamente su intención de disputar la conducción de la UDI, la diputada Constanza Hube y el senador Gustavo Sanhueza comunicaron que renuncian a competir frente a la dupla de Jorge Alessandri y Pablo Longueira . \"Durante las últimas semanas recorrimos diversas regiones del país, escuchamos a militantes y dirigentes de base e hicimos, hasta el último momento, todos los esfuerzos por alcanzar un acuerdo de unidad.",
+        "why_it_matters": "Es relevante porque involucra una decisión institucional que puede modificar reglas, prioridades o el desarrollo de la agenda pública. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
         "watch_next": [
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
-          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
-          null
+          "Las siguientes etapas formales de la decisión y su implementación por las instituciones involucradas.",
+          "Nuevas resoluciones, actos administrativos o pronunciamientos oficiales vinculados al proceso.",
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
         ],
         "status": "ready"
       },
@@ -379,30 +380,30 @@
         {
           "source_id": "cooperativa_politica",
           "source": "Cooperativa",
-          "title": "PC: \"Hay una crisis entre el proyecto de la ultraderecha reaccionaria y las necesidades de la gente\"",
-          "description": "Duros cuestionamientos al Gobierno de José Antonio Kast formularon en El Primer Café el timonel comunista, Lautaro Carmona , y su par del PPD, Raúl Soto , en medio del complejo escenario político que enfrenta el Ejecutivo , marcado por el desplome de su aprobación ciudadana y la  paupérrima situación económica del país . Los cuestionamientos se producen un día después de que se cumpliera un año del triunfo electoral del Mandatario, el 14 de diciembre de 2025, fecha que coincidió con un lunes de reuniones con los partidos oficialistas y un consejo de gabinete en el Palacio Presidencial de Cerro Castillo . Tras el encuentro, Kast realizó una autocrítica pública y reconoció que \"muchos chilenos están cansados\" y \"desilusionados\". En este contexto, Carmona apuntó directamente contra las promesas de campaña del Jefe de Estado, calificando su discurso como \"populismo\", \"demagogia\" y \"abuso de poder\". \"La pregunta que hay que hacerse es por qué lograron un respaldo electoral como el que tuvieron, si no fue por promesas, por ofertas, porque la situación iba a cambiar y los migrantes ya debían empezar a contar los días y hasta el día 100 no quedaría ninguno, que el tema de la economía se iba a reactivar. Francamente, eso es populismo, eso es demagogia, eso es abuso de poder: (es) abuso porque yo tengo un micrófono, tengo un cargo y puedo decir lo que se me ocurra, más allá de lo que va a pasar con la política pública \", sostuvo el líder del PC. A juicio del dirigente, \" está cursando una crisis entre el proyecto de la ultraderecha, el proyecto reaccionario, con las necesidades de la gente (...), a quien le prometieron que iba a cambiar la situación de su vida, su calidad de vida, y no se va a cumplir. Asimismo, cuestionó las proyecciones económicas del Gobierno y \"esto de hablar de que la economía va a ser mágica y va a resolver en dos meses lo que es el peor lastre, que se acerca a una recesión\". En esa línea, emplazó al Ejecutivo a asumir las consecuencias de su gestión: \" Una frescura. Háganse cargo de que el proyecto, desde el punto de vista de cumplir con la ansiedad de la gente, fracasó \", manifestó. \"Tozudez\" de Kast \"le impide ver los errores\", dice Soto (PPD) Por su parte, el diputado Soto comentó que \"los Gobiernos llegan al poder con un proyecto, con una hoja de ruta, con un norte, pero tienen que tener la capacidad de actualizarse y corregir el rumbo cuando ese no es el correcto, y todo indica que evidentemente no lo es\". El líder PPD cuestionó además la actitud de Kast, advirtiendo que \"se ha autodefinido permanentemente como una persona perseverante, persistente, que sigue adelante a pesar de las dificultades por el camino trazado; pero cuando eso se transforma en tozudez que le impide ver los errores y corregir el rumbo, se transforma en un problema\". \" Si se han perdido 40 puntos de apoyo en solo nueve meses, si el desempleo ha aumentado de 8,3% a 10%, si la inflación ha aumentado de 2,4% a 4,8% y si el crecimiento económico está hoy día en el subsuelo, es porque algo también se está haciendo mal en este Gobierno \", expuso el expresidente de la Cámara Baja. \"Hay que hacerse cargo de la realidad hoy día para poder también corregirla. Eso es un ejercicio de responsabilidad política cuando se gobierna y creo que, en este caso particular, no ha existido\", concluyó.",
-          "url": "https://www.cooperativa.cl/noticias/pais/presidente-kast/pc-hay-una-crisis-entre-el-proyecto-de-la-ultraderecha-reaccionaria-y/2026-12-15/113504.html",
-          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261215/imag/foto_0000000220261215113504.jpg",
-          "published_raw": "Tue, 15 Dec 2026 11:35:04 -0300",
-          "published_at": "2026-12-15T11:35:04-0300",
+          "title": "Lista retadora renunció a competir con Alessandri y Longueira por conducción de la UDI",
+          "description": "Apenas tres semanas después de conocerse públicamente su intención de disputar la conducción de la UDI, la diputada Constanza Hube y el senador Gustavo Sanhueza comunicaron que renuncian a competir frente a la dupla de Jorge Alessandri y Pablo Longueira . \"Durante las últimas semanas recorrimos diversas regiones del país, escuchamos a militantes y dirigentes de base e hicimos, hasta el último momento, todos los esfuerzos por alcanzar un acuerdo de unidad. Lamentablemente, el ofrecimiento que se nos hizo en ese sentido fue retirado antes de que pudiéramos pronunciarnos \", se quejaron Hube y Sanhueza en una declaración pública. \"Considerando lo anterior y las diferencias que hemos manifestado respecto del proceso electoral, hemos decidido no participar en la próxima elección interna de la UDI \", anunciaron. Estaba \"bajada\" se da un día después de que ambas listas se reunieran para explorar la opción de una directiva de consenso que evitara la competencia . Meses atrás, en junio, el presidente de la Cámara Baja acordó con el extimonel gremialista presentarse en una fórmula única , para no enfrentarse entre sí. \"Escenarios complejos\" En su escrito, la exconvencional constituyente (que aspiraba a presidir el partido) y el legislador por la Región de Ñuble hicieron presente que \" Chile atraviesa un escenario complejo y enfrenta una etapa decisiva para su futuro\". En esa línea,   \"la responsabilidad que tenemos como partido nos exige actuar con generosidad, sentido de unidad y vocación de servicio público, poniendo siempre las prioridades del país por encima de las aspiraciones personales y las diferencias internas \", señalaron. \"La historia de la UDI ha demostrado que somos un partido granítico, predecible, coherente y consciente de la responsabilidad que implica ser gobierno . Precisamente por el difícil momento que atraviesa Chile y los desafíos que enfrenta nuestro sector, creemos que esta decisión cobra aún más sentido\" , agregaron. Cerraron abogando, finalmente, por \"la competencia democrática, la unidad sin imposiciones y la primacía de las instituciones por sobre los personalismos \", y \"por una UDI que garantice la participación de sus militantes y que promueva la transparencia y la probidad en el ejercicio de sus responsabilidades\"; que sea un \"partido unido, confiable, de derecha y a la altura de su responsabilidad con Chile\". Virtualmente en paralelo -al momento en que se conocía el anuncio de Hube y Sanhueza- apareció la noticia de que la Corte de Apelaciones de Santiago anuló y ordenó repetir el juicio del caso SQM que, tras 10 años de investigación y audiencias, absolvió a Pablo Longueira , Marco Enríquez-Ominami  y el exgerente general Patricio Contesse .",
+          "url": "https://www.cooperativa.cl/noticias/pais/politica/udi/lista-retadora-renuncio-a-competir-con-alessandri-y-longueira-por/2026-12-16/132411.html",
+          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261216/imag/foto_0000000220261216132411.jpg",
+          "published_raw": "Wed, 16 Dec 2026 13:24:11 -0300",
+          "published_at": "2026-12-16T13:24:11-0300",
           "country": "Chile",
           "region": "Chile",
           "language": "es",
-          "score_institutional": 4,
+          "score_institutional": 5,
           "score_elections": 2,
           "score_international": 0,
           "score_conflict": 0,
-          "score_policy": 3,
+          "score_policy": 0,
           "score_ideology": 1,
-          "score_actor": 1,
+          "score_actor": 4,
           "score_noise": 0,
           "score_accident": 0,
-          "political_evidence": 11,
+          "political_evidence": 12,
           "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Economía y políticas públicas",
+          "secondary_topic": "Elecciones y opinión pública",
           "decision": "ACCEPT",
           "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-009"
+          "cluster_id": "PML-EVENT-008"
         }
       ]
     }
@@ -426,11 +427,11 @@
           "region": "Chile"
         },
         "relevance": {
-          "score": 56.1,
+          "score": 53.1,
           "level": "MEDIA",
           "components": {
             "political_impact": 51,
-            "freshness": 100,
+            "freshness": 88,
             "source_count": 30,
             "geographic_scope": 40,
             "continuity": 38
@@ -481,82 +482,13 @@
             "Estado e instituciones",
             "Congreso y proceso legislativo"
           ],
-          "chile_utility": 77.1
+          "chile_utility": 74.1
         },
         "repeated_in_general_top5": false
       },
       {
         "position": 2,
-        "cluster_id": "PML-EVENT-014",
-        "title": "Camino despejado para que Alessandri y Longueira conduzcan la UDI",
-        "topic": "Elecciones y opinión pública",
-        "event_type": "GENERAL_POLITICAL_EVENT",
-        "representative_source": "Cooperativa",
-        "url": "https://www.cooperativa.cl/noticias/pais/politica/udi/camino-despejado-para-que-alessandri-y-longueira-conduzcan-la-udi/2026-12-16/132411.html",
-        "geography": {
-          "country": "Chile",
-          "region": "Chile"
-        },
-        "relevance": {
-          "score": 55.7,
-          "level": "MEDIA",
-          "components": {
-            "political_impact": 51,
-            "freshness": 100,
-            "source_count": 30,
-            "geographic_scope": 40,
-            "continuity": 34
-          }
-        },
-        "coverage": {
-          "article_count": 1,
-          "source_count": 1,
-          "sources": "Cooperativa"
-        },
-        "first_seen": "2026-12-16T13:24:11-0300",
-        "last_seen": "2026-12-16T13:24:11-0300",
-        "articles": [
-          {
-            "source_id": "cooperativa_politica",
-            "source": "Cooperativa",
-            "title": "Camino despejado para que Alessandri y Longueira conduzcan la UDI",
-            "description": "Apenas tres semanas después de conocerse públicamente su intención de disputar la conducción de la UDI, la diputada Constanza Hube y el senador Gustavo Sanhueza comunicaron que renuncian a competir frente a la dupla de Jorge Alessandri y Pablo Longueira . \"Durante las últimas semanas recorrimos diversas regiones del país, escuchamos a militantes y dirigentes de base e hicimos, hasta el último momento, todos los esfuerzos por alcanzar un acuerdo de unidad. Lamentablemente, el ofrecimiento que se nos hizo en ese sentido fue retirado antes de que pudiéramos pronunciarnos \", se quejaron Hube y Sanhueza en una declaración pública. \"Considerando lo anterior y las diferencias que hemos manifestado respecto del proceso electoral, hemos decidido no participar en la próxima elección interna de la UDI \", anunciaron. Más información en instantes",
-            "url": "https://www.cooperativa.cl/noticias/pais/politica/udi/camino-despejado-para-que-alessandri-y-longueira-conduzcan-la-udi/2026-12-16/132411.html",
-            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261216/imag/foto_0000000220261216132411.jpg",
-            "published_raw": "Wed, 16 Dec 2026 13:24:11 -0300",
-            "published_at": "2026-12-16T13:24:11-0300",
-            "country": "Chile",
-            "region": "Chile",
-            "language": "es",
-            "score_institutional": 1,
-            "score_elections": 2,
-            "score_international": 0,
-            "score_conflict": 0,
-            "score_policy": 0,
-            "score_ideology": 0,
-            "score_actor": 2,
-            "score_noise": 0,
-            "score_accident": 0,
-            "political_evidence": 5,
-            "primary_topic": "Elecciones y opinión pública",
-            "secondary_topic": "Instituciones y gobierno",
-            "decision": "ACCEPT",
-            "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-014"
-          }
-        ],
-        "article_count": 1,
-        "unique_sources": 1,
-        "political_science_fit": {
-          "bonus": 10,
-          "labels": "Elecciones y opinión pública",
-          "chile_utility": 65.7
-        },
-        "repeated_in_general_top5": false
-      },
-      {
-        "position": 3,
-        "cluster_id": "PML-EVENT-013",
+        "cluster_id": "PML-EVENT-015",
         "title": "Comisión de Hacienda del Senado suprimió el IFE para cesantes",
         "topic": "Instituciones y gobierno",
         "event_type": "GENERAL_POLITICAL_EVENT",
@@ -567,11 +499,11 @@
           "region": "Chile"
         },
         "relevance": {
-          "score": 51.5,
+          "score": 49.5,
           "level": "BAJA",
           "components": {
             "political_impact": 55,
-            "freshness": 80,
+            "freshness": 72,
             "source_count": 30,
             "geographic_scope": 40,
             "continuity": 30
@@ -611,7 +543,7 @@
             "secondary_topic": "Elecciones y opinión pública",
             "decision": "ACCEPT",
             "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-013"
+            "cluster_id": "PML-EVENT-015"
           }
         ],
         "article_count": 1,
@@ -623,7 +555,76 @@
             "Congreso y proceso legislativo",
             "Economía y políticas públicas"
           ],
-          "chile_utility": 73.5
+          "chile_utility": 71.5
+        },
+        "repeated_in_general_top5": false
+      },
+      {
+        "position": 3,
+        "cluster_id": "PML-EVENT-013",
+        "title": "Caso SQM: Corte anuló y ordenó repetir juicio que absolvió a Longueira, ME-O y Contesse",
+        "topic": "Instituciones y gobierno",
+        "event_type": "INSTITUTIONAL_CRISIS",
+        "representative_source": "Cooperativa",
+        "url": "https://www.cooperativa.cl/noticias/pais/judicial/casos-emblematicos/caso-sqm-corte-anulo-y-ordeno-repetir-juicio-que-absolvio-a-longueira/2026-12-16/141217.html",
+        "geography": {
+          "country": "Chile",
+          "region": "Chile"
+        },
+        "relevance": {
+          "score": 60.4,
+          "level": "MEDIA",
+          "components": {
+            "political_impact": 71,
+            "freshness": 95,
+            "source_count": 30,
+            "geographic_scope": 40,
+            "continuity": 34
+          }
+        },
+        "coverage": {
+          "article_count": 1,
+          "source_count": 1,
+          "sources": "Cooperativa"
+        },
+        "first_seen": "2026-12-16T14:12:17-0300",
+        "last_seen": "2026-12-16T14:12:17-0300",
+        "articles": [
+          {
+            "source_id": "cooperativa_politica",
+            "source": "Cooperativa",
+            "title": "Caso SQM: Corte anuló y ordenó repetir juicio que absolvió a Longueira, ME-O y Contesse",
+            "description": "La Corte de Apelaciones de Santiago acogió este miércoles los recursos de nulidad presentados contra la sentencia que en octubre de 2025 -y luego de más de 10 años y 560 jornadas de juicio oral- absolvió a todos los imputados en el denominado caso SQM y ordenó la realización de un nuevo proceso , al establecer deficiencias en la fundamentación de la resolución y en la valoración de la prueba . En el fallo , la Undécima Sala del tribunal de alzada, integrada por los ministros Hernán Crisosto, Romy Rutherford y Patricio Martínez , concluyó que la sentencia absolutoria no cumplió con las exigencias legales de fundamentación , tanto en la exposición de los hechos como en la valoración de los antecedentes probatorios y la justificación jurídica de la decisión . Al respecto, la Corte sostuvo que correspondía \"acoger la causal principal de nulidad prevista en el artículo 374 letra e) del Código Procesal Penal\" , debido a que las omisiones detectadas incumplieron las exigencias del artículo 342, letra c), en relación con el artículo 297 del mismo cuerpo legal. El tribunal explicó que la corrección de estos defectos requiere la realización de un nuevo juicio, puesto que \"esta Corte no puede completar las inferencias de la mayoría, determinar la eficacia de los antecedentes insuficientemente examinados ni elaborar las razones omitidas sin sustituir la valoración que corresponde al tribunal ante el cual se produzca la prueba\". Imputaciones por cohecho y soborno En relación con los delitos de cohecho y soborno, la resolución acogió el recurso del Consejo de Defensa del Estado respecto de las imputaciones formuladas contra el exministro y exsenador Pablo Longueira , actual candidato a secretario general de la Unión Democráta Independiente (UDI) ,   y Patricio Contesse , ex gerente general de SQM (1990-2015), respectivamente. La Corte también advirtió deficiencias en la fundamentación de las absoluciones por delitos tributarios . En particular, señaló que los defectos identificados afectan los argumentos utilizados para resolver las imputaciones, tanto en lo relativo a la vulneración del plazo razonable como a la insuficiencia probatoria. Sobre este último aspecto, el fallo indicó que las carencias comprometen \"la valoración de antecedentes concernientes a las operaciones, la intervención de los acusados y su conocimiento y finalidad\". Asimismo, la resolución detalló observaciones específicas respecto de los antecedentes relacionados con los acusados . En cuanto a Contesse, indicó que \"falta desarrollar suficientemente la conexión entre las autorizaciones, el circuito contable y tributario y el conocimiento de las operaciones\". Respecto del operador político  Cristián Warner , sostuvo que no se advierte \"una respuesta debidamente diferenciada a las conductas atribuidas mediante su empresa individual, Conosur Research y Cepe\". En tanto, sobre el excandidato presidencial y fundador del PRO,  Marco Enríquez-Ominami;  Marcelo Rozas, Roberto León, Carmen Luz Valdivielso y Marisol Cavieres , la Corte señaló que las deficiencias afectan la integración de los antecedentes invocados para establecer la finalidad de la facilitación de documentación tributaria imputada. \"No se trata de aspectos secundarios, por cuanto conciernen a los elementos que la decisión de mayoría estima no acreditados y en cuya ausencia funda las absoluciones \", puntualizó el tribunal. Invalidación íntegra del juicio En cuanto al alcance de la decisión, la Corte precisó que la invalidación derivada del recurso del Servicio de Impuestos Internos (SII) comprende las absoluciones de Contesse, Warner, Enríquez-Ominami, Rozas, León, Valdivielso y Cavieres, respecto de la totalidad de los hechos tributarios comprendidos en su impugnación. El tribunal agregó que esta decisión alcanza también los pronunciamientos absolutorios del Ministerio Público referidos a los mismos hechos . De esta manera, el acogimiento conjunto de los recursos del Consejo de Defensa del Estado (CDE) y del SII determina la invalidación de la totalidad de las absoluciones contenidas en la sentencia. \"Su acogimiento conjunto determina la invalidación íntegra del juicio oral y de la sentencia , debiendo retrotraerse el procedimiento al estado de realizarse un nuevo juicio oral ante tribunal no inhabilitado \", establece el fallo. Finalmente, respecto del recurso presentado por el Ministerio Público , que también solicitaba la nulidad del juicio y la realización de uno nuevo por las absoluciones tributarias, además de las imputaciones por cohecho y soborno, la Corte determinó que su pretensión ya se encontraba satisfecha con lo resuelto. Por ello, conforme al artículo 384 del Código Procesal Penal, consideró innecesario pronunciarse sobre las causales principal y subsidiaria planteadas por la Fiscalía, aclarando que esta determinación \"no importa un rechazo de sus fundamentos ni un pronunciamiento sobre su mérito\".",
+            "url": "https://www.cooperativa.cl/noticias/pais/judicial/casos-emblematicos/caso-sqm-corte-anulo-y-ordeno-repetir-juicio-que-absolvio-a-longueira/2026-12-16/141217.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261216/imag/foto_0000000220261216141217.jpg",
+            "published_raw": "Wed, 16 Dec 2026 14:12:17 -0300",
+            "published_at": "2026-12-16T14:12:17-0300",
+            "country": "Chile",
+            "region": "Chile",
+            "language": "es",
+            "score_institutional": 4,
+            "score_elections": 1,
+            "score_international": 0,
+            "score_conflict": 0,
+            "score_policy": 1,
+            "score_ideology": 0,
+            "score_actor": 2,
+            "score_noise": 0,
+            "score_accident": 0,
+            "political_evidence": 8,
+            "primary_topic": "Instituciones y gobierno",
+            "secondary_topic": "Elecciones y opinión pública",
+            "decision": "ACCEPT",
+            "filter_confidence": "high",
+            "cluster_id": "PML-EVENT-013"
+          }
+        ],
+        "article_count": 1,
+        "unique_sources": 1,
+        "political_science_fit": {
+          "bonus": 9,
+          "labels": "Estado e instituciones",
+          "chile_utility": 69.4
         },
         "repeated_in_general_top5": false
       }
@@ -632,36 +633,26 @@
   "topics": [
     {
       "topic": "Instituciones y gobierno",
-      "event_count": 20,
-      "maximum_relevance": 63.4,
-      "leading_story": "El Supremo revisará la apelación al veredicto que obliga a Trump pagar 83 millones de dólares a E. Jean Carroll"
+      "event_count": 22,
+      "maximum_relevance": 68.6,
+      "leading_story": "El Congreso argentino aprueba la reforma electoral de Milei: primarias suspendidas y campañas con dinero privado"
     },
     {
       "topic": "Conflictos y seguridad",
       "event_count": 4,
-      "maximum_relevance": 61.5,
+      "maximum_relevance": 59.8,
       "leading_story": "Eisenkot actuará contra las protestas violentas instigadas por Netanyahu"
     },
     {
       "topic": "Relaciones internacionales",
-      "event_count": 2,
-      "maximum_relevance": 59,
+      "event_count": 3,
+      "maximum_relevance": 56,
       "leading_story": "Sheinbaum insiste en seguir trabajando por un acuerdo comercial con Estados Unidos tras la cumbre del G-20"
-    },
-    {
-      "topic": "Elecciones y opinión pública",
-      "event_count": 1,
-      "maximum_relevance": 55.7,
-      "leading_story": "Camino despejado para que Alessandri y Longueira conduzcan la UDI"
     }
   ],
   "changes_since_yesterday": {
-    "status": "available",
-    "data": {
-      "entered_top5": ["PML-EVENT-021", "PML-EVENT-016", "PML-EVENT-022"],
-      "exited_top5": ["PML-EVENT-024", "PML-EVENT-017", "PML-EVENT-025"],
-      "retained_top5": ["PML-EVENT-006", "PML-EVENT-009"]
-    }
+    "status": "not_available",
+    "data": []
   },
   "sources": {
     "representative_sources": ["EL PAÍS", "Cooperativa", "France 24"],
