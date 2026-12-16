@@ -3,10 +3,10 @@
     "product": "PML Morning Brief",
     "version": "0.2.4",
     "status": "validated",
-    "date": "2026-12-15",
-    "data_latest_timestamp": "2026-12-15T21:31:50-0300",
-    "data_age_hours": 5.2,
-    "generated_at": "2026-12-16T02:43:37-0300",
+    "date": "2026-12-16",
+    "data_latest_timestamp": "2026-12-16T13:35:30-0300",
+    "data_age_hours": 0.3,
+    "generated_at": "2026-12-16T13:53:11-0300",
     "timezone": "America/Santiago",
     "relevance_model": "PML Relevance Score v0.3.1",
     "selector_model": "PML Top Stories Selector v0.1",
@@ -16,22 +16,322 @@
   },
   "summary": {
     "headline": "Panorama Político Diario",
-    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 28 eventos políticos rankeados. El principal evento se concentra en Chile y pertenece al eje de Instituciones y gobierno.",
-    "diversity": "La selección cubre 3 temas, 3 áreas geográficas y 4 tipos de evento político.",
+    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 27 eventos políticos rankeados. El principal evento se concentra en Estados Unidos y pertenece al eje de Instituciones y gobierno.",
+    "diversity": "La selección cubre 3 temas, 3 áreas geográficas y 3 tipos de evento político.",
     "why_it_matters": null
   },
   "metrics": {
     "key_stories": 5,
-    "ranked_events": 28,
+    "ranked_events": 27,
     "topics": 3,
     "geographies": 3,
-    "representative_sources": 3,
-    "average_top5_relevance": 58.4,
-    "maximum_relevance": 60.1
+    "representative_sources": 2,
+    "average_top5_relevance": 57.5,
+    "maximum_relevance": 63.4
   },
   "top_stories": [
     {
       "position": 1,
+      "cluster_id": "PML-EVENT-021",
+      "title": "El Supremo revisará la apelación al veredicto que obliga a Trump pagar 83 millones de dólares a E. Jean Carroll",
+      "url": "https://elpais.com/us/2026-12-16/el-supremo-revisara-el-fallo-que-exige-que-trump-pague-una-compensacion-de-83-millones-de-dolares-a-la-columnista-e-jean-carroll.html",
+      "representative_source": "EL PAÍS",
+      "topic": "Instituciones y gobierno",
+      "event_type": "INSTITUTIONAL_CRISIS",
+      "geography": {
+        "group": "Estados Unidos",
+        "country": "No identificado / Internacional"
+      },
+      "relevance": {
+        "score": 63.4,
+        "level": "MEDIA-ALTA",
+        "editorial_utility": 63.4
+      },
+      "selection": {
+        "reason": "PML 63.4",
+        "tier": "STRICT",
+        "strict_eligible": true,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "EL PAÍS"
+      },
+      "first_seen": "2026-12-16T13:35:30-0300",
+      "last_seen": "2026-12-16T13:35:30-0300",
+      "entities": [
+        "supremo",
+        "trump"
+      ],
+      "event_terms": "supremo",
+      "analysis": {
+        "summary": "Los abogados del presidente insisten en que Trump no puede ser demandado porque goza de inmunidad en el caso de la escritora que lo acusó de agresión sexual",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / Internacional.",
+        "watch_next": [
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
+          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
+          null
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "elpais_america",
+          "source": "EL PAÍS",
+          "title": "El Supremo revisará la apelación al veredicto que obliga a Trump pagar 83 millones de dólares a E. Jean Carroll",
+          "description": "Los abogados del presidente insisten en que Trump no puede ser demandado porque goza de inmunidad en el caso de la escritora que lo acusó de agresión sexual",
+          "url": "https://elpais.com/us/2026-12-16/el-supremo-revisara-el-fallo-que-exige-que-trump-pague-una-compensacion-de-83-millones-de-dolares-a-la-columnista-e-jean-carroll.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/N66SGW56Q5IDRIMZFNRPXIFXEU.jpg?auth=90aabb14246fcb1beb6c6369ed2fdde4cc77ec5dcd2587e1fe72048f407e1888",
+          "published_raw": "Wed, 16 Dec 2026 16:35:30 GMT",
+          "published_at": "2026-12-16T13:35:30-0300",
+          "country": "No identificado",
+          "region": "Internacional",
+          "language": "es",
+          "score_institutional": 2,
+          "score_elections": 0,
+          "score_international": 0,
+          "score_conflict": 0,
+          "score_policy": 0,
+          "score_ideology": 0,
+          "score_actor": 1,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 3,
+          "primary_topic": "Instituciones y gobierno",
+          "secondary_topic": null,
+          "decision": "ACCEPT",
+          "filter_confidence": "medium",
+          "cluster_id": "PML-EVENT-021"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "cluster_id": "PML-EVENT-016",
+      "title": "Sheinbaum insiste en seguir trabajando por un acuerdo comercial con Estados Unidos tras la cumbre del G-20",
+      "url": "https://elpais.com/mexico/2026-12-16/sheinbaum-insiste-en-seguir-trabajando-por-un-acuerdo-comercial-con-estados-unidos-tras-la-cumbre-del-g-20.html",
+      "representative_source": "EL PAÍS",
+      "topic": "Relaciones internacionales",
+      "event_type": "GENERAL_POLITICAL_EVENT",
+      "geography": {
+        "group": "América Latina",
+        "country": "México / América Latina"
+      },
+      "relevance": {
+        "score": 59,
+        "level": "MEDIA",
+        "editorial_utility": 71
+      },
+      "selection": {
+        "reason": "PML 59; aporta diversidad temática; aporta diversidad geográfica; nuevo tipo de evento",
+        "tier": "STRICT",
+        "strict_eligible": true,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "EL PAÍS"
+      },
+      "first_seen": "2026-12-16T12:09:41-0300",
+      "last_seen": "2026-12-16T12:09:41-0300",
+      "entities": [
+        "sheinbaum",
+        "mexico",
+        "trump",
+        "brasil"
+      ],
+      "event_terms": [],
+      "analysis": {
+        "summary": "La presidenta recuerda que el T-MEC todavía estará vigente por 10 años más, que México tiene la relación más favorable con la Administración de Trump y descarta un tratado con Brasil",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Relaciones internacionales y la sitúa en México / América Latina.",
+        "watch_next": [
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
+          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
+          null
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "elpais_america",
+          "source": "EL PAÍS",
+          "title": "Sheinbaum insiste en seguir trabajando por un acuerdo comercial con Estados Unidos tras la cumbre del G-20",
+          "description": "La presidenta recuerda que el T-MEC todavía estará vigente por 10 años más, que México tiene la relación más favorable con la Administración de Trump y descarta un tratado con Brasil",
+          "url": "https://elpais.com/mexico/2026-12-16/sheinbaum-insiste-en-seguir-trabajando-por-un-acuerdo-comercial-con-estados-unidos-tras-la-cumbre-del-g-20.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/AA2UYYWDU5HVHLN5ET3L7Z6PZM.jpg?auth=49b4b4a85df3874f096966ff4937fa7866d7d2a18e85136194398168961cdde7",
+          "published_raw": "Wed, 16 Dec 2026 15:09:41 GMT",
+          "published_at": "2026-12-16T12:09:41-0300",
+          "country": "México",
+          "region": "América Latina",
+          "language": "es",
+          "score_institutional": 1,
+          "score_elections": 0,
+          "score_international": 2,
+          "score_conflict": 0,
+          "score_policy": 0,
+          "score_ideology": 0,
+          "score_actor": 1,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 4,
+          "primary_topic": "Relaciones internacionales",
+          "secondary_topic": "Instituciones y gobierno",
+          "decision": "ACCEPT",
+          "filter_confidence": "medium",
+          "cluster_id": "PML-EVENT-016"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "cluster_id": "PML-EVENT-022",
+      "title": "Eisenkot actuará contra las protestas violentas instigadas por Netanyahu",
+      "url": "https://elpais.com/internacional/2026-12-16/eisenkot-actuara-contra-las-protestas-violentas-instigadas-por-netanyahu.html",
+      "representative_source": "EL PAÍS",
+      "topic": "Conflictos y seguridad",
+      "event_type": "INSTITUTIONAL_CRISIS",
+      "geography": {
+        "group": "No identificado",
+        "country": "No identificado / Internacional"
+      },
+      "relevance": {
+        "score": 61.5,
+        "level": "MEDIA",
+        "editorial_utility": 66.5
+      },
+      "selection": {
+        "reason": "PML 61.5; aporta diversidad temática",
+        "tier": "STRICT",
+        "strict_eligible": true,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "EL PAÍS"
+      },
+      "first_seen": "2026-12-16T09:37:46-0300",
+      "last_seen": "2026-12-16T09:37:46-0300",
+      "entities": [],
+      "event_terms": "protestas",
+      "analysis": {
+        "summary": "El nuevo Gobierno israelí denuncia la violencia de los manifestantes contra la población árabe",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Conflictos y seguridad y la sitúa en No identificado / Internacional.",
+        "watch_next": [
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
+          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
+          null
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "elpais_america",
+          "source": "EL PAÍS",
+          "title": "Eisenkot actuará contra las protestas violentas instigadas por Netanyahu",
+          "description": "El nuevo Gobierno israelí denuncia la violencia de los manifestantes contra la población árabe",
+          "url": "https://elpais.com/internacional/2026-12-16/eisenkot-actuara-contra-las-protestas-violentas-instigadas-por-netanyahu.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/QILZNG3FX5FHFKJDUF6DNRNGKI.jpg?auth=16690c5ace0b489fb2c059fd63675e7ba52dde28e579e0291154c8ac721b64fb",
+          "published_raw": "Wed, 16 Dec 2026 12:37:46 GMT",
+          "published_at": "2026-12-16T09:37:46-0300",
+          "country": "No identificado",
+          "region": "Internacional",
+          "language": "es",
+          "score_institutional": 1,
+          "score_elections": 0,
+          "score_international": 0,
+          "score_conflict": 2,
+          "score_policy": 0,
+          "score_ideology": 0,
+          "score_actor": 0,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 3,
+          "primary_topic": "Conflictos y seguridad",
+          "secondary_topic": "Instituciones y gobierno",
+          "decision": "ACCEPT",
+          "filter_confidence": "medium",
+          "cluster_id": "PML-EVENT-022"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "cluster_id": "PML-EVENT-006",
+      "title": "Cámara aprobó IFE para cesantes y Gobierno hizo reserva de constitucionalidad",
+      "url": "https://www.cooperativa.cl/noticias/pais/trabajo/cesantia/camara-aprobo-ife-para-cesantes-y-gobierno-hizo-reserva-de/2026-12-15/000411.html",
+      "representative_source": "Cooperativa",
+      "topic": "Instituciones y gobierno",
+      "event_type": "INSTITUTIONAL_DECISION",
+      "geography": {
+        "group": "Chile",
+        "country": "Chile"
+      },
+      "relevance": {
+        "score": 50.2,
+        "level": "BAJA",
+        "editorial_utility": 53.2
+      },
+      "selection": {
+        "reason": "PML 50.2; aporta diversidad geográfica; nuevo tipo de evento",
+        "tier": "STRICT",
+        "strict_eligible": true,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "Cooperativa"
+      },
+      "first_seen": "2026-12-15T00:04:11-0300",
+      "last_seen": "2026-12-15T00:04:11-0300",
+      "entities": "senado",
+      "event_terms": "tribunal",
+      "analysis": {
+        "summary": "La Sala de la Cámara de Diputadas y Diputados aprobó este lunes, por mayoría, dos indicaciones parlamentarias incluidas en el proyecto de reajuste al sector público , que obligarían al Gobierno a pagar un Ingreso Familiar de Emergencia (IFE) a personas que lleven varios meses sin trabajo .",
+        "why_it_matters": "Es relevante porque involucra una decisión institucional que puede modificar reglas, prioridades o el desarrollo de la agenda pública. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
+        "watch_next": [
+          "Las siguientes etapas formales de la decisión y su implementación por las instituciones involucradas.",
+          "Nuevas resoluciones, actos administrativos o pronunciamientos oficiales vinculados al proceso.",
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "cooperativa_politica",
+          "source": "Cooperativa",
+          "title": "Cámara aprobó IFE para cesantes y Gobierno hizo reserva de constitucionalidad",
+          "description": "La Sala de la Cámara de Diputadas y Diputados aprobó este lunes, por mayoría, dos indicaciones parlamentarias incluidas en el proyecto de reajuste al sector público , que obligarían al Gobierno a pagar un Ingreso Familiar de Emergencia (IFE) a personas que lleven varios meses sin trabajo . Ambas mociones, que fueron impulsadas por el Frente Amplio y el Partido Comunista , recibieron más de 80 votos a favor : la primera consiste en la entrega de un IFE de 250 mil pesos mensuales durante tres meses consecutivos . La segunda indicación contempla el pago de un IFE de 200 mil pesos mensuales durante seis meses , destinado a personas que a su vez se encuentren desempleadas por un periodo prolongado. Inmediatamente después de su aprobación en Sala, el ministro de Hacienda, Jorge Quiroz, hizo reserva de constitucionalidad respecto de ambas propuestas argumentando que, al comprometer recursos fiscales, la creación de tal beneficio es de atribución exclusiva del Presidente de la República . Si bien adelantó que el Gobierno pretende que ambas mociones se caigan en su segundo trámite en el Senado, alertó que la controversia podría terminar en el Tribunal Constitucional (TC), retrasando la tramitación de la ley de reajuste hasta enero o febrero. \" Es algo que les advertí a distintas personas , y les solicité (no votar a favor). Pero bueno, la votación es la que fue, pero desde el Ejecutivo haremos siempre todo lo que está a nuestro alcance para cumplir lo que se prometió: que el bono de fin de año (incluido en la norma) se pague en diciembre, y para eso usaremos todos los recursos que la ley y la Constitución nos permite \", profundizó Quiroz.",
+          "url": "https://www.cooperativa.cl/noticias/pais/trabajo/cesantia/camara-aprobo-ife-para-cesantes-y-gobierno-hizo-reserva-de/2026-12-15/000411.html",
+          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261215/imag/foto_0000000220261215000411.jpg",
+          "published_raw": "Tue, 15 Dec 2026 00:04:11 -0300",
+          "published_at": "2026-12-15T00:04:11-0300",
+          "country": "Chile",
+          "region": "Chile",
+          "language": "es",
+          "score_institutional": 9,
+          "score_elections": 1,
+          "score_international": 0,
+          "score_conflict": 0,
+          "score_policy": 0,
+          "score_ideology": 1,
+          "score_actor": 4,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 15,
+          "primary_topic": "Instituciones y gobierno",
+          "secondary_topic": "Elecciones y opinión pública",
+          "decision": "ACCEPT",
+          "filter_confidence": "high",
+          "cluster_id": "PML-EVENT-006"
+        }
+      ]
+    },
+    {
+      "position": 5,
       "cluster_id": "PML-EVENT-009",
       "title": "PC: \"Hay una crisis entre el proyecto de la ultraderecha reaccionaria y las necesidades de la gente\"",
       "url": "https://www.cooperativa.cl/noticias/pais/presidente-kast/pc-hay-una-crisis-entre-el-proyecto-de-la-ultraderecha-reaccionaria-y/2026-12-15/113504.html",
@@ -43,12 +343,12 @@
         "country": "Chile"
       },
       "relevance": {
-        "score": 60.1,
+        "score": 53.6,
         "level": "MEDIA",
-        "editorial_utility": 60.1
+        "editorial_utility": 47.6
       },
       "selection": {
-        "reason": "PML 60.1",
+        "reason": "PML 53.6; diversidad relajada para completar el brief",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -105,304 +405,6 @@
           "cluster_id": "PML-EVENT-009"
         }
       ]
-    },
-    {
-      "position": 2,
-      "cluster_id": "PML-EVENT-024",
-      "title": "Ucrania y Rusia llevan a cabo el mayor intercambio de prisioneros de la guerra: 3.400 soldados",
-      "url": "https://elpais.com/internacional/2026-12-15/ucrania-y-rusia-llevan-a-cabo-el-mayor-intercambio-de-prisioneros-de-la-guerra-3400-soldados.html",
-      "representative_source": "EL PAÍS",
-      "topic": "Conflictos y seguridad",
-      "event_type": "GENERAL_POLITICAL_EVENT",
-      "geography": {
-        "group": "Internacional",
-        "country": "No identificado / Internacional"
-      },
-      "relevance": {
-        "score": 58,
-        "level": "MEDIA",
-        "editorial_utility": 70
-      },
-      "selection": {
-        "reason": "PML 58; aporta diversidad temática; aporta diversidad geográfica; nuevo tipo de evento",
-        "tier": "STRICT",
-        "strict_eligible": true,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "EL PAÍS"
-      },
-      "first_seen": "2026-12-15T08:04:20-0300",
-      "last_seen": "2026-12-15T08:04:20-0300",
-      "entities": [
-        "ucrania",
-        "rusia"
-      ],
-      "event_terms": "guerra",
-      "analysis": {
-        "summary": "Los militares de ambos bandos serán liberados a lo largo de dos días en Bielorrusia, país que ha acogido unos 80 canjes desde que comenzó el conflicto en 2022",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Conflictos y seguridad y la sitúa en No identificado / Internacional.",
-        "watch_next": [
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
-          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
-          null
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "elpais_america",
-          "source": "EL PAÍS",
-          "title": "Ucrania y Rusia llevan a cabo el mayor intercambio de prisioneros de la guerra: 3.400 soldados",
-          "description": "Los militares de ambos bandos serán liberados a lo largo de dos días en Bielorrusia, país que ha acogido unos 80 canjes desde que comenzó el conflicto en 2022",
-          "url": "https://elpais.com/internacional/2026-12-15/ucrania-y-rusia-llevan-a-cabo-el-mayor-intercambio-de-prisioneros-de-la-guerra-3400-soldados.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/POINDAI6DRC2LKBAPWWFSJ6EU4.jpg?auth=9546b678713fc4926d34a4ebbd9105e5ba52142c7aa8b11a69f3c6a27479d6b0",
-          "published_raw": "Tue, 15 Dec 2026 11:04:20 GMT",
-          "published_at": "2026-12-15T08:04:20-0300",
-          "country": "No identificado",
-          "region": "Internacional",
-          "language": "es",
-          "score_institutional": 0,
-          "score_elections": 0,
-          "score_international": 0,
-          "score_conflict": 3,
-          "score_policy": 0,
-          "score_ideology": 0,
-          "score_actor": 0,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 3,
-          "primary_topic": "Conflictos y seguridad",
-          "secondary_topic": null,
-          "decision": "ACCEPT",
-          "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-024"
-        }
-      ]
-    },
-    {
-      "position": 3,
-      "cluster_id": "PML-EVENT-017",
-      "title": "Delcy Rodríguez advierte a Feijóo de que “no ponga en riesgo las inversiones de empresas españolas en Venezuela”",
-      "url": "https://elpais.com/america/2026-12-15/delcy-rodriguez-advierte-a-feijoo-de-que-no-ponga-en-riesgo-las-inversiones-de-empresas-espanolas-en-venezuela.html",
-      "representative_source": "EL PAÍS",
-      "topic": "Relaciones internacionales",
-      "event_type": "POLITICAL_STATEMENT",
-      "geography": {
-        "group": "América Latina",
-        "country": "No identificado / América Latina"
-      },
-      "relevance": {
-        "score": 57.1,
-        "level": "MEDIA",
-        "editorial_utility": 69.1
-      },
-      "selection": {
-        "reason": "PML 57.1; aporta diversidad temática; aporta diversidad geográfica; nuevo tipo de evento",
-        "tier": "STRICT",
-        "strict_eligible": true,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "EL PAÍS"
-      },
-      "first_seen": "2026-12-15T16:16:46-0300",
-      "last_seen": "2026-12-15T16:16:46-0300",
-      "entities": "venezuela",
-      "event_terms": [],
-      "analysis": {
-        "summary": "La presidenta encargada llama a consultas a su embajador ante la Unión Europea",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Relaciones internacionales y la sitúa en No identificado / América Latina.",
-        "watch_next": [
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
-          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
-          null
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "elpais_america",
-          "source": "EL PAÍS",
-          "title": "Delcy Rodríguez advierte a Feijóo de que “no ponga en riesgo las inversiones de empresas españolas en Venezuela”",
-          "description": "La presidenta encargada llama a consultas a su embajador ante la Unión Europea",
-          "url": "https://elpais.com/america/2026-12-15/delcy-rodriguez-advierte-a-feijoo-de-que-no-ponga-en-riesgo-las-inversiones-de-empresas-espanolas-en-venezuela.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/7MNEVMW5PJJCJEQX3ALPNTY6JM.jpg?auth=970b150f05a132e725aae2a427eb0468ce6aed0f519add6103ec43331ad6744e",
-          "published_raw": "Tue, 15 Dec 2026 19:16:46 GMT",
-          "published_at": "2026-12-15T16:16:46-0300",
-          "country": "No identificado",
-          "region": "América Latina",
-          "language": "es",
-          "score_institutional": 1,
-          "score_elections": 0,
-          "score_international": 2,
-          "score_conflict": 0,
-          "score_policy": 0,
-          "score_ideology": 0,
-          "score_actor": 1,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 4,
-          "primary_topic": "Relaciones internacionales",
-          "secondary_topic": "Instituciones y gobierno",
-          "decision": "ACCEPT",
-          "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-017"
-        }
-      ]
-    },
-    {
-      "position": 4,
-      "cluster_id": "PML-EVENT-025",
-      "title": "Cuba rechaza la decisión \"hostil\" de Colombia de romper relaciones diplomáticas",
-      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261215-el-presidente-de-colombia-anuncia-la-ruptura-de-relaciones-con-cuba-y-nicaragua",
-      "representative_source": "France 24",
-      "topic": "Instituciones y gobierno",
-      "event_type": "INSTITUTIONAL_DECISION",
-      "geography": {
-        "group": "América Latina",
-        "country": "Colombia / América Latina"
-      },
-      "relevance": {
-        "score": 58.8,
-        "level": "MEDIA",
-        "editorial_utility": 56.8
-      },
-      "selection": {
-        "reason": "PML 58.8; nuevo tipo de evento",
-        "tier": "STRICT",
-        "strict_eligible": true,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "France 24"
-      },
-      "first_seen": "2026-12-14T23:22:37-0300",
-      "last_seen": "2026-12-14T23:22:37-0300",
-      "entities": [
-        "colombia",
-        "nicaragua"
-      ],
-      "event_terms": [],
-      "analysis": {
-        "summary": "Este martes 15 de diciembre, el presidente cubano Miguel Díaz-Canel tachó de \"injustificada y hostil\" a la ruptura de relaciones diplomáticas ordenada por el presidente de Colombia, Abelardo de la Espriella. La delegación cubana abandonó la sede de la embajada en Bogotá, un día después de que el mandatario colombiana anunciara el fin de los vínculos con Cuba y Nicaragua y diera un plazo de 24 horas al personal diplomático de ambos países acreditado ante Bogotá para abandonar…",
-        "why_it_matters": "Es relevante porque involucra una decisión institucional que puede modificar reglas, prioridades o el desarrollo de la agenda pública. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Colombia / América Latina.",
-        "watch_next": [
-          "Las siguientes etapas formales de la decisión y su implementación por las instituciones involucradas.",
-          "Nuevas resoluciones, actos administrativos o pronunciamientos oficiales vinculados al proceso.",
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "france24_latam",
-          "source": "France 24",
-          "title": "Cuba rechaza la decisión \"hostil\" de Colombia de romper relaciones diplomáticas",
-          "description": "Este martes 15 de diciembre, el presidente cubano Miguel Díaz-Canel tachó de \"injustificada y hostil\" a la ruptura de relaciones diplomáticas ordenada por el presidente de Colombia, Abelardo de la Espriella. La delegación cubana abandonó la sede de la embajada en Bogotá, un día después de que el mandatario colombiana anunciara el fin de los vínculos con Cuba y Nicaragua y diera un plazo de 24 horas al personal diplomático de ambos países acreditado ante Bogotá para abandonar el país.",
-          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261215-el-presidente-de-colombia-anuncia-la-ruptura-de-relaciones-con-cuba-y-nicaragua",
-          "image_url": "https://s.france24.com/media/display/7df5205e-f8ae-11f1-8efa-c96e65c7c051/w:1024/p:16x9/3b4a59fe68a8e55216fdf9af11e4203c435ab7e8.jpg",
-          "published_raw": "Tue, 15 Dec 2026 02:22:37 GMT",
-          "published_at": "2026-12-14T23:22:37-0300",
-          "country": "Colombia",
-          "region": "América Latina",
-          "language": "es",
-          "score_institutional": 1,
-          "score_elections": 0,
-          "score_international": 1,
-          "score_conflict": 0,
-          "score_policy": 0,
-          "score_ideology": 0,
-          "score_actor": 1,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 3,
-          "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Relaciones internacionales",
-          "decision": "ACCEPT",
-          "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-025"
-        }
-      ]
-    },
-    {
-      "position": 5,
-      "cluster_id": "PML-EVENT-006",
-      "title": "Cámara aprobó IFE para cesantes y Gobierno hizo reserva de constitucionalidad",
-      "url": "https://www.cooperativa.cl/noticias/pais/trabajo/cesantia/camara-aprobo-ife-para-cesantes-y-gobierno-hizo-reserva-de/2026-12-15/000411.html",
-      "representative_source": "Cooperativa",
-      "topic": "Instituciones y gobierno",
-      "event_type": "INSTITUTIONAL_DECISION",
-      "geography": {
-        "group": "Chile",
-        "country": "Chile"
-      },
-      "relevance": {
-        "score": 58.2,
-        "level": "MEDIA",
-        "editorial_utility": 53.2
-      },
-      "selection": {
-        "reason": "PML 58.2; diversidad relajada para completar el brief",
-        "tier": "STRICT",
-        "strict_eligible": true,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "Cooperativa"
-      },
-      "first_seen": "2026-12-15T00:04:11-0300",
-      "last_seen": "2026-12-15T00:04:11-0300",
-      "entities": "senado",
-      "event_terms": "tribunal",
-      "analysis": {
-        "summary": "La Sala de la Cámara de Diputadas y Diputados aprobó este lunes, por mayoría, dos indicaciones parlamentarias incluidas en el proyecto de reajuste al sector público , que obligarían al Gobierno a pagar un Ingreso Familiar de Emergencia (IFE) a personas que lleven varios meses sin trabajo .",
-        "why_it_matters": "Es relevante porque involucra una decisión institucional que puede modificar reglas, prioridades o el desarrollo de la agenda pública. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
-        "watch_next": [
-          "Las siguientes etapas formales de la decisión y su implementación por las instituciones involucradas.",
-          "Nuevas resoluciones, actos administrativos o pronunciamientos oficiales vinculados al proceso.",
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "cooperativa_politica",
-          "source": "Cooperativa",
-          "title": "Cámara aprobó IFE para cesantes y Gobierno hizo reserva de constitucionalidad",
-          "description": "La Sala de la Cámara de Diputadas y Diputados aprobó este lunes, por mayoría, dos indicaciones parlamentarias incluidas en el proyecto de reajuste al sector público , que obligarían al Gobierno a pagar un Ingreso Familiar de Emergencia (IFE) a personas que lleven varios meses sin trabajo . Ambas mociones, que fueron impulsadas por el Frente Amplio y el Partido Comunista , recibieron más de 80 votos a favor : la primera consiste en la entrega de un IFE de 250 mil pesos mensuales durante tres meses consecutivos . La segunda indicación contempla el pago de un IFE de 200 mil pesos mensuales durante seis meses , destinado a personas que a su vez se encuentren desempleadas por un periodo prolongado. Inmediatamente después de su aprobación en Sala, el ministro de Hacienda, Jorge Quiroz, hizo reserva de constitucionalidad respecto de ambas propuestas argumentando que, al comprometer recursos fiscales, la creación de tal beneficio es de atribución exclusiva del Presidente de la República . Si bien adelantó que el Gobierno pretende que ambas mociones se caigan en su segundo trámite en el Senado, alertó que la controversia podría terminar en el Tribunal Constitucional (TC), retrasando la tramitación de la ley de reajuste hasta enero o febrero. \" Es algo que les advertí a distintas personas , y les solicité (no votar a favor). Pero bueno, la votación es la que fue, pero desde el Ejecutivo haremos siempre todo lo que está a nuestro alcance para cumplir lo que se prometió: que el bono de fin de año (incluido en la norma) se pague en diciembre, y para eso usaremos todos los recursos que la ley y la Constitución nos permite \", profundizó Quiroz.",
-          "url": "https://www.cooperativa.cl/noticias/pais/trabajo/cesantia/camara-aprobo-ife-para-cesantes-y-gobierno-hizo-reserva-de/2026-12-15/000411.html",
-          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261215/imag/foto_0000000220261215000411.jpg",
-          "published_raw": "Tue, 15 Dec 2026 00:04:11 -0300",
-          "published_at": "2026-12-15T00:04:11-0300",
-          "country": "Chile",
-          "region": "Chile",
-          "language": "es",
-          "score_institutional": 9,
-          "score_elections": 1,
-          "score_international": 0,
-          "score_conflict": 0,
-          "score_policy": 0,
-          "score_ideology": 1,
-          "score_actor": 4,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 15,
-          "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Elecciones y opinión pública",
-          "decision": "ACCEPT",
-          "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-006"
-        }
-      ]
     }
   ],
   "chile_brief": {
@@ -413,7 +415,148 @@
     "stories": [
       {
         "position": 1,
+        "cluster_id": "PML-EVENT-007",
+        "title": "Meza culpa a la izquierda por fracaso de comisión Cerimedo: Fueron a pavear y mirar el techo",
+        "topic": "Instituciones y gobierno",
+        "event_type": "GENERAL_POLITICAL_EVENT",
+        "representative_source": "Cooperativa",
+        "url": "https://www.cooperativa.cl/noticias/pais/politica/partido-republicano/meza-culpa-a-la-izquierda-por-fracaso-de-comision-cerimedo-fueron-a/2026-12-16/112849.html",
+        "geography": {
+          "country": "Chile",
+          "region": "Chile"
+        },
+        "relevance": {
+          "score": 56.1,
+          "level": "MEDIA",
+          "components": {
+            "political_impact": 51,
+            "freshness": 100,
+            "source_count": 30,
+            "geographic_scope": 40,
+            "continuity": 38
+          }
+        },
+        "coverage": {
+          "article_count": 1,
+          "source_count": 1,
+          "sources": "Cooperativa"
+        },
+        "first_seen": "2026-12-16T11:28:49-0300",
+        "last_seen": "2026-12-16T11:28:49-0300",
+        "articles": [
+          {
+            "source_id": "cooperativa_politica",
+            "source": "Cooperativa",
+            "title": "Meza culpa a la izquierda por fracaso de comisión Cerimedo: Fueron a pavear y mirar el techo",
+            "description": "Con un  total fracaso culminó el trabajo de la comisión investigadora de la Cámara Baja por el caso Cerimedo,   al no lograr que se aprobara al menos una de las propuestas sometidas a votación ni se evacuara un informe para consideración de la Sala.  La instancia, presidida por el diputado republicano José Carlos Meza, buscaba indagar la eventual manipulación de redes sociales mediante el uso de bots y fake news en campañas políticas ligadas al consultor argentino Fernando Cerimedo , que hoy está detenido en Bolivia acusado de femicidio frustrado contra su expareja. La oposición impulsó la comisión debido a la eventual influencia en Chile de Cerimedo, quien trabajó o se jactó de haber trabajado en campañas de políticos derechistas en varios países de Latinoamérica, entre ellas, presuntamente, del Presidente Kast.  Meses atrás, el Mandatario  afirmó en Cooperativa haberlo conocido, pero descartó haber trabajado con él durante su candidatura.  De acuerdo con La Tercera, la instancia -que no tenía chances de prosperar, ya que contaba con mayoría oficialista- rechazó los tres borradores presentados e incluso una propuesta del propio Meza,  que contó con la desaprobación de los diputados UDI Hotuiti Teao y Cristóbal Martínez por establecer que \"no existen antecedentes de una campaña de desinformación\" en redes contra Evelyn Matthei. Además, de una treintena de invitados y citados, solo seis concurrieron, siendo uno de ellos el ministro del Interior, Claudio Alvarado , consignó el medio. El  mandato de la comisión expiró el 11 de diciembre , tras cumplirse el plazo de 60 días establecido para su funcionamiento. Debido a que tampoco hubo acuerdo en las semanas previas para solicitar una prórroga, la última sesión se realizó el lunes, únicamente para votar las conclusiones. Meza: No le enviamos el cuestionario a Matthei porque la UDI no pidió el acuerdo En El Primer Café de este miércoles,   el diputado Meza indicó que,  \"efectivamente, no hubo antecedentes\" concretos , y calificó la comisión como \" un caso más de pirotecnia comunicacional sin ningún sustento\". Acusó que  \"los diputados de oposición no iban  (a las sesiones) o, cuando iban, prácticamente no hablaban ni proponían nada , salvo el caso de tres (parlamentarios) que sí estuvieron activamente empujando, que eran (el frenteamplista Gonzalo) Winter, (el independiente-PPD José) Montalva y (el PS Juan) Santana\". \"Incluso, por ejemplo, cuando se pidió la prórroga de 15 días del funcionamiento de la comisión, había solo dos parlamentarios de oposición en la sesión (...). Entonces, a mí me parece que es inaudito que sigan tratando de culparnos a nosotros por ellos, porque no hacen su trabajo\", criticó. Ante los cuestionamientos del diputado Teao por no haber enviado a Matthei un cuestionario para que respondiera sobre los ataques en redes sociales que acusó haber sufrido desde el entorno del Partido Republicano durante su campaña, Meza sostuvo que \"la comisión nunca adoptó ese acuerdo\". \"Si hubo un acuerdo que no se tomó, fue porque no lo pidieron (...). El parlamentario (UDI Cristóbal) Martínez, además, no iba a las sesiones y, cuando lo hacía, marcaba presente y se iba. No intervino nunca \", sostuvo. Asimismo, \"le preguntamos a todos los invitados que estuvieron y ninguno pudo aportar antecedentes (concretos). Esos invitados fueron propuestos por la misma oposición; entonces, ellos invitan gente, las respuestas no les gustan y después se taiman. A mí me gusta trabajar con gente grande,  adulta y responsable, y eso no es lo que vi en esta comisión\", fustigó. \"Imagínese la locura máxima de esto (de hablar) de intervención o de participación en campañas electorales, cuando la campaña de todos los que asesoró perdieron. O sea, más encima, a Cerimedo le iba mal en las elecciones en las que documentadamente participó\" ,   alegó el diputado republicano. Cruce con Constanza Martínez: \"El FA nunca le ha trabajado un día a nadie\" A su turno, la secretaria general del FA, Constanza Martínez ,   acusó a los republicanos de haber incurrido en la \"estrategia\" de aplazar  el trabajo de la comisión, ya que, \"de 30 invitados, fueron solo seis\". \"Cuando pedimos como FA más plazo para citar a otros, dijeron que no. Entonces, una cosa es aplazar, aplazar, aplazar, y luego escribir que no hay antecedentes... Ni la UDI les creyó que esto era así \", señaló la extimonel. \"(Meza) habla de flojera del resto cuando, de hecho, tiene que asumir que nuestro diputado Gonzalo Winter fue de los que más impulsó esto (...). Precisamente, si no hay más antecedentes, la idea de una comisión investigadora es que pueda citar a las personas y obligarlas a responder, y eso no ocurrió en esta comisión\", remarcó. En respuesta, Meza insistió: \"Fue culpa de ustedes (que llegaran pocos invitados); fueron a puro pavear, miraron el techo , no sé qué hicieron durante las sesiones, pero no propusieron nada y a última hora, cuando se dieron cuenta de que no tenían nada, se urgieron y se apuraron \". \"Muchos de nosotros que hemos trabajado con plazos y no alcanzamos a hacer las cosas, sabemos que nos despiden; pero claro, como muchos de los diputados del FA nunca le han trabajado un día a nadie, no tienen idea\", disparó. Cretton: Reflexionar y dejar de culpar a los bots El diputado UDI Eduardo Cretton consideró, a propósito de este debate, que \" las comisiones investigadoras son una pérdida de tiempo \", y respaldó la decisión de los diputados de su bancada de rechazar el informe. Sin embargi, también apuntó que en Chile Vamos \"hace falta una reflexión un poco más profunda de por qué salimos quintos (con Evelyn Matthei) en la última elección presidencial y no simplemente echarle la culpa a los bots\". Finalmente, la  secretaria nacional de la DC, Alejandra Krauss , señaló que, de haber estado en el lugar de Meza, \"habría hecho todos los esfuerzos para lograr buscar (...) responsables y generar un acuerdo\". \"No me gustan las aseveraciones que hace el diputado; además, siendo presidente de la comisión\", criticó la exministra del Trabajo.",
+            "url": "https://www.cooperativa.cl/noticias/pais/politica/partido-republicano/meza-culpa-a-la-izquierda-por-fracaso-de-comision-cerimedo-fueron-a/2026-12-16/112849.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261216/imag/foto_0000000220261216112849.png",
+            "published_raw": "Wed, 16 Dec 2026 11:28:49 -0300",
+            "published_at": "2026-12-16T11:28:49-0300",
+            "country": "Chile",
+            "region": "Chile",
+            "language": "es",
+            "score_institutional": 4,
+            "score_elections": 4,
+            "score_international": 0,
+            "score_conflict": 0,
+            "score_policy": 0,
+            "score_ideology": 1,
+            "score_actor": 5,
+            "score_noise": 0,
+            "score_accident": 0,
+            "political_evidence": 14,
+            "primary_topic": "Instituciones y gobierno",
+            "secondary_topic": "Elecciones y opinión pública",
+            "decision": "ACCEPT",
+            "filter_confidence": "high",
+            "cluster_id": "PML-EVENT-007"
+          }
+        ],
+        "article_count": 1,
+        "unique_sources": 1,
+        "political_science_fit": {
+          "bonus": 21,
+          "labels": [
+            "Estado e instituciones",
+            "Congreso y proceso legislativo"
+          ],
+          "chile_utility": 77.1
+        },
+        "repeated_in_general_top5": false
+      },
+      {
+        "position": 2,
         "cluster_id": "PML-EVENT-014",
+        "title": "Camino despejado para que Alessandri y Longueira conduzcan la UDI",
+        "topic": "Elecciones y opinión pública",
+        "event_type": "GENERAL_POLITICAL_EVENT",
+        "representative_source": "Cooperativa",
+        "url": "https://www.cooperativa.cl/noticias/pais/politica/udi/camino-despejado-para-que-alessandri-y-longueira-conduzcan-la-udi/2026-12-16/132411.html",
+        "geography": {
+          "country": "Chile",
+          "region": "Chile"
+        },
+        "relevance": {
+          "score": 55.7,
+          "level": "MEDIA",
+          "components": {
+            "political_impact": 51,
+            "freshness": 100,
+            "source_count": 30,
+            "geographic_scope": 40,
+            "continuity": 34
+          }
+        },
+        "coverage": {
+          "article_count": 1,
+          "source_count": 1,
+          "sources": "Cooperativa"
+        },
+        "first_seen": "2026-12-16T13:24:11-0300",
+        "last_seen": "2026-12-16T13:24:11-0300",
+        "articles": [
+          {
+            "source_id": "cooperativa_politica",
+            "source": "Cooperativa",
+            "title": "Camino despejado para que Alessandri y Longueira conduzcan la UDI",
+            "description": "Apenas tres semanas después de conocerse públicamente su intención de disputar la conducción de la UDI, la diputada Constanza Hube y el senador Gustavo Sanhueza comunicaron que renuncian a competir frente a la dupla de Jorge Alessandri y Pablo Longueira . \"Durante las últimas semanas recorrimos diversas regiones del país, escuchamos a militantes y dirigentes de base e hicimos, hasta el último momento, todos los esfuerzos por alcanzar un acuerdo de unidad. Lamentablemente, el ofrecimiento que se nos hizo en ese sentido fue retirado antes de que pudiéramos pronunciarnos \", se quejaron Hube y Sanhueza en una declaración pública. \"Considerando lo anterior y las diferencias que hemos manifestado respecto del proceso electoral, hemos decidido no participar en la próxima elección interna de la UDI \", anunciaron. Más información en instantes",
+            "url": "https://www.cooperativa.cl/noticias/pais/politica/udi/camino-despejado-para-que-alessandri-y-longueira-conduzcan-la-udi/2026-12-16/132411.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261216/imag/foto_0000000220261216132411.jpg",
+            "published_raw": "Wed, 16 Dec 2026 13:24:11 -0300",
+            "published_at": "2026-12-16T13:24:11-0300",
+            "country": "Chile",
+            "region": "Chile",
+            "language": "es",
+            "score_institutional": 1,
+            "score_elections": 2,
+            "score_international": 0,
+            "score_conflict": 0,
+            "score_policy": 0,
+            "score_ideology": 0,
+            "score_actor": 2,
+            "score_noise": 0,
+            "score_accident": 0,
+            "political_evidence": 5,
+            "primary_topic": "Elecciones y opinión pública",
+            "secondary_topic": "Instituciones y gobierno",
+            "decision": "ACCEPT",
+            "filter_confidence": "high",
+            "cluster_id": "PML-EVENT-014"
+          }
+        ],
+        "article_count": 1,
+        "unique_sources": 1,
+        "political_science_fit": {
+          "bonus": 10,
+          "labels": "Elecciones y opinión pública",
+          "chile_utility": 65.7
+        },
+        "repeated_in_general_top5": false
+      },
+      {
+        "position": 3,
+        "cluster_id": "PML-EVENT-013",
         "title": "Comisión de Hacienda del Senado suprimió el IFE para cesantes",
         "topic": "Instituciones y gobierno",
         "event_type": "GENERAL_POLITICAL_EVENT",
@@ -424,11 +567,11 @@
           "region": "Chile"
         },
         "relevance": {
-          "score": 56.5,
-          "level": "MEDIA",
+          "score": 51.5,
+          "level": "BAJA",
           "components": {
             "political_impact": 55,
-            "freshness": 100,
+            "freshness": 80,
             "source_count": 30,
             "geographic_scope": 40,
             "continuity": 30
@@ -468,7 +611,7 @@
             "secondary_topic": "Elecciones y opinión pública",
             "decision": "ACCEPT",
             "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-014"
+            "cluster_id": "PML-EVENT-013"
           }
         ],
         "article_count": 1,
@@ -480,151 +623,7 @@
             "Congreso y proceso legislativo",
             "Economía y políticas públicas"
           ],
-          "chile_utility": 78.5
-        },
-        "repeated_in_general_top5": false
-      },
-      {
-        "position": 2,
-        "cluster_id": "PML-EVENT-008",
-        "title": "\"Hagan la pega\": Senador Flores arremetió contra Gobierno por retraso en decreto de Ley de Fentanilo",
-        "topic": "Instituciones y gobierno",
-        "event_type": "INSTITUTIONAL_DECISION",
-        "representative_source": "Cooperativa",
-        "url": "https://www.cooperativa.cl/noticias/pais/politica/agenda-legislativa/hagan-la-pega-senador-flores-arremetio-contra-gobierno-por-retraso-en/2026-12-14/201907.html",
-        "geography": {
-          "country": "Chile",
-          "region": "Chile"
-        },
-        "relevance": {
-          "score": 55.5,
-          "level": "MEDIA",
-          "components": {
-            "political_impact": 84,
-            "freshness": 62,
-            "source_count": 30,
-            "geographic_scope": 40,
-            "continuity": 28
-          }
-        },
-        "coverage": {
-          "article_count": 1,
-          "source_count": 1,
-          "sources": "Cooperativa"
-        },
-        "first_seen": "2026-12-14T20:19:07-0300",
-        "last_seen": "2026-12-14T20:19:07-0300",
-        "articles": [
-          {
-            "source_id": "cooperativa_politica",
-            "source": "Cooperativa",
-            "title": "\"Hagan la pega\": Senador Flores arremetió contra Gobierno por retraso en decreto de Ley de Fentanilo",
-            "description": "El senador de la Democracia Cristiana (DC) Iván Flores arremetió este lunes contra el Gobierno por dejar vencer el plazo legal para publicar el decreto que permite poner en ejecución la ley que persigue y sanciona el tráfico de fentanilo y otras sustancias altamente dañinas. Según reprochó el parlamentario, el Ejecutivo mantiene detenida la aplicación de una normativa ya promulgada por no haber concluido ese trámite administrativo . El cuestionamiento del legislador surge en medio del debate sobre los plazos y las urgencias legislativas que el Gobierno exige al Congreso para sacar adelante su agenda de seguridad . En ese contexto, Flores apuntó a la responsabilidad de La Moneda y del Ministerio de Seguridad Pública en el cumplimiento de sus propios tiempos . \" Dos miligramos de fentanilo matan a un adulto de 70 kilos sano . Y dejaron vencer el plazo, sencillamente, todavía están estudiando el borrador. Entonces, no sigan echándole la culpa a los demás y asuman la propia responsabilidad y hagan la pega , por Dios \", cuestionó el legislador. \" Ese proyecto nos costó harto sacarlo y sacarlo lo sacamos rápido y bien . Y ahora el Gobierno deja vencer el plazo\", puntualizó. Un decreto pendiente desde el 23 de noviembre La ley cuestionada ya se encuentra aprobada y fue publicada en mayo pasado, estableciendo un plazo de seis meses para que el Ministerio de Seguridad Pública dictara el decreto correspondiente . Dicho documento resulta fundamental para que la normativa pueda ser implementada y entre en ejecución efectiva . Sin embargo, el plazo terminó el pasado 23 de noviembre sin que el decreto fuera publicado, lo que en los hechos impide aplicar la ley para perseguir el tráfico de fentanilo . La demora deja abierta la interrogante hacia el ministro de Seguridad Pública, Martín Arrau , respecto de cuándo se concretará la publicación del documento pendiente. El s enador Karim Bianchi , presidente de la Comisión de Seguridad de la Cámara Alta, cuestionó el retraso en la aplicación de la norma y aseveró que \" aquí queda evidencia una vez más que el Gobierno no tiene una estrategia clara ni un cronograma específico en materia de seguridad \".",
-            "url": "https://www.cooperativa.cl/noticias/pais/politica/agenda-legislativa/hagan-la-pega-senador-flores-arremetio-contra-gobierno-por-retraso-en/2026-12-14/201907.html",
-            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261214/imag/foto_0000000220261214201907.png",
-            "published_raw": "Mon, 14 Dec 2026 20:19:07 -0300",
-            "published_at": "2026-12-14T20:19:07-0300",
-            "country": "Chile",
-            "region": "Chile",
-            "language": "es",
-            "score_institutional": 8,
-            "score_elections": 0,
-            "score_international": 0,
-            "score_conflict": 1,
-            "score_policy": 0,
-            "score_ideology": 0,
-            "score_actor": 3,
-            "score_noise": 0,
-            "score_accident": 0,
-            "political_evidence": 12,
-            "primary_topic": "Instituciones y gobierno",
-            "secondary_topic": "Conflictos y seguridad",
-            "decision": "ACCEPT",
-            "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-008"
-          }
-        ],
-        "article_count": 1,
-        "unique_sources": 1,
-        "political_science_fit": {
-          "bonus": 22,
-          "labels": [
-            "Estado e instituciones",
-            "Congreso y proceso legislativo"
-          ],
-          "chile_utility": 77.5
-        },
-        "repeated_in_general_top5": false
-      },
-      {
-        "position": 3,
-        "cluster_id": "PML-EVENT-004",
-        "title": "Senador Araya cuestiona a Boric: \"Esperaba una reflexión de mayor profundidad\"",
-        "topic": "Instituciones y gobierno",
-        "event_type": "POLITICAL_STATEMENT",
-        "representative_source": "Cooperativa",
-        "url": "https://www.cooperativa.cl/noticias/pais/politica/senador-araya-cuestiona-a-boric-esperaba-una-reflexion-de-mayor/2026-12-15/110719.html",
-        "geography": {
-          "country": "Chile",
-          "region": "Chile"
-        },
-        "relevance": {
-          "score": 55.1,
-          "level": "MEDIA",
-          "components": {
-            "political_impact": 51,
-            "freshness": 88,
-            "source_count": 30,
-            "geographic_scope": 55,
-            "continuity": 36
-          }
-        },
-        "coverage": {
-          "article_count": 1,
-          "source_count": 1,
-          "sources": "Cooperativa"
-        },
-        "first_seen": "2026-12-15T11:07:19-0300",
-        "last_seen": "2026-12-15T11:07:19-0300",
-        "articles": [
-          {
-            "source_id": "cooperativa_politica",
-            "source": "Cooperativa",
-            "title": "Senador Araya cuestiona a Boric: \"Esperaba una reflexión de mayor profundidad\"",
-            "description": "El senador PPD Pedro Araya cuestionó al expresidente Gabriel Boric por respaldar su remoción como cabeza de la Comisión de Constitución del Senado , medida impulsada por dirigentes de la oposición tras el acuerdo alcanzado con el Gobierno para tramitar una reforma constitucional en materia de seguridad. En una columna en Cooperativa , titulada \"Carta abierta a Gabriel Boric\" , el parlamentario acusó un cambio de criterio en el exmandatario, señalando que durante cuatro años solicitó a sus adversarios priorizar los intereses del país por sobre los cálculos electorales. En su reflexión sobre la responsabilidad política del sector, Araya criticó que los entendimientos con la derecha sean validados cuando permiten aprobar iniciativas del Ejecutivo anterior y sancionados cuando buscan resolver problemáticas bajo la administración actual: \"Confieso que esperaba algo más de quien tuvo el honor de gobernar Chile y que hoy, legítimamente, aspira a convertirse en el líder de la oposición. Esperaba una reflexión de mayor profundidad política, una mirada autocrítica de lo que fueron sus cuatro años de gobierno y, sobre todo, un mayor sentido de Estado\" . El congresista recordó que en noviembre de 2019 el propio Boric suscribió a título personal el Acuerdo por la Paz Social y la Nueva Constitución, al margen de la postura de Convergencia Social, su entonces partido , por lo que vale la pena preguntarse qué habría ocurrido con su trayectoria si la izquierda hubiese aplicado entonces las sanciones que hoy promueve contra los parlamentarios calificados como \"díscolos\". Asimismo, Araya planteó que la reforma de pensiones aprobada durante la administración pasada no habría prosperado en el Congreso si la oposición de esa época hubiese actuado bajo esa misma lógica que hoy respalda el propio Boric. \"Resulta curioso que los acuerdos con la derecha sean una demostración de madurez política cuando permiten sacar adelante las reformas de Gabriel Boric y una falta de disciplina cuando contribuyen a resolver los problemas del gobierno que lo sucedió \", añadió. Respecto a su rol como representante de la Región de Antofagasta, Araya sostuvo que el retraso en la adopción de medidas contra la delincuencia afectó a las ciudades del norte, por lo que descartó restarse de acuerdos que entreguen soluciones a la ciudadanía. \"Perder la presidencia de una comisión del Senado es un costo político que puedo asumir con absoluta tranquilidad. Mucho más difícil me resultaría mirar a la cara a los vecinos de mi región y explicarles que, teniendo la posibilidad de contribuir a solucionar sus problemas, preferí cuidar mi relación con las barras bravas de la oposición \", puntualizó. El senador también advirtió que el bloque de Socialismo Democrático cuenta con identidad e historia propias y no puede subordinarse al Frente Amplio tras la derrota electoral del sector. Finalmente, instó al expresidente a definir si conducirá una coalición capaz de convocar a las mayorías o un bloque enfocado en disciplinar a sus integrantes , recordando que el sentido de Estado debe acompañar a un exjefe de Estado durante toda su vida. Lee completa la columna \"Carta abierta a Gabriel Boric\" de Pedro Araya",
-            "url": "https://www.cooperativa.cl/noticias/pais/politica/senador-araya-cuestiona-a-boric-esperaba-una-reflexion-de-mayor/2026-12-15/110719.html",
-            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261215/imag/foto_0000000220261215110719.jpg",
-            "published_raw": "Tue, 15 Dec 2026 11:07:19 -0300",
-            "published_at": "2026-12-15T11:07:19-0300",
-            "country": "Chile",
-            "region": "Chile",
-            "language": "es",
-            "score_institutional": 6,
-            "score_elections": 1,
-            "score_international": 1,
-            "score_conflict": 1,
-            "score_policy": 1,
-            "score_ideology": 2,
-            "score_actor": 3,
-            "score_noise": 0,
-            "score_accident": 0,
-            "political_evidence": 15,
-            "primary_topic": "Instituciones y gobierno",
-            "secondary_topic": "Ideología y competencia política",
-            "decision": "ACCEPT",
-            "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-004"
-          }
-        ],
-        "article_count": 1,
-        "unique_sources": 1,
-        "political_science_fit": {
-          "bonus": 21,
-          "labels": [
-            "Estado e instituciones",
-            "Congreso y proceso legislativo"
-          ],
-          "chile_utility": 76.1
+          "chile_utility": 73.5
         },
         "repeated_in_general_top5": false
       }
@@ -633,35 +632,39 @@
   "topics": [
     {
       "topic": "Instituciones y gobierno",
-      "event_count": 21,
-      "maximum_relevance": 60.1,
-      "leading_story": "PC: \"Hay una crisis entre el proyecto de la ultraderecha reaccionaria y las necesidades de la gente\""
+      "event_count": 20,
+      "maximum_relevance": 63.4,
+      "leading_story": "El Supremo revisará la apelación al veredicto que obliga a Trump pagar 83 millones de dólares a E. Jean Carroll"
     },
     {
       "topic": "Conflictos y seguridad",
       "event_count": 4,
-      "maximum_relevance": 58,
-      "leading_story": "Ucrania y Rusia llevan a cabo el mayor intercambio de prisioneros de la guerra: 3.400 soldados"
+      "maximum_relevance": 61.5,
+      "leading_story": "Eisenkot actuará contra las protestas violentas instigadas por Netanyahu"
     },
     {
       "topic": "Relaciones internacionales",
       "event_count": 2,
-      "maximum_relevance": 57.1,
-      "leading_story": "Delcy Rodríguez advierte a Feijóo de que “no ponga en riesgo las inversiones de empresas españolas en Venezuela”"
+      "maximum_relevance": 59,
+      "leading_story": "Sheinbaum insiste en seguir trabajando por un acuerdo comercial con Estados Unidos tras la cumbre del G-20"
     },
     {
-      "topic": "Ideología y competencia política",
+      "topic": "Elecciones y opinión pública",
       "event_count": 1,
-      "maximum_relevance": 52,
-      "leading_story": "La extrema derecha alemana creará una oficina para la remigración en Sajonia-Anhalt"
+      "maximum_relevance": 55.7,
+      "leading_story": "Camino despejado para que Alessandri y Longueira conduzcan la UDI"
     }
   ],
   "changes_since_yesterday": {
-    "status": "not_available",
-    "data": []
+    "status": "available",
+    "data": {
+      "entered_top5": ["PML-EVENT-021", "PML-EVENT-016", "PML-EVENT-022"],
+      "exited_top5": ["PML-EVENT-024", "PML-EVENT-017", "PML-EVENT-025"],
+      "retained_top5": ["PML-EVENT-006", "PML-EVENT-009"]
+    }
   },
   "sources": {
-    "representative_sources": ["Cooperativa", "France 24", "EL PAÍS"],
+    "representative_sources": ["EL PAÍS", "Cooperativa", "France 24"],
     "source_count": 3
   },
   "system": {
