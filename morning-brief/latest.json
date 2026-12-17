@@ -4,9 +4,9 @@
     "version": "0.2.4",
     "status": "validated",
     "date": "2026-12-17",
-    "data_latest_timestamp": "2026-12-17T08:01:29-0300",
-    "data_age_hours": 1.6,
-    "generated_at": "2026-12-17T09:39:45-0300",
+    "data_latest_timestamp": "2026-12-17T15:53:22-0300",
+    "data_age_hours": 0.7,
+    "generated_at": "2026-12-17T16:36:56-0300",
     "timezone": "America/Santiago",
     "relevance_model": "PML Relevance Score v0.3.1",
     "selector_model": "PML Top Stories Selector v0.1",
@@ -16,23 +16,23 @@
   },
   "summary": {
     "headline": "Panorama Político Diario",
-    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 25 eventos políticos rankeados. El principal evento se concentra en América Latina y pertenece al eje de Instituciones y gobierno.",
+    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 27 eventos políticos rankeados. El principal evento se concentra en América Latina y pertenece al eje de Instituciones y gobierno.",
     "diversity": "La selección cubre 1 temas, 2 áreas geográficas y 4 tipos de evento político.",
     "why_it_matters": null
   },
   "metrics": {
     "key_stories": 5,
-    "ranked_events": 25,
+    "ranked_events": 27,
     "topics": 1,
     "geographies": 2,
     "representative_sources": 2,
-    "average_top5_relevance": 63.6,
-    "maximum_relevance": 69.8
+    "average_top5_relevance": 63.2,
+    "maximum_relevance": 66.8
   },
   "top_stories": [
     {
       "position": 1,
-      "cluster_id": "PML-EVENT-009",
+      "cluster_id": "PML-EVENT-008",
       "title": "Argentina cambia las reglas electorales para las presidenciales de 2027",
       "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261217-argentina-cambia-las-reglas-electorales-para-las-presidenciales-de-2027",
       "representative_source": "France 24",
@@ -43,12 +43,12 @@
         "country": "Argentina / América Latina"
       },
       "relevance": {
-        "score": 69.8,
+        "score": 66.8,
         "level": "MEDIA-ALTA",
-        "editorial_utility": 69.8
+        "editorial_utility": 66.8
       },
       "selection": {
-        "reason": "PML 69.8",
+        "reason": "PML 66.8",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -106,29 +106,29 @@
           "secondary_topic": "Elecciones y opinión pública",
           "decision": "ACCEPT",
           "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-009"
+          "cluster_id": "PML-EVENT-008"
         }
       ]
     },
     {
       "position": 2,
-      "cluster_id": "PML-EVENT-001",
-      "title": "Cámara Baja despachó proyecto de reforma al sistema de responsabilidad penal adolescente",
-      "url": "https://www.cooperativa.cl/noticias/pais/politica/camara-baja/camara-baja-despacho-proyecto-de-reforma-al-sistema-de-responsabilidad/2026-12-16/152700.html",
-      "representative_source": "Cooperativa",
+      "cluster_id": "PML-EVENT-022",
+      "title": "El Congreso de EE UU anula el veto de Trump a la publicación de nuevos archivos del ‘caso Epstein’",
+      "url": "https://elpais.com/us/2026-12-17/el-congreso-de-ee-uu-respalda-anular-el-veto-de-trump-a-la-publicacion-de-nuevos-archivos-del-caso-epstein.html",
+      "representative_source": "EL PAÍS",
       "topic": "Instituciones y gobierno",
       "event_type": "INSTITUTIONAL_DECISION",
       "geography": {
         "group": "Chile",
-        "country": "Chile"
+        "country": "No identificado / Internacional"
       },
       "relevance": {
-        "score": 62.7,
+        "score": 64.7,
         "level": "MEDIA-ALTA",
-        "editorial_utility": 65.7
+        "editorial_utility": 67.7
       },
       "selection": {
-        "reason": "PML 62.7; aporta diversidad geográfica; nuevo tipo de evento",
+        "reason": "PML 64.7; aporta diversidad geográfica; nuevo tipo de evento",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -136,21 +136,18 @@
       "coverage": {
         "article_count": 1,
         "source_count": 1,
-        "sources": "Cooperativa"
+        "sources": "EL PAÍS"
       },
-      "first_seen": "2026-12-16T15:27:00-0300",
-      "last_seen": "2026-12-16T15:27:00-0300",
+      "first_seen": "2026-12-17T15:53:22-0300",
+      "last_seen": "2026-12-17T15:53:22-0300",
       "entities": [
-        "chile",
-        "senado"
+        "congreso",
+        "trump"
       ],
-      "event_terms": [
-        "sanciones",
-        "judicial"
-      ],
+      "event_terms": [],
       "analysis": {
-        "summary": "La Cámara de Diputadas y Diputados despachó este miércoles el proyecto que modifica el sistema de responsabilidad penal adolescente , que hace más intensas las sanciones aplicables a menores de edad en caso de haber cometido delitos graves. La iniciativa incluida en la agenda de Seguridad del Gobierno de José Antonio Kast eleva a 10 años el límite de las sanciones privativas de libertad a adolescentes de entre 14 y 16 años ; suprime la rebaja obligatoria de un grado en la…",
-        "why_it_matters": "Es relevante porque involucra una decisión institucional que puede modificar reglas, prioridades o el desarrollo de la agenda pública. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
+        "summary": "Los legisladores cargan contra el presidente republicano por dificultar la divulgación de documentos sobre la red de abusos sexuales del financiero",
+        "why_it_matters": "Es relevante porque involucra una decisión institucional que puede modificar reglas, prioridades o el desarrollo de la agenda pública. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / Internacional.",
         "watch_next": [
           "Las siguientes etapas formales de la decisión y su implementación por las instituciones involucradas.",
           "Nuevas resoluciones, actos administrativos o pronunciamientos oficiales vinculados al proceso.",
@@ -160,38 +157,145 @@
       },
       "articles": [
         {
-          "source_id": "cooperativa_politica",
-          "source": "Cooperativa",
-          "title": "Cámara Baja despachó proyecto de reforma al sistema de responsabilidad penal adolescente",
-          "description": "La Cámara de Diputadas y Diputados despachó este miércoles el proyecto que modifica el sistema de responsabilidad penal adolescente , que hace más intensas las sanciones aplicables a menores de edad en caso de haber cometido delitos graves. La iniciativa incluida en la agenda de Seguridad del Gobierno de José Antonio Kast eleva a 10 años el límite de las sanciones privativas de libertad a adolescentes de entre 14 y 16 años ; suprime la rebaja obligatoria de un grado en la pena base para los menores de 16 y establece un régimen agravado para los jóvenes que reiteren o reincidan en la comisión de crímenes graves. En ese sentido, se incluye los ilícitos de secuestro, homicidio, violación, robo calificado o con violencia, incendio con resultado de muerte o con personas presentes y la colocación y detonación de artefactos explosivos , entre otros. Por otro lado, fija una obligación para los tribunales de justicia de escuchar a las víctimas al momento de evaluar una eventual sustitución de condena , y dispone que si al momento de cumplir 18 años les restan más de seis meses de pena , deban pasar ese último periodo en una cárcel común . FORTALECIMIENTO 📰 | Cámara despachó a ley cambios al sistema de Responsabilidad Penal Adolescente. https://t.co/GxH36twbCs https://t.co/u3Hfksg2n8 — Diputadas y Diputados de Chile (@Camara_cl) December 16, 2026 El diputado Luis Pardo (RN) señaló durante su intervención que \"si tiene edad para apuntar con un arma, tiene edad para responder por ello . Uno de cada 10 adolescentes que delinquen comete casi la mitad de todos los delitos juveniles del país. Es decir, el problema no son los jóvenes, es un pequeño grupo de reincidentes porque conocen el sistema mejor que muchos abogados \". Ante la aprobación de la iniciativa, su principal impulsor, el senador RN Andrés Longton  -que la ingresó a la Cámara hace cuatro años- celebró: \" Hoy hemos hecho quizás el cambio más significativo, desde el punto de vista punitivo , respecto de los menores de edad que cometen delitos violentos\". El promotor de la norma valoró que ésta \"suba los tramos de pena, elimine la irreprochable conducta anterior, castigue más duramente a los reincidentes, y establezca un mínimo de la pena para que delincuentes peligrosos no vuelvan a las calles a los pocos meses , como ocurre hoy, no reinsertados y más peligrosos\". Opositores hicieron reserva de constitucionalidad Desde la otra vereda, la parlamentaria Ana María Gazmuri (Acción Humanista) cuestionó durante el debate: \"¿Dónde estaba el Estado cuando ese niño dejó de ir a la escuela y nadie fue a buscarlo? ¿Dónde estaba cuando durmió en la calle? ¿Cuándo esperó una atención de salud mental que nunca llegó? ¿Cuándo la única mano que se le tendió en el barrio fue la de una banda criminal? A ese niño llegamos tarde y hoy le ofrecemos por fin un lugar: una celda \". Finalmente, diputados del Partido Comunista y del Frente Amplio hicieron reserva de constitucionalidad , pues estiman que los menores de edad podrían quedar en una situación más desmadrada que los adultos , habiendo cometido el mismo tipo de delitos y habiendo sido condenados a las mismas penas. \" Estas normas equiparan a los adolescentes al régimen penal de adultos , y prescinden de la especialidad que exige la Convención (Internacional de Derechos del Niño); debilitan la defensa y el control judicial, y dejan la determinación de conductas y penas entregadas a la discreción de quien aplica la ley\", fustigó la frenteamplista  Lorena Fries . El comunista Marcos Barraza complementó que artículos visados \"reemplazan la evaluación del juez en el caso concreto por reglas automáticas de mayor encierro, y desconocen el interés superior del niño, y el mandato de que la privación de libertad de un adolescente sea el último recurso , y por el tiempo más breve\". \" Además, infringe la igualdad ante la ley : un adolescente condenado a una pena de tres años y un día, o a cinco años, solo podrá cumplirla privado de libertad, mientras que un adulto con la misma pena puede acceder a la libertad vigilada intensiva. El adolescente queda en peor situación que el adulto; esa diferencia es arbitraria \", criticó. Gobierno ingresó indicación a proyecto que libera a Carabineros de la obligación de realizar notificaciones judiciales En paralelo, el Gobierno presentó ante la Comisión de Constitución del Senado una indicación al proyecto que pretende liberar a Carabineros de la obligación de realizar notificaciones judiciales. El  ministro de Seguridad Pública, Martín Arrau , señaló que, \"siendo el año 2026 parece del todo razonable que en cierto tipo de notificaciones utilicemos los medios digitales y electrónicos , y esa es la gran modificación que incorpora la indicación que hemos introducido\". \"Entonces, cuando haya notificaciones, la primera instancia deberá ser digital, y de ahí correo certificado como es hoy día, y después podrían ser funcionarios municipales habilitados para esa notificación, y se prohíbe, se saca de este circuito de notificación a Carabineros de Chile. Esto es solamente para juzgado policía local, baja cuantía o familia\", agregó. Por lo demás, Arrau destacó que varias iniciativas de la Agenda contra el Crimen Organizado y Terrorismo (ACOT) están en segundo trámite : \"La ley Nain-Retamal 2.0, ley antibarricadas y ley antiencapuchados, y la supresión de parte de las notificaciones por parte de Carabineros están en sus últimas etapas, y esperamos que puedan ser ley antes de fin de año, pero dependemos de las sesiones , y de cómo se vayan tramitando\". A su vez, \" hay proyectos mucho más grandes que están recién ingresando , como la Ley Orgánica Constitucional de Gendarmería -que llegará prontamente-, o la de mejora a la PDI\", añadió el secretario de Estado. Ver esta publicación en Instagram Una publicación compartida por Ministerio de Seguridad Pública de Chile (@minsegpublicacl) Volviendo a la propuesta sobre Carabineros, el  senador Vlado Mirosevic, presidente de la instancia, destacó la indicación y apuntó que \" el 45% menos de notificaciones al año, considerando que son millones de notificaciones, me parece que es una buena noticia ; así lo hemos conversado con el ministro Arrau\". De todas formas, reparó en que \"por supuesto, me hubiese gustado extender esto también a lo penal, pero bueno, entendemos que eso tiene otras dificultades y que se trata de una reforma mayor\". En tanto, para la rehabilitación de la tramitación sobre detención extendida de inmigrantes en situación irregular en la Sala del Senado - comprometido por su presidenta Paulina Núñez -, aún no se define una sesión para poner el proyecto en tabla.",
-          "url": "https://www.cooperativa.cl/noticias/pais/politica/camara-baja/camara-baja-despacho-proyecto-de-reforma-al-sistema-de-responsabilidad/2026-12-16/152700.html",
-          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261216/imag/foto_0000000220261216152700.jpg",
-          "published_raw": "Wed, 16 Dec 2026 15:27:00 -0300",
-          "published_at": "2026-12-16T15:27:00-0300",
-          "country": "Chile",
-          "region": "Chile",
+          "source_id": "elpais_america",
+          "source": "EL PAÍS",
+          "title": "El Congreso de EE UU anula el veto de Trump a la publicación de nuevos archivos del ‘caso Epstein’",
+          "description": "Los legisladores cargan contra el presidente republicano por dificultar la divulgación de documentos sobre la red de abusos sexuales del financiero",
+          "url": "https://elpais.com/us/2026-12-17/el-congreso-de-ee-uu-respalda-anular-el-veto-de-trump-a-la-publicacion-de-nuevos-archivos-del-caso-epstein.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/OTL4AB3KVNMU3A32P7PLCX5TEI.jpg?auth=7932596eb56b24bafd6b584d7e462634789df4d8aee734ec135f629506509b93",
+          "published_raw": "Thu, 17 Dec 2026 18:53:22 GMT",
+          "published_at": "2026-12-17T15:53:22-0300",
+          "country": "No identificado",
+          "region": "Internacional",
           "language": "es",
-          "score_institutional": 11,
+          "score_institutional": 2,
           "score_elections": 0,
-          "score_international": 1,
-          "score_conflict": 5,
-          "score_policy": 1,
-          "score_ideology": 1,
-          "score_actor": 6,
+          "score_international": 0,
+          "score_conflict": 0,
+          "score_policy": 0,
+          "score_ideology": 0,
+          "score_actor": 1,
           "score_noise": 0,
-          "score_accident": 1,
-          "political_evidence": 24,
+          "score_accident": 0,
+          "political_evidence": 3,
           "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Conflictos y seguridad",
+          "secondary_topic": null,
           "decision": "ACCEPT",
-          "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-001"
+          "filter_confidence": "medium",
+          "cluster_id": "PML-EVENT-022"
         }
       ]
     },
     {
       "position": 3,
-      "cluster_id": "PML-EVENT-022",
+      "cluster_id": "PML-EVENT-019",
+      "title": "El Tribunal Penal Internacional dicta las dos primeras órdenes de arresto contra militares venezolanos por delitos de lesa humanidad",
+      "url": "https://elpais.com/internacional/2026-12-17/el-tribunal-penal-internacional-dicta-ordenes-de-arresto-contra-dos-militares-venezolanos-por-delitos-de-lesa-humanidad.html",
+      "representative_source": "EL PAÍS",
+      "topic": "Instituciones y gobierno",
+      "event_type": "GENERAL_POLITICAL_EVENT",
+      "geography": {
+        "group": "América Latina",
+        "country": "Venezuela / América Latina / No identificado / Internacional"
+      },
+      "relevance": {
+        "score": 61.3,
+        "level": "MEDIA",
+        "editorial_utility": 61.3
+      },
+      "selection": {
+        "reason": "PML 61.3; diversidad relajada para completar el brief; multifuente; nuevo tipo de evento",
+        "tier": "STRICT",
+        "strict_eligible": true,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 2,
+        "source_count": 2,
+        "sources": [
+          "France 24",
+          "EL PAÍS"
+        ]
+      },
+      "first_seen": "2026-12-17T08:01:29-0300",
+      "last_seen": "2026-12-17T09:50:48-0300",
+      "entities": [],
+      "event_terms": [
+        "tribunal",
+        "oposicion"
+      ],
+      "analysis": {
+        "summary": "La Corte Penal Internacional hizo públicas este jueves dos órdenes de arresto contra Alexander Enrique Granko Arteaga e Iván Rafael Hernández Dala por presuntos crímenes de lesa humanidad durante el Gobierno de Nicolás Maduro. Las órdenes, emitidas en secreto en octubre de 2025, incluyen tortura, violación y persecución política. La Fiscalía pidió a las autoridades venezolanas cooperar en su detención y entrega al tribunal.",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Venezuela / América Latina / No identificado / Internacional.",
+        "watch_next": [
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
+          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
+          null
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "france24_latam",
+          "source": "France 24",
+          "title": "La CPI publica sus primeras órdenes de arresto contra militares venezolanos por crímenes de lesa humanidad",
+          "description": "La Corte Penal Internacional hizo públicas este jueves dos órdenes de arresto contra Alexander Enrique Granko Arteaga e Iván Rafael Hernández Dala por presuntos crímenes de lesa humanidad durante el Gobierno de Nicolás Maduro. Las órdenes, emitidas en secreto en octubre de 2025, incluyen tortura, violación y persecución política. La Fiscalía pidió a las autoridades venezolanas cooperar en su detención y entrega al tribunal.",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261217-la-cpi-publica-sus-primeras-%C3%B3rdenes-de-arresto-contra-militares-venezolanos-por-cr%C3%ADmenes-de-lesa-humanidad",
+          "image_url": "https://s.france24.com/media/display/9d401c28-f54a-11f1-9708-f7e012e49acf/w:1024/p:16x9/AP26071551484932.jpg",
+          "published_raw": "Thu, 17 Dec 2026 12:50:48 GMT",
+          "published_at": "2026-12-17T09:50:48-0300",
+          "country": "Venezuela",
+          "region": "América Latina",
+          "language": "es",
+          "score_institutional": 3,
+          "score_elections": 0,
+          "score_international": 0,
+          "score_conflict": 1,
+          "score_policy": 0,
+          "score_ideology": 0,
+          "score_actor": 0,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 4,
+          "primary_topic": "Instituciones y gobierno",
+          "secondary_topic": "Conflictos y seguridad",
+          "decision": "ACCEPT",
+          "filter_confidence": "medium",
+          "cluster_id": "PML-EVENT-019"
+        },
+        {
+          "source_id": "elpais_america",
+          "source": "EL PAÍS",
+          "title": "El Tribunal Penal Internacional dicta las dos primeras órdenes de arresto contra militares venezolanos por delitos de lesa humanidad",
+          "description": "La Corte afirma que Alexander Granko Arteaga e Iván Hernández Dala formaron parte del plan del régimen chavista para “erradicar a la oposición”",
+          "url": "https://elpais.com/internacional/2026-12-17/el-tribunal-penal-internacional-dicta-ordenes-de-arresto-contra-dos-militares-venezolanos-por-delitos-de-lesa-humanidad.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/MYK6LWPWLFB7XGGW2DUTQYGP6A.jpg?auth=1df1ef139dbb016660954764f662c7e5b8f2735dc3b9161c0b8c656fe580d479",
+          "published_raw": "Thu, 17 Dec 2026 11:01:29 GMT",
+          "published_at": "2026-12-17T08:01:29-0300",
+          "country": "No identificado",
+          "region": "Internacional",
+          "language": "es",
+          "score_institutional": 2,
+          "score_elections": 0,
+          "score_international": 0,
+          "score_conflict": 1,
+          "score_policy": 0,
+          "score_ideology": 0,
+          "score_actor": 1,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 4,
+          "primary_topic": "Instituciones y gobierno",
+          "secondary_topic": "Conflictos y seguridad",
+          "decision": "ACCEPT",
+          "filter_confidence": "medium",
+          "cluster_id": "PML-EVENT-019"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "cluster_id": "PML-EVENT-024",
       "title": "¿Por qué Colombia rompe relaciones con Cuba y Nicaragua y qué papel juega Trump en esa decisión?",
       "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261217-por-qu%C3%A9-colombia-rompe-relaciones-con-cuba-y-nicaragua-y-qu%C3%A9-papel-juega-trump-en-esa-decisi%C3%B3n",
       "representative_source": "France 24",
@@ -202,12 +306,12 @@
         "country": "Colombia / América Latina"
       },
       "relevance": {
-        "score": 63.8,
-        "level": "MEDIA-ALTA",
-        "editorial_utility": 59.8
+        "score": 61.8,
+        "level": "MEDIA",
+        "editorial_utility": 55.8
       },
       "selection": {
-        "reason": "PML 63.8; diversidad relajada para completar el brief; nuevo tipo de evento",
+        "reason": "PML 61.8; diversidad relajada para completar el brief; nuevo tipo de evento",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -265,7 +369,7 @@
           "secondary_topic": "Elecciones y opinión pública",
           "decision": "ACCEPT",
           "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-022"
+          "cluster_id": "PML-EVENT-024"
         },
         {
           "source_id": "france24_latam",
@@ -293,29 +397,29 @@
           "secondary_topic": "Relaciones internacionales",
           "decision": "ACCEPT",
           "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-022"
+          "cluster_id": "PML-EVENT-024"
         }
       ]
     },
     {
-      "position": 4,
-      "cluster_id": "PML-EVENT-015",
-      "title": "Senado aprobó prohibición de las casas de apuestas online y restringió su publicidad en el deporte",
-      "url": "https://www.cooperativa.cl/noticias/deportes/futbol/chile/senado-aprobo-prohibicion-de-las-casas-de-apuestas-online-y-restringio/2026-12-16/204747.html",
-      "representative_source": "Cooperativa",
+      "position": 5,
+      "cluster_id": "PML-EVENT-010",
+      "title": "El Congreso argentino aprueba la reforma electoral de Milei: primarias suspendidas y campañas con dinero privado",
+      "url": "https://elpais.com/argentina/2026-12-16/el-congreso-argentino-aprueba-la-reforma-electoral-de-milei-no-mas-primarias-y-campanas-con-dinero-privado.html",
+      "representative_source": "EL PAÍS",
       "topic": "Instituciones y gobierno",
       "event_type": "INSTITUTIONAL_DECISION",
       "geography": {
         "group": "Chile",
-        "country": "Chile"
+        "country": "Argentina / América Latina"
       },
       "relevance": {
-        "score": 62.2,
-        "level": "MEDIA-ALTA",
-        "editorial_utility": 55.2
+        "score": 61.6,
+        "level": "MEDIA",
+        "editorial_utility": 52.6
       },
       "selection": {
-        "reason": "PML 62.2; diversidad relajada para completar el brief",
+        "reason": "PML 61.6; diversidad relajada para completar el brief",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -323,19 +427,18 @@
       "coverage": {
         "article_count": 1,
         "source_count": 1,
-        "sources": "Cooperativa"
+        "sources": "EL PAÍS"
       },
-      "first_seen": "2026-12-16T20:47:47-0300",
-      "last_seen": "2026-12-16T20:47:47-0300",
+      "first_seen": "2026-12-16T19:11:05-0300",
+      "last_seen": "2026-12-16T19:11:05-0300",
       "entities": [
-        "senado",
-        "chile",
-        "brasil"
+        "congreso",
+        "milei"
       ],
-      "event_terms": [],
+      "event_terms": "eleccion",
       "analysis": {
-        "summary": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes En la sesión de este miércoles, la Sala del Senado indicaciones que prohiben expresamente el funcionamiento las casas de apuestas online en Chile, junto con impedir su publicidad en indumentaria e implementos deportivos , así como en estadios y/o recintos deportivos públicos.",
-        "why_it_matters": "Es relevante porque involucra una decisión institucional que puede modificar reglas, prioridades o el desarrollo de la agenda pública. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
+        "summary": "A menos de un año de los comicios, la Cámara de Diputados sanciona con 139 votos a favor y 113 en contra el nuevo régimen impulsado por el presidente ultra",
+        "why_it_matters": "Es relevante porque involucra una decisión institucional que puede modificar reglas, prioridades o el desarrollo de la agenda pública. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Argentina / América Latina.",
         "watch_next": [
           "Las siguientes etapas formales de la decisión y su implementación por las instituciones involucradas.",
           "Nuevas resoluciones, actos administrativos o pronunciamientos oficiales vinculados al proceso.",
@@ -345,108 +448,32 @@
       },
       "articles": [
         {
-          "source_id": "cooperativa_politica",
-          "source": "Cooperativa",
-          "title": "Senado aprobó prohibición de las casas de apuestas online y restringió su publicidad en el deporte",
-          "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes En la sesión de este miércoles, la Sala del Senado indicaciones que prohiben expresamente el funcionamiento las casas de apuestas online en Chile, junto con impedir su publicidad en indumentaria e implementos deportivos , así como en estadios y/o recintos deportivos públicos. Pese a las discusiones por el tratamiento en las comisiones de Hacienda y Economía respecto a este tipo de empresas y su legalidad, las votaciones de dos indicaciones resultaron favorables al alcanzar la mayoría simple. \"Efectivamente el artículo 99 prohíbe la publicidad de las apuestas en los recintos deportivos, hasta ahí estamos. Lo que no dice el texto es que además de la publicidad a la orilla de la cancha, en las paredes o afuera, también se prohiba en la indumentaria de los deportistas\", argumentó el senador Iván Flores (DC), autor de la indicación . \"O sea, le vamos a prohibir que se publique publicidad en el estadio, pero pueden andar con la publicidad en la camiseta. Eso no corresponde. Lo único que hicimos fue ampliar la prohibición; agregamos la indumentaria, eso fue todo\", sumó. La materia fue aprobada con 24 votos a favor, cinco en contra (Sergio Gahona, Javier Macaya, Enrique Van Rysselberghe, Cristián Vial y Matías Walker) y seis abstenciones (Miguel Angel Calisto, Rodolfo Carter, Luciano Cruz-Coke, Rojo Edwards, Arturo Squella y Renzo Trisotti), además de las 10 ausencias por pareo en la sesión. Atención a los clubes de fútbol chileno: Entre las normas misceláneas de la ley de reajuste, el Senado aprobó un artículo que prohíbe la publicidad de las plataformas de apuestas en línea en la indumentaria deportiva. @Cooperativa — Jorge Espinoza Cuellar (@espinozacuellar) December 16, 2026 Poco después, se aprobó la indicación del propio senador Flores que incluye un nuevo artículo 99 bis prohibiendo la explotación comercial de plataformas de apuestas en línea dentro del territorio nacional . Cabe precisar que se incluyó la debida exepción para aquellas entidades autorizadas legalmente para realizar este tipo de servicios ; lo que hasta el momento solo incluye a la Polla Chilena de Beneficencia, que tiene la plataforma Xperto . \"Algo novedoso es que hoy Chile ataca a las casas de apuestas online persiguiendo a la plataforma digital, pero con la Inteligencia Artificial uno puede programar que se creen diez cuando cancela la plataforma central. Aquí lo que dice es una prohibición a los bancos y prestadores de pago, que es lo que está funcionando en Brasil . Se establece un mecanismo de persecución mucho más eficiente, que es lo que dijo la PDI en la Comisión de Hacienda\", argumentó el senador Diego Ibáñez (FA) en la discusión, llamando a votar a favor. La votación resultó en aprobación con 21 votos a favor, 4 negativas (Sergio Gahona, Javier Macaya, Enrique Van Rysselberghe y Matías Walker) y 10 abstenciones (Andrea Balladares, Miguel Angel Becker, Miguel Angel Calisto, Rodolfo Carter, Rojo Edwards, Sebastián Keitel, Vlado Mirosevic, Arturo Squella, Renzo Trisotti y Cristián Vial). Casas de apuestas online acusan \"protección de un monopolio\" Luego de la votación, y a través de un comunicado, la  Agrupación Chilena de Plataformas de Apuestas en Línea (aPAL) afirmó que más que proteger a las personas, la Cámara Alta termina \"protegiendo a un monopolio\". \"Lo más grave es que no se está prohibiendo el juego, sino reservando el mercado a unos pocos operadores privilegiados por el Estado. Si la preocupación es la ludopatía, ¿por qué los chilenos podrán seguir apostando en Xperto? ¿Desde cuándo los riesgos del juego dependen de quién recibe sus ingresos? \", dice el texto. Para el grupo que componen Coolbet, Latamwin, Betway, Juegaenlinea, EpicBet, RojaBet, Bet7K y MiCasino - parte de las decenas de sitios bloqueados por la Subtel -, \"somos precisamente los operadores que durante estos años hemos impulsado una regulación que establezca exigencias, obligaciones tributarias, mecanismos de protección de menores y estándares de juego responsable\". \"Paradójicamente, esta decisión cierra la puerta a quienes hemos manifestado nuestra voluntad de someternos a esas reglas , sin impedir que quienes nunca han tenido interés en cumplirlas sigan operando al margen de la ley\", alega la gremial. \" ¿Qué política pública se está construyendo cuando se renuncia a establecer reglas y estándares para una actividad que seguirá existiendo? \", añade la declaración.",
-          "url": "https://www.cooperativa.cl/noticias/deportes/futbol/chile/senado-aprobo-prohibicion-de-las-casas-de-apuestas-online-y-restringio/2026-12-16/204747.html",
-          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261216/imag/foto_0000000420261216204747.png",
-          "published_raw": "Wed, 16 Dec 2026 20:47:47 -0300",
-          "published_at": "2026-12-16T20:47:47-0300",
-          "country": "Chile",
-          "region": "Chile",
+          "source_id": "elpais_america",
+          "source": "EL PAÍS",
+          "title": "El Congreso argentino aprueba la reforma electoral de Milei: primarias suspendidas y campañas con dinero privado",
+          "description": "A menos de un año de los comicios, la Cámara de Diputados sanciona con 139 votos a favor y 113 en contra el nuevo régimen impulsado por el presidente ultra",
+          "url": "https://elpais.com/argentina/2026-12-16/el-congreso-argentino-aprueba-la-reforma-electoral-de-milei-no-mas-primarias-y-campanas-con-dinero-privado.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/CNUFSN3YSZNGHBDYPVPGYC544M.jpg?auth=ebbdac5f74e5d6397ed7f1f0c3402e00978a0c0181b63408eb95326dececc671",
+          "published_raw": "Wed, 16 Dec 2026 22:11:05 GMT",
+          "published_at": "2026-12-16T19:11:05-0300",
+          "country": "Argentina",
+          "region": "América Latina",
           "language": "es",
-          "score_institutional": 3,
-          "score_elections": 1,
-          "score_international": 0,
-          "score_conflict": 0,
-          "score_policy": 1,
-          "score_ideology": 0,
-          "score_actor": 1,
-          "score_noise": 1,
-          "score_accident": 0,
-          "political_evidence": 5,
-          "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Elecciones y opinión pública",
-          "decision": "ACCEPT",
-          "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-015"
-        }
-      ]
-    },
-    {
-      "position": 5,
-      "cluster_id": "PML-EVENT-014",
-      "title": "Longueira asegura que la nulidad del juicio de SQM no lo \"amedrenta\"",
-      "url": "https://www.cooperativa.cl/noticias/pais/judicial/casos-emblematicos/longueira-asegura-que-la-nulidad-del-juicio-de-sqm-no-lo-amedrenta/2026-12-17/001540.html",
-      "representative_source": "Cooperativa",
-      "topic": "Instituciones y gobierno",
-      "event_type": "INSTITUTIONAL_CRISIS",
-      "geography": {
-        "group": "Chile",
-        "country": "Chile"
-      },
-      "relevance": {
-        "score": 59.4,
-        "level": "MEDIA",
-        "editorial_utility": 51.4
-      },
-      "selection": {
-        "reason": "PML 59.4; diversidad relajada para completar el brief; nuevo tipo de evento",
-        "tier": "STRICT",
-        "strict_eligible": true,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "Cooperativa"
-      },
-      "first_seen": "2026-12-17T00:15:40-0300",
-      "last_seen": "2026-12-17T00:15:40-0300",
-      "entities": [],
-      "event_terms": [
-        "tribunal",
-        "judicial"
-      ],
-      "analysis": {
-        "summary": "El exministro y exsenador Pablo Longueira , histórico militante de la Unión Demócrata Independiente (UDI), negó sentirse \"amedrentado\" por la decisión de la Corte de Apelaciones de Santiago de anular el juicio oral que lo absolvió -junto con los demás imputados- en el denominado caso SQM .",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
-        "watch_next": [
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
-          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
-          null
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "cooperativa_politica",
-          "source": "Cooperativa",
-          "title": "Longueira asegura que la nulidad del juicio de SQM no lo \"amedrenta\"",
-          "description": "El exministro y exsenador Pablo Longueira , histórico militante de la Unión Demócrata Independiente (UDI), negó sentirse \"amedrentado\" por la decisión de la Corte de Apelaciones de Santiago de anular el juicio oral que lo absolvió -junto con los demás imputados- en el denominado caso SQM . Según el fallo emitido el miércoles , el tribunal de alzada acogió los recursos de nulidad presentados contra la sentencia revelada en octubre de 2025 -luego de más de 10 años y 560 audiencias- y ordenó realizar un nuevo proceso, apuntando a deficiencias en la fundamentación de la resolución y en la valoración de la prueba . En relación con los delitos de cohecho y soborno , la resolución acoge un recurso del Consejo de Defensa del Estado (CDE) respecto de las imputaciones formuladas contra Longueira , quien actualmente es candidato a secretario general de la UDI . Mediante una declaración a la que tuvo acceso Cooperativa , el exministro agradeció \"las infinitas muestras de cariño que he recibido\" , al tiempo que pidió \"calma y fe\" a quienes le han manifestado su respaldo, y aseveró que \"estoy muy tranquilo\" frente a este revés judicial . Acto seguido, reflexionó: \" La voluntad de la UDI Popular que luchó en las poblaciones y llegó a ser el partido más grande del país  se forjó en la adversidad , y como nos decía Jaime (Guzmán, histórico senador del gremialismo) , 'nos temen porque nos saben irreductibles'\". La imagen que acompaña el pronunciamiento de Pablo Longueira en contra de la nulidad del juicio de SQM. (Foto: Cedida) En cuanto a su actuar durante la extensa investigación en torno a SQM, Longueira remarcó que en ese periodo \" no acepté las ofertas de acuerdos de la Fiscalía, ni me amedrentaron sus amenazas ni acciones . Luché 10 años por demostrar mi inocencia, pensando en el país y mi familia \". Por tanto, subrayó que \"no me amedrentarán con esta nueva operación\" . \"Como lo hicimos después de los asesinatos de Simón (Yévenes, líder gremial vinculado con la UDI) y Jaime, el montaje (del caso Spiniak) contra Jovino (Novoa, fallecido exsenador y extimonel del partido) , y como en todas las adversidades que hemos enfrentado, esta vez volveremos a triunfar y saldremos más fortalecidos. Mantengámonos unidos y con dignidad\", remató. ME-O: \"Seguiré defendiendo mi inocencia\" También se pronunció respecto del fallo el excandidato presidencial Marco Enríquez-Ominami , quien fue acusado de cometer delitos tributarios en este marco, y cuya absolución fue revocada apuntando a deficiencias que afectan la integración de los antecedentes invocados en la sentencia. A través de su cuenta de X, el fundador del PRO cuestionó que la corte capitalina determinara una repetición del juicio \"después de más de 11 años de proceso y de haber sido absuelto\" , advirtiendo que \"esto podría demorar tres años más\". \"Es incomprensible que se vuelva a empezar como si 10 años de la vida de una persona y de su familia fueran un detalle administrativo . A eso se suma el enorme gasto que este juicio ya le ha costado al país. El derecho a ser juzgado en un plazo razonable es una garantía básica para todos los chilenos: justicia retardada es justicia denegada\", fustigó ME-O. Con todo, el excandidato adelantó que \"seguiré defendiendo mi inocencia, dando la cara y trabajando por las ideas en las que creo\" . Después de más de once años de proceso y de haber sido absuelto, hoy la Corte de Apelaciones ordenó repetir el juicio del caso SQM. Esto podría demorar tres años más. Es incomprensible que se vuelva a empezar como si diez años de la vida de una persona y de su familia fueran un detalle administrativo. A eso se suma el enorme gasto que este juicio ya le ha costado al país. El derecho a ser juzgado en un plazo razonable es una garantía básica para todos los chilenos: justicia retardada es justicia denegada. Seguiré defendiendo mi inocencia, dando la cara y trabajando por las ideas en las que creo. — Marco Enríquez-Ominami (@marcoporchile) December 16, 2026 Según consigna T13 , los abogados de Enríquez-Ominami, Ciro Colombara y Aldo Díaz , también objetaron la decisión judicial, pero dicen confiar en que \"volveremos a conseguir la absolución de Marco\" .",
-          "url": "https://www.cooperativa.cl/noticias/pais/judicial/casos-emblematicos/longueira-asegura-que-la-nulidad-del-juicio-de-sqm-no-lo-amedrenta/2026-12-17/001540.html",
-          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261217/imag/foto_0000000320261217001540.jpg",
-          "published_raw": "Thu, 17 Dec 2026 00:15:40 -0300",
-          "published_at": "2026-12-17T00:15:40-0300",
-          "country": "Chile",
-          "region": "Chile",
-          "language": "es",
-          "score_institutional": 2,
-          "score_elections": 1,
+          "score_institutional": 5,
+          "score_elections": 2,
           "score_international": 0,
           "score_conflict": 0,
           "score_policy": 0,
           "score_ideology": 0,
-          "score_actor": 3,
+          "score_actor": 2,
           "score_noise": 0,
           "score_accident": 0,
-          "political_evidence": 6,
+          "political_evidence": 9,
           "primary_topic": "Instituciones y gobierno",
           "secondary_topic": "Elecciones y opinión pública",
           "decision": "ACCEPT",
           "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-014"
+          "cluster_id": "PML-EVENT-010"
         }
       ]
     }
@@ -459,25 +486,25 @@
     "stories": [
       {
         "position": 1,
-        "cluster_id": "PML-EVENT-010",
-        "title": "Senado declaró inadmisible el IFE para cesantes",
+        "cluster_id": "PML-EVENT-001",
+        "title": "Cámara Baja despachó proyecto de reforma al sistema de responsabilidad penal adolescente",
         "topic": "Instituciones y gobierno",
-        "event_type": "POLITICAL_STATEMENT",
+        "event_type": "INSTITUTIONAL_DECISION",
         "representative_source": "Cooperativa",
-        "url": "https://www.cooperativa.cl/noticias/pais/trabajo/cesantia/senado-declaro-inadmisible-el-ife-para-cesantes/2026-12-16/222228.html",
+        "url": "https://www.cooperativa.cl/noticias/pais/politica/camara-baja/camara-baja-despacho-proyecto-de-reforma-al-sistema-de-responsabilidad/2026-12-16/152700.html",
         "geography": {
           "country": "Chile",
           "region": "Chile"
         },
         "relevance": {
-          "score": 52.4,
+          "score": 58.2,
           "level": "MEDIA",
           "components": {
-            "political_impact": 52,
-            "freshness": 88,
+            "political_impact": 87,
+            "freshness": 62,
             "source_count": 30,
             "geographic_scope": 40,
-            "continuity": 28
+            "continuity": 46
           }
         },
         "coverage": {
@@ -485,71 +512,71 @@
           "source_count": 1,
           "sources": "Cooperativa"
         },
-        "first_seen": "2026-12-16T22:22:28-0300",
-        "last_seen": "2026-12-16T22:22:28-0300",
+        "first_seen": "2026-12-16T15:27:00-0300",
+        "last_seen": "2026-12-16T15:27:00-0300",
         "articles": [
           {
             "source_id": "cooperativa_politica",
             "source": "Cooperativa",
-            "title": "Senado declaró inadmisible el IFE para cesantes",
-            "description": "La sala del Senado declaró inadmisibles las indicaciones que apuntaban a la creación de un Ingreso Familiar de Emergencia para desempleados , que habían sido aprobadas por la Cámara Baja el lunes . La iniciativa, ingresada por el Partido Comunista y el Frente Amplio, proponía aportes mensuales de hasta 250 mil pesos para quienes se encuentran sin empleo , que de acuerdo con el último informe del Instituto Nacional de Estadísticas (INE) representan el 10% de la fuerza laboral. Su aprobación en la Cámara de Diputados desató una ola de críticas desde el Gobierno y el oficialismo , que acusaron irresponsabilidad en la propuesta y además inconstitucionalidad ya que solo el Ejecutivo puede presentar proyectos que comprometan recursos públicos. Pero duró poco el impulso de las enmiendas, ya que el martes la comisión de Hacienda del Senado las suprimió y este miércoles la sala lo declaró inadmisible su reposición por 20 votos en contra y 15 a favor . Ahora el proyecto deberá volver a la Cámara Baja para que los diputados se pronuncien sobre los cambios definidos por el Senado. En caso de que los rechacen, se deberá conformar una comisión mixta para resolver las discrepancias.",
-            "url": "https://www.cooperativa.cl/noticias/pais/trabajo/cesantia/senado-declaro-inadmisible-el-ife-para-cesantes/2026-12-16/222228.html",
-            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261216/imag/foto_0000000220261216222228.jpg",
-            "published_raw": "Wed, 16 Dec 2026 22:22:28 -0300",
-            "published_at": "2026-12-16T22:22:28-0300",
+            "title": "Cámara Baja despachó proyecto de reforma al sistema de responsabilidad penal adolescente",
+            "description": "La Cámara de Diputadas y Diputados despachó este miércoles el proyecto que modifica el sistema de responsabilidad penal adolescente , que hace más intensas las sanciones aplicables a menores de edad en caso de haber cometido delitos graves. La iniciativa incluida en la agenda de Seguridad del Gobierno de José Antonio Kast eleva a 10 años el límite de las sanciones privativas de libertad a adolescentes de entre 14 y 16 años ; suprime la rebaja obligatoria de un grado en la pena base para los menores de 16 y establece un régimen agravado para los jóvenes que reiteren o reincidan en la comisión de crímenes graves. En ese sentido, se incluye los ilícitos de secuestro, homicidio, violación, robo calificado o con violencia, incendio con resultado de muerte o con personas presentes y la colocación y detonación de artefactos explosivos , entre otros. Por otro lado, fija una obligación para los tribunales de justicia de escuchar a las víctimas al momento de evaluar una eventual sustitución de condena , y dispone que si al momento de cumplir 18 años les restan más de seis meses de pena , deban pasar ese último periodo en una cárcel común . FORTALECIMIENTO 📰 | Cámara despachó a ley cambios al sistema de Responsabilidad Penal Adolescente. https://t.co/GxH36twbCs https://t.co/u3Hfksg2n8 — Diputadas y Diputados de Chile (@Camara_cl) December 16, 2026 El diputado Luis Pardo (RN) señaló durante su intervención que \"si tiene edad para apuntar con un arma, tiene edad para responder por ello . Uno de cada 10 adolescentes que delinquen comete casi la mitad de todos los delitos juveniles del país. Es decir, el problema no son los jóvenes, es un pequeño grupo de reincidentes porque conocen el sistema mejor que muchos abogados \". Ante la aprobación de la iniciativa, su principal impulsor, el senador RN Andrés Longton  -que la ingresó a la Cámara hace cuatro años- celebró: \" Hoy hemos hecho quizás el cambio más significativo, desde el punto de vista punitivo , respecto de los menores de edad que cometen delitos violentos\". El promotor de la norma valoró que ésta \"suba los tramos de pena, elimine la irreprochable conducta anterior, castigue más duramente a los reincidentes, y establezca un mínimo de la pena para que delincuentes peligrosos no vuelvan a las calles a los pocos meses , como ocurre hoy, no reinsertados y más peligrosos\". Opositores hicieron reserva de constitucionalidad Desde la otra vereda, la parlamentaria Ana María Gazmuri (Acción Humanista) cuestionó durante el debate: \"¿Dónde estaba el Estado cuando ese niño dejó de ir a la escuela y nadie fue a buscarlo? ¿Dónde estaba cuando durmió en la calle? ¿Cuándo esperó una atención de salud mental que nunca llegó? ¿Cuándo la única mano que se le tendió en el barrio fue la de una banda criminal? A ese niño llegamos tarde y hoy le ofrecemos por fin un lugar: una celda \". Finalmente, diputados del Partido Comunista y del Frente Amplio hicieron reserva de constitucionalidad , pues estiman que los menores de edad podrían quedar en una situación más desmadrada que los adultos , habiendo cometido el mismo tipo de delitos y habiendo sido condenados a las mismas penas. \" Estas normas equiparan a los adolescentes al régimen penal de adultos , y prescinden de la especialidad que exige la Convención (Internacional de Derechos del Niño); debilitan la defensa y el control judicial, y dejan la determinación de conductas y penas entregadas a la discreción de quien aplica la ley\", fustigó la frenteamplista  Lorena Fries . El comunista Marcos Barraza complementó que artículos visados \"reemplazan la evaluación del juez en el caso concreto por reglas automáticas de mayor encierro, y desconocen el interés superior del niño, y el mandato de que la privación de libertad de un adolescente sea el último recurso , y por el tiempo más breve\". \" Además, infringe la igualdad ante la ley : un adolescente condenado a una pena de tres años y un día, o a cinco años, solo podrá cumplirla privado de libertad, mientras que un adulto con la misma pena puede acceder a la libertad vigilada intensiva. El adolescente queda en peor situación que el adulto; esa diferencia es arbitraria \", criticó. Gobierno ingresó indicación a proyecto que libera a Carabineros de la obligación de realizar notificaciones judiciales En paralelo, el Gobierno presentó ante la Comisión de Constitución del Senado una indicación al proyecto que pretende liberar a Carabineros de la obligación de realizar notificaciones judiciales. El  ministro de Seguridad Pública, Martín Arrau , señaló que, \"siendo el año 2026 parece del todo razonable que en cierto tipo de notificaciones utilicemos los medios digitales y electrónicos , y esa es la gran modificación que incorpora la indicación que hemos introducido\". \"Entonces, cuando haya notificaciones, la primera instancia deberá ser digital, y de ahí correo certificado como es hoy día, y después podrían ser funcionarios municipales habilitados para esa notificación, y se prohíbe, se saca de este circuito de notificación a Carabineros de Chile. Esto es solamente para juzgado policía local, baja cuantía o familia\", agregó. Por lo demás, Arrau destacó que varias iniciativas de la Agenda contra el Crimen Organizado y Terrorismo (ACOT) están en segundo trámite : \"La ley Nain-Retamal 2.0, ley antibarricadas y ley antiencapuchados, y la supresión de parte de las notificaciones por parte de Carabineros están en sus últimas etapas, y esperamos que puedan ser ley antes de fin de año, pero dependemos de las sesiones , y de cómo se vayan tramitando\". A su vez, \" hay proyectos mucho más grandes que están recién ingresando , como la Ley Orgánica Constitucional de Gendarmería -que llegará prontamente-, o la de mejora a la PDI\", añadió el secretario de Estado. Ver esta publicación en Instagram Una publicación compartida por Ministerio de Seguridad Pública de Chile (@minsegpublicacl) Volviendo a la propuesta sobre Carabineros, el  senador Vlado Mirosevic, presidente de la instancia, destacó la indicación y apuntó que \" el 45% menos de notificaciones al año, considerando que son millones de notificaciones, me parece que es una buena noticia ; así lo hemos conversado con el ministro Arrau\". De todas formas, reparó en que \"por supuesto, me hubiese gustado extender esto también a lo penal, pero bueno, entendemos que eso tiene otras dificultades y que se trata de una reforma mayor\". En tanto, para la rehabilitación de la tramitación sobre detención extendida de inmigrantes en situación irregular en la Sala del Senado - comprometido por su presidenta Paulina Núñez -, aún no se define una sesión para poner el proyecto en tabla.",
+            "url": "https://www.cooperativa.cl/noticias/pais/politica/camara-baja/camara-baja-despacho-proyecto-de-reforma-al-sistema-de-responsabilidad/2026-12-16/152700.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261216/imag/foto_0000000220261216152700.jpg",
+            "published_raw": "Wed, 16 Dec 2026 15:27:00 -0300",
+            "published_at": "2026-12-16T15:27:00-0300",
             "country": "Chile",
             "region": "Chile",
             "language": "es",
-            "score_institutional": 4,
+            "score_institutional": 11,
             "score_elections": 0,
-            "score_international": 0,
-            "score_conflict": 0,
+            "score_international": 1,
+            "score_conflict": 5,
             "score_policy": 1,
             "score_ideology": 1,
-            "score_actor": 3,
+            "score_actor": 6,
             "score_noise": 0,
-            "score_accident": 0,
-            "political_evidence": 9,
+            "score_accident": 1,
+            "political_evidence": 24,
             "primary_topic": "Instituciones y gobierno",
-            "secondary_topic": "Economía y políticas públicas",
+            "secondary_topic": "Conflictos y seguridad",
             "decision": "ACCEPT",
             "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-010"
+            "cluster_id": "PML-EVENT-001"
           }
         ],
         "article_count": 1,
         "unique_sources": 1,
         "political_science_fit": {
-          "bonus": 21,
+          "bonus": 22,
           "labels": [
             "Estado e instituciones",
             "Congreso y proceso legislativo"
           ],
-          "chile_utility": 73.4
+          "chile_utility": 80.2
         },
         "repeated_in_general_top5": false
       },
       {
         "position": 2,
-        "cluster_id": "PML-EVENT-006",
-        "title": "Lista retadora renunció a competir con Alessandri y Longueira por conducción de la UDI",
+        "cluster_id": "PML-EVENT-016",
+        "title": "Senado aprobó prohibición de las casas de apuestas online y restringió su publicidad en el deporte",
         "topic": "Instituciones y gobierno",
         "event_type": "INSTITUTIONAL_DECISION",
         "representative_source": "Cooperativa",
-        "url": "https://www.cooperativa.cl/noticias/pais/politica/udi/lista-retadora-renuncio-a-competir-con-alessandri-y-longueira-por/2026-12-16/132411.html",
+        "url": "https://www.cooperativa.cl/noticias/deportes/futbol/chile/senado-aprobo-prohibicion-de-las-casas-de-apuestas-online-y-restringio/2026-12-16/204747.html",
         "geography": {
           "country": "Chile",
           "region": "Chile"
         },
         "relevance": {
-          "score": 57.9,
+          "score": 58.2,
           "level": "MEDIA",
           "components": {
-            "political_impact": 81,
+            "political_impact": 84,
             "freshness": 72,
             "source_count": 30,
             "geographic_scope": 40,
-            "continuity": 36
+            "continuity": 30
           }
         },
         "coverage": {
@@ -557,68 +584,71 @@
           "source_count": 1,
           "sources": "Cooperativa"
         },
-        "first_seen": "2026-12-16T13:24:11-0300",
-        "last_seen": "2026-12-16T13:24:11-0300",
+        "first_seen": "2026-12-16T20:47:47-0300",
+        "last_seen": "2026-12-16T20:47:47-0300",
         "articles": [
           {
             "source_id": "cooperativa_politica",
             "source": "Cooperativa",
-            "title": "Lista retadora renunció a competir con Alessandri y Longueira por conducción de la UDI",
-            "description": "Apenas tres semanas después de conocerse públicamente su intención de disputar la conducción de la UDI, la diputada Constanza Hube y el senador Gustavo Sanhueza comunicaron que renuncian a competir frente a la dupla de Jorge Alessandri y Pablo Longueira . \"Durante las últimas semanas recorrimos diversas regiones del país, escuchamos a militantes y dirigentes de base e hicimos, hasta el último momento, todos los esfuerzos por alcanzar un acuerdo de unidad. Lamentablemente, el ofrecimiento que se nos hizo en ese sentido fue retirado antes de que pudiéramos pronunciarnos \", se quejaron Hube y Sanhueza en una declaración pública. \"Considerando lo anterior y las diferencias que hemos manifestado respecto del proceso electoral, hemos decidido no participar en la próxima elección interna de la UDI \", anunciaron. Estaba \"bajada\" se da un día después de que ambas listas se reunieran para explorar la opción de una directiva de consenso que evitara la competencia . Meses atrás, en junio, el presidente de la Cámara Baja acordó con el extimonel gremialista presentarse en una fórmula única , para no enfrentarse entre sí. \"Escenarios complejos\" En su escrito, la exconvencional constituyente (que aspiraba a presidir el partido) y el legislador por la Región de Ñuble hicieron presente que \" Chile atraviesa un escenario complejo y enfrenta una etapa decisiva para su futuro\". En esa línea,   \"la responsabilidad que tenemos como partido nos exige actuar con generosidad, sentido de unidad y vocación de servicio público, poniendo siempre las prioridades del país por encima de las aspiraciones personales y las diferencias internas \", señalaron. \"La historia de la UDI ha demostrado que somos un partido granítico, predecible, coherente y consciente de la responsabilidad que implica ser gobierno . Precisamente por el difícil momento que atraviesa Chile y los desafíos que enfrenta nuestro sector, creemos que esta decisión cobra aún más sentido\" , agregaron. Cerraron abogando, finalmente, por \"la competencia democrática, la unidad sin imposiciones y la primacía de las instituciones por sobre los personalismos \", y \"por una UDI que garantice la participación de sus militantes y que promueva la transparencia y la probidad en el ejercicio de sus responsabilidades\"; que sea un \"partido unido, confiable, de derecha y a la altura de su responsabilidad con Chile\". Virtualmente en paralelo -al momento en que se conocía el anuncio de Hube y Sanhueza- apareció la noticia de que la Corte de Apelaciones de Santiago anuló y ordenó repetir el juicio del caso SQM que, tras 10 años de investigación y audiencias, absolvió a Pablo Longueira , Marco Enríquez-Ominami  y el exgerente general Patricio Contesse .",
-            "url": "https://www.cooperativa.cl/noticias/pais/politica/udi/lista-retadora-renuncio-a-competir-con-alessandri-y-longueira-por/2026-12-16/132411.html",
-            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261216/imag/foto_0000000220261216132411.jpg",
-            "published_raw": "Wed, 16 Dec 2026 13:24:11 -0300",
-            "published_at": "2026-12-16T13:24:11-0300",
+            "title": "Senado aprobó prohibición de las casas de apuestas online y restringió su publicidad en el deporte",
+            "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes En la sesión de este miércoles, la Sala del Senado indicaciones que prohiben expresamente el funcionamiento las casas de apuestas online en Chile, junto con impedir su publicidad en indumentaria e implementos deportivos , así como en estadios y/o recintos deportivos públicos. Pese a las discusiones por el tratamiento en las comisiones de Hacienda y Economía respecto a este tipo de empresas y su legalidad, las votaciones de dos indicaciones resultaron favorables al alcanzar la mayoría simple. \"Efectivamente el artículo 99 prohíbe la publicidad de las apuestas en los recintos deportivos, hasta ahí estamos. Lo que no dice el texto es que además de la publicidad a la orilla de la cancha, en las paredes o afuera, también se prohiba en la indumentaria de los deportistas\", argumentó el senador Iván Flores (DC), autor de la indicación . \"O sea, le vamos a prohibir que se publique publicidad en el estadio, pero pueden andar con la publicidad en la camiseta. Eso no corresponde. Lo único que hicimos fue ampliar la prohibición; agregamos la indumentaria, eso fue todo\", sumó. La materia fue aprobada con 24 votos a favor, cinco en contra (Sergio Gahona, Javier Macaya, Enrique Van Rysselberghe, Cristián Vial y Matías Walker) y seis abstenciones (Miguel Angel Calisto, Rodolfo Carter, Luciano Cruz-Coke, Rojo Edwards, Arturo Squella y Renzo Trisotti), además de las 10 ausencias por pareo en la sesión. Atención a los clubes de fútbol chileno: Entre las normas misceláneas de la ley de reajuste, el Senado aprobó un artículo que prohíbe la publicidad de las plataformas de apuestas en línea en la indumentaria deportiva. @Cooperativa — Jorge Espinoza Cuellar (@espinozacuellar) December 16, 2026 Poco después, se aprobó la indicación del propio senador Flores que incluye un nuevo artículo 99 bis prohibiendo la explotación comercial de plataformas de apuestas en línea dentro del territorio nacional . Cabe precisar que se incluyó la debida exepción para aquellas entidades autorizadas legalmente para realizar este tipo de servicios ; lo que hasta el momento solo incluye a la Polla Chilena de Beneficencia, que tiene la plataforma Xperto . \"Algo novedoso es que hoy Chile ataca a las casas de apuestas online persiguiendo a la plataforma digital, pero con la Inteligencia Artificial uno puede programar que se creen diez cuando cancela la plataforma central. Aquí lo que dice es una prohibición a los bancos y prestadores de pago, que es lo que está funcionando en Brasil . Se establece un mecanismo de persecución mucho más eficiente, que es lo que dijo la PDI en la Comisión de Hacienda\", argumentó el senador Diego Ibáñez (FA) en la discusión, llamando a votar a favor. La votación resultó en aprobación con 21 votos a favor, 4 negativas (Sergio Gahona, Javier Macaya, Enrique Van Rysselberghe y Matías Walker) y 10 abstenciones (Andrea Balladares, Miguel Angel Becker, Miguel Angel Calisto, Rodolfo Carter, Rojo Edwards, Sebastián Keitel, Vlado Mirosevic, Arturo Squella, Renzo Trisotti y Cristián Vial). Casas de apuestas online acusan \"protección de un monopolio\" Luego de la votación, y a través de un comunicado, la  Agrupación Chilena de Plataformas de Apuestas en Línea (aPAL) afirmó que más que proteger a las personas, la Cámara Alta termina \"protegiendo a un monopolio\". \"Lo más grave es que no se está prohibiendo el juego, sino reservando el mercado a unos pocos operadores privilegiados por el Estado. Si la preocupación es la ludopatía, ¿por qué los chilenos podrán seguir apostando en Xperto? ¿Desde cuándo los riesgos del juego dependen de quién recibe sus ingresos? \", dice el texto. Para el grupo que componen Coolbet, Latamwin, Betway, Juegaenlinea, EpicBet, RojaBet, Bet7K y MiCasino - parte de las decenas de sitios bloqueados por la Subtel -, \"somos precisamente los operadores que durante estos años hemos impulsado una regulación que establezca exigencias, obligaciones tributarias, mecanismos de protección de menores y estándares de juego responsable\". \"Paradójicamente, esta decisión cierra la puerta a quienes hemos manifestado nuestra voluntad de someternos a esas reglas , sin impedir que quienes nunca han tenido interés en cumplirlas sigan operando al margen de la ley\", alega la gremial. \" ¿Qué política pública se está construyendo cuando se renuncia a establecer reglas y estándares para una actividad que seguirá existiendo? \", añade la declaración.",
+            "url": "https://www.cooperativa.cl/noticias/deportes/futbol/chile/senado-aprobo-prohibicion-de-las-casas-de-apuestas-online-y-restringio/2026-12-16/204747.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261216/imag/foto_0000000420261216204747.png",
+            "published_raw": "Wed, 16 Dec 2026 20:47:47 -0300",
+            "published_at": "2026-12-16T20:47:47-0300",
             "country": "Chile",
             "region": "Chile",
             "language": "es",
-            "score_institutional": 5,
-            "score_elections": 2,
+            "score_institutional": 3,
+            "score_elections": 1,
             "score_international": 0,
             "score_conflict": 0,
-            "score_policy": 0,
-            "score_ideology": 1,
-            "score_actor": 4,
-            "score_noise": 0,
+            "score_policy": 1,
+            "score_ideology": 0,
+            "score_actor": 1,
+            "score_noise": 1,
             "score_accident": 0,
-            "political_evidence": 12,
+            "political_evidence": 5,
             "primary_topic": "Instituciones y gobierno",
             "secondary_topic": "Elecciones y opinión pública",
             "decision": "ACCEPT",
             "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-006"
+            "cluster_id": "PML-EVENT-016"
           }
         ],
         "article_count": 1,
         "unique_sources": 1,
         "political_science_fit": {
-          "bonus": 13,
-          "labels": "Estado e instituciones",
-          "chile_utility": 70.9
+          "bonus": 22,
+          "labels": [
+            "Estado e instituciones",
+            "Congreso y proceso legislativo"
+          ],
+          "chile_utility": 80.2
         },
         "repeated_in_general_top5": false
       },
       {
         "position": 3,
-        "cluster_id": "PML-EVENT-005",
-        "title": "Meza culpa a la izquierda por fracaso de comisión Cerimedo: Fueron a pavear y mirar el techo",
+        "cluster_id": "PML-EVENT-004",
+        "title": "\"Todos los caminos llevan a Quiroz\": oposición culpa a Hacienda por dimisión de Rau",
         "topic": "Instituciones y gobierno",
         "event_type": "GENERAL_POLITICAL_EVENT",
         "representative_source": "Cooperativa",
-        "url": "https://www.cooperativa.cl/noticias/pais/politica/partido-republicano/meza-culpa-a-la-izquierda-por-fracaso-de-comision-cerimedo-fueron-a/2026-12-16/112849.html",
+        "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/todos-los-caminos-llevan-a-quiroz-oposicion-culpa-a-hacienda-por/2026-12-17/133611.html",
         "geography": {
           "country": "Chile",
           "region": "Chile"
         },
         "relevance": {
-          "score": 49.1,
-          "level": "BAJA",
+          "score": 56.2,
+          "level": "MEDIA",
           "components": {
-            "political_impact": 51,
-            "freshness": 72,
+            "political_impact": 50,
+            "freshness": 100,
             "source_count": 30,
             "geographic_scope": 40,
-            "continuity": 38
+            "continuity": 42
           }
         },
         "coverage": {
@@ -626,47 +656,47 @@
           "source_count": 1,
           "sources": "Cooperativa"
         },
-        "first_seen": "2026-12-16T11:28:49-0300",
-        "last_seen": "2026-12-16T11:28:49-0300",
+        "first_seen": "2026-12-17T13:36:11-0300",
+        "last_seen": "2026-12-17T13:36:11-0300",
         "articles": [
           {
             "source_id": "cooperativa_politica",
             "source": "Cooperativa",
-            "title": "Meza culpa a la izquierda por fracaso de comisión Cerimedo: Fueron a pavear y mirar el techo",
-            "description": "Con un  total fracaso culminó el trabajo de la comisión investigadora de la Cámara Baja por el caso Cerimedo,   al no lograr que se aprobara al menos una de las propuestas sometidas a votación ni se evacuara un informe para consideración de la Sala.  La instancia, presidida por el diputado republicano José Carlos Meza, buscaba indagar la eventual manipulación de redes sociales mediante el uso de bots y fake news en campañas políticas ligadas al consultor argentino Fernando Cerimedo , que hoy está detenido en Bolivia acusado de femicidio frustrado contra su expareja. La oposición impulsó la comisión debido a la eventual influencia en Chile de Cerimedo, quien trabajó o se jactó de haber trabajado en campañas de políticos derechistas en varios países de Latinoamérica, entre ellas, presuntamente, del Presidente Kast.  Meses atrás, el Mandatario  afirmó en Cooperativa haberlo conocido, pero descartó haber trabajado con él durante su candidatura.  De acuerdo con La Tercera, la instancia -que no tenía chances de prosperar, ya que contaba con mayoría oficialista- rechazó los tres borradores presentados e incluso una propuesta del propio Meza,  que contó con la desaprobación de los diputados UDI Hotuiti Teao y Cristóbal Martínez por establecer que \"no existen antecedentes de una campaña de desinformación\" en redes contra Evelyn Matthei. Además, de una treintena de invitados y citados, solo seis concurrieron, siendo uno de ellos el ministro del Interior, Claudio Alvarado , consignó el medio. El  mandato de la comisión expiró el 11 de diciembre , tras cumplirse el plazo de 60 días establecido para su funcionamiento. Debido a que tampoco hubo acuerdo en las semanas previas para solicitar una prórroga, la última sesión se realizó el lunes, únicamente para votar las conclusiones. Meza: No le enviamos el cuestionario a Matthei porque la UDI no pidió el acuerdo En El Primer Café de este miércoles,   el diputado Meza indicó que,  \"efectivamente, no hubo antecedentes\" concretos , y calificó la comisión como \" un caso más de pirotecnia comunicacional sin ningún sustento\". Acusó que  \"los diputados de oposición no iban  (a las sesiones) o, cuando iban, prácticamente no hablaban ni proponían nada , salvo el caso de tres (parlamentarios) que sí estuvieron activamente empujando, que eran (el frenteamplista Gonzalo) Winter, (el independiente-PPD José) Montalva y (el PS Juan) Santana\". \"Incluso, por ejemplo, cuando se pidió la prórroga de 15 días del funcionamiento de la comisión, había solo dos parlamentarios de oposición en la sesión (...). Entonces, a mí me parece que es inaudito que sigan tratando de culparnos a nosotros por ellos, porque no hacen su trabajo\", criticó. Ante los cuestionamientos del diputado Teao por no haber enviado a Matthei un cuestionario para que respondiera sobre los ataques en redes sociales que acusó haber sufrido desde el entorno del Partido Republicano durante su campaña, Meza sostuvo que \"la comisión nunca adoptó ese acuerdo\". \"Si hubo un acuerdo que no se tomó, fue porque no lo pidieron (...). El parlamentario (UDI Cristóbal) Martínez, además, no iba a las sesiones y, cuando lo hacía, marcaba presente y se iba. No intervino nunca \", sostuvo. Asimismo, \"le preguntamos a todos los invitados que estuvieron y ninguno pudo aportar antecedentes (concretos). Esos invitados fueron propuestos por la misma oposición; entonces, ellos invitan gente, las respuestas no les gustan y después se taiman. A mí me gusta trabajar con gente grande,  adulta y responsable, y eso no es lo que vi en esta comisión\", fustigó. \"Imagínese la locura máxima de esto (de hablar) de intervención o de participación en campañas electorales, cuando la campaña de todos los que asesoró perdieron. O sea, más encima, a Cerimedo le iba mal en las elecciones en las que documentadamente participó\" ,   alegó el diputado republicano. Cruce con Constanza Martínez: \"El FA nunca le ha trabajado un día a nadie\" A su turno, la secretaria general del FA, Constanza Martínez ,   acusó a los republicanos de haber incurrido en la \"estrategia\" de aplazar  el trabajo de la comisión, ya que, \"de 30 invitados, fueron solo seis\". \"Cuando pedimos como FA más plazo para citar a otros, dijeron que no. Entonces, una cosa es aplazar, aplazar, aplazar, y luego escribir que no hay antecedentes... Ni la UDI les creyó que esto era así \", señaló la extimonel. \"(Meza) habla de flojera del resto cuando, de hecho, tiene que asumir que nuestro diputado Gonzalo Winter fue de los que más impulsó esto (...). Precisamente, si no hay más antecedentes, la idea de una comisión investigadora es que pueda citar a las personas y obligarlas a responder, y eso no ocurrió en esta comisión\", remarcó. En respuesta, Meza insistió: \"Fue culpa de ustedes (que llegaran pocos invitados); fueron a puro pavear, miraron el techo , no sé qué hicieron durante las sesiones, pero no propusieron nada y a última hora, cuando se dieron cuenta de que no tenían nada, se urgieron y se apuraron \". \"Muchos de nosotros que hemos trabajado con plazos y no alcanzamos a hacer las cosas, sabemos que nos despiden; pero claro, como muchos de los diputados del FA nunca le han trabajado un día a nadie, no tienen idea\", disparó. Cretton: Reflexionar y dejar de culpar a los bots El diputado UDI Eduardo Cretton consideró, a propósito de este debate, que \" las comisiones investigadoras son una pérdida de tiempo \", y respaldó la decisión de los diputados de su bancada de rechazar el informe. Sin embargi, también apuntó que en Chile Vamos \"hace falta una reflexión un poco más profunda de por qué salimos quintos (con Evelyn Matthei) en la última elección presidencial y no simplemente echarle la culpa a los bots\". Finalmente, la  secretaria nacional de la DC, Alejandra Krauss , señaló que, de haber estado en el lugar de Meza, \"habría hecho todos los esfuerzos para lograr buscar (...) responsables y generar un acuerdo\". \"No me gustan las aseveraciones que hace el diputado; además, siendo presidente de la comisión\", criticó la exministra del Trabajo.",
-            "url": "https://www.cooperativa.cl/noticias/pais/politica/partido-republicano/meza-culpa-a-la-izquierda-por-fracaso-de-comision-cerimedo-fueron-a/2026-12-16/112849.html",
-            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261216/imag/foto_0000000220261216112849.png",
-            "published_raw": "Wed, 16 Dec 2026 11:28:49 -0300",
-            "published_at": "2026-12-16T11:28:49-0300",
+            "title": "\"Todos los caminos llevan a Quiroz\": oposición culpa a Hacienda por dimisión de Rau",
+            "description": "La salida del ministro del Trabajo, Tomás Rau , volvió a situar en el centro de la controversia al titular de Hacienda, Jorge Quiroz . Durante su despedida en La Moneda, el ahora exsecretario de Estado reconoció que había presentado su renuncia \"hace semanas\" debido a diferencias de criterio sobre las prioridades económicas y presupuestarias del Ejecutivo . Sus palabras reavivaron los cuestionamientos opositores y las dudas sobre el peso de Hacienda en la toma de decisiones, en medio de los preparativos de un nuevo ajuste ministerial que originalmente se proyectaba para este jueves . \"Tenemos al ministro de Economía (Daniel Mas) echándole la culpa al ministro Quiroz, al exministro del Trabajo echándole la culpa al ministro Quiroz, a los distintos ministros sectoriales reclamando porque no hay recursos para poder ejecutar sus metas sectoriales. ¿De quién es la culpa? De Quiroz\" , dijo la diputada del Frente Amplio Constanza Schönhaut . \" Todos los caminos nos llevan a que el problema central de este Gobierno es el ministro Jorge Quiroz y, en consecuencia, el Presidente, que lo mantiene \", añadió la parlamentaria. En la misma línea, el diputado socialista César Valenzuela aseguró que \"el principal problema del Gobierno y del país es la soberbia y el poder absoluto que tiene el ministro Quiroz\". \"El Gobierno no ha hecho nada más que implementar su receta y ha resultado ser un completo fracaso. Entonces, por más que se cambien los ministros, si estos ministros no son capaces de enfrentarse y de tener convicción de que hay que hacer un giro importante, no vamos a tener buenos resultados porque la base del problema es el ministro Quiroz\", enfatizó. Los reparos, sin embargo, no provienen únicamente de la izquierda. Desde el Partido Nacional Libertario (PNL) , su timonel, Johannes Kaiser , sostuvo que el problema económico va más allá de los nombres del gabinete y señaló que los cambios de cartera difícilmente alterarán por sí solos el escenario fiscal. \" No sé si el ministro Quiroz es el ministro más poderoso del Gobierno, pero sí es el ministro que tiene que traer las malas noticias , y las malas noticias son que el Gobierno no tiene plata\", advirtió el exdiputado. \"Les deseo el mejor de los éxitos del mundo (a los nuevos ministros), pero cualquier persona que se ha cambiado de trabajo sabe lo que se demora en encontrar el baño de la nueva pega, para qué hablar en un ministerio. Entonces, pucha que les deseo éxito, pero no soy un gran convencido de que los cambios de nombre hagan las diferencias en este momento \", agregó. Tras postergarse la ceremonia debido a los inconvenientes de la ministra de Energía,  Ximena Rincón , para volver a Santiago desde Bolivia —donde encabezaba una gira cuyo vuelo sufrió sucesivos retrasos—, el Ejecutivo fijó para este viernes, a las 08:00 horas, el ajuste de gabinete enfocado en el equipo económico. De acuerdo con los trascendidos, el biministro Daniel Mas quedaría únicamente al frente de Minería; Rincón asumiría en Economía; el diputado y timonel de la UDI, Guillermo Ramírez , llegaría a Energía; y el diputado Diego Schalper  (Renovación Nacional) encabezaría Trabajo.",
+            "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/todos-los-caminos-llevan-a-quiroz-oposicion-culpa-a-hacienda-por/2026-12-17/133611.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261217/imag/foto_0000000220261217133611.jpg",
+            "published_raw": "Thu, 17 Dec 2026 13:36:11 -0300",
+            "published_at": "2026-12-17T13:36:11-0300",
             "country": "Chile",
             "region": "Chile",
             "language": "es",
-            "score_institutional": 4,
-            "score_elections": 4,
+            "score_institutional": 6,
+            "score_elections": 0,
             "score_international": 0,
             "score_conflict": 0,
             "score_policy": 0,
-            "score_ideology": 1,
+            "score_ideology": 2,
             "score_actor": 5,
-            "score_noise": 0,
+            "score_noise": 1,
             "score_accident": 0,
-            "political_evidence": 14,
+            "political_evidence": 12,
             "primary_topic": "Instituciones y gobierno",
-            "secondary_topic": "Elecciones y opinión pública",
+            "secondary_topic": "Ideología y competencia política",
             "decision": "ACCEPT",
             "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-005"
+            "cluster_id": "PML-EVENT-004"
           }
         ],
         "article_count": 1,
         "unique_sources": 1,
         "political_science_fit": {
-          "bonus": 21,
+          "bonus": 18,
           "labels": [
             "Estado e instituciones",
-            "Congreso y proceso legislativo"
+            "Economía y políticas públicas"
           ],
-          "chile_utility": 70.1
+          "chile_utility": 74.2
         },
         "repeated_in_general_top5": false
       }
@@ -675,20 +705,20 @@
   "topics": [
     {
       "topic": "Instituciones y gobierno",
-      "event_count": 21,
-      "maximum_relevance": 69.8,
+      "event_count": 24,
+      "maximum_relevance": 66.8,
       "leading_story": "Argentina cambia las reglas electorales para las presidenciales de 2027"
     },
     {
       "topic": "Relaciones internacionales",
-      "event_count": 2,
-      "maximum_relevance": 52,
-      "leading_story": "Sheinbaum insiste en seguir trabajando por un acuerdo comercial con Estados Unidos tras la cumbre del G-20"
+      "event_count": 1,
+      "maximum_relevance": 48.3,
+      "leading_story": "La ONU se dirige a un liderazgo interino tras fracasar una nueva votación para sustituir a Guterres"
     },
     {
       "topic": "Conflictos y seguridad",
       "event_count": 2,
-      "maximum_relevance": 43.6,
+      "maximum_relevance": 40.6,
       "leading_story": "Presos en cárceles de Bukele terminaron en fosas comunes, revela AFP"
     }
   ],
@@ -697,7 +727,7 @@
     "data": []
   },
   "sources": {
-    "representative_sources": ["France 24", "Cooperativa", "EL PAÍS"],
+    "representative_sources": ["France 24", "EL PAÍS", "Cooperativa"],
     "source_count": 3
   },
   "system": {
