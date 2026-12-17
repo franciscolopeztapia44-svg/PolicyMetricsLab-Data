@@ -4,9 +4,9 @@
     "version": "0.2.4",
     "status": "validated",
     "date": "2026-12-17",
-    "data_latest_timestamp": "2026-12-17T00:15:40-0300",
-    "data_age_hours": 1.9,
-    "generated_at": "2026-12-17T02:11:02-0300",
+    "data_latest_timestamp": "2026-12-17T08:01:29-0300",
+    "data_age_hours": 1.6,
+    "generated_at": "2026-12-17T09:39:45-0300",
     "timezone": "America/Santiago",
     "relevance_model": "PML Relevance Score v0.3.1",
     "selector_model": "PML Top Stories Selector v0.1",
@@ -16,39 +16,39 @@
   },
   "summary": {
     "headline": "Panorama Político Diario",
-    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 28 eventos políticos rankeados. El principal evento se concentra en Chile y pertenece al eje de Instituciones y gobierno.",
-    "diversity": "La selección cubre 2 temas, 2 áreas geográficas y 3 tipos de evento político.",
+    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 25 eventos políticos rankeados. El principal evento se concentra en América Latina y pertenece al eje de Instituciones y gobierno.",
+    "diversity": "La selección cubre 1 temas, 2 áreas geográficas y 4 tipos de evento político.",
     "why_it_matters": null
   },
   "metrics": {
     "key_stories": 5,
-    "ranked_events": 28,
-    "topics": 2,
+    "ranked_events": 25,
+    "topics": 1,
     "geographies": 2,
-    "representative_sources": 3,
-    "average_top5_relevance": 64.1,
-    "maximum_relevance": 67.3
+    "representative_sources": 2,
+    "average_top5_relevance": 63.6,
+    "maximum_relevance": 69.8
   },
   "top_stories": [
     {
       "position": 1,
-      "cluster_id": "PML-EVENT-010",
-      "title": "El Congreso argentino aprueba la reforma electoral de Milei: primarias suspendidas y campañas con dinero privado",
-      "url": "https://elpais.com/argentina/2026-12-16/el-congreso-argentino-aprueba-la-reforma-electoral-de-milei-no-mas-primarias-y-campanas-con-dinero-privado.html",
-      "representative_source": "EL PAÍS",
+      "cluster_id": "PML-EVENT-009",
+      "title": "Argentina cambia las reglas electorales para las presidenciales de 2027",
+      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261217-argentina-cambia-las-reglas-electorales-para-las-presidenciales-de-2027",
+      "representative_source": "France 24",
       "topic": "Instituciones y gobierno",
-      "event_type": "INSTITUTIONAL_DECISION",
+      "event_type": "ELECTORAL_EVENT",
       "geography": {
-        "group": "Chile",
+        "group": "América Latina",
         "country": "Argentina / América Latina"
       },
       "relevance": {
-        "score": 67.3,
+        "score": 69.8,
         "level": "MEDIA-ALTA",
-        "editorial_utility": 67.3
+        "editorial_utility": 69.8
       },
       "selection": {
-        "reason": "PML 67.3",
+        "reason": "PML 69.8",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -56,40 +56,44 @@
       "coverage": {
         "article_count": 1,
         "source_count": 1,
-        "sources": "EL PAÍS"
+        "sources": "France 24"
       },
-      "first_seen": "2026-12-16T19:11:05-0300",
-      "last_seen": "2026-12-16T19:11:05-0300",
+      "first_seen": "2026-12-17T07:35:40-0300",
+      "last_seen": "2026-12-17T07:35:40-0300",
       "entities": [
+        "argentina",
         "congreso",
         "milei"
       ],
-      "event_terms": "eleccion",
+      "event_terms": [
+        "eleccion",
+        "oposicion"
+      ],
       "analysis": {
-        "summary": "A menos de un año de los comicios, la Cámara de Diputados sanciona con 139 votos a favor y 113 en contra el nuevo régimen impulsado por el presidente ultra",
-        "why_it_matters": "Es relevante porque involucra una decisión institucional que puede modificar reglas, prioridades o el desarrollo de la agenda pública. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Argentina / América Latina.",
+        "summary": "El Congreso argentino aprobó una reforma electoral impulsada por Javier Milei que suspende las elecciones primarias de 2027, año en que el presidente podrá buscar la reelección. La norma también impide candidaturas nacionales a condenados por delitos dolosos con sentencia confirmada en segunda instancia y limita los debates presidenciales obligatorios al balotaje. La oposición acusa al Gobierno de modificar las reglas para obtener ventajas electorales.",
+        "why_it_matters": "Es relevante porque forma parte de un proceso electoral y puede afectar su calendario, reglas, candidaturas, alianzas o resultados oficiales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Argentina / América Latina.",
         "watch_next": [
-          "Las siguientes etapas formales de la decisión y su implementación por las instituciones involucradas.",
-          "Nuevas resoluciones, actos administrativos o pronunciamientos oficiales vinculados al proceso.",
+          "Anuncios oficiales sobre calendario, candidaturas, reglas o resultados del proceso electoral.",
+          "Decisiones de autoridades electorales o judiciales que modifiquen aspectos formales del proceso.",
           "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
         ],
         "status": "ready"
       },
       "articles": [
         {
-          "source_id": "elpais_america",
-          "source": "EL PAÍS",
-          "title": "El Congreso argentino aprueba la reforma electoral de Milei: primarias suspendidas y campañas con dinero privado",
-          "description": "A menos de un año de los comicios, la Cámara de Diputados sanciona con 139 votos a favor y 113 en contra el nuevo régimen impulsado por el presidente ultra",
-          "url": "https://elpais.com/argentina/2026-12-16/el-congreso-argentino-aprueba-la-reforma-electoral-de-milei-no-mas-primarias-y-campanas-con-dinero-privado.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/CNUFSN3YSZNGHBDYPVPGYC544M.jpg?auth=ebbdac5f74e5d6397ed7f1f0c3402e00978a0c0181b63408eb95326dececc671",
-          "published_raw": "Wed, 16 Dec 2026 22:11:05 GMT",
-          "published_at": "2026-12-16T19:11:05-0300",
+          "source_id": "france24_latam",
+          "source": "France 24",
+          "title": "Argentina cambia las reglas electorales para las presidenciales de 2027",
+          "description": "El Congreso argentino aprobó una reforma electoral impulsada por Javier Milei que suspende las elecciones primarias de 2027, año en que el presidente podrá buscar la reelección. La norma también impide candidaturas nacionales a condenados por delitos dolosos con sentencia confirmada en segunda instancia y limita los debates presidenciales obligatorios al balotaje. La oposición acusa al Gobierno de modificar las reglas para obtener ventajas electorales.",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261217-argentina-cambia-las-reglas-electorales-para-las-presidenciales-de-2027",
+          "image_url": "https://s.france24.com/media/display/0776eac2-d908-11f1-a50c-a575454bc579/w:1024/p:16x9/b575c900a5448da69dad056756c848c322e373c9.jpg",
+          "published_raw": "Thu, 17 Dec 2026 10:35:40 GMT",
+          "published_at": "2026-12-17T07:35:40-0300",
           "country": "Argentina",
           "region": "América Latina",
           "language": "es",
-          "score_institutional": 5,
-          "score_elections": 2,
+          "score_institutional": 4,
+          "score_elections": 3,
           "score_international": 0,
           "score_conflict": 0,
           "score_policy": 0,
@@ -102,193 +106,12 @@
           "secondary_topic": "Elecciones y opinión pública",
           "decision": "ACCEPT",
           "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-010"
+          "cluster_id": "PML-EVENT-009"
         }
       ]
     },
     {
       "position": 2,
-      "cluster_id": "PML-EVENT-021",
-      "title": "¿Por qué Colombia rompe relaciones con Cuba y Nicaragua y qué papel juega Trump en esa decisión?",
-      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261217-por-qu%C3%A9-colombia-rompe-relaciones-con-cuba-y-nicaragua-y-qu%C3%A9-papel-juega-trump-en-esa-decisi%C3%B3n",
-      "representative_source": "France 24",
-      "topic": "Instituciones y gobierno",
-      "event_type": "DIPLOMATIC_EVENT",
-      "geography": {
-        "group": "América Latina",
-        "country": "Colombia / América Latina"
-      },
-      "relevance": {
-        "score": 66.8,
-        "level": "MEDIA-ALTA",
-        "editorial_utility": 69.8
-      },
-      "selection": {
-        "reason": "PML 66.8; aporta diversidad geográfica; nuevo tipo de evento",
-        "tier": "STRICT",
-        "strict_eligible": true,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 2,
-        "source_count": 1,
-        "sources": "France 24"
-      },
-      "first_seen": "2026-12-14T23:22:37-0300",
-      "last_seen": "2026-12-16T22:48:06-0300",
-      "entities": [
-        "colombia",
-        "nicaragua",
-        "trump"
-      ],
-      "event_terms": [
-        "victoria",
-        "eleccion"
-      ],
-      "analysis": {
-        "summary": "Tal como lo anunció tras su victoria electoral, Abelardo de la Espriella ha alejado a Colombia de Cuba, un país que fungió de garante en varios de sus procesos de paz, y de Nicaragua, un adversario geopolítico tradicional. La ruptura diplomática se produce en momentos en que el Gobierno de Trump ejerce presión sobre La Habana para forzar un cambio de gobierno en la isla. ¿Qué implica esta decisión para los involucrados y para la región en general?",
-        "why_it_matters": "Es relevante porque involucra relaciones entre gobiernos o instituciones internacionales y puede derivar en nuevas decisiones diplomáticas. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Colombia / América Latina.",
-        "watch_next": [
-          "Comunicados, reuniones o decisiones oficiales posteriores de los gobiernos e instituciones involucradas.",
-          "Acuerdos, sanciones, resoluciones o medidas diplomáticas formalmente anunciadas.",
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "france24_latam",
-          "source": "France 24",
-          "title": "¿Por qué Colombia rompe relaciones con Cuba y Nicaragua y qué papel juega Trump en esa decisión?",
-          "description": "Tal como lo anunció tras su victoria electoral, Abelardo de la Espriella ha alejado a Colombia de Cuba, un país que fungió de garante en varios de sus procesos de paz, y de Nicaragua, un adversario geopolítico tradicional. La ruptura diplomática se produce en momentos en que el Gobierno de Trump ejerce presión sobre La Habana para forzar un cambio de gobierno en la isla. ¿Qué implica esta decisión para los involucrados y para la región en general?",
-          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261217-por-qu%C3%A9-colombia-rompe-relaciones-con-cuba-y-nicaragua-y-qu%C3%A9-papel-juega-trump-en-esa-decisi%C3%B3n",
-          "image_url": "https://s.france24.com/media/display/c9825c2e-f9b4-11f1-b5fb-c96e65c7c051/w:1024/p:16x9/AP26338711310301.jpg",
-          "published_raw": "Thu, 17 Dec 2026 01:48:06 GMT",
-          "published_at": "2026-12-16T22:48:06-0300",
-          "country": "Colombia",
-          "region": "América Latina",
-          "language": "es",
-          "score_institutional": 1,
-          "score_elections": 1,
-          "score_international": 1,
-          "score_conflict": 0,
-          "score_policy": 0,
-          "score_ideology": 0,
-          "score_actor": 0,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 3,
-          "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Elecciones y opinión pública",
-          "decision": "ACCEPT",
-          "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-021"
-        },
-        {
-          "source_id": "france24_latam",
-          "source": "France 24",
-          "title": "Cuba rechaza la decisión \"hostil\" de Colombia de romper relaciones diplomáticas",
-          "description": "Este martes 15 de diciembre, el presidente cubano Miguel Díaz-Canel tachó de \"injustificada y hostil\" a la ruptura de relaciones diplomáticas ordenada por el presidente de Colombia, Abelardo de la Espriella. La delegación cubana abandonó la sede de la embajada en Bogotá, un día después de que el mandatario colombiana anunciara el fin de los vínculos con Cuba y Nicaragua y diera un plazo de 24 horas al personal diplomático de ambos países acreditado ante Bogotá para abandonar el país.",
-          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261215-el-presidente-de-colombia-anuncia-la-ruptura-de-relaciones-con-cuba-y-nicaragua",
-          "image_url": "https://s.france24.com/media/display/7df5205e-f8ae-11f1-8efa-c96e65c7c051/w:1024/p:16x9/3b4a59fe68a8e55216fdf9af11e4203c435ab7e8.jpg",
-          "published_raw": "Tue, 15 Dec 2026 02:22:37 GMT",
-          "published_at": "2026-12-14T23:22:37-0300",
-          "country": "Colombia",
-          "region": "América Latina",
-          "language": "es",
-          "score_institutional": 1,
-          "score_elections": 0,
-          "score_international": 1,
-          "score_conflict": 0,
-          "score_policy": 0,
-          "score_ideology": 0,
-          "score_actor": 1,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 3,
-          "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Relaciones internacionales",
-          "decision": "ACCEPT",
-          "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-021"
-        }
-      ]
-    },
-    {
-      "position": 3,
-      "cluster_id": "PML-EVENT-025",
-      "title": "Eisenkot actuará contra las protestas violentas instigadas por Netanyahu",
-      "url": "https://elpais.com/internacional/2026-12-16/eisenkot-actuara-contra-las-protestas-violentas-instigadas-por-netanyahu.html",
-      "representative_source": "EL PAÍS",
-      "topic": "Conflictos y seguridad",
-      "event_type": "INSTITUTIONAL_CRISIS",
-      "geography": {
-        "group": "No identificado",
-        "country": "No identificado / Internacional"
-      },
-      "relevance": {
-        "score": 57.8,
-        "level": "MEDIA",
-        "editorial_utility": 65.8
-      },
-      "selection": {
-        "reason": "PML 57.8; aporta diversidad temática; nuevo tipo de evento",
-        "tier": "STRICT",
-        "strict_eligible": true,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "EL PAÍS"
-      },
-      "first_seen": "2026-12-16T09:37:46-0300",
-      "last_seen": "2026-12-16T09:37:46-0300",
-      "entities": [],
-      "event_terms": "protestas",
-      "analysis": {
-        "summary": "El nuevo Gobierno israelí denuncia la violencia de los manifestantes contra la población árabe",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Conflictos y seguridad y la sitúa en No identificado / Internacional.",
-        "watch_next": [
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
-          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
-          null
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "elpais_america",
-          "source": "EL PAÍS",
-          "title": "Eisenkot actuará contra las protestas violentas instigadas por Netanyahu",
-          "description": "El nuevo Gobierno israelí denuncia la violencia de los manifestantes contra la población árabe",
-          "url": "https://elpais.com/internacional/2026-12-16/eisenkot-actuara-contra-las-protestas-violentas-instigadas-por-netanyahu.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/QILZNG3FX5FHFKJDUF6DNRNGKI.jpg?auth=16690c5ace0b489fb2c059fd63675e7ba52dde28e579e0291154c8ac721b64fb",
-          "published_raw": "Wed, 16 Dec 2026 12:37:46 GMT",
-          "published_at": "2026-12-16T09:37:46-0300",
-          "country": "No identificado",
-          "region": "Internacional",
-          "language": "es",
-          "score_institutional": 1,
-          "score_elections": 0,
-          "score_international": 0,
-          "score_conflict": 2,
-          "score_policy": 0,
-          "score_ideology": 0,
-          "score_actor": 0,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 3,
-          "primary_topic": "Conflictos y seguridad",
-          "secondary_topic": "Instituciones y gobierno",
-          "decision": "ACCEPT",
-          "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-025"
-        }
-      ]
-    },
-    {
-      "position": 4,
       "cluster_id": "PML-EVENT-001",
       "title": "Cámara Baja despachó proyecto de reforma al sistema de responsabilidad penal adolescente",
       "url": "https://www.cooperativa.cl/noticias/pais/politica/camara-baja/camara-baja-despacho-proyecto-de-reforma-al-sistema-de-responsabilidad/2026-12-16/152700.html",
@@ -300,12 +123,12 @@
         "country": "Chile"
       },
       "relevance": {
-        "score": 64.7,
+        "score": 62.7,
         "level": "MEDIA-ALTA",
-        "editorial_utility": 59.7
+        "editorial_utility": 65.7
       },
       "selection": {
-        "reason": "PML 64.7; diversidad relajada para completar el brief",
+        "reason": "PML 62.7; aporta diversidad geográfica; nuevo tipo de evento",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -367,8 +190,116 @@
       ]
     },
     {
-      "position": 5,
+      "position": 3,
       "cluster_id": "PML-EVENT-022",
+      "title": "¿Por qué Colombia rompe relaciones con Cuba y Nicaragua y qué papel juega Trump en esa decisión?",
+      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261217-por-qu%C3%A9-colombia-rompe-relaciones-con-cuba-y-nicaragua-y-qu%C3%A9-papel-juega-trump-en-esa-decisi%C3%B3n",
+      "representative_source": "France 24",
+      "topic": "Instituciones y gobierno",
+      "event_type": "DIPLOMATIC_EVENT",
+      "geography": {
+        "group": "América Latina",
+        "country": "Colombia / América Latina"
+      },
+      "relevance": {
+        "score": 63.8,
+        "level": "MEDIA-ALTA",
+        "editorial_utility": 59.8
+      },
+      "selection": {
+        "reason": "PML 63.8; diversidad relajada para completar el brief; nuevo tipo de evento",
+        "tier": "STRICT",
+        "strict_eligible": true,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 2,
+        "source_count": 1,
+        "sources": "France 24"
+      },
+      "first_seen": "2026-12-14T23:22:37-0300",
+      "last_seen": "2026-12-16T22:48:06-0300",
+      "entities": [
+        "colombia",
+        "nicaragua",
+        "trump"
+      ],
+      "event_terms": [
+        "victoria",
+        "eleccion"
+      ],
+      "analysis": {
+        "summary": "Tal como lo anunció tras su victoria electoral, Abelardo de la Espriella ha alejado a Colombia de Cuba, un país que fungió de garante en varios de sus procesos de paz, y de Nicaragua, un adversario geopolítico tradicional. La ruptura diplomática se produce en momentos en que el Gobierno de Trump ejerce presión sobre La Habana para forzar un cambio de gobierno en la isla. ¿Qué implica esta decisión para los involucrados y para la región en general?",
+        "why_it_matters": "Es relevante porque involucra relaciones entre gobiernos o instituciones internacionales y puede derivar en nuevas decisiones diplomáticas. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Colombia / América Latina.",
+        "watch_next": [
+          "Comunicados, reuniones o decisiones oficiales posteriores de los gobiernos e instituciones involucradas.",
+          "Acuerdos, sanciones, resoluciones o medidas diplomáticas formalmente anunciadas.",
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "france24_latam",
+          "source": "France 24",
+          "title": "¿Por qué Colombia rompe relaciones con Cuba y Nicaragua y qué papel juega Trump en esa decisión?",
+          "description": "Tal como lo anunció tras su victoria electoral, Abelardo de la Espriella ha alejado a Colombia de Cuba, un país que fungió de garante en varios de sus procesos de paz, y de Nicaragua, un adversario geopolítico tradicional. La ruptura diplomática se produce en momentos en que el Gobierno de Trump ejerce presión sobre La Habana para forzar un cambio de gobierno en la isla. ¿Qué implica esta decisión para los involucrados y para la región en general?",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261217-por-qu%C3%A9-colombia-rompe-relaciones-con-cuba-y-nicaragua-y-qu%C3%A9-papel-juega-trump-en-esa-decisi%C3%B3n",
+          "image_url": "https://s.france24.com/media/display/c9825c2e-f9b4-11f1-b5fb-c96e65c7c051/w:1024/p:16x9/AP26338711310301.jpg",
+          "published_raw": "Thu, 17 Dec 2026 01:48:06 GMT",
+          "published_at": "2026-12-16T22:48:06-0300",
+          "country": "Colombia",
+          "region": "América Latina",
+          "language": "es",
+          "score_institutional": 1,
+          "score_elections": 1,
+          "score_international": 1,
+          "score_conflict": 0,
+          "score_policy": 0,
+          "score_ideology": 0,
+          "score_actor": 0,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 3,
+          "primary_topic": "Instituciones y gobierno",
+          "secondary_topic": "Elecciones y opinión pública",
+          "decision": "ACCEPT",
+          "filter_confidence": "medium",
+          "cluster_id": "PML-EVENT-022"
+        },
+        {
+          "source_id": "france24_latam",
+          "source": "France 24",
+          "title": "Cuba rechaza la decisión \"hostil\" de Colombia de romper relaciones diplomáticas",
+          "description": "Este martes 15 de diciembre, el presidente cubano Miguel Díaz-Canel tachó de \"injustificada y hostil\" a la ruptura de relaciones diplomáticas ordenada por el presidente de Colombia, Abelardo de la Espriella. La delegación cubana abandonó la sede de la embajada en Bogotá, un día después de que el mandatario colombiana anunciara el fin de los vínculos con Cuba y Nicaragua y diera un plazo de 24 horas al personal diplomático de ambos países acreditado ante Bogotá para abandonar el país.",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261215-el-presidente-de-colombia-anuncia-la-ruptura-de-relaciones-con-cuba-y-nicaragua",
+          "image_url": "https://s.france24.com/media/display/7df5205e-f8ae-11f1-8efa-c96e65c7c051/w:1024/p:16x9/3b4a59fe68a8e55216fdf9af11e4203c435ab7e8.jpg",
+          "published_raw": "Tue, 15 Dec 2026 02:22:37 GMT",
+          "published_at": "2026-12-14T23:22:37-0300",
+          "country": "Colombia",
+          "region": "América Latina",
+          "language": "es",
+          "score_institutional": 1,
+          "score_elections": 0,
+          "score_international": 1,
+          "score_conflict": 0,
+          "score_policy": 0,
+          "score_ideology": 0,
+          "score_actor": 1,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 3,
+          "primary_topic": "Instituciones y gobierno",
+          "secondary_topic": "Relaciones internacionales",
+          "decision": "ACCEPT",
+          "filter_confidence": "medium",
+          "cluster_id": "PML-EVENT-022"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "cluster_id": "PML-EVENT-015",
       "title": "Senado aprobó prohibición de las casas de apuestas online y restringió su publicidad en el deporte",
       "url": "https://www.cooperativa.cl/noticias/deportes/futbol/chile/senado-aprobo-prohibicion-de-las-casas-de-apuestas-online-y-restringio/2026-12-16/204747.html",
       "representative_source": "Cooperativa",
@@ -379,12 +310,12 @@
         "country": "Chile"
       },
       "relevance": {
-        "score": 64,
+        "score": 62.2,
         "level": "MEDIA-ALTA",
-        "editorial_utility": 56
+        "editorial_utility": 55.2
       },
       "selection": {
-        "reason": "PML 64; diversidad relajada para completar el brief",
+        "reason": "PML 62.2; diversidad relajada para completar el brief",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -417,11 +348,87 @@
           "source_id": "cooperativa_politica",
           "source": "Cooperativa",
           "title": "Senado aprobó prohibición de las casas de apuestas online y restringió su publicidad en el deporte",
-          "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes En la sesión de este miércoles, la Sala del Senado indicaciones que prohiben expresamente el funcionamiento las casas de apuestas online en Chile, junto con impedir su publicidad en indumentaria e implementos deportivos , así como en estadios y/o recintos deportivos públicos. Pese a las discusiones por el tratamiento en las comisiones de Hacienda y Economía respecto a este tipo de empresas y su legalidad, las votaciones de dos indicaciones resultaron favorables al alcanzar la mayoría simple. \"Efectivamente el artículo 99 prohíbe la publicidad de las apuestas en los recintos deportivos, hasta ahí estamos. Lo que no dice el texto es que además de la publicidad a la orilla de la cancha, en las paredes o afuera, también se prohiba en la indumentaria de los deportistas\", argumentó el senador Iván Flores (DC), autor de la indicación . \"O sea, le vamos a prohibir que se publique publicidad en el estadio, pero pueden andar con la publicidad en la camiseta. Eso no corresponde. Lo único que hicimos fue ampliar la prohibición; agregamos la indumentaria, eso fue todo\", sumó. La materia fue aprobada con 24 votos a favor, cinco en contra (Sergio Gahona, Javier Macaya, Enrique Van Rysselberghe, Cristián Vial y Matías Walker) y seis abstenciones (Miguel Angel Calisto, Rodolfo Carter, Luciano Cruz-Coke, Rojo Edwards, Arturo Squella y Renzo Trisotti), además de las 10 ausencias por pareo en la sesión. Atención a los clubes de fútbol chileno: Entre las normas misceláneas de la ley de reajuste, el Senado aprobó un artículo que prohíbe la publicidad de las plataformas de apuestas en línea en la indumentaria deportiva. @Cooperativa — Jorge Espinoza Cuellar (@espinozacuellar) December 16, 2026 Poco después, se aprobó la indicación del propio senador Flores que incluye un nuevo artículo 99 bis prohibiendo la explotación comercial de plataformas de apuestas en línea dentro del territorio nacional . Cabe precisar que se incluyó la debida exepción para aquellas entidades autorizadas legalmente para realizar este tipo de servicios ; lo que hasta el momento solo incluye a la Polla Chilena de Beneficencia, que tiene la plataforma Xperto . \"Algo novedoso es que hoy Chile ataca a las casas de apuestas online persiguiendo a la plataforma digital, pero con la Inteligencia Artificial uno puede programar que se creen diez cuando cancela la plataforma central. Aquí lo que dice es una prohibición a los bancos y prestadores de pago, que es lo que está funcionando en Brasil . Se establece un mecanismo de persecución mucho más eficiente, que es lo que dijo la PDI en la Comisión de Hacienda\", argumentó el senador Diego Ibáñez (FA) en la discusión, llamando a votar a favor. La votación resultó en aprobación con 21 votos a favor, 4 negativas (Sergio Gahona, Javier Macaya, Enrique Van Rysselberghe y Matías Walker) y 10 abstenciones (Andrea Balladares, Miguel Angel Becker, Miguel Angel Calisto, Rodolfo Carter, Rojo Edwards, Sebastián Keitel, Vlado Mirosevic, Arturo Squella, Renzo Trisotti y Cristián Vial).",
+          "description": "Súmate aquí al canal de WhatsApp de Cooperativa Deportes En la sesión de este miércoles, la Sala del Senado indicaciones que prohiben expresamente el funcionamiento las casas de apuestas online en Chile, junto con impedir su publicidad en indumentaria e implementos deportivos , así como en estadios y/o recintos deportivos públicos. Pese a las discusiones por el tratamiento en las comisiones de Hacienda y Economía respecto a este tipo de empresas y su legalidad, las votaciones de dos indicaciones resultaron favorables al alcanzar la mayoría simple. \"Efectivamente el artículo 99 prohíbe la publicidad de las apuestas en los recintos deportivos, hasta ahí estamos. Lo que no dice el texto es que además de la publicidad a la orilla de la cancha, en las paredes o afuera, también se prohiba en la indumentaria de los deportistas\", argumentó el senador Iván Flores (DC), autor de la indicación . \"O sea, le vamos a prohibir que se publique publicidad en el estadio, pero pueden andar con la publicidad en la camiseta. Eso no corresponde. Lo único que hicimos fue ampliar la prohibición; agregamos la indumentaria, eso fue todo\", sumó. La materia fue aprobada con 24 votos a favor, cinco en contra (Sergio Gahona, Javier Macaya, Enrique Van Rysselberghe, Cristián Vial y Matías Walker) y seis abstenciones (Miguel Angel Calisto, Rodolfo Carter, Luciano Cruz-Coke, Rojo Edwards, Arturo Squella y Renzo Trisotti), además de las 10 ausencias por pareo en la sesión. Atención a los clubes de fútbol chileno: Entre las normas misceláneas de la ley de reajuste, el Senado aprobó un artículo que prohíbe la publicidad de las plataformas de apuestas en línea en la indumentaria deportiva. @Cooperativa — Jorge Espinoza Cuellar (@espinozacuellar) December 16, 2026 Poco después, se aprobó la indicación del propio senador Flores que incluye un nuevo artículo 99 bis prohibiendo la explotación comercial de plataformas de apuestas en línea dentro del territorio nacional . Cabe precisar que se incluyó la debida exepción para aquellas entidades autorizadas legalmente para realizar este tipo de servicios ; lo que hasta el momento solo incluye a la Polla Chilena de Beneficencia, que tiene la plataforma Xperto . \"Algo novedoso es que hoy Chile ataca a las casas de apuestas online persiguiendo a la plataforma digital, pero con la Inteligencia Artificial uno puede programar que se creen diez cuando cancela la plataforma central. Aquí lo que dice es una prohibición a los bancos y prestadores de pago, que es lo que está funcionando en Brasil . Se establece un mecanismo de persecución mucho más eficiente, que es lo que dijo la PDI en la Comisión de Hacienda\", argumentó el senador Diego Ibáñez (FA) en la discusión, llamando a votar a favor. La votación resultó en aprobación con 21 votos a favor, 4 negativas (Sergio Gahona, Javier Macaya, Enrique Van Rysselberghe y Matías Walker) y 10 abstenciones (Andrea Balladares, Miguel Angel Becker, Miguel Angel Calisto, Rodolfo Carter, Rojo Edwards, Sebastián Keitel, Vlado Mirosevic, Arturo Squella, Renzo Trisotti y Cristián Vial). Casas de apuestas online acusan \"protección de un monopolio\" Luego de la votación, y a través de un comunicado, la  Agrupación Chilena de Plataformas de Apuestas en Línea (aPAL) afirmó que más que proteger a las personas, la Cámara Alta termina \"protegiendo a un monopolio\". \"Lo más grave es que no se está prohibiendo el juego, sino reservando el mercado a unos pocos operadores privilegiados por el Estado. Si la preocupación es la ludopatía, ¿por qué los chilenos podrán seguir apostando en Xperto? ¿Desde cuándo los riesgos del juego dependen de quién recibe sus ingresos? \", dice el texto. Para el grupo que componen Coolbet, Latamwin, Betway, Juegaenlinea, EpicBet, RojaBet, Bet7K y MiCasino - parte de las decenas de sitios bloqueados por la Subtel -, \"somos precisamente los operadores que durante estos años hemos impulsado una regulación que establezca exigencias, obligaciones tributarias, mecanismos de protección de menores y estándares de juego responsable\". \"Paradójicamente, esta decisión cierra la puerta a quienes hemos manifestado nuestra voluntad de someternos a esas reglas , sin impedir que quienes nunca han tenido interés en cumplirlas sigan operando al margen de la ley\", alega la gremial. \" ¿Qué política pública se está construyendo cuando se renuncia a establecer reglas y estándares para una actividad que seguirá existiendo? \", añade la declaración.",
           "url": "https://www.cooperativa.cl/noticias/deportes/futbol/chile/senado-aprobo-prohibicion-de-las-casas-de-apuestas-online-y-restringio/2026-12-16/204747.html",
           "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261216/imag/foto_0000000420261216204747.png",
           "published_raw": "Wed, 16 Dec 2026 20:47:47 -0300",
           "published_at": "2026-12-16T20:47:47-0300",
+          "country": "Chile",
+          "region": "Chile",
+          "language": "es",
+          "score_institutional": 3,
+          "score_elections": 1,
+          "score_international": 0,
+          "score_conflict": 0,
+          "score_policy": 1,
+          "score_ideology": 0,
+          "score_actor": 1,
+          "score_noise": 1,
+          "score_accident": 0,
+          "political_evidence": 5,
+          "primary_topic": "Instituciones y gobierno",
+          "secondary_topic": "Elecciones y opinión pública",
+          "decision": "ACCEPT",
+          "filter_confidence": "high",
+          "cluster_id": "PML-EVENT-015"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "cluster_id": "PML-EVENT-014",
+      "title": "Longueira asegura que la nulidad del juicio de SQM no lo \"amedrenta\"",
+      "url": "https://www.cooperativa.cl/noticias/pais/judicial/casos-emblematicos/longueira-asegura-que-la-nulidad-del-juicio-de-sqm-no-lo-amedrenta/2026-12-17/001540.html",
+      "representative_source": "Cooperativa",
+      "topic": "Instituciones y gobierno",
+      "event_type": "INSTITUTIONAL_CRISIS",
+      "geography": {
+        "group": "Chile",
+        "country": "Chile"
+      },
+      "relevance": {
+        "score": 59.4,
+        "level": "MEDIA",
+        "editorial_utility": 51.4
+      },
+      "selection": {
+        "reason": "PML 59.4; diversidad relajada para completar el brief; nuevo tipo de evento",
+        "tier": "STRICT",
+        "strict_eligible": true,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "Cooperativa"
+      },
+      "first_seen": "2026-12-17T00:15:40-0300",
+      "last_seen": "2026-12-17T00:15:40-0300",
+      "entities": [],
+      "event_terms": [
+        "tribunal",
+        "judicial"
+      ],
+      "analysis": {
+        "summary": "El exministro y exsenador Pablo Longueira , histórico militante de la Unión Demócrata Independiente (UDI), negó sentirse \"amedrentado\" por la decisión de la Corte de Apelaciones de Santiago de anular el juicio oral que lo absolvió -junto con los demás imputados- en el denominado caso SQM .",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
+        "watch_next": [
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
+          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
+          null
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "cooperativa_politica",
+          "source": "Cooperativa",
+          "title": "Longueira asegura que la nulidad del juicio de SQM no lo \"amedrenta\"",
+          "description": "El exministro y exsenador Pablo Longueira , histórico militante de la Unión Demócrata Independiente (UDI), negó sentirse \"amedrentado\" por la decisión de la Corte de Apelaciones de Santiago de anular el juicio oral que lo absolvió -junto con los demás imputados- en el denominado caso SQM . Según el fallo emitido el miércoles , el tribunal de alzada acogió los recursos de nulidad presentados contra la sentencia revelada en octubre de 2025 -luego de más de 10 años y 560 audiencias- y ordenó realizar un nuevo proceso, apuntando a deficiencias en la fundamentación de la resolución y en la valoración de la prueba . En relación con los delitos de cohecho y soborno , la resolución acoge un recurso del Consejo de Defensa del Estado (CDE) respecto de las imputaciones formuladas contra Longueira , quien actualmente es candidato a secretario general de la UDI . Mediante una declaración a la que tuvo acceso Cooperativa , el exministro agradeció \"las infinitas muestras de cariño que he recibido\" , al tiempo que pidió \"calma y fe\" a quienes le han manifestado su respaldo, y aseveró que \"estoy muy tranquilo\" frente a este revés judicial . Acto seguido, reflexionó: \" La voluntad de la UDI Popular que luchó en las poblaciones y llegó a ser el partido más grande del país  se forjó en la adversidad , y como nos decía Jaime (Guzmán, histórico senador del gremialismo) , 'nos temen porque nos saben irreductibles'\". La imagen que acompaña el pronunciamiento de Pablo Longueira en contra de la nulidad del juicio de SQM. (Foto: Cedida) En cuanto a su actuar durante la extensa investigación en torno a SQM, Longueira remarcó que en ese periodo \" no acepté las ofertas de acuerdos de la Fiscalía, ni me amedrentaron sus amenazas ni acciones . Luché 10 años por demostrar mi inocencia, pensando en el país y mi familia \". Por tanto, subrayó que \"no me amedrentarán con esta nueva operación\" . \"Como lo hicimos después de los asesinatos de Simón (Yévenes, líder gremial vinculado con la UDI) y Jaime, el montaje (del caso Spiniak) contra Jovino (Novoa, fallecido exsenador y extimonel del partido) , y como en todas las adversidades que hemos enfrentado, esta vez volveremos a triunfar y saldremos más fortalecidos. Mantengámonos unidos y con dignidad\", remató. ME-O: \"Seguiré defendiendo mi inocencia\" También se pronunció respecto del fallo el excandidato presidencial Marco Enríquez-Ominami , quien fue acusado de cometer delitos tributarios en este marco, y cuya absolución fue revocada apuntando a deficiencias que afectan la integración de los antecedentes invocados en la sentencia. A través de su cuenta de X, el fundador del PRO cuestionó que la corte capitalina determinara una repetición del juicio \"después de más de 11 años de proceso y de haber sido absuelto\" , advirtiendo que \"esto podría demorar tres años más\". \"Es incomprensible que se vuelva a empezar como si 10 años de la vida de una persona y de su familia fueran un detalle administrativo . A eso se suma el enorme gasto que este juicio ya le ha costado al país. El derecho a ser juzgado en un plazo razonable es una garantía básica para todos los chilenos: justicia retardada es justicia denegada\", fustigó ME-O. Con todo, el excandidato adelantó que \"seguiré defendiendo mi inocencia, dando la cara y trabajando por las ideas en las que creo\" . Después de más de once años de proceso y de haber sido absuelto, hoy la Corte de Apelaciones ordenó repetir el juicio del caso SQM. Esto podría demorar tres años más. Es incomprensible que se vuelva a empezar como si diez años de la vida de una persona y de su familia fueran un detalle administrativo. A eso se suma el enorme gasto que este juicio ya le ha costado al país. El derecho a ser juzgado en un plazo razonable es una garantía básica para todos los chilenos: justicia retardada es justicia denegada. Seguiré defendiendo mi inocencia, dando la cara y trabajando por las ideas en las que creo. — Marco Enríquez-Ominami (@marcoporchile) December 16, 2026 Según consigna T13 , los abogados de Enríquez-Ominami, Ciro Colombara y Aldo Díaz , también objetaron la decisión judicial, pero dicen confiar en que \"volveremos a conseguir la absolución de Marco\" .",
+          "url": "https://www.cooperativa.cl/noticias/pais/judicial/casos-emblematicos/longueira-asegura-que-la-nulidad-del-juicio-de-sqm-no-lo-amedrenta/2026-12-17/001540.html",
+          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261217/imag/foto_0000000320261217001540.jpg",
+          "published_raw": "Thu, 17 Dec 2026 00:15:40 -0300",
+          "published_at": "2026-12-17T00:15:40-0300",
           "country": "Chile",
           "region": "Chile",
           "language": "es",
@@ -431,15 +438,15 @@
           "score_conflict": 0,
           "score_policy": 0,
           "score_ideology": 0,
-          "score_actor": 1,
-          "score_noise": 1,
+          "score_actor": 3,
+          "score_noise": 0,
           "score_accident": 0,
-          "political_evidence": 3,
+          "political_evidence": 6,
           "primary_topic": "Instituciones y gobierno",
           "secondary_topic": "Elecciones y opinión pública",
           "decision": "ACCEPT",
-          "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-022"
+          "filter_confidence": "high",
+          "cluster_id": "PML-EVENT-014"
         }
       ]
     }
@@ -452,7 +459,7 @@
     "stories": [
       {
         "position": 1,
-        "cluster_id": "PML-EVENT-009",
+        "cluster_id": "PML-EVENT-010",
         "title": "Senado declaró inadmisible el IFE para cesantes",
         "topic": "Instituciones y gobierno",
         "event_type": "POLITICAL_STATEMENT",
@@ -463,11 +470,11 @@
           "region": "Chile"
         },
         "relevance": {
-          "score": 55.4,
+          "score": 52.4,
           "level": "MEDIA",
           "components": {
             "political_impact": 52,
-            "freshness": 100,
+            "freshness": 88,
             "source_count": 30,
             "geographic_scope": 40,
             "continuity": 28
@@ -507,7 +514,7 @@
             "secondary_topic": "Economía y políticas públicas",
             "decision": "ACCEPT",
             "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-009"
+            "cluster_id": "PML-EVENT-010"
           }
         ],
         "article_count": 1,
@@ -518,7 +525,7 @@
             "Estado e instituciones",
             "Congreso y proceso legislativo"
           ],
-          "chile_utility": 76.4
+          "chile_utility": 73.4
         },
         "repeated_in_general_top5": false
       },
@@ -535,11 +542,11 @@
           "region": "Chile"
         },
         "relevance": {
-          "score": 61.9,
+          "score": 57.9,
           "level": "MEDIA",
           "components": {
             "political_impact": 81,
-            "freshness": 88,
+            "freshness": 72,
             "source_count": 30,
             "geographic_scope": 40,
             "continuity": 36
@@ -587,7 +594,7 @@
         "political_science_fit": {
           "bonus": 13,
           "labels": "Estado e instituciones",
-          "chile_utility": 74.9
+          "chile_utility": 70.9
         },
         "repeated_in_general_top5": false
       },
@@ -604,11 +611,11 @@
           "region": "Chile"
         },
         "relevance": {
-          "score": 51.1,
+          "score": 49.1,
           "level": "BAJA",
           "components": {
             "political_impact": 51,
-            "freshness": 80,
+            "freshness": 72,
             "source_count": 30,
             "geographic_scope": 40,
             "continuity": 38
@@ -659,7 +666,7 @@
             "Estado e instituciones",
             "Congreso y proceso legislativo"
           ],
-          "chile_utility": 72.1
+          "chile_utility": 70.1
         },
         "repeated_in_general_top5": false
       }
@@ -668,33 +675,29 @@
   "topics": [
     {
       "topic": "Instituciones y gobierno",
-      "event_count": 22,
-      "maximum_relevance": 67.3,
-      "leading_story": "El Congreso argentino aprueba la reforma electoral de Milei: primarias suspendidas y campañas con dinero privado"
-    },
-    {
-      "topic": "Conflictos y seguridad",
-      "event_count": 3,
-      "maximum_relevance": 57.8,
-      "leading_story": "Eisenkot actuará contra las protestas violentas instigadas por Netanyahu"
+      "event_count": 21,
+      "maximum_relevance": 69.8,
+      "leading_story": "Argentina cambia las reglas electorales para las presidenciales de 2027"
     },
     {
       "topic": "Relaciones internacionales",
-      "event_count": 3,
-      "maximum_relevance": 54,
+      "event_count": 2,
+      "maximum_relevance": 52,
       "leading_story": "Sheinbaum insiste en seguir trabajando por un acuerdo comercial con Estados Unidos tras la cumbre del G-20"
+    },
+    {
+      "topic": "Conflictos y seguridad",
+      "event_count": 2,
+      "maximum_relevance": 43.6,
+      "leading_story": "Presos en cárceles de Bukele terminaron en fosas comunes, revela AFP"
     }
   ],
   "changes_since_yesterday": {
-    "status": "available",
-    "data": {
-      "entered_top5": ["PML-EVENT-010", "PML-EVENT-021", "PML-EVENT-025", "PML-EVENT-022"],
-      "exited_top5": ["PML-EVENT-012", "PML-EVENT-024", "PML-EVENT-023", "PML-EVENT-008"],
-      "retained_top5": "PML-EVENT-001"
-    }
+    "status": "not_available",
+    "data": []
   },
   "sources": {
-    "representative_sources": ["EL PAÍS", "France 24", "Cooperativa"],
+    "representative_sources": ["France 24", "Cooperativa", "EL PAÍS"],
     "source_count": 3
   },
   "system": {
