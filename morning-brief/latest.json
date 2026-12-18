@@ -4,9 +4,9 @@
     "version": "0.2.4",
     "status": "validated",
     "date": "2026-12-18",
-    "data_latest_timestamp": "2026-12-18T11:51:43-0300",
-    "data_age_hours": 2.7,
-    "generated_at": "2026-12-18T14:31:20-0300",
+    "data_latest_timestamp": "2026-12-18T14:29:27-0300",
+    "data_age_hours": 4.2,
+    "generated_at": "2026-12-18T18:43:26-0300",
     "timezone": "America/Santiago",
     "relevance_model": "PML Relevance Score v0.3.1",
     "selector_model": "PML Top Stories Selector v0.1",
@@ -26,8 +26,8 @@
     "topics": 1,
     "geographies": 2,
     "representative_sources": 2,
-    "average_top5_relevance": 61.5,
-    "maximum_relevance": 65.8
+    "average_top5_relevance": 60.3,
+    "maximum_relevance": 64
   },
   "top_stories": [
     {
@@ -43,12 +43,12 @@
         "country": "Chile"
       },
       "relevance": {
-        "score": 65.8,
+        "score": 64,
         "level": "MEDIA-ALTA",
-        "editorial_utility": 69.8
+        "editorial_utility": 68
       },
       "selection": {
-        "reason": "PML 65.8; multifuente",
+        "reason": "PML 64; multifuente",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -136,6 +136,79 @@
     },
     {
       "position": 2,
+      "cluster_id": "PML-EVENT-013",
+      "title": "La Cámara alta del Parlamento alemán aprueba crear un grupo de trabajo que estudie la ilegalización de AfD",
+      "url": "https://elpais.com/internacional/2026-12-18/la-camara-alta-del-parlamento-aleman-aprueba-crear-un-grupo-de-trabajo-que-estudie-la-ilegalizacion-de-afd.html",
+      "representative_source": "EL PAÍS",
+      "topic": "Instituciones y gobierno",
+      "event_type": "INSTITUTIONAL_DECISION",
+      "geography": {
+        "group": "No identificado",
+        "country": "No identificado / Internacional"
+      },
+      "relevance": {
+        "score": 63.4,
+        "level": "MEDIA-ALTA",
+        "editorial_utility": 62.4
+      },
+      "selection": {
+        "reason": "PML 63.4; nuevo tipo de evento",
+        "tier": "STRICT",
+        "strict_eligible": true,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "EL PAÍS"
+      },
+      "first_seen": "2026-12-18T08:37:31-0300",
+      "last_seen": "2026-12-18T08:37:31-0300",
+      "entities": [],
+      "event_terms": "tribunal",
+      "analysis": {
+        "summary": "Solo el Tribunal Constitucional podrá decidir sobre la prohibición del partido de extrema derecha, que gobierna un Estado por primera vez desde 1945",
+        "why_it_matters": "Es relevante porque involucra una decisión institucional que puede modificar reglas, prioridades o el desarrollo de la agenda pública. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / Internacional.",
+        "watch_next": [
+          "Las siguientes etapas formales de la decisión y su implementación por las instituciones involucradas.",
+          "Nuevas resoluciones, actos administrativos o pronunciamientos oficiales vinculados al proceso.",
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "elpais_america",
+          "source": "EL PAÍS",
+          "title": "La Cámara alta del Parlamento alemán aprueba crear un grupo de trabajo que estudie la ilegalización de AfD",
+          "description": "Solo el Tribunal Constitucional podrá decidir sobre la prohibición del partido de extrema derecha, que gobierna un Estado por primera vez desde 1945",
+          "url": "https://elpais.com/internacional/2026-12-18/la-camara-alta-del-parlamento-aleman-aprueba-crear-un-grupo-de-trabajo-que-estudie-la-ilegalizacion-de-afd.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/PJCAO4WKIRLYTDNIWAOU76SH2E.jpg?auth=b02b328f23a70c94f99219119afd8d18147f3b76b79b3371bc369f70cb094e61",
+          "published_raw": "Fri, 18 Dec 2026 11:37:31 GMT",
+          "published_at": "2026-12-18T08:37:31-0300",
+          "country": "No identificado",
+          "region": "Internacional",
+          "language": "es",
+          "score_institutional": 4,
+          "score_elections": 0,
+          "score_international": 0,
+          "score_conflict": 0,
+          "score_policy": 0,
+          "score_ideology": 2,
+          "score_actor": 1,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 7,
+          "primary_topic": "Instituciones y gobierno",
+          "secondary_topic": "Ideología y competencia política",
+          "decision": "ACCEPT",
+          "filter_confidence": "high",
+          "cluster_id": "PML-EVENT-013"
+        }
+      ]
+    },
+    {
+      "position": 3,
       "cluster_id": "PML-EVENT-010",
       "title": "Argentina cambia las reglas electorales para las presidenciales de 2027",
       "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261217-argentina-cambia-las-reglas-electorales-para-las-presidenciales-de-2027",
@@ -147,12 +220,12 @@
         "country": "Argentina / América Latina"
       },
       "relevance": {
-        "score": 60.2,
+        "score": 57.8,
         "level": "MEDIA",
-        "editorial_utility": 63.2
+        "editorial_utility": 53.8
       },
       "selection": {
-        "reason": "PML 60.2; aporta diversidad geográfica; nuevo tipo de evento",
+        "reason": "PML 57.8; diversidad relajada para completar el brief; aporta diversidad geográfica; nuevo tipo de evento",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -215,79 +288,6 @@
       ]
     },
     {
-      "position": 3,
-      "cluster_id": "PML-EVENT-013",
-      "title": "La Cámara alta del Parlamento alemán aprueba crear un grupo de trabajo que estudie la ilegalización de AfD",
-      "url": "https://elpais.com/internacional/2026-12-18/la-camara-alta-del-parlamento-aleman-aprueba-crear-un-grupo-de-trabajo-que-estudie-la-ilegalizacion-de-afd.html",
-      "representative_source": "EL PAÍS",
-      "topic": "Instituciones y gobierno",
-      "event_type": "INSTITUTIONAL_DECISION",
-      "geography": {
-        "group": "No identificado",
-        "country": "No identificado / Internacional"
-      },
-      "relevance": {
-        "score": 63.4,
-        "level": "MEDIA-ALTA",
-        "editorial_utility": 59.4
-      },
-      "selection": {
-        "reason": "PML 63.4; diversidad relajada para completar el brief; nuevo tipo de evento",
-        "tier": "STRICT",
-        "strict_eligible": true,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "EL PAÍS"
-      },
-      "first_seen": "2026-12-18T08:37:31-0300",
-      "last_seen": "2026-12-18T08:37:31-0300",
-      "entities": [],
-      "event_terms": "tribunal",
-      "analysis": {
-        "summary": "Solo el Tribunal Constitucional podrá decidir sobre la prohibición del partido de extrema derecha, que gobierna un Estado por primera vez desde 1945",
-        "why_it_matters": "Es relevante porque involucra una decisión institucional que puede modificar reglas, prioridades o el desarrollo de la agenda pública. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / Internacional.",
-        "watch_next": [
-          "Las siguientes etapas formales de la decisión y su implementación por las instituciones involucradas.",
-          "Nuevas resoluciones, actos administrativos o pronunciamientos oficiales vinculados al proceso.",
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "elpais_america",
-          "source": "EL PAÍS",
-          "title": "La Cámara alta del Parlamento alemán aprueba crear un grupo de trabajo que estudie la ilegalización de AfD",
-          "description": "Solo el Tribunal Constitucional podrá decidir sobre la prohibición del partido de extrema derecha, que gobierna un Estado por primera vez desde 1945",
-          "url": "https://elpais.com/internacional/2026-12-18/la-camara-alta-del-parlamento-aleman-aprueba-crear-un-grupo-de-trabajo-que-estudie-la-ilegalizacion-de-afd.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/PJCAO4WKIRLYTDNIWAOU76SH2E.jpg?auth=b02b328f23a70c94f99219119afd8d18147f3b76b79b3371bc369f70cb094e61",
-          "published_raw": "Fri, 18 Dec 2026 11:37:31 GMT",
-          "published_at": "2026-12-18T08:37:31-0300",
-          "country": "No identificado",
-          "region": "Internacional",
-          "language": "es",
-          "score_institutional": 4,
-          "score_elections": 0,
-          "score_international": 0,
-          "score_conflict": 0,
-          "score_policy": 0,
-          "score_ideology": 2,
-          "score_actor": 1,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 7,
-          "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Ideología y competencia política",
-          "decision": "ACCEPT",
-          "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-013"
-        }
-      ]
-    },
-    {
       "position": 4,
       "cluster_id": "PML-EVENT-008",
       "title": "El presidente Kast pide a su Gabinete “terreno, resultados y humildad” y le raya la cancha a republicanos: “Este es el Gobierno de todos los chilenos, no de uno u otro partido”",
@@ -300,12 +300,12 @@
         "country": "Chile"
       },
       "relevance": {
-        "score": 60,
+        "score": 58.7,
         "level": "MEDIA",
-        "editorial_utility": 53
+        "editorial_utility": 51.7
       },
       "selection": {
-        "reason": "PML 60; diversidad relajada para completar el brief",
+        "reason": "PML 58.7; diversidad relajada para completar el brief",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -362,23 +362,23 @@
     },
     {
       "position": 5,
-      "cluster_id": "PML-EVENT-012",
-      "title": "Tensión entre la Corona y el Gobierno británico por el plan de Burnham para abolir la Cámara de los Lores",
-      "url": "https://elpais.com/internacional/2026-12-18/tension-entre-la-corona-y-el-gobierno-britanico-por-el-plan-de-burnham-para-abolir-la-camara-de-los-lores.html",
+      "cluster_id": "PML-EVENT-023",
+      "title": "El Congreso de EE UU anula el veto de Trump a la publicación de nuevos archivos del ‘caso Epstein’",
+      "url": "https://elpais.com/us/2026-12-17/el-congreso-de-ee-uu-respalda-anular-el-veto-de-trump-a-la-publicacion-de-nuevos-archivos-del-caso-epstein.html",
       "representative_source": "EL PAÍS",
       "topic": "Instituciones y gobierno",
-      "event_type": "GENERAL_POLITICAL_EVENT",
+      "event_type": "INSTITUTIONAL_DECISION",
       "geography": {
-        "group": "No identificado",
+        "group": "Chile",
         "country": "No identificado / Internacional"
       },
       "relevance": {
-        "score": 58.3,
+        "score": 57.7,
         "level": "MEDIA",
-        "editorial_utility": 48.3
+        "editorial_utility": 48.7
       },
       "selection": {
-        "reason": "PML 58.3; diversidad relajada para completar el brief",
+        "reason": "PML 57.7; diversidad relajada para completar el brief",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -388,17 +388,20 @@
         "source_count": 1,
         "sources": "EL PAÍS"
       },
-      "first_seen": "2026-12-18T11:15:16-0300",
-      "last_seen": "2026-12-18T11:15:16-0300",
-      "entities": [],
-      "event_terms": "oposicion",
+      "first_seen": "2026-12-17T15:53:22-0300",
+      "last_seen": "2026-12-17T15:53:22-0300",
+      "entities": [
+        "congreso",
+        "trump"
+      ],
+      "event_terms": [],
       "analysis": {
-        "summary": "Carlos III pide detalles y garantías sobre esa hipotética reforma constitucional y la oposición acusa al primer ministro de arrastrar al rey a una disputa",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / Internacional.",
+        "summary": "Los legisladores cargan contra el presidente por dificultar la divulgación de documentos sobre la red de abusos sexuales. “No tengo nada que esconder”, asegura el republicano",
+        "why_it_matters": "Es relevante porque involucra una decisión institucional que puede modificar reglas, prioridades o el desarrollo de la agenda pública. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / Internacional.",
         "watch_next": [
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
-          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
-          null
+          "Las siguientes etapas formales de la decisión y su implementación por las instituciones involucradas.",
+          "Nuevas resoluciones, actos administrativos o pronunciamientos oficiales vinculados al proceso.",
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
         ],
         "status": "ready"
       },
@@ -406,30 +409,30 @@
         {
           "source_id": "elpais_america",
           "source": "EL PAÍS",
-          "title": "Tensión entre la Corona y el Gobierno británico por el plan de Burnham para abolir la Cámara de los Lores",
-          "description": "Carlos III pide detalles y garantías sobre esa hipotética reforma constitucional y la oposición acusa al primer ministro de arrastrar al rey a una disputa",
-          "url": "https://elpais.com/internacional/2026-12-18/tension-entre-la-corona-y-el-gobierno-britanico-por-el-plan-de-burnham-para-abolir-la-camara-de-los-lores.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/BICLIRTFD5ATVJOYPJFQR7TN7M.jpg?auth=c8a5979724b1169cd581d0396a06df41700f3ce5885023395a4fcda13ee938b1",
-          "published_raw": "Fri, 18 Dec 2026 14:15:16 GMT",
-          "published_at": "2026-12-18T11:15:16-0300",
+          "title": "El Congreso de EE UU anula el veto de Trump a la publicación de nuevos archivos del ‘caso Epstein’",
+          "description": "Los legisladores cargan contra el presidente por dificultar la divulgación de documentos sobre la red de abusos sexuales. “No tengo nada que esconder”, asegura el republicano",
+          "url": "https://elpais.com/us/2026-12-17/el-congreso-de-ee-uu-respalda-anular-el-veto-de-trump-a-la-publicacion-de-nuevos-archivos-del-caso-epstein.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/OTL4AB3KVNMU3A32P7PLCX5TEI.jpg?auth=7932596eb56b24bafd6b584d7e462634789df4d8aee734ec135f629506509b93",
+          "published_raw": "Thu, 17 Dec 2026 18:53:22 GMT",
+          "published_at": "2026-12-17T15:53:22-0300",
           "country": "No identificado",
           "region": "Internacional",
           "language": "es",
-          "score_institutional": 5,
+          "score_institutional": 2,
           "score_elections": 0,
           "score_international": 0,
           "score_conflict": 0,
           "score_policy": 0,
           "score_ideology": 0,
-          "score_actor": 2,
+          "score_actor": 1,
           "score_noise": 0,
           "score_accident": 0,
-          "political_evidence": 7,
+          "political_evidence": 3,
           "primary_topic": "Instituciones y gobierno",
           "secondary_topic": null,
           "decision": "ACCEPT",
-          "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-012"
+          "filter_confidence": "medium",
+          "cluster_id": "PML-EVENT-023"
         }
       ]
     }
@@ -442,7 +445,7 @@
     "stories": [
       {
         "position": 1,
-        "cluster_id": "PML-EVENT-016",
+        "cluster_id": "PML-EVENT-015",
         "title": "Senador Huenchumilla presentó su renuncia a la Democracia Cristiana",
         "topic": "Instituciones y gobierno",
         "event_type": "INSTITUTIONAL_DECISION",
@@ -497,7 +500,7 @@
             "secondary_topic": "Ideología y competencia política",
             "decision": "ACCEPT",
             "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-016"
+            "cluster_id": "PML-EVENT-015"
           }
         ],
         "article_count": 1,
@@ -514,79 +517,104 @@
       },
       {
         "position": 2,
-        "cluster_id": "PML-EVENT-005",
-        "title": "\"Todos los caminos llevan a Quiroz\": oposición culpa a Hacienda por dimisión de Rau",
+        "cluster_id": "PML-EVENT-001",
+        "title": "Guillermo Ramírez ya tiene reemplazo en la Cámara y RN aún no decide el de Schalper",
         "topic": "Instituciones y gobierno",
         "event_type": "GENERAL_POLITICAL_EVENT",
         "representative_source": "Cooperativa",
-        "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/todos-los-caminos-llevan-a-quiroz-oposicion-culpa-a-hacienda-por/2026-12-17/133611.html",
+        "url": "https://www.cooperativa.cl/noticias/pais/politica/chile-vamos/guillermo-ramirez-ya-tiene-reemplazo-en-la-camara-y-rn-aun-no-decide-el/2026-12-18/142927.html",
         "geography": {
           "country": "Chile",
           "region": "Chile"
         },
         "relevance": {
-          "score": 49.2,
-          "level": "BAJA",
+          "score": 57.8,
+          "level": "MEDIA",
           "components": {
-            "political_impact": 50,
-            "freshness": 72,
-            "source_count": 30,
+            "political_impact": 54,
+            "freshness": 100,
+            "source_count": 32,
             "geographic_scope": 40,
             "continuity": 42
           }
         },
         "coverage": {
-          "article_count": 1,
+          "article_count": 2,
           "source_count": 1,
           "sources": "Cooperativa"
         },
-        "first_seen": "2026-12-17T13:36:11-0300",
-        "last_seen": "2026-12-17T13:36:11-0300",
+        "first_seen": "2026-12-18T08:19:54-0300",
+        "last_seen": "2026-12-18T14:29:27-0300",
         "articles": [
           {
             "source_id": "cooperativa_politica",
             "source": "Cooperativa",
-            "title": "\"Todos los caminos llevan a Quiroz\": oposición culpa a Hacienda por dimisión de Rau",
-            "description": "La salida del ministro del Trabajo, Tomás Rau , volvió a situar en el centro de la controversia al titular de Hacienda, Jorge Quiroz . Durante su despedida en La Moneda, el ahora exsecretario de Estado reconoció que había presentado su renuncia \"hace semanas\" debido a diferencias de criterio sobre las prioridades económicas y presupuestarias del Ejecutivo . Sus palabras reavivaron los cuestionamientos opositores y las dudas sobre el peso de Hacienda en la toma de decisiones, en medio de los preparativos de un nuevo ajuste ministerial que originalmente se proyectaba para este jueves . \"Tenemos al ministro de Economía (Daniel Mas) echándole la culpa al ministro Quiroz, al exministro del Trabajo echándole la culpa al ministro Quiroz, a los distintos ministros sectoriales reclamando porque no hay recursos para poder ejecutar sus metas sectoriales. ¿De quién es la culpa? De Quiroz\" , dijo la diputada del Frente Amplio Constanza Schönhaut . \" Todos los caminos nos llevan a que el problema central de este Gobierno es el ministro Jorge Quiroz y, en consecuencia, el Presidente, que lo mantiene \", añadió la parlamentaria. En la misma línea, el diputado socialista César Valenzuela aseguró que \"el principal problema del Gobierno y del país es la soberbia y el poder absoluto que tiene el ministro Quiroz\". \"El Gobierno no ha hecho nada más que implementar su receta y ha resultado ser un completo fracaso. Entonces, por más que se cambien los ministros, si estos ministros no son capaces de enfrentarse y de tener convicción de que hay que hacer un giro importante, no vamos a tener buenos resultados porque la base del problema es el ministro Quiroz\", enfatizó. Los reparos, sin embargo, no provienen únicamente de la izquierda. Desde el Partido Nacional Libertario (PNL) , su timonel, Johannes Kaiser , sostuvo que el problema económico va más allá de los nombres del gabinete y señaló que los cambios de cartera difícilmente alterarán por sí solos el escenario fiscal. \" No sé si el ministro Quiroz es el ministro más poderoso del Gobierno, pero sí es el ministro que tiene que traer las malas noticias , y las malas noticias son que el Gobierno no tiene plata\", advirtió el exdiputado. \"Les deseo el mejor de los éxitos del mundo (a los nuevos ministros), pero cualquier persona que se ha cambiado de trabajo sabe lo que se demora en encontrar el baño de la nueva pega, para qué hablar en un ministerio. Entonces, pucha que les deseo éxito, pero no soy un gran convencido de que los cambios de nombre hagan las diferencias en este momento \", agregó. Posibles nombres Tras postergarse la ceremonia debido a los inconvenientes de la ministra de Energía,  Ximena Rincón , para volver a Santiago desde Bolivia —donde encabezaba una gira cuyo vuelo sufrió sucesivos retrasos—, el Ejecutivo fijó para este viernes, a las 08:00 horas, el ajuste de gabinete enfocado en el equipo económico. De acuerdo con los trascendidos, el biministro Daniel Mas quedaría únicamente al frente de Minería; Rincón asumiría en Economía; el diputado y timonel de la UDI, Guillermo Ramírez , llegaría a Energía; y el diputado Diego Schalper  (Renovación Nacional) encabezaría Trabajo. El diputado Benjamín Romero (Republicano) comentó que \"si fuese el caso de que el diputado Diego Schalper fuera uno de los ministros, yo encuentro que es una persona con energía, con actitud, con buenas cualidades para cumplir un buen rol en distintos ministerios, tiene capacidad política, conoce el Congreso. Evidentemente creo que puede ser un aporte a la gestión del gobierno\". \"Creo que es una persona que tiene grandes cualidades. Podemos tener diferencias en formas de trabajar, pero valoro mucho y me quedo con las cualidades positivas de cada quien\", añadió. Desde RN, Andrea Balladares dijo que \" todos los que tenemos la vocación de que a Chile le vaya bien tenemos que estar disponibles, no solo los partidos de Chile Vamos, sino que todas aquellas personas que tengan experiencia política y que quieran gobernar, ayudar a gobernar, ayudar a que el gobierno le vaya bien\".",
-            "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/todos-los-caminos-llevan-a-quiroz-oposicion-culpa-a-hacienda-por/2026-12-17/133611.html",
-            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261217/imag/foto_0000000220261217133611.jpg",
-            "published_raw": "Thu, 17 Dec 2026 13:36:11 -0300",
-            "published_at": "2026-12-17T13:36:11-0300",
+            "title": "Diego Schalper y Guillermo Ramírez, nuevos ministros de Trabajo y Energía",
+            "description": "El Presidente José Antonio Kast concretó este viernes por la mañana un nuevo ajuste ministerial  -el segundo en nueve días y el cuarto de su Administración-, con la incorporación de dos figuras de Chile Vamos a su gabinete. El diputado de Renovación Nacional (RN) Diego Schalper asumió como ministro del Trabajo , en reemplazo de Tomás Rau , mientras que el diputado y timonel de la UDI, Guillermo Ramírez , llegó al Ministerio de Energía , ocupando el cargo que deja Ximena Rincón , quien pasó a encabezar la cartera de Economía . Los nombramientos representan una mayor presencia de figuras con trayectoria política en áreas clave de la gestión económica del Gobierno. La llegada de Schalper a Trabajo se produce tras la renuncia de Rau, quien el jueves -en una rueda de prensa en La Moneda- hizo públicas sus diferencias con las prioridades y decisiones de política económica y presupuestaria del Ejecutivo , apuntando especialmente al manejo encabezado por el ministro de Hacienda, Jorge Quiroz . El movimiento también implica una redistribución de responsabilidades dentro del gabinete: Rincón deja Energía para asumir Economía, mientras Ramírez se incorpora al equipo ministerial desde la presidencia de la UDI. Con Schalper y Ramírez, Kast suma representación de RN y la UDI en un momento marcado por las tensiones en el oficialismo respecto de la estrategia económica y la respuesta gubernamental a la crisis del empleo. Según reconoció el secretario general del Partido Republicano, Vicente Bruna , la estrategia también apunta a \"amarrar\" a Chile Vamos y neutralizar sus críticas por el desempleo y el manejo económico del Gobierno . La operación quedó al descubierto en chats entre Bruna y dirigentes regionales republicanos, publicados por The Clinic , en medio de la indignación de las bases por el desembarco de representantes de la derecha tradicional en el gabinete y lo que consideran una falta de respaldo del Ejecutivo a su propio partido. \"Con este cambio, el Presidente amarra mucho más a Chile Vamos y calla a Schalper. Es una muy buena medida para el Gobierno, pero costosa para nosotros. Ahora RN no puede criticar por desempleo, porque depende de ellos\", sostuvo Bruna. Durante la ceremonia en La Moneda, Kast reconoció que los cambios generaron cuestionamientos dentro del Partido Republicano. \" A ambos (militantes de Chile Vamos) los conozco desde hace muchos años. Los he visto crecer en política, los he visto ganar y perder, debatir con fuerza y también saber ceder cuando el país lo necesitaba. Son jóvenes, pero no son nuevos . Tienen trayectoria, convicciones y algo que hay que valorar: saben cómo construir acuerdos en el Congreso. Ambos hacen algo que no es menor: dejan su escaño parlamentario, renuncian a un cargo que ganaron con votos de la gente para asumir un enorme desafío en el Poder Ejecutivo. Esto no es un cálculo, es convicción\", afirmó el Jefe de Estado.  \"Sé que esta decisión incomoda a algunos, también al partido que ayudé a construir. Lo entiendo y lo respeto\", admitió el Mandatario, antes de defender que \"éste es el Gobierno de todos los chilenos; no de uno u otro partido\". El Presidente enfatizó que \"no los llamé (a Schalper y Ramírez) para equilibrar una mesa ni para repartir cargos; los convoqué porque el país los necesita\" . Además, les pidió \"terreno, resultados y humildad\" como principios para esta nueva etapa del gabinete. Kast fijó prioridades En materia laboral, Kast estableció como prioridad mejorar las condiciones para generar empleo y anunció que el Gobierno aumentará hasta en 550.000 millones de pesos los recursos destinados a nuevos programas de subsidio a la contratación , que se sumarán a los 1.300 millones de dólares considerados en el plan Chile Despega . Los programas estarán enfocados principalmente en los jóvenes y serán acompañados por iniciativas de obras públicas, vivienda y generación de empleo. El Presidente también anunció que propondrá al Congreso un bono extraordinario de apoyo a la niñez de 50.000 por niño , monto que aumentaría a 100.000 cuando el padre o la madre lleve más de seis meses en situación de cesantía . Asimismo, adelantó reformas de adaptabilidad laboral y de justicia laboral para abordar problemas estructurales del mercado del trabajo. \"Ser responsables tampoco es pedirles paciencia para siempre\" , planteó Kast al inicio de su discurso, en el que reconoció que el Gobierno ha escuchado los cuestionamientos por el desempleo y las dificultades económicas. \"Hemos avanzado, pero no lo suficiente\" , admitió, fijando como prioridades para 2027 la generación de empleo, la seguridad y la recuperación del crecimiento. El Presidente también destacó la gestión de los ministros salientes. A Rau le agradeció su trabajo en la aprobación de la ley de sala cuna universal, mientras que sobre Rincón valoró su desempeño en Energía y afirmó que, a partir de enero, las cuentas de electricidad bajarán en 13 de las 16 regiones del país. Respecto de Mas, quien deja Economía para dedicarse exclusivamente a Minería, destacó los planes Modo Empleo y Chile Despega. Riesgo de descuidar la base de apoyo Aunque el ajuste responde a peticiones de mayor tonelaje político, el análisis en torno a La Moneda advierte que el Presidente Kast mantiene niveles de aprobación cercanos al 20% , por debajo del piso que logró sostener Gabriel Boric en su mandato, lo que vuelve delicado un eventual distanciamiento con su electorado histórico pensando en la continuidad del sector. Al respecto, el senador independiente de derecha Rojo Edwards afirmó que \" este cambio de gabinete es sustancial y espero que marque un segundo tiempo para el gobierno \". \"Los nuevos ministros Ramírez y Schalper tienen mucha experiencia política, además de llegada en sus propios partidos. Yo espero que la reforma social y laboral que anunció el Presidente , y que tendrá que liderar el nuevo ministro Schalper , sea exitosa por la importancia que tiene \", sostuvo el legislador. \"Creo que no sería sabio, eso sí, de parte del gobierno no atender la preocupación que han expresado el día de hoy los republicanos, porque la lealtad es una calle de dos vías siempre\", puntualizó. Cuarto ajuste ministerial, el segundo en nueve días El cambio de gabinete este viernes es la cuarta intervención en el equipo ministerial desde que Kast asumió el poder el pasado 11 de marzo. En el primer ajuste (19 de mayo) dejaron sus cargos Trinidad Steinert (Seguridad Pública) y Mara Sedini (Segegob); Claudio Alvarado asumió entonces como biministro de Interior y Segegob, mientras que Louis de Grange quedó al frente del biministerio de Transportes y Obras Públicas. Posteriormente, en la segunda modificación (14 de agosto) , Natalia Duco salió de Deporte y fue reemplazada por Francisco Riveros . Mientras, en el tercer cambio ( 9 de diciembre ), Iván Poduje dejó Vivienda —siendo sucedido por Guillermo Rolando — y Gonzalo Arenas asumió en la Segegob, poniendo fin al biministerio que encabezaba Alvarado.",
+            "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/diego-schalper-y-guillermo-ramirez-nuevos-ministros-de-trabajo-y-energia/2026-12-18/081954.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261218/imag/foto_0000001320261218081954.jpg",
+            "published_raw": "Fri, 18 Dec 2026 08:19:54 -0300",
+            "published_at": "2026-12-18T08:19:54-0300",
             "country": "Chile",
             "region": "Chile",
             "language": "es",
-            "score_institutional": 7,
+            "score_institutional": 9,
             "score_elections": 0,
             "score_international": 0,
+            "score_conflict": 1,
+            "score_policy": 3,
+            "score_ideology": 1,
+            "score_actor": 6,
+            "score_noise": 0,
+            "score_accident": 0,
+            "political_evidence": 20,
+            "primary_topic": "Instituciones y gobierno",
+            "secondary_topic": "Economía y políticas públicas",
+            "decision": "ACCEPT",
+            "filter_confidence": "high",
+            "cluster_id": "PML-EVENT-001"
+          },
+          {
+            "source_id": "cooperativa_politica",
+            "source": "Cooperativa",
+            "title": "Guillermo Ramírez ya tiene reemplazo en la Cámara y RN aún no decide el de Schalper",
+            "description": "La incorporación de Guillermo Ramírez (Ministerio de Energía) y Diego Schalper (Trabajo) al Gobierno dejó dos escaños vacantes en la Cámara de Diputadas y Diputados, obligando a la UDI y a Renovación Nacional (RN) a activar la búsqueda de sus sucesores , conforme a las atribuciones que la Constitución entrega a los partidos políticos. Mientras el gremialismo resolvió el nombre que ocupará el cupo correspondiente al distrito 9 de la Región Metropolitan a, en RN continúan las definiciones para determinar quién representará al distrito 11 tras la salida de Schalper. Respaldo unánime de la UDI a Pía Margarit En la UDI optaron por la arquitecta Pía Margarit , quien fue directora de programación de la Presidencia durante el segundo gobierno de Sebastián Piñera y en dos oportunidades anteriores intentó llegar a la Cámara Baja a través de las urnas , sin resultar electa . Actualmente, además, encabeza una iniciativa orientada a promover el liderazgo femenino dentro de la colectividad . \"Estamos muy contentos de que, por la unanimidad de la directiva de la UDI, se haya elegido a Pía Margarit como la reemplazante de Guillermo Ramírez en el distrito 9 . Ella es una mujer de una amplia trayectoria (...) trabajó en los dos gobiernos del Presidente Piñera , estuvo en varias directivas históricas del partido y ha sido candidata a diputada \", destacó el secretario general de la colectividad , Juan Antonio Coloma Álamos . Asimismo, afirmó que \" es una persona que lleva muchos años trabajando en la UDI y que estamos convencidos que será un gran aporte para la bancada de diputado s, porque además ella, como dirigenta de Pioneras de la UDI , la red de mujeres de la UDI, logró tener la bancada más grande de alcaldesas y de duplicar el número de mujeres que hoy nos representan en el Parlamento \". Definición abierta en RN En contraste con el escenario gremialista, RN mantiene abierta la discusión sobre quién sucederá a Diego Schalper en el distrito 11 . Una de las principales cartas que figuraban para asumir el escaño era la exsubsecretaria de Prevención del Delito Katherine Martorell ; sin embargo, la dirigente se descartó de la carrera con el objetivo de continuar ejerciendo como secretaria general del partido. Tras esa decisión, uno de los nombres que tomó fuerza al interior de la colectividad es el del concejal de Las Condes Luis Hadad , quien obtuvo la primera mayoría en esa comuna en las elecciones municipales de 2024. Junto a él, también han sido mencionados los nombres de los concejales Carlos Cruz-Coke y Juan Luis Chomali . Oposición cuestiona cambio de gabinete y apunta a Jorge Quiroz En paralelo, el reciente ajuste ministerial generó bajas expectativas en la oposición , donde las críticas siguen concentradas en la permanencia de Jorge Quiroz al mando del Ministerio de Hacienda y en la falta de medidas para enfrentar el desempleo. Pese a que la llegada de ambas figuras de Chile Vamos al equipo económico del gobierno abrió la posibilidad de un mayor entendimiento con el Congreso, desde el bloque opositor dudan de que estos nombramientos se traduzcan en un cambio de rumbo en la política económica del país . \"Este cambio de gabinete no resuelve el problema que tiene el gobierno. Mientras no se vaya el ministro Quiroz , Chile seguirá empeorando . Él es el principal responsable de que tengamos una economía en el suelo\", afirmó el diputado socialista César Valenzuela . En tanto, su par y timonel del Frente Amplio (FA) , Gael Yeomans , sostuvo que \"lo que necesitamos es un plan para hacerse cargo del desempleo. La receta que ha aplicado actualmente el que manda , el ministro Quiroz , no está haciendo efecto , porque lo que espera es que chorree la riqueza al resto de los trabajadores\". [Lea también]   Kast anunció \"agenda laboral y social\" para enfrentar la recesión y el 10% de cesantía Una mirada distinta expresó el presidente de la Democracia Cristiana (DC) , Álvaro Ortiz , quien valoró el perfil político y la trayectoria de los nuevos secretarios de Estado para construir entendimientos transversales. \"Sé que tienen un sentido social enorme, tienen conocimiento en el aparataje público , pero además tienen también la sensatez para darse cuenta de que el desafío requiere de la unidad de todas y de todos y donde el diálogo debe primar\", puntualizó el diputado. Por su parte, el diputado Fabián Ossandón (PDG) reafirmó que \" si el Presidente Kast decide realizar un cambio de gabinete, debiera partir por Hacienda . Este Gobierno está generando cada vez más decepción en la gente: desde los sueldos millonarios, las comodidades y los privilegios, pareciera que no dimensiona la brutal crisis de desempleo y el drama de las familias cuyos sueldos no alcanzan\". \" Más que un cambio de nombres, urge un cambio de rumbo económico , y abrir la billetera fiscal con responsabilidad para proteger el bolsillo de nuestra gente\", zanjó.",
+            "url": "https://www.cooperativa.cl/noticias/pais/politica/chile-vamos/guillermo-ramirez-ya-tiene-reemplazo-en-la-camara-y-rn-aun-no-decide-el/2026-12-18/142927.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261218/imag/foto_0000000220261218142927.png",
+            "published_raw": "Fri, 18 Dec 2026 14:29:27 -0300",
+            "published_at": "2026-12-18T14:29:27-0300",
+            "country": "Chile",
+            "region": "Chile",
+            "language": "es",
+            "score_institutional": 9,
+            "score_elections": 2,
+            "score_international": 0,
             "score_conflict": 0,
-            "score_policy": 0,
-            "score_ideology": 2,
+            "score_policy": 1,
+            "score_ideology": 1,
             "score_actor": 5,
             "score_noise": 1,
             "score_accident": 0,
-            "political_evidence": 13,
+            "political_evidence": 17,
             "primary_topic": "Instituciones y gobierno",
-            "secondary_topic": "Ideología y competencia política",
+            "secondary_topic": "Elecciones y opinión pública",
             "decision": "ACCEPT",
             "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-005"
+            "cluster_id": "PML-EVENT-001"
           }
         ],
         "article_count": 1,
         "unique_sources": 1,
         "political_science_fit": {
-          "bonus": 18,
-          "labels": [
-            "Estado e instituciones",
-            "Economía y políticas públicas"
-          ],
-          "chile_utility": 67.2
+          "bonus": 9,
+          "labels": "Estado e instituciones",
+          "chile_utility": 66.8
         },
         "repeated_in_general_top5": false
       },
       {
         "position": 3,
-        "cluster_id": "PML-EVENT-015",
+        "cluster_id": "PML-EVENT-014",
         "title": "Ximena Rincón, una política con experiencia y de pasado en la centroizquierda, llega al ministerio de Economía de Kast",
         "topic": "Instituciones y gobierno",
         "event_type": "GENERAL_POLITICAL_EVENT",
@@ -597,11 +625,11 @@
           "region": "Chile"
         },
         "relevance": {
-          "score": 57,
+          "score": 55.8,
           "level": "MEDIA",
           "components": {
             "political_impact": 50,
-            "freshness": 100,
+            "freshness": 95,
             "source_count": 30,
             "geographic_scope": 55,
             "continuity": 28
@@ -641,7 +669,7 @@
             "secondary_topic": "Ideología y competencia política",
             "decision": "ACCEPT",
             "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-015"
+            "cluster_id": "PML-EVENT-014"
           }
         ],
         "article_count": 1,
@@ -649,7 +677,7 @@
         "political_science_fit": {
           "bonus": 9,
           "labels": "Estado e instituciones",
-          "chile_utility": 66
+          "chile_utility": 64.8
         },
         "repeated_in_general_top5": false
       }
@@ -659,13 +687,13 @@
     {
       "topic": "Instituciones y gobierno",
       "event_count": 23,
-      "maximum_relevance": 65.8,
+      "maximum_relevance": 64,
       "leading_story": "Kast realiza su cuarto cambio de Gabinete en nueve meses: entran dos políticos de la derecha tradicional al equipo económico"
     },
     {
       "topic": "Elecciones y opinión pública",
       "event_count": 1,
-      "maximum_relevance": 57.9,
+      "maximum_relevance": 56.1,
       "leading_story": "Milei regresa de Estados Unidos con el apoyo financiero de Trump para la campaña electoral"
     },
     {
