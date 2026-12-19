@@ -3,10 +3,10 @@
     "product": "PML Morning Brief",
     "version": "0.2.4",
     "status": "validated",
-    "date": "2026-12-18",
-    "data_latest_timestamp": "2026-12-18T21:11:12-0300",
-    "data_age_hours": 4.3,
-    "generated_at": "2026-12-19T01:30:27-0300",
+    "date": "2026-12-19",
+    "data_latest_timestamp": "2026-12-19T06:30:00-0300",
+    "data_age_hours": 2.2,
+    "generated_at": "2026-12-19T08:41:35-0300",
     "timezone": "America/Santiago",
     "relevance_model": "PML Relevance Score v0.3.1",
     "selector_model": "PML Top Stories Selector v0.1",
@@ -16,39 +16,39 @@
   },
   "summary": {
     "headline": "Panorama Político Diario",
-    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 25 eventos políticos rankeados. El principal evento se concentra en No identificado y pertenece al eje de Instituciones y gobierno.",
-    "diversity": "La selección cubre 1 temas, 2 áreas geográficas y 4 tipos de evento político.",
+    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 22 eventos políticos rankeados. El principal evento se concentra en América Latina y pertenece al eje de Relaciones internacionales.",
+    "diversity": "La selección cubre 2 temas, 3 áreas geográficas y 3 tipos de evento político.",
     "why_it_matters": null
   },
   "metrics": {
     "key_stories": 5,
-    "ranked_events": 25,
-    "topics": 1,
-    "geographies": 2,
+    "ranked_events": 22,
+    "topics": 2,
+    "geographies": 3,
     "representative_sources": 3,
-    "average_top5_relevance": 55.6,
-    "maximum_relevance": 59.7
+    "average_top5_relevance": 56.8,
+    "maximum_relevance": 62
   },
   "top_stories": [
     {
       "position": 1,
-      "cluster_id": "PML-EVENT-013",
-      "title": "La Cámara alta del Parlamento alemán aprueba crear un grupo de trabajo que estudie la ilegalización de AfD",
-      "url": "https://elpais.com/internacional/2026-12-18/la-camara-alta-del-parlamento-aleman-aprueba-crear-un-grupo-de-trabajo-que-estudie-la-ilegalizacion-de-afd.html",
+      "cluster_id": "PML-EVENT-019",
+      "title": "México, Brasil y Canadá, un nuevo eje progresista frente a Donald Trump",
+      "url": "https://elpais.com/america/2026-12-19/mexico-brasil-y-canada-un-nuevo-eje-progresista-frente-a-donald-trump.html",
       "representative_source": "EL PAÍS",
-      "topic": "Instituciones y gobierno",
-      "event_type": "INSTITUTIONAL_DECISION",
+      "topic": "Relaciones internacionales",
+      "event_type": "GENERAL_POLITICAL_EVENT",
       "geography": {
-        "group": "No identificado",
-        "country": "No identificado / Internacional"
+        "group": "América Latina",
+        "country": "No identificado / América Latina"
       },
       "relevance": {
-        "score": 59.7,
-        "level": "MEDIA",
-        "editorial_utility": 59.7
+        "score": 62,
+        "level": "MEDIA-ALTA",
+        "editorial_utility": 62
       },
       "selection": {
-        "reason": "PML 59.7",
+        "reason": "PML 62",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -58,89 +58,18 @@
         "source_count": 1,
         "sources": "EL PAÍS"
       },
-      "first_seen": "2026-12-18T08:37:31-0300",
-      "last_seen": "2026-12-18T08:37:31-0300",
-      "entities": [],
-      "event_terms": "tribunal",
-      "analysis": {
-        "summary": "Solo el Tribunal Constitucional podrá decidir sobre la prohibición del partido de extrema derecha, que gobierna un Estado por primera vez desde 1945",
-        "why_it_matters": "Es relevante porque involucra una decisión institucional que puede modificar reglas, prioridades o el desarrollo de la agenda pública. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / Internacional.",
-        "watch_next": [
-          "Las siguientes etapas formales de la decisión y su implementación por las instituciones involucradas.",
-          "Nuevas resoluciones, actos administrativos o pronunciamientos oficiales vinculados al proceso.",
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "elpais_america",
-          "source": "EL PAÍS",
-          "title": "La Cámara alta del Parlamento alemán aprueba crear un grupo de trabajo que estudie la ilegalización de AfD",
-          "description": "Solo el Tribunal Constitucional podrá decidir sobre la prohibición del partido de extrema derecha, que gobierna un Estado por primera vez desde 1945",
-          "url": "https://elpais.com/internacional/2026-12-18/la-camara-alta-del-parlamento-aleman-aprueba-crear-un-grupo-de-trabajo-que-estudie-la-ilegalizacion-de-afd.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/PJCAO4WKIRLYTDNIWAOU76SH2E.jpg?auth=b02b328f23a70c94f99219119afd8d18147f3b76b79b3371bc369f70cb094e61",
-          "published_raw": "Fri, 18 Dec 2026 11:37:31 GMT",
-          "published_at": "2026-12-18T08:37:31-0300",
-          "country": "No identificado",
-          "region": "Internacional",
-          "language": "es",
-          "score_institutional": 4,
-          "score_elections": 0,
-          "score_international": 0,
-          "score_conflict": 0,
-          "score_policy": 0,
-          "score_ideology": 2,
-          "score_actor": 1,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 7,
-          "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Ideología y competencia política",
-          "decision": "ACCEPT",
-          "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-013"
-        }
-      ]
-    },
-    {
-      "position": 2,
-      "cluster_id": "PML-EVENT-010",
-      "title": "\"Sus disculpas no son suficientes\": por qué un senador demócrata pide la salida del canciller de Colombia",
-      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261218-sus-disculpas-no-son-suficientes-por-qu%C3%A9-un-senador-dem%C3%B3crata-pide-la-salida-del-canciller-de-colombia",
-      "representative_source": "France 24",
-      "topic": "Instituciones y gobierno",
-      "event_type": "GENERAL_POLITICAL_EVENT",
-      "geography": {
-        "group": "América Latina",
-        "country": "Colombia / América Latina"
-      },
-      "relevance": {
-        "score": 57.5,
-        "level": "MEDIA",
-        "editorial_utility": 60.5
-      },
-      "selection": {
-        "reason": "PML 57.5; fallback editorial controlado; aporta diversidad geográfica; nuevo tipo de evento",
-        "tier": "FALLBACK",
-        "strict_eligible": false,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "France 24"
-      },
-      "first_seen": "2026-12-18T20:55:14-0300",
-      "last_seen": "2026-12-18T20:55:14-0300",
+      "first_seen": "2026-12-19T06:30:00-0300",
+      "last_seen": "2026-12-19T06:30:00-0300",
       "entities": [
-        "colombia",
-        "congreso"
+        "mexico",
+        "brasil",
+        "canada",
+        "trump"
       ],
       "event_terms": [],
       "analysis": {
-        "summary": "El senador estadounidense Peter Welch le pidió al presidente colombiano, Abelardo de la Espriella, que repudie los insultos de Omar Bula contra el Partido Demócrata y cuestionó que el canciller se disculpara justo después de las elecciones de medio término. También advirtió que la ayuda de Washington a Colombia \"no es un cheque en blanco\" y que, desde enero, pasará por un Congreso de mayoría demócrata.",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Colombia / América Latina.",
+        "summary": "La reciente cumbre del G20 propicia un nuevo intento diplomático de unir fuerzas ante la hegemonía trumpista en la región en plena ola conservadora",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Relaciones internacionales y la sitúa en No identificado / América Latina.",
         "watch_next": [
           "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
           "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
@@ -150,38 +79,114 @@
       },
       "articles": [
         {
-          "source_id": "france24_latam",
-          "source": "France 24",
-          "title": "\"Sus disculpas no son suficientes\": por qué un senador demócrata pide la salida del canciller de Colombia",
-          "description": "El senador estadounidense Peter Welch le pidió al presidente colombiano, Abelardo de la Espriella, que repudie los insultos de Omar Bula contra el Partido Demócrata y cuestionó que el canciller se disculpara justo después de las elecciones de medio término. También advirtió que la ayuda de Washington a Colombia \"no es un cheque en blanco\" y que, desde enero, pasará por un Congreso de mayoría demócrata.",
-          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261218-sus-disculpas-no-son-suficientes-por-qu%C3%A9-un-senador-dem%C3%B3crata-pide-la-salida-del-canciller-de-colombia",
-          "image_url": "https://s.france24.com/media/display/5cfc5478-fb3b-11f1-8b56-216aed18483f/w:1024/p:16x9/8023897320001w.jpg",
-          "published_raw": "Fri, 18 Dec 2026 23:55:14 GMT",
-          "published_at": "2026-12-18T20:55:14-0300",
-          "country": "Colombia",
+          "source_id": "elpais_america",
+          "source": "EL PAÍS",
+          "title": "México, Brasil y Canadá, un nuevo eje progresista frente a Donald Trump",
+          "description": "La reciente cumbre del G20 propicia un nuevo intento diplomático de unir fuerzas ante la hegemonía trumpista en la región en plena ola conservadora",
+          "url": "https://elpais.com/america/2026-12-19/mexico-brasil-y-canada-un-nuevo-eje-progresista-frente-a-donald-trump.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/U4KN7FKOQJG2NBMQ74ERFU7BKM.jpg?auth=79e8df2984e74c30fbc0cdcf3d1148ad66dd1b129097482dd0b40a80d1f289d7",
+          "published_raw": "Sat, 19 Dec 2026 09:30:00 GMT",
+          "published_at": "2026-12-19T06:30:00-0300",
+          "country": "No identificado",
           "region": "América Latina",
           "language": "es",
-          "score_institutional": 2,
-          "score_elections": 1,
+          "score_institutional": 0,
+          "score_elections": 0,
           "score_international": 2,
           "score_conflict": 0,
           "score_policy": 0,
-          "score_ideology": 0,
-          "score_actor": 3,
+          "score_ideology": 1,
+          "score_actor": 0,
           "score_noise": 0,
           "score_accident": 0,
-          "political_evidence": 8,
+          "political_evidence": 3,
+          "primary_topic": "Relaciones internacionales",
+          "secondary_topic": "Ideología y competencia política",
+          "decision": "ACCEPT",
+          "filter_confidence": "medium",
+          "cluster_id": "PML-EVENT-019"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "cluster_id": "PML-EVENT-012",
+      "title": "Los republicanos se rebelan contra Trump por la gestión sobre el ‘caso Epstein’ y el escándalo de Nvidia",
+      "url": "https://elpais.com/us/2026-12-19/los-republicanos-se-rebelan-contra-trump-por-la-gestion-sobre-el-caso-epstein-y-el-escandalo-de-nvidia.html",
+      "representative_source": "EL PAÍS",
+      "topic": "Instituciones y gobierno",
+      "event_type": "INSTITUTIONAL_CRISIS",
+      "geography": {
+        "group": "Estados Unidos",
+        "country": "No identificado / Internacional"
+      },
+      "relevance": {
+        "score": 60,
+        "level": "MEDIA",
+        "editorial_utility": 72
+      },
+      "selection": {
+        "reason": "PML 60; aporta diversidad temática; aporta diversidad geográfica; nuevo tipo de evento",
+        "tier": "STRICT",
+        "strict_eligible": true,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "EL PAÍS"
+      },
+      "first_seen": "2026-12-19T01:30:00-0300",
+      "last_seen": "2026-12-19T01:30:00-0300",
+      "entities": [
+        "trump",
+        "congreso"
+      ],
+      "event_terms": [],
+      "analysis": {
+        "summary": "La debacle para los conservadores en las elecciones de medio mandato pasa factura al presidente y pone fin a la sumisión del Congreso",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / Internacional.",
+        "watch_next": [
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
+          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
+          null
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "elpais_america",
+          "source": "EL PAÍS",
+          "title": "Los republicanos se rebelan contra Trump por la gestión sobre el ‘caso Epstein’ y el escándalo de Nvidia",
+          "description": "La debacle para los conservadores en las elecciones de medio mandato pasa factura al presidente y pone fin a la sumisión del Congreso",
+          "url": "https://elpais.com/us/2026-12-19/los-republicanos-se-rebelan-contra-trump-por-la-gestion-sobre-el-caso-epstein-y-el-escandalo-de-nvidia.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/36AXYLPPNBOYRIDFJGEZ5VAEBM.jpg?auth=d8bb951b82492feb1d74d3147c2325cbb20c18a97393411bc134d7c9ca16a15c",
+          "published_raw": "Sat, 19 Dec 2026 04:30:00 GMT",
+          "published_at": "2026-12-19T01:30:00-0300",
+          "country": "No identificado",
+          "region": "Internacional",
+          "language": "es",
+          "score_institutional": 2,
+          "score_elections": 1,
+          "score_international": 0,
+          "score_conflict": 0,
+          "score_policy": 0,
+          "score_ideology": 1,
+          "score_actor": 1,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 5,
           "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Relaciones internacionales",
+          "secondary_topic": "Elecciones y opinión pública",
           "decision": "ACCEPT",
           "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-010"
+          "cluster_id": "PML-EVENT-012"
         }
       ]
     },
     {
       "position": 3,
-      "cluster_id": "PML-EVENT-009",
+      "cluster_id": "PML-EVENT-008",
       "title": "Argentina cambia las reglas electorales para las presidenciales de 2027",
       "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261217-argentina-cambia-las-reglas-electorales-para-las-presidenciales-de-2027",
       "representative_source": "France 24",
@@ -194,10 +199,10 @@
       "relevance": {
         "score": 54.8,
         "level": "MEDIA",
-        "editorial_utility": 50.8
+        "editorial_utility": 52.8
       },
       "selection": {
-        "reason": "PML 54.8; diversidad relajada para completar el brief; nuevo tipo de evento",
+        "reason": "PML 54.8; nuevo tipo de evento",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -255,49 +260,132 @@
           "secondary_topic": "Elecciones y opinión pública",
           "decision": "ACCEPT",
           "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-009"
+          "cluster_id": "PML-EVENT-008"
         }
       ]
     },
     {
       "position": 4,
-      "cluster_id": "PML-EVENT-017",
-      "title": "Senador Huenchumilla presentó su renuncia a la Democracia Cristiana",
-      "url": "https://www.cooperativa.cl/noticias/pais/politica/democracia-cristiana/senador-huenchumilla-presento-su-renuncia-a-la-democracia-cristiana/2026-12-17/170954.html",
-      "representative_source": "Cooperativa",
+      "cluster_id": "PML-EVENT-009",
+      "title": "\"Sus disculpas no son suficientes\": por qué un senador demócrata pide la salida del canciller de Colombia",
+      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261218-sus-disculpas-no-son-suficientes-por-qu%C3%A9-un-senador-dem%C3%B3crata-pide-la-salida-del-canciller-de-colombia",
+      "representative_source": "France 24",
       "topic": "Instituciones y gobierno",
-      "event_type": "INSTITUTIONAL_DECISION",
+      "event_type": "GENERAL_POLITICAL_EVENT",
       "geography": {
-        "group": "Chile",
-        "country": "Chile"
+        "group": "América Latina",
+        "country": "Colombia / América Latina"
       },
       "relevance": {
-        "score": 54.2,
+        "score": 54.5,
         "level": "MEDIA",
-        "editorial_utility": 47.2
+        "editorial_utility": 49.5
       },
       "selection": {
-        "reason": "PML 54.2; diversidad relajada para completar el brief; aporta diversidad geográfica",
-        "tier": "STRICT",
-        "strict_eligible": true,
+        "reason": "PML 54.5; fallback editorial controlado; diversidad relajada para completar el brief",
+        "tier": "FALLBACK",
+        "strict_eligible": false,
         "selector": "PML Top Stories Selector v0.3"
       },
       "coverage": {
         "article_count": 1,
         "source_count": 1,
-        "sources": "Cooperativa"
+        "sources": "France 24"
       },
-      "first_seen": "2026-12-17T17:09:54-0300",
-      "last_seen": "2026-12-17T17:09:54-0300",
-      "entities": "senado",
+      "first_seen": "2026-12-18T20:55:14-0300",
+      "last_seen": "2026-12-18T20:55:14-0300",
+      "entities": [
+        "colombia",
+        "congreso"
+      ],
       "event_terms": [],
       "analysis": {
-        "summary": "El senador Francisco Huenchumilla presentó su renuncia a la Democracia Cristiana (DC) , partido en el que militaba desde 1964, según confirmó a través de un comunicado. En el texto, el parlamentario sostuvo que \"ha sido un proceso de meses, de reflexión, de dudas, y sin duda doloroso para mí. Por ello tomé la decisión, meses atrás, de plantear esta situación directamente con la directiva nacional\".",
-        "why_it_matters": "Es relevante porque involucra una decisión institucional que puede modificar reglas, prioridades o el desarrollo de la agenda pública. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
+        "summary": "El senador estadounidense Peter Welch le pidió al presidente colombiano, Abelardo de la Espriella, que repudie los insultos de Omar Bula contra el Partido Demócrata y cuestionó que el canciller se disculpara justo después de las elecciones de medio término. También advirtió que la ayuda de Washington a Colombia \"no es un cheque en blanco\" y que, desde enero, pasará por un Congreso de mayoría demócrata.",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Colombia / América Latina.",
         "watch_next": [
-          "Las siguientes etapas formales de la decisión y su implementación por las instituciones involucradas.",
-          "Nuevas resoluciones, actos administrativos o pronunciamientos oficiales vinculados al proceso.",
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
+          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
+          null
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "france24_latam",
+          "source": "France 24",
+          "title": "\"Sus disculpas no son suficientes\": por qué un senador demócrata pide la salida del canciller de Colombia",
+          "description": "El senador estadounidense Peter Welch le pidió al presidente colombiano, Abelardo de la Espriella, que repudie los insultos de Omar Bula contra el Partido Demócrata y cuestionó que el canciller se disculpara justo después de las elecciones de medio término. También advirtió que la ayuda de Washington a Colombia \"no es un cheque en blanco\" y que, desde enero, pasará por un Congreso de mayoría demócrata.",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261218-sus-disculpas-no-son-suficientes-por-qu%C3%A9-un-senador-dem%C3%B3crata-pide-la-salida-del-canciller-de-colombia",
+          "image_url": "https://s.france24.com/media/display/5cfc5478-fb3b-11f1-8b56-216aed18483f/w:1024/p:16x9/8023897320001w.jpg",
+          "published_raw": "Fri, 18 Dec 2026 23:55:14 GMT",
+          "published_at": "2026-12-18T20:55:14-0300",
+          "country": "Colombia",
+          "region": "América Latina",
+          "language": "es",
+          "score_institutional": 2,
+          "score_elections": 1,
+          "score_international": 2,
+          "score_conflict": 0,
+          "score_policy": 0,
+          "score_ideology": 0,
+          "score_actor": 3,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 8,
+          "primary_topic": "Instituciones y gobierno",
+          "secondary_topic": "Relaciones internacionales",
+          "decision": "ACCEPT",
+          "filter_confidence": "high",
+          "cluster_id": "PML-EVENT-009"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "cluster_id": "PML-EVENT-001",
+      "title": "Guillermo Ramírez ya tiene reemplazo en la Cámara y RN aún no decide el de Schalper",
+      "url": "https://www.cooperativa.cl/noticias/pais/politica/chile-vamos/guillermo-ramirez-ya-tiene-reemplazo-en-la-camara-y-rn-aun-no-decide-el/2026-12-18/142927.html",
+      "representative_source": "Cooperativa",
+      "topic": "Instituciones y gobierno",
+      "event_type": "GENERAL_POLITICAL_EVENT",
+      "geography": {
+        "group": "Chile",
+        "country": "Chile"
+      },
+      "relevance": {
+        "score": 52.8,
+        "level": "MEDIA",
+        "editorial_utility": 44.8
+      },
+      "selection": {
+        "reason": "PML 52.8; fallback editorial controlado; diversidad relajada para completar el brief; aporta diversidad geográfica",
+        "tier": "FALLBACK",
+        "strict_eligible": false,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 2,
+        "source_count": 1,
+        "sources": "Cooperativa"
+      },
+      "first_seen": "2026-12-18T08:19:54-0300",
+      "last_seen": "2026-12-18T14:29:27-0300",
+      "entities": [
+        "chile",
+        "congreso",
+        "boric"
+      ],
+      "event_terms": [
+        "crisis",
+        "oposicion"
+      ],
+      "analysis": {
+        "summary": "El Presidente José Antonio Kast concretó este viernes por la mañana un nuevo ajuste ministerial  -el segundo en nueve días y el cuarto de su Administración-, con la incorporación de dos figuras de Chile Vamos a su gabinete. El diputado de Renovación Nacional (RN) Diego Schalper asumió como ministro del Trabajo , en reemplazo de Tomás Rau , mientras que el diputado y timonel de la UDI, Guillermo Ramírez , llegó al Ministerio de Energía , ocupando el cargo que deja Ximena…",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
+        "watch_next": [
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
+          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
+          null
         ],
         "status": "ready"
       },
@@ -305,138 +393,58 @@
         {
           "source_id": "cooperativa_politica",
           "source": "Cooperativa",
-          "title": "Senador Huenchumilla presentó su renuncia a la Democracia Cristiana",
-          "description": "El senador Francisco Huenchumilla presentó su renuncia a la Democracia Cristiana (DC) , partido en el que militaba desde 1964, según confirmó a través de un comunicado. En el texto, el parlamentario sostuvo que \"ha sido un proceso de meses, de reflexión, de dudas, y sin duda doloroso para mí. Por ello tomé la decisión, meses atrás, de plantear esta situación directamente con la directiva nacional\". Aunque solicitó la reunión en septiembre, recién se concretó el 18 de noviembre en el Senado, instancia que -según detalló- fue \"privada, respetuosa, afectuosa, pero con total franqueza, donde planteé mi decisión de renunciar al partido\". \"Fue una reunión con sorpresa y dolorosa, por los largos vínculos que nos han unido a lo largo de los años. Se me pidió reflexionar y así lo hice por cerca de tres semanas\", precisó, lamentando que no se haya concretado una segunda reunión. Huenchumilla añadió que \"me voy en silencio. No seré yo quien levante su voz en contra de la DC. Agradezco a la Democracia Cristiana por todo lo que ella ha significado en mi vida, con cargos y responsabilidades en el Estado, a los cuales traté de servir honorablemente\". \"Hemos terminado sin horizontes, sin rumbo fijo, y que, la última división, no era un problema de fraternidad como se trató de presentar en su momento, sino que eran diferencias ideológicas , incubadas no se sabe desde cuando en que el burocratismo y el becerro de oro se introdujo entre nosotros , como que, los que se fueron, terminaron apoyando un gobierno de ultra derecha\", lamentó. El texto continúa indicando que \"en el otoño de mi vida, no busco nada, no tengo ansiedades ni pretensión alguna, solo estar en paz con mi conciencia y con mi espíritu dispuesto para la recta final, y mientras tanto seguir luchando\". DC lamentó renuncia y reconoció \"su invaluable aporte\" A través de una declaración pública, la DC lamentó \"profundamente la decisión del senador\" Huenchumilla y expresó \"reconocimiento y gratitud por su extensa trayectoria política y de servicio público\" . La colectividad recordó que \"en las distintas responsabilidades que asumió en nuestro partido, (el histórico militante) desarrolló una labor de excelencia, con un profundo compromiso con la democracia, la justicia social , el reconocimiento de los pueblos originarios y la defensa de los más pobres de nuestro país\". \"Sumada a su larga y destacada trayectoria, no podemos menos que reconocer su invaluable aporte en el ámbito de las ideas y del conocimiento legislativo , tanto en su gestión parlamentaria como en su vida militante, así como también su intachable vida política\", agrega la misiva. En su documento, la DC enfatizó que \"lamentamos y respetamos su decisión, la que nos duele y no compartimos, pero valoramos profundamente su contribución a la historia de la Democracia Cristiana. Le deseamos éxito en sus futuros desafíos y sabemos que en la búsqueda de la justicia y plena libertad volveremos a reencontrarnos\".",
-          "url": "https://www.cooperativa.cl/noticias/pais/politica/democracia-cristiana/senador-huenchumilla-presento-su-renuncia-a-la-democracia-cristiana/2026-12-17/170954.html",
-          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261217/imag/foto_0000000220261217170954.jpg",
-          "published_raw": "Thu, 17 Dec 2026 17:09:54 -0300",
-          "published_at": "2026-12-17T17:09:54-0300",
+          "title": "Diego Schalper y Guillermo Ramírez, nuevos ministros de Trabajo y Energía",
+          "description": "El Presidente José Antonio Kast concretó este viernes por la mañana un nuevo ajuste ministerial  -el segundo en nueve días y el cuarto de su Administración-, con la incorporación de dos figuras de Chile Vamos a su gabinete. El diputado de Renovación Nacional (RN) Diego Schalper asumió como ministro del Trabajo , en reemplazo de Tomás Rau , mientras que el diputado y timonel de la UDI, Guillermo Ramírez , llegó al Ministerio de Energía , ocupando el cargo que deja Ximena Rincón , quien pasó a encabezar la cartera de Economía . Los nombramientos representan una mayor presencia de figuras con trayectoria política en áreas clave de la gestión económica del Gobierno. La llegada de Schalper a Trabajo se produce tras la renuncia de Rau, quien el jueves -en una rueda de prensa en La Moneda- hizo públicas sus diferencias con las prioridades y decisiones de política económica y presupuestaria del Ejecutivo , apuntando especialmente al manejo encabezado por el ministro de Hacienda, Jorge Quiroz . El movimiento también implica una redistribución de responsabilidades dentro del gabinete: Rincón deja Energía para asumir Economía, mientras Ramírez se incorpora al equipo ministerial desde la presidencia de la UDI. Con Schalper y Ramírez, Kast suma representación de RN y la UDI en un momento marcado por las tensiones en el oficialismo respecto de la estrategia económica y la respuesta gubernamental a la crisis del empleo. Según reconoció el secretario general del Partido Republicano, Vicente Bruna , la estrategia también apunta a \"amarrar\" a Chile Vamos y neutralizar sus críticas por el desempleo y el manejo económico del Gobierno . La operación quedó al descubierto en chats entre Bruna y dirigentes regionales republicanos, publicados por The Clinic , en medio de la indignación de las bases por el desembarco de representantes de la derecha tradicional en el gabinete y lo que consideran una falta de respaldo del Ejecutivo a su propio partido. \"Con este cambio, el Presidente amarra mucho más a Chile Vamos y calla a Schalper. Es una muy buena medida para el Gobierno, pero costosa para nosotros. Ahora RN no puede criticar por desempleo, porque depende de ellos\", sostuvo Bruna. Durante la ceremonia en La Moneda, Kast reconoció que los cambios generaron cuestionamientos dentro del Partido Republicano. \" A ambos (militantes de Chile Vamos) los conozco desde hace muchos años. Los he visto crecer en política, los he visto ganar y perder, debatir con fuerza y también saber ceder cuando el país lo necesitaba. Son jóvenes, pero no son nuevos . Tienen trayectoria, convicciones y algo que hay que valorar: saben cómo construir acuerdos en el Congreso. Ambos hacen algo que no es menor: dejan su escaño parlamentario, renuncian a un cargo que ganaron con votos de la gente para asumir un enorme desafío en el Poder Ejecutivo. Esto no es un cálculo, es convicción\", afirmó el Jefe de Estado.  \"Sé que esta decisión incomoda a algunos, también al partido que ayudé a construir. Lo entiendo y lo respeto\", admitió el Mandatario, antes de defender que \"éste es el Gobierno de todos los chilenos; no de uno u otro partido\". El Presidente enfatizó que \"no los llamé (a Schalper y Ramírez) para equilibrar una mesa ni para repartir cargos; los convoqué porque el país los necesita\" . Además, les pidió \"terreno, resultados y humildad\" como principios para esta nueva etapa del gabinete. Kast fijó prioridades En materia laboral, Kast estableció como prioridad mejorar las condiciones para generar empleo y anunció que el Gobierno aumentará hasta en 550.000 millones de pesos los recursos destinados a nuevos programas de subsidio a la contratación , que se sumarán a los 1.300 millones de dólares considerados en el plan Chile Despega . Los programas estarán enfocados principalmente en los jóvenes y serán acompañados por iniciativas de obras públicas, vivienda y generación de empleo. El Presidente también anunció que propondrá al Congreso un bono extraordinario de apoyo a la niñez de 50.000 por niño , monto que aumentaría a 100.000 cuando el padre o la madre lleve más de seis meses en situación de cesantía . Asimismo, adelantó reformas de adaptabilidad laboral y de justicia laboral para abordar problemas estructurales del mercado del trabajo. \"Ser responsables tampoco es pedirles paciencia para siempre\" , planteó Kast al inicio de su discurso, en el que reconoció que el Gobierno ha escuchado los cuestionamientos por el desempleo y las dificultades económicas. \"Hemos avanzado, pero no lo suficiente\" , admitió, fijando como prioridades para 2027 la generación de empleo, la seguridad y la recuperación del crecimiento. El Presidente también destacó la gestión de los ministros salientes. A Rau le agradeció su trabajo en la aprobación de la ley de sala cuna universal, mientras que sobre Rincón valoró su desempeño en Energía y afirmó que, a partir de enero, las cuentas de electricidad bajarán en 13 de las 16 regiones del país. Respecto de Mas, quien deja Economía para dedicarse exclusivamente a Minería, destacó los planes Modo Empleo y Chile Despega. Riesgo de descuidar la base de apoyo Aunque el ajuste responde a peticiones de mayor tonelaje político, el análisis en torno a La Moneda advierte que el Presidente Kast mantiene niveles de aprobación cercanos al 20% , por debajo del piso que logró sostener Gabriel Boric en su mandato, lo que vuelve delicado un eventual distanciamiento con su electorado histórico pensando en la continuidad del sector. Al respecto, el senador independiente de derecha Rojo Edwards afirmó que \" este cambio de gabinete es sustancial y espero que marque un segundo tiempo para el gobierno \". \"Los nuevos ministros Ramírez y Schalper tienen mucha experiencia política, además de llegada en sus propios partidos. Yo espero que la reforma social y laboral que anunció el Presidente , y que tendrá que liderar el nuevo ministro Schalper , sea exitosa por la importancia que tiene \", sostuvo el legislador. \"Creo que no sería sabio, eso sí, de parte del gobierno no atender la preocupación que han expresado el día de hoy los republicanos, porque la lealtad es una calle de dos vías siempre\", puntualizó. Cuarto ajuste ministerial, el segundo en nueve días El cambio de gabinete este viernes es la cuarta intervención en el equipo ministerial desde que Kast asumió el poder el pasado 11 de marzo. En el primer ajuste (19 de mayo) dejaron sus cargos Trinidad Steinert (Seguridad Pública) y Mara Sedini (Segegob); Claudio Alvarado asumió entonces como biministro de Interior y Segegob, mientras que Louis de Grange quedó al frente del biministerio de Transportes y Obras Públicas. Posteriormente, en la segunda modificación (14 de agosto) , Natalia Duco salió de Deporte y fue reemplazada por Francisco Riveros . Mientras, en el tercer cambio ( 9 de diciembre ), Iván Poduje dejó Vivienda —siendo sucedido por Guillermo Rolando — y Gonzalo Arenas asumió en la Segegob, poniendo fin al biministerio que encabezaba Alvarado.",
+          "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/diego-schalper-y-guillermo-ramirez-nuevos-ministros-de-trabajo-y-energia/2026-12-18/081954.html",
+          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261218/imag/foto_0000001320261218081954.jpg",
+          "published_raw": "Fri, 18 Dec 2026 08:19:54 -0300",
+          "published_at": "2026-12-18T08:19:54-0300",
           "country": "Chile",
           "region": "Chile",
           "language": "es",
-          "score_institutional": 2,
+          "score_institutional": 9,
           "score_elections": 0,
           "score_international": 0,
-          "score_conflict": 0,
-          "score_policy": 0,
+          "score_conflict": 1,
+          "score_policy": 3,
           "score_ideology": 1,
-          "score_actor": 2,
+          "score_actor": 6,
           "score_noise": 0,
           "score_accident": 0,
-          "political_evidence": 5,
+          "political_evidence": 20,
           "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Ideología y competencia política",
+          "secondary_topic": "Economía y políticas públicas",
           "decision": "ACCEPT",
           "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-017"
-        }
-      ]
-    },
-    {
-      "position": 5,
-      "cluster_id": "PML-EVENT-023",
-      "title": "¿Por qué Colombia rompe relaciones con Cuba y Nicaragua y qué papel juega Trump en esa decisión?",
-      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261217-por-qu%C3%A9-colombia-rompe-relaciones-con-cuba-y-nicaragua-y-qu%C3%A9-papel-juega-trump-en-esa-decisi%C3%B3n",
-      "representative_source": "France 24",
-      "topic": "Instituciones y gobierno",
-      "event_type": "DIPLOMATIC_EVENT",
-      "geography": {
-        "group": "América Latina",
-        "country": "Colombia / América Latina"
-      },
-      "relevance": {
-        "score": 51.8,
-        "level": "BAJA",
-        "editorial_utility": 43.8
-      },
-      "selection": {
-        "reason": "PML 51.8; diversidad relajada para completar el brief; nuevo tipo de evento",
-        "tier": "STRICT",
-        "strict_eligible": true,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 2,
-        "source_count": 1,
-        "sources": "France 24"
-      },
-      "first_seen": "2026-12-14T23:22:37-0300",
-      "last_seen": "2026-12-16T22:48:06-0300",
-      "entities": [
-        "colombia",
-        "nicaragua",
-        "trump"
-      ],
-      "event_terms": [
-        "victoria",
-        "eleccion"
-      ],
-      "analysis": {
-        "summary": "Tal como lo anunció tras su victoria electoral, Abelardo de la Espriella ha alejado a Colombia de Cuba, un país que fungió de garante en varios de sus procesos de paz, y de Nicaragua, un adversario geopolítico tradicional. La ruptura diplomática se produce en momentos en que el Gobierno de Trump ejerce presión sobre La Habana para forzar un cambio de gobierno en la isla. ¿Qué implica esta decisión para los involucrados y para la región en general?",
-        "why_it_matters": "Es relevante porque involucra relaciones entre gobiernos o instituciones internacionales y puede derivar en nuevas decisiones diplomáticas. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Colombia / América Latina.",
-        "watch_next": [
-          "Comunicados, reuniones o decisiones oficiales posteriores de los gobiernos e instituciones involucradas.",
-          "Acuerdos, sanciones, resoluciones o medidas diplomáticas formalmente anunciadas.",
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
-        ],
-        "status": "ready"
-      },
-      "articles": [
+          "cluster_id": "PML-EVENT-001"
+        },
         {
-          "source_id": "france24_latam",
-          "source": "France 24",
-          "title": "¿Por qué Colombia rompe relaciones con Cuba y Nicaragua y qué papel juega Trump en esa decisión?",
-          "description": "Tal como lo anunció tras su victoria electoral, Abelardo de la Espriella ha alejado a Colombia de Cuba, un país que fungió de garante en varios de sus procesos de paz, y de Nicaragua, un adversario geopolítico tradicional. La ruptura diplomática se produce en momentos en que el Gobierno de Trump ejerce presión sobre La Habana para forzar un cambio de gobierno en la isla. ¿Qué implica esta decisión para los involucrados y para la región en general?",
-          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261217-por-qu%C3%A9-colombia-rompe-relaciones-con-cuba-y-nicaragua-y-qu%C3%A9-papel-juega-trump-en-esa-decisi%C3%B3n",
-          "image_url": "https://s.france24.com/media/display/c9825c2e-f9b4-11f1-b5fb-c96e65c7c051/w:1024/p:16x9/AP26338711310301.jpg",
-          "published_raw": "Thu, 17 Dec 2026 01:48:06 GMT",
-          "published_at": "2026-12-16T22:48:06-0300",
-          "country": "Colombia",
-          "region": "América Latina",
+          "source_id": "cooperativa_politica",
+          "source": "Cooperativa",
+          "title": "Guillermo Ramírez ya tiene reemplazo en la Cámara y RN aún no decide el de Schalper",
+          "description": "La incorporación de Guillermo Ramírez (Ministerio de Energía) y Diego Schalper (Trabajo) al Gobierno dejó dos escaños vacantes en la Cámara de Diputadas y Diputados, obligando a la UDI y a Renovación Nacional (RN) a activar la búsqueda de sus sucesores , conforme a las atribuciones que la Constitución entrega a los partidos políticos. Mientras el gremialismo resolvió el nombre que ocupará el cupo correspondiente al distrito 9 de la Región Metropolitan a, en RN continúan las definiciones para determinar quién representará al distrito 11 tras la salida de Schalper. Respaldo unánime de la UDI a Pía Margarit En la UDI optaron por la arquitecta Pía Margarit , quien fue directora de programación de la Presidencia durante el segundo gobierno de Sebastián Piñera y en dos oportunidades anteriores intentó llegar a la Cámara Baja a través de las urnas , sin resultar electa . Actualmente, además, encabeza una iniciativa orientada a promover el liderazgo femenino dentro de la colectividad . \"Estamos muy contentos de que, por la unanimidad de la directiva de la UDI, se haya elegido a Pía Margarit como la reemplazante de Guillermo Ramírez en el distrito 9 . Ella es una mujer de una amplia trayectoria (...) trabajó en los dos gobiernos del Presidente Piñera , estuvo en varias directivas históricas del partido y ha sido candidata a diputada \", destacó el secretario general de la colectividad , Juan Antonio Coloma Álamos . Asimismo, afirmó que \" es una persona que lleva muchos años trabajando en la UDI y que estamos convencidos que será un gran aporte para la bancada de diputado s, porque además ella, como dirigenta de Pioneras de la UDI , la red de mujeres de la UDI, logró tener la bancada más grande de alcaldesas y de duplicar el número de mujeres que hoy nos representan en el Parlamento \". Definición abierta en RN En contraste con el escenario gremialista, RN mantiene abierta la discusión sobre quién sucederá a Diego Schalper en el distrito 11 . Una de las principales cartas que figuraban para asumir el escaño era la exsubsecretaria de Prevención del Delito Katherine Martorell ; sin embargo, la dirigente se descartó de la carrera con el objetivo de continuar ejerciendo como secretaria general del partido. Tras esa decisión, uno de los nombres que tomó fuerza al interior de la colectividad es el del concejal de Las Condes Luis Hadad , quien obtuvo la primera mayoría en esa comuna en las elecciones municipales de 2024. Junto a él, también han sido mencionados los nombres de los concejales Carlos Cruz-Coke y Juan Luis Chomali . Oposición cuestiona cambio de gabinete y apunta a Jorge Quiroz En paralelo, el reciente ajuste ministerial generó bajas expectativas en la oposición , donde las críticas siguen concentradas en la permanencia de Jorge Quiroz al mando del Ministerio de Hacienda y en la falta de medidas para enfrentar el desempleo. Pese a que la llegada de ambas figuras de Chile Vamos al equipo económico del gobierno abrió la posibilidad de un mayor entendimiento con el Congreso, desde el bloque opositor dudan de que estos nombramientos se traduzcan en un cambio de rumbo en la política económica del país . \"Este cambio de gabinete no resuelve el problema que tiene el gobierno. Mientras no se vaya el ministro Quiroz , Chile seguirá empeorando . Él es el principal responsable de que tengamos una economía en el suelo\", afirmó el diputado socialista César Valenzuela . En tanto, su par y timonel del Frente Amplio (FA) , Gael Yeomans , sostuvo que \"lo que necesitamos es un plan para hacerse cargo del desempleo. La receta que ha aplicado actualmente el que manda , el ministro Quiroz , no está haciendo efecto , porque lo que espera es que chorree la riqueza al resto de los trabajadores\". [Lea también]   Kast anunció \"agenda laboral y social\" para enfrentar la recesión y el 10% de cesantía Una mirada distinta expresó el presidente de la Democracia Cristiana (DC) , Álvaro Ortiz , quien valoró el perfil político y la trayectoria de los nuevos secretarios de Estado para construir entendimientos transversales. \"Sé que tienen un sentido social enorme, tienen conocimiento en el aparataje público , pero además tienen también la sensatez para darse cuenta de que el desafío requiere de la unidad de todas y de todos y donde el diálogo debe primar\", puntualizó el diputado. Por su parte, el diputado Fabián Ossandón (PDG) reafirmó que \" si el Presidente Kast decide realizar un cambio de gabinete, debiera partir por Hacienda . Este Gobierno está generando cada vez más decepción en la gente: desde los sueldos millonarios, las comodidades y los privilegios, pareciera que no dimensiona la brutal crisis de desempleo y el drama de las familias cuyos sueldos no alcanzan\". \" Más que un cambio de nombres, urge un cambio de rumbo económico , y abrir la billetera fiscal con responsabilidad para proteger el bolsillo de nuestra gente\", zanjó.",
+          "url": "https://www.cooperativa.cl/noticias/pais/politica/chile-vamos/guillermo-ramirez-ya-tiene-reemplazo-en-la-camara-y-rn-aun-no-decide-el/2026-12-18/142927.html",
+          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261218/imag/foto_0000000220261218142927.png",
+          "published_raw": "Fri, 18 Dec 2026 14:29:27 -0300",
+          "published_at": "2026-12-18T14:29:27-0300",
+          "country": "Chile",
+          "region": "Chile",
           "language": "es",
-          "score_institutional": 1,
-          "score_elections": 1,
-          "score_international": 1,
+          "score_institutional": 9,
+          "score_elections": 2,
+          "score_international": 0,
           "score_conflict": 0,
-          "score_policy": 0,
-          "score_ideology": 0,
-          "score_actor": 0,
-          "score_noise": 0,
+          "score_policy": 1,
+          "score_ideology": 1,
+          "score_actor": 5,
+          "score_noise": 1,
           "score_accident": 0,
-          "political_evidence": 3,
+          "political_evidence": 17,
           "primary_topic": "Instituciones y gobierno",
           "secondary_topic": "Elecciones y opinión pública",
           "decision": "ACCEPT",
-          "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-023"
-        },
-        {
-          "source_id": "france24_latam",
-          "source": "France 24",
-          "title": "Cuba rechaza la decisión \"hostil\" de Colombia de romper relaciones diplomáticas",
-          "description": "Este martes 15 de diciembre, el presidente cubano Miguel Díaz-Canel tachó de \"injustificada y hostil\" a la ruptura de relaciones diplomáticas ordenada por el presidente de Colombia, Abelardo de la Espriella. La delegación cubana abandonó la sede de la embajada en Bogotá, un día después de que el mandatario colombiana anunciara el fin de los vínculos con Cuba y Nicaragua y diera un plazo de 24 horas al personal diplomático de ambos países acreditado ante Bogotá para abandonar el país.",
-          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261215-el-presidente-de-colombia-anuncia-la-ruptura-de-relaciones-con-cuba-y-nicaragua",
-          "image_url": "https://s.france24.com/media/display/7df5205e-f8ae-11f1-8efa-c96e65c7c051/w:1024/p:16x9/3b4a59fe68a8e55216fdf9af11e4203c435ab7e8.jpg",
-          "published_raw": "Tue, 15 Dec 2026 02:22:37 GMT",
-          "published_at": "2026-12-14T23:22:37-0300",
-          "country": "Colombia",
-          "region": "América Latina",
-          "language": "es",
-          "score_institutional": 1,
-          "score_elections": 0,
-          "score_international": 1,
-          "score_conflict": 0,
-          "score_policy": 0,
-          "score_ideology": 0,
-          "score_actor": 1,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 3,
-          "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Relaciones internacionales",
-          "decision": "ACCEPT",
-          "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-023"
+          "filter_confidence": "high",
+          "cluster_id": "PML-EVENT-001"
         }
       ]
     }
@@ -449,191 +457,94 @@
     "stories": [
       {
         "position": 1,
-        "cluster_id": "PML-EVENT-007",
-        "title": "El presidente Kast pide a su Gabinete “terreno, resultados y humildad” y le raya la cancha a republicanos: “Este es el Gobierno de todos los chilenos, no de uno u otro partido”",
+        "cluster_id": "PML-EVENT-013",
+        "title": "Senador Huenchumilla presentó su renuncia a la Democracia Cristiana",
         "topic": "Instituciones y gobierno",
-        "event_type": "GENERAL_POLITICAL_EVENT",
-        "representative_source": "EL PAÍS",
-        "url": "https://elpais.com/chile/2026-12-18/el-presidente-kast-pide-a-su-gabinete-terreno-resultados-y-humildad-y-le-raya-la-cancha-a-republicanos-este-es-el-gobierno-de-todos-los-chilenos-no-de-uno-u-otro-partido.html",
+        "event_type": "INSTITUTIONAL_DECISION",
+        "representative_source": "Cooperativa",
+        "url": "https://www.cooperativa.cl/noticias/pais/politica/democracia-cristiana/senador-huenchumilla-presento-su-renuncia-a-la-democracia-cristiana/2026-12-17/170954.html",
         "geography": {
           "country": "Chile",
           "region": "Chile"
         },
         "relevance": {
-          "score": 57,
-          "level": "MEDIA",
+          "score": 48.7,
+          "level": "BAJA",
           "components": {
-            "political_impact": 59,
-            "freshness": 88,
+            "political_impact": 79,
+            "freshness": 40,
             "source_count": 30,
-            "geographic_scope": 55,
+            "geographic_scope": 40,
             "continuity": 30
           }
         },
         "coverage": {
           "article_count": 1,
           "source_count": 1,
-          "sources": "EL PAÍS"
+          "sources": "Cooperativa"
         },
-        "first_seen": "2026-12-18T09:42:37-0300",
-        "last_seen": "2026-12-18T09:42:37-0300",
+        "first_seen": "2026-12-17T17:09:54-0300",
+        "last_seen": "2026-12-17T17:09:54-0300",
         "articles": [
           {
-            "source_id": "elpais_america",
-            "source": "EL PAÍS",
-            "title": "El presidente Kast pide a su Gabinete “terreno, resultados y humildad” y le raya la cancha a republicanos: “Este es el Gobierno de todos los chilenos, no de uno u otro partido”",
-            "description": "El mandatario, en su cuarto cambio de ministros en nueve meses, instruye al ministerio de Hacienda a destinar más recursos públicos que ayuden a financiar medidas que afronten la crisis de desempleo",
-            "url": "https://elpais.com/chile/2026-12-18/el-presidente-kast-pide-a-su-gabinete-terreno-resultados-y-humildad-y-le-raya-la-cancha-a-republicanos-este-es-el-gobierno-de-todos-los-chilenos-no-de-uno-u-otro-partido.html",
-            "image_url": "https://imagenes.elpais.com/resizer/v2/6M7IGYLUTFFT5PIDHXNTEQH224.JPG?auth=2465ea94e9de57ee6b53c73e32e05d0a9325ccff808d73c79f1716edb7525799",
-            "published_raw": "Fri, 18 Dec 2026 12:42:37 GMT",
-            "published_at": "2026-12-18T09:42:37-0300",
+            "source_id": "cooperativa_politica",
+            "source": "Cooperativa",
+            "title": "Senador Huenchumilla presentó su renuncia a la Democracia Cristiana",
+            "description": "El senador Francisco Huenchumilla presentó su renuncia a la Democracia Cristiana (DC) , partido en el que militaba desde 1964, según confirmó a través de un comunicado. En el texto, el parlamentario sostuvo que \"ha sido un proceso de meses, de reflexión, de dudas, y sin duda doloroso para mí. Por ello tomé la decisión, meses atrás, de plantear esta situación directamente con la directiva nacional\". Aunque solicitó la reunión en septiembre, recién se concretó el 18 de noviembre en el Senado, instancia que -según detalló- fue \"privada, respetuosa, afectuosa, pero con total franqueza, donde planteé mi decisión de renunciar al partido\". \"Fue una reunión con sorpresa y dolorosa, por los largos vínculos que nos han unido a lo largo de los años. Se me pidió reflexionar y así lo hice por cerca de tres semanas\", precisó, lamentando que no se haya concretado una segunda reunión. Huenchumilla añadió que \"me voy en silencio. No seré yo quien levante su voz en contra de la DC. Agradezco a la Democracia Cristiana por todo lo que ella ha significado en mi vida, con cargos y responsabilidades en el Estado, a los cuales traté de servir honorablemente\". \"Hemos terminado sin horizontes, sin rumbo fijo, y que, la última división, no era un problema de fraternidad como se trató de presentar en su momento, sino que eran diferencias ideológicas , incubadas no se sabe desde cuando en que el burocratismo y el becerro de oro se introdujo entre nosotros , como que, los que se fueron, terminaron apoyando un gobierno de ultra derecha\", lamentó. El texto continúa indicando que \"en el otoño de mi vida, no busco nada, no tengo ansiedades ni pretensión alguna, solo estar en paz con mi conciencia y con mi espíritu dispuesto para la recta final, y mientras tanto seguir luchando\". DC lamentó renuncia y reconoció \"su invaluable aporte\" A través de una declaración pública, la DC lamentó \"profundamente la decisión del senador\" Huenchumilla y expresó \"reconocimiento y gratitud por su extensa trayectoria política y de servicio público\" . La colectividad recordó que \"en las distintas responsabilidades que asumió en nuestro partido, (el histórico militante) desarrolló una labor de excelencia, con un profundo compromiso con la democracia, la justicia social , el reconocimiento de los pueblos originarios y la defensa de los más pobres de nuestro país\". \"Sumada a su larga y destacada trayectoria, no podemos menos que reconocer su invaluable aporte en el ámbito de las ideas y del conocimiento legislativo , tanto en su gestión parlamentaria como en su vida militante, así como también su intachable vida política\", agrega la misiva. En su documento, la DC enfatizó que \"lamentamos y respetamos su decisión, la que nos duele y no compartimos, pero valoramos profundamente su contribución a la historia de la Democracia Cristiana. Le deseamos éxito en sus futuros desafíos y sabemos que en la búsqueda de la justicia y plena libertad volveremos a reencontrarnos\".",
+            "url": "https://www.cooperativa.cl/noticias/pais/politica/democracia-cristiana/senador-huenchumilla-presento-su-renuncia-a-la-democracia-cristiana/2026-12-17/170954.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261217/imag/foto_0000000220261217170954.jpg",
+            "published_raw": "Thu, 17 Dec 2026 17:09:54 -0300",
+            "published_at": "2026-12-17T17:09:54-0300",
             "country": "Chile",
             "region": "Chile",
             "language": "es",
-            "score_institutional": 5,
+            "score_institutional": 2,
             "score_elections": 0,
             "score_international": 0,
             "score_conflict": 0,
-            "score_policy": 1,
-            "score_ideology": 0,
-            "score_actor": 3,
+            "score_policy": 0,
+            "score_ideology": 1,
+            "score_actor": 2,
             "score_noise": 0,
             "score_accident": 0,
-            "political_evidence": 9,
+            "political_evidence": 5,
             "primary_topic": "Instituciones y gobierno",
-            "secondary_topic": "Economía y políticas públicas",
+            "secondary_topic": "Ideología y competencia política",
             "decision": "ACCEPT",
             "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-007"
+            "cluster_id": "PML-EVENT-013"
           }
         ],
         "article_count": 1,
         "unique_sources": 1,
         "political_science_fit": {
-          "bonus": 19,
+          "bonus": 22,
           "labels": [
             "Estado e instituciones",
-            "Elecciones y opinión pública"
+            "Congreso y proceso legislativo"
           ],
-          "chile_utility": 76
+          "chile_utility": 70.7
         },
         "repeated_in_general_top5": false
       },
       {
         "position": 2,
-        "cluster_id": "PML-EVENT-001",
-        "title": "Guillermo Ramírez ya tiene reemplazo en la Cámara y RN aún no decide el de Schalper",
+        "cluster_id": "PML-EVENT-002",
+        "title": "El cambio de gabinete con que Kast \"amarra a Chile Vamos y calla a Schalper\"",
         "topic": "Instituciones y gobierno",
         "event_type": "GENERAL_POLITICAL_EVENT",
         "representative_source": "Cooperativa",
-        "url": "https://www.cooperativa.cl/noticias/pais/politica/chile-vamos/guillermo-ramirez-ya-tiene-reemplazo-en-la-camara-y-rn-aun-no-decide-el/2026-12-18/142927.html",
+        "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/el-cambio-de-gabinete-con-que-kast-amarra-a-chile-vamos-y-calla-a/2026-12-18/075117.html",
         "geography": {
           "country": "Chile",
           "region": "Chile"
         },
         "relevance": {
-          "score": 54.8,
-          "level": "MEDIA",
-          "components": {
-            "political_impact": 54,
-            "freshness": 88,
-            "source_count": 32,
-            "geographic_scope": 40,
-            "continuity": 42
-          }
-        },
-        "coverage": {
-          "article_count": 2,
-          "source_count": 1,
-          "sources": "Cooperativa"
-        },
-        "first_seen": "2026-12-18T08:19:54-0300",
-        "last_seen": "2026-12-18T14:29:27-0300",
-        "articles": [
-          {
-            "source_id": "cooperativa_politica",
-            "source": "Cooperativa",
-            "title": "Diego Schalper y Guillermo Ramírez, nuevos ministros de Trabajo y Energía",
-            "description": "El Presidente José Antonio Kast concretó este viernes por la mañana un nuevo ajuste ministerial  -el segundo en nueve días y el cuarto de su Administración-, con la incorporación de dos figuras de Chile Vamos a su gabinete. El diputado de Renovación Nacional (RN) Diego Schalper asumió como ministro del Trabajo , en reemplazo de Tomás Rau , mientras que el diputado y timonel de la UDI, Guillermo Ramírez , llegó al Ministerio de Energía , ocupando el cargo que deja Ximena Rincón , quien pasó a encabezar la cartera de Economía . Los nombramientos representan una mayor presencia de figuras con trayectoria política en áreas clave de la gestión económica del Gobierno. La llegada de Schalper a Trabajo se produce tras la renuncia de Rau, quien el jueves -en una rueda de prensa en La Moneda- hizo públicas sus diferencias con las prioridades y decisiones de política económica y presupuestaria del Ejecutivo , apuntando especialmente al manejo encabezado por el ministro de Hacienda, Jorge Quiroz . El movimiento también implica una redistribución de responsabilidades dentro del gabinete: Rincón deja Energía para asumir Economía, mientras Ramírez se incorpora al equipo ministerial desde la presidencia de la UDI. Con Schalper y Ramírez, Kast suma representación de RN y la UDI en un momento marcado por las tensiones en el oficialismo respecto de la estrategia económica y la respuesta gubernamental a la crisis del empleo. Según reconoció el secretario general del Partido Republicano, Vicente Bruna , la estrategia también apunta a \"amarrar\" a Chile Vamos y neutralizar sus críticas por el desempleo y el manejo económico del Gobierno . La operación quedó al descubierto en chats entre Bruna y dirigentes regionales republicanos, publicados por The Clinic , en medio de la indignación de las bases por el desembarco de representantes de la derecha tradicional en el gabinete y lo que consideran una falta de respaldo del Ejecutivo a su propio partido. \"Con este cambio, el Presidente amarra mucho más a Chile Vamos y calla a Schalper. Es una muy buena medida para el Gobierno, pero costosa para nosotros. Ahora RN no puede criticar por desempleo, porque depende de ellos\", sostuvo Bruna. Durante la ceremonia en La Moneda, Kast reconoció que los cambios generaron cuestionamientos dentro del Partido Republicano. \" A ambos (militantes de Chile Vamos) los conozco desde hace muchos años. Los he visto crecer en política, los he visto ganar y perder, debatir con fuerza y también saber ceder cuando el país lo necesitaba. Son jóvenes, pero no son nuevos . Tienen trayectoria, convicciones y algo que hay que valorar: saben cómo construir acuerdos en el Congreso. Ambos hacen algo que no es menor: dejan su escaño parlamentario, renuncian a un cargo que ganaron con votos de la gente para asumir un enorme desafío en el Poder Ejecutivo. Esto no es un cálculo, es convicción\", afirmó el Jefe de Estado.  \"Sé que esta decisión incomoda a algunos, también al partido que ayudé a construir. Lo entiendo y lo respeto\", admitió el Mandatario, antes de defender que \"éste es el Gobierno de todos los chilenos; no de uno u otro partido\". El Presidente enfatizó que \"no los llamé (a Schalper y Ramírez) para equilibrar una mesa ni para repartir cargos; los convoqué porque el país los necesita\" . Además, les pidió \"terreno, resultados y humildad\" como principios para esta nueva etapa del gabinete. Kast fijó prioridades En materia laboral, Kast estableció como prioridad mejorar las condiciones para generar empleo y anunció que el Gobierno aumentará hasta en 550.000 millones de pesos los recursos destinados a nuevos programas de subsidio a la contratación , que se sumarán a los 1.300 millones de dólares considerados en el plan Chile Despega . Los programas estarán enfocados principalmente en los jóvenes y serán acompañados por iniciativas de obras públicas, vivienda y generación de empleo. El Presidente también anunció que propondrá al Congreso un bono extraordinario de apoyo a la niñez de 50.000 por niño , monto que aumentaría a 100.000 cuando el padre o la madre lleve más de seis meses en situación de cesantía . Asimismo, adelantó reformas de adaptabilidad laboral y de justicia laboral para abordar problemas estructurales del mercado del trabajo. \"Ser responsables tampoco es pedirles paciencia para siempre\" , planteó Kast al inicio de su discurso, en el que reconoció que el Gobierno ha escuchado los cuestionamientos por el desempleo y las dificultades económicas. \"Hemos avanzado, pero no lo suficiente\" , admitió, fijando como prioridades para 2027 la generación de empleo, la seguridad y la recuperación del crecimiento. El Presidente también destacó la gestión de los ministros salientes. A Rau le agradeció su trabajo en la aprobación de la ley de sala cuna universal, mientras que sobre Rincón valoró su desempeño en Energía y afirmó que, a partir de enero, las cuentas de electricidad bajarán en 13 de las 16 regiones del país. Respecto de Mas, quien deja Economía para dedicarse exclusivamente a Minería, destacó los planes Modo Empleo y Chile Despega. Riesgo de descuidar la base de apoyo Aunque el ajuste responde a peticiones de mayor tonelaje político, el análisis en torno a La Moneda advierte que el Presidente Kast mantiene niveles de aprobación cercanos al 20% , por debajo del piso que logró sostener Gabriel Boric en su mandato, lo que vuelve delicado un eventual distanciamiento con su electorado histórico pensando en la continuidad del sector. Al respecto, el senador independiente de derecha Rojo Edwards afirmó que \" este cambio de gabinete es sustancial y espero que marque un segundo tiempo para el gobierno \". \"Los nuevos ministros Ramírez y Schalper tienen mucha experiencia política, además de llegada en sus propios partidos. Yo espero que la reforma social y laboral que anunció el Presidente , y que tendrá que liderar el nuevo ministro Schalper , sea exitosa por la importancia que tiene \", sostuvo el legislador. \"Creo que no sería sabio, eso sí, de parte del gobierno no atender la preocupación que han expresado el día de hoy los republicanos, porque la lealtad es una calle de dos vías siempre\", puntualizó. Cuarto ajuste ministerial, el segundo en nueve días El cambio de gabinete este viernes es la cuarta intervención en el equipo ministerial desde que Kast asumió el poder el pasado 11 de marzo. En el primer ajuste (19 de mayo) dejaron sus cargos Trinidad Steinert (Seguridad Pública) y Mara Sedini (Segegob); Claudio Alvarado asumió entonces como biministro de Interior y Segegob, mientras que Louis de Grange quedó al frente del biministerio de Transportes y Obras Públicas. Posteriormente, en la segunda modificación (14 de agosto) , Natalia Duco salió de Deporte y fue reemplazada por Francisco Riveros . Mientras, en el tercer cambio ( 9 de diciembre ), Iván Poduje dejó Vivienda —siendo sucedido por Guillermo Rolando — y Gonzalo Arenas asumió en la Segegob, poniendo fin al biministerio que encabezaba Alvarado.",
-            "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/diego-schalper-y-guillermo-ramirez-nuevos-ministros-de-trabajo-y-energia/2026-12-18/081954.html",
-            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261218/imag/foto_0000001320261218081954.jpg",
-            "published_raw": "Fri, 18 Dec 2026 08:19:54 -0300",
-            "published_at": "2026-12-18T08:19:54-0300",
-            "country": "Chile",
-            "region": "Chile",
-            "language": "es",
-            "score_institutional": 9,
-            "score_elections": 0,
-            "score_international": 0,
-            "score_conflict": 1,
-            "score_policy": 3,
-            "score_ideology": 1,
-            "score_actor": 6,
-            "score_noise": 0,
-            "score_accident": 0,
-            "political_evidence": 20,
-            "primary_topic": "Instituciones y gobierno",
-            "secondary_topic": "Economía y políticas públicas",
-            "decision": "ACCEPT",
-            "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-001"
-          },
-          {
-            "source_id": "cooperativa_politica",
-            "source": "Cooperativa",
-            "title": "Guillermo Ramírez ya tiene reemplazo en la Cámara y RN aún no decide el de Schalper",
-            "description": "La incorporación de Guillermo Ramírez (Ministerio de Energía) y Diego Schalper (Trabajo) al Gobierno dejó dos escaños vacantes en la Cámara de Diputadas y Diputados, obligando a la UDI y a Renovación Nacional (RN) a activar la búsqueda de sus sucesores , conforme a las atribuciones que la Constitución entrega a los partidos políticos. Mientras el gremialismo resolvió el nombre que ocupará el cupo correspondiente al distrito 9 de la Región Metropolitan a, en RN continúan las definiciones para determinar quién representará al distrito 11 tras la salida de Schalper. Respaldo unánime de la UDI a Pía Margarit En la UDI optaron por la arquitecta Pía Margarit , quien fue directora de programación de la Presidencia durante el segundo gobierno de Sebastián Piñera y en dos oportunidades anteriores intentó llegar a la Cámara Baja a través de las urnas , sin resultar electa . Actualmente, además, encabeza una iniciativa orientada a promover el liderazgo femenino dentro de la colectividad . \"Estamos muy contentos de que, por la unanimidad de la directiva de la UDI, se haya elegido a Pía Margarit como la reemplazante de Guillermo Ramírez en el distrito 9 . Ella es una mujer de una amplia trayectoria (...) trabajó en los dos gobiernos del Presidente Piñera , estuvo en varias directivas históricas del partido y ha sido candidata a diputada \", destacó el secretario general de la colectividad , Juan Antonio Coloma Álamos . Asimismo, afirmó que \" es una persona que lleva muchos años trabajando en la UDI y que estamos convencidos que será un gran aporte para la bancada de diputado s, porque además ella, como dirigenta de Pioneras de la UDI , la red de mujeres de la UDI, logró tener la bancada más grande de alcaldesas y de duplicar el número de mujeres que hoy nos representan en el Parlamento \". Definición abierta en RN En contraste con el escenario gremialista, RN mantiene abierta la discusión sobre quién sucederá a Diego Schalper en el distrito 11 . Una de las principales cartas que figuraban para asumir el escaño era la exsubsecretaria de Prevención del Delito Katherine Martorell ; sin embargo, la dirigente se descartó de la carrera con el objetivo de continuar ejerciendo como secretaria general del partido. Tras esa decisión, uno de los nombres que tomó fuerza al interior de la colectividad es el del concejal de Las Condes Luis Hadad , quien obtuvo la primera mayoría en esa comuna en las elecciones municipales de 2024. Junto a él, también han sido mencionados los nombres de los concejales Carlos Cruz-Coke y Juan Luis Chomali . Oposición cuestiona cambio de gabinete y apunta a Jorge Quiroz En paralelo, el reciente ajuste ministerial generó bajas expectativas en la oposición , donde las críticas siguen concentradas en la permanencia de Jorge Quiroz al mando del Ministerio de Hacienda y en la falta de medidas para enfrentar el desempleo. Pese a que la llegada de ambas figuras de Chile Vamos al equipo económico del gobierno abrió la posibilidad de un mayor entendimiento con el Congreso, desde el bloque opositor dudan de que estos nombramientos se traduzcan en un cambio de rumbo en la política económica del país . \"Este cambio de gabinete no resuelve el problema que tiene el gobierno. Mientras no se vaya el ministro Quiroz , Chile seguirá empeorando . Él es el principal responsable de que tengamos una economía en el suelo\", afirmó el diputado socialista César Valenzuela . En tanto, su par y timonel del Frente Amplio (FA) , Gael Yeomans , sostuvo que \"lo que necesitamos es un plan para hacerse cargo del desempleo. La receta que ha aplicado actualmente el que manda , el ministro Quiroz , no está haciendo efecto , porque lo que espera es que chorree la riqueza al resto de los trabajadores\". [Lea también]   Kast anunció \"agenda laboral y social\" para enfrentar la recesión y el 10% de cesantía Una mirada distinta expresó el presidente de la Democracia Cristiana (DC) , Álvaro Ortiz , quien valoró el perfil político y la trayectoria de los nuevos secretarios de Estado para construir entendimientos transversales. \"Sé que tienen un sentido social enorme, tienen conocimiento en el aparataje público , pero además tienen también la sensatez para darse cuenta de que el desafío requiere de la unidad de todas y de todos y donde el diálogo debe primar\", puntualizó el diputado. Por su parte, el diputado Fabián Ossandón (PDG) reafirmó que \" si el Presidente Kast decide realizar un cambio de gabinete, debiera partir por Hacienda . Este Gobierno está generando cada vez más decepción en la gente: desde los sueldos millonarios, las comodidades y los privilegios, pareciera que no dimensiona la brutal crisis de desempleo y el drama de las familias cuyos sueldos no alcanzan\". \" Más que un cambio de nombres, urge un cambio de rumbo económico , y abrir la billetera fiscal con responsabilidad para proteger el bolsillo de nuestra gente\", zanjó.",
-            "url": "https://www.cooperativa.cl/noticias/pais/politica/chile-vamos/guillermo-ramirez-ya-tiene-reemplazo-en-la-camara-y-rn-aun-no-decide-el/2026-12-18/142927.html",
-            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261218/imag/foto_0000000220261218142927.png",
-            "published_raw": "Fri, 18 Dec 2026 14:29:27 -0300",
-            "published_at": "2026-12-18T14:29:27-0300",
-            "country": "Chile",
-            "region": "Chile",
-            "language": "es",
-            "score_institutional": 9,
-            "score_elections": 2,
-            "score_international": 0,
-            "score_conflict": 0,
-            "score_policy": 1,
-            "score_ideology": 1,
-            "score_actor": 5,
-            "score_noise": 1,
-            "score_accident": 0,
-            "political_evidence": 17,
-            "primary_topic": "Instituciones y gobierno",
-            "secondary_topic": "Elecciones y opinión pública",
-            "decision": "ACCEPT",
-            "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-001"
-          }
-        ],
-        "article_count": 1,
-        "unique_sources": 1,
-        "political_science_fit": {
-          "bonus": 9,
-          "labels": "Estado e instituciones",
-          "chile_utility": 63.8
-        },
-        "repeated_in_general_top5": false
-      },
-      {
-        "position": 3,
-        "cluster_id": "PML-EVENT-016",
-        "title": "Ximena Rincón, una política con experiencia y de pasado en la centroizquierda, llega al ministerio de Economía de Kast",
-        "topic": "Instituciones y gobierno",
-        "event_type": "GENERAL_POLITICAL_EVENT",
-        "representative_source": "EL PAÍS",
-        "url": "https://elpais.com/chile/2026-12-18/ximena-rincon-una-politica-con-experiencia-y-de-pasado-en-la-centroizquierda-llega-al-ministerio-de-economia-de-kast.html",
-        "geography": {
-          "country": "Chile",
-          "region": "Chile"
-        },
-        "relevance": {
-          "score": 54,
-          "level": "MEDIA",
+          "score": 50,
+          "level": "BAJA",
           "components": {
             "political_impact": 50,
-            "freshness": 88,
+            "freshness": 72,
             "source_count": 30,
             "geographic_scope": 55,
             "continuity": 28
@@ -642,38 +553,38 @@
         "coverage": {
           "article_count": 1,
           "source_count": 1,
-          "sources": "EL PAÍS"
+          "sources": "Cooperativa"
         },
-        "first_seen": "2026-12-18T10:43:24-0300",
-        "last_seen": "2026-12-18T10:43:24-0300",
+        "first_seen": "2026-12-18T07:51:17-0300",
+        "last_seen": "2026-12-18T07:51:17-0300",
         "articles": [
           {
-            "source_id": "elpais_america",
-            "source": "EL PAÍS",
-            "title": "Ximena Rincón, una política con experiencia y de pasado en la centroizquierda, llega al ministerio de Economía de Kast",
-            "description": "La abogada lideraba Energía y pasa a la primera línea del Gabinete. El presidente le encarga que “la reactivación se note en el barrio y no solamente en las estadísticas”",
-            "url": "https://elpais.com/chile/2026-12-18/ximena-rincon-una-politica-con-experiencia-y-de-pasado-en-la-centroizquierda-llega-al-ministerio-de-economia-de-kast.html",
-            "image_url": "https://imagenes.elpais.com/resizer/v2/2P6FLM6XR5BY3PYO36LC4QV6HA.JPG?auth=4325ff229362f97419e71b81d2c3528900cc2a8f0463d71ac1315f7bc8c47978",
-            "published_raw": "Fri, 18 Dec 2026 13:43:24 GMT",
-            "published_at": "2026-12-18T10:43:24-0300",
+            "source_id": "cooperativa_politica",
+            "source": "Cooperativa",
+            "title": "El cambio de gabinete con que Kast \"amarra a Chile Vamos y calla a Schalper\"",
+            "description": "El Presidente José Antonio Kast utiliza el nuevo ajuste ministerial de este viernes para incorporar a figuras de Chile Vamos al equipo económico y \"amarrarlas\" políticamente con los resultados de su gestión , en una estrategia que, según reconoció el secretario general del Partido Republicano, Vicente Bruna , también apunta a neutralizar las críticas de Renovación Nacional (RN) por el desempleo y el manejo económico del Gobierno . La operación quedó al descubierto en chats entre Bruna y dirigentes regionales republicanos , publicados por The Clinic , en medio de la indignación de las bases por el desembarco de representantes de Chile Vamos en el gabinete y lo que consideran una falta de respaldo del Ejecutivo a su propio partido. \"Con este cambio, el Presidente amarra mucho más a Chile Vamos y calla a Schalper. Es una muy buena medida para el Gobierno, pero costosa para nosotros. Ahora RN no puede criticar por desempleo, porque depende de ellos \", destacó el dirigente del partido fundado por Kast. La incorporación del diputado Diego Schalper (RN) al Ministerio del Trabajo y de su par Guillermo Ramírez , presidente de la UDI, a Energía, supone así algo más que una ampliación de la representación política del gabinete y, además, introduce contrapesos al predominio del ministro de Hacienda, Jorge Quiroz , cuestionado incluso desde el propio oficialismo tras la salida -ayer- de Tomás Rau . Pese a la molestia interna de las bases, las reacciones públicas de los parlamentarios republicanos fueron cautelosas. \"Puede que (Schalper) tenga elementos que a mí me gusten o no, pero tiene que ver con una mirada y con la información que tiene el Presidente de la República de lo que él necesita y, si va a ser él, por lo menos -lo digo anticipadamente- de mí, no va a tener una crítica ni mucho menos . Expectantes estaremos respecto a los resultados de esa gestión\", dijo el diputado Enrique Bassaletti . El también diputado republicano Benjamín Moreno afirmó que Schalper \"es una persona que tiene grandes cualidades, podemos tener diferencias en formas de trabajar, pero lo valoro mucho. Me quedo con las cualidades positivas de cada quien\". Desde RN, en tanto, su presidenta, la senadora Andrea Balladares , respaldó la apertura del Ejecutivo y llamó a sumar a quienes tengan experiencia política y disposición para contribuir al Gobierno. \"Creo que todos los que tenemos la vocación de que a Chile le vaya bien tenemos que estar disponibles, no solo los partidos de Chile Vamos, sino todas aquellas personas que tengan experiencia política y que quieran gobernar, que quieran ayudar a que al gobierno le vaya bien\", defendió. ",
+            "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/el-cambio-de-gabinete-con-que-kast-amarra-a-chile-vamos-y-calla-a/2026-12-18/075117.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261218/imag/foto_0000000220261218075117.jpg",
+            "published_raw": "Fri, 18 Dec 2026 07:51:17 -0300",
+            "published_at": "2026-12-18T07:51:17-0300",
             "country": "Chile",
             "region": "Chile",
             "language": "es",
-            "score_institutional": 3,
+            "score_institutional": 7,
             "score_elections": 0,
             "score_international": 0,
             "score_conflict": 0,
-            "score_policy": 0,
-            "score_ideology": 1,
-            "score_actor": 1,
+            "score_policy": 1,
+            "score_ideology": 0,
+            "score_actor": 7,
             "score_noise": 0,
             "score_accident": 0,
-            "political_evidence": 5,
+            "political_evidence": 15,
             "primary_topic": "Instituciones y gobierno",
-            "secondary_topic": "Ideología y competencia política",
+            "secondary_topic": "Economía y políticas públicas",
             "decision": "ACCEPT",
             "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-016"
+            "cluster_id": "PML-EVENT-002"
           }
         ],
         "article_count": 1,
@@ -681,7 +592,76 @@
         "political_science_fit": {
           "bonus": 9,
           "labels": "Estado e instituciones",
-          "chile_utility": 63
+          "chile_utility": 59
+        },
+        "repeated_in_general_top5": false
+      },
+      {
+        "position": 3,
+        "cluster_id": "PML-EVENT-003",
+        "title": "Guillermo Ramírez agradeció a los \"amigos republicanos\" en medio del malestar de esas bases por su arribo al Gobierno",
+        "topic": "Instituciones y gobierno",
+        "event_type": "GENERAL_POLITICAL_EVENT",
+        "representative_source": "Cooperativa",
+        "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/guillermo-ramirez-agradecio-a-los-amigos-republicanos-en-medio-del/2026-12-18/101840.html",
+        "geography": {
+          "country": "Chile",
+          "region": "Chile"
+        },
+        "relevance": {
+          "score": 49,
+          "level": "BAJA",
+          "components": {
+            "political_impact": 54,
+            "freshness": 72,
+            "source_count": 30,
+            "geographic_scope": 40,
+            "continuity": 28
+          }
+        },
+        "coverage": {
+          "article_count": 1,
+          "source_count": 1,
+          "sources": "Cooperativa"
+        },
+        "first_seen": "2026-12-18T10:18:40-0300",
+        "last_seen": "2026-12-18T10:18:40-0300",
+        "articles": [
+          {
+            "source_id": "cooperativa_politica",
+            "source": "Cooperativa",
+            "title": "Guillermo Ramírez agradeció a los \"amigos republicanos\" en medio del malestar de esas bases por su arribo al Gobierno",
+            "description": "El nuevo ministro de Energía, Guillermo Ramírez (UDI), agradeció este viernes el respaldo recibido de sus \"amigos\" parlamentarios del Partido Republicano , durante su primera declaración tras asumir el cargo, en medio del malestar expresado internamente por dirigentes y militantes de la tienda fundada por el Presidente José Antonio Kast ante el desembarco de figuras de Chile Vamos en el gabinete . \"Quiero agradecerle a la UDI, quien ha apoyado esta decisión de manera contundente, y también a mis amigos parlamentarios del Partido Republicano y de Chile Vamos que me han llamado y me han manifestado todo su apoyo y compromiso \", señaló el hasta hoy diputado y timonel gremialista. El nuevo ministro profundizó en el respaldo recibido desde el oficialismo. \" Han sido muy generosos en sus palabras , en sus muestras de apoyo, en su disposición a que trabajemos juntos \", sostuvo Ramírez, quien resaltó los éxitos legislativos y \"las votaciones bastante alineadas que hemos tenido todos los partidos oficialistas\". Sus palabras se producen en un escenario de cuestionamientos desde las bases republicanas por la incorporación de representantes de Chile Vamos al equipo ministerial, particularmente por el nombramiento de Ramírez en Energía y de Diego Schalper (Renovación Nacional) en Trabajo . El malestar quedó reflejado en conversaciones entre dirigentes regionales republicanos y el secretario general de la colectividad, Vicente Bruna , difundidas por The Clinic . En esos chats, militantes cuestionaron la falta de respaldo del Gobierno al partido y las señales que, a su juicio, se estaban entregando con la incorporación de figuras de Chile Vamos. Ante los reclamos, Bruna defendió que , \"con este cambio, el Presidente amarra mucho más a Chile Vamos y calla a Schalper. Es una muy buena medida para el Gobierno, pero costosa para nosotros. Ahora RN no puede criticar por desempleo, porque depende de ellos\". En sus declaraciones de este viernes, el secretario general de Republicanos respaldó las palabras del Presidente Kast: \"Nosotros creemos, y siempre hemos creído, que los gobiernos no son de los partidos políticos; los gobiernos son para todos los chilenos  y que participen en él todas las personas que quieran el bien de Chile\". El nuevo secretario de Estado agradeció también la confianza del Mandatario y el respaldo de su familia, y reconoció que asume el cargo en un contexto complejo. \"El país atraviesa un momento difícil, no vale la pena ocultarlo, y, por lo tanto, este es un desafío enorme\" , afirmó. Respecto de su nueva responsabilidad, Ramírez destacó el estado en que recibe la cartera y valoró la gestión de su antecesora, Ximena Rincón , quien pasó al Ministerio de Economía. \" Llego a un ministerio ordenado , con proyectos importantes, gracias a la gestión de la ministra Rincón. Por lo tanto, creo que estamos en un muy buen pie para seguir avanzando\", sostuvo. Asimismo, dijo que \" el Ministerio de Energía tiene sus propias complejidades, pero tenemos que estar todos abocados también, como tarea muy prioritaria, en la generación de empleo \".  Finalmente, Ramírez explicó que asume \" esta responsabilidad con humildad, entendiendo que llegamos a servir ; que si el Gobierno logra cumplir con sus promesas, no será el Gobierno el principal beneficiado, sino que serán los chilenos y es por esa razón que tomé la decisión de aceptar esta invitación\".",
+            "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/guillermo-ramirez-agradecio-a-los-amigos-republicanos-en-medio-del/2026-12-18/101840.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261218/imag/foto_0000000220261218101840.jpg",
+            "published_raw": "Fri, 18 Dec 2026 10:18:40 -0300",
+            "published_at": "2026-12-18T10:18:40-0300",
+            "country": "Chile",
+            "region": "Chile",
+            "language": "es",
+            "score_institutional": 6,
+            "score_elections": 0,
+            "score_international": 0,
+            "score_conflict": 0,
+            "score_policy": 2,
+            "score_ideology": 0,
+            "score_actor": 5,
+            "score_noise": 0,
+            "score_accident": 0,
+            "political_evidence": 13,
+            "primary_topic": "Instituciones y gobierno",
+            "secondary_topic": "Economía y políticas públicas",
+            "decision": "ACCEPT",
+            "filter_confidence": "high",
+            "cluster_id": "PML-EVENT-003"
+          }
+        ],
+        "article_count": 1,
+        "unique_sources": 1,
+        "political_science_fit": {
+          "bonus": 9,
+          "labels": "Estado e instituciones",
+          "chile_utility": 58
         },
         "repeated_in_general_top5": false
       }
@@ -689,10 +669,16 @@
   },
   "topics": [
     {
+      "topic": "Relaciones internacionales",
+      "event_count": 1,
+      "maximum_relevance": 62,
+      "leading_story": "México, Brasil y Canadá, un nuevo eje progresista frente a Donald Trump"
+    },
+    {
       "topic": "Instituciones y gobierno",
-      "event_count": 23,
-      "maximum_relevance": 59.7,
-      "leading_story": "La Cámara alta del Parlamento alemán aprueba crear un grupo de trabajo que estudie la ilegalización de AfD"
+      "event_count": 19,
+      "maximum_relevance": 60,
+      "leading_story": "Los republicanos se rebelan contra Trump por la gestión sobre el ‘caso Epstein’ y el escándalo de Nvidia"
     },
     {
       "topic": "Conflictos y seguridad",
@@ -702,8 +688,12 @@
     }
   ],
   "changes_since_yesterday": {
-    "status": "not_available",
-    "data": []
+    "status": "available",
+    "data": {
+      "entered_top5": ["PML-EVENT-019", "PML-EVENT-012", "PML-EVENT-008", "PML-EVENT-001"],
+      "exited_top5": ["PML-EVENT-013", "PML-EVENT-010", "PML-EVENT-017", "PML-EVENT-023"],
+      "retained_top5": "PML-EVENT-009"
+    }
   },
   "sources": {
     "representative_sources": ["EL PAÍS", "France 24", "Cooperativa"],
