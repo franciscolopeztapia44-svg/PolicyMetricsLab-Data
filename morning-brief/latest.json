@@ -4,35 +4,108 @@
     "version": "0.2.4",
     "status": "validated",
     "date": "2026-12-20",
-    "data_latest_timestamp": "2026-12-20T01:30:01-0300",
-    "data_age_hours": 7.3,
-    "generated_at": "2026-12-20T08:49:37-0300",
+    "data_latest_timestamp": "2026-12-20T09:43:44-0300",
+    "data_age_hours": 4.3,
+    "generated_at": "2026-12-20T14:01:58-0300",
     "timezone": "America/Santiago",
     "relevance_model": "PML Relevance Score v0.3.1",
     "selector_model": "PML Top Stories Selector v0.1",
     "chile_selector_model": "PML Chile Political Science Selector v0.1",
     "top_diversity_fallback": false,
-    "editorial_topic_diversity_met": false
+    "editorial_topic_diversity_met": true
   },
   "summary": {
     "headline": "Panorama Político Diario",
-    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 25 eventos políticos rankeados. El principal evento se concentra en Chile y pertenece al eje de Instituciones y gobierno.",
-    "diversity": "La selección cubre 2 temas, 3 áreas geográficas y 4 tipos de evento político.",
+    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 24 eventos políticos rankeados. El principal evento se concentra en Estados Unidos y pertenece al eje de Elecciones y opinión pública.",
+    "diversity": "La selección cubre 3 temas, 3 áreas geográficas y 3 tipos de evento político.",
     "why_it_matters": null
   },
   "metrics": {
     "key_stories": 5,
-    "ranked_events": 25,
-    "topics": 2,
+    "ranked_events": 24,
+    "topics": 3,
     "geographies": 3,
-    "representative_sources": 3,
-    "average_top5_relevance": 54.9,
-    "maximum_relevance": 61.3
+    "representative_sources": 2,
+    "average_top5_relevance": 56.9,
+    "maximum_relevance": 66.3
   },
   "top_stories": [
     {
       "position": 1,
-      "cluster_id": "PML-EVENT-008",
+      "cluster_id": "PML-EVENT-013",
+      "title": "Trump agita de nuevo el fantasma del fraude electoral y anuncia un informe sobre injerencia extranjera en las elecciones",
+      "url": "https://elpais.com/internacional/2026-12-20/trump-anuncia-que-se-ha-presentado-un-informe-sobre-fraude-e-injerencia-extranjera-en-las-elecciones-de-noviembre.html",
+      "representative_source": "EL PAÍS",
+      "topic": "Elecciones y opinión pública",
+      "event_type": "ELECTORAL_EVENT",
+      "geography": {
+        "group": "Estados Unidos",
+        "country": "No identificado / Internacional"
+      },
+      "relevance": {
+        "score": 66.3,
+        "level": "MEDIA-ALTA",
+        "editorial_utility": 66.3
+      },
+      "selection": {
+        "reason": "PML 66.3",
+        "tier": "STRICT",
+        "strict_eligible": true,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "EL PAÍS"
+      },
+      "first_seen": "2026-12-20T09:43:44-0300",
+      "last_seen": "2026-12-20T09:43:44-0300",
+      "entities": "trump",
+      "event_terms": "eleccion",
+      "analysis": {
+        "summary": "El presidente de EE UU, cuyo partido republicano sufrió una debacle en los comicios de medio mandato, dice que aún no se difundirá el documento",
+        "why_it_matters": "Es relevante porque forma parte de un proceso electoral y puede afectar su calendario, reglas, candidaturas, alianzas o resultados oficiales. En esta edición, PML la clasifica dentro de Elecciones y opinión pública y la sitúa en No identificado / Internacional.",
+        "watch_next": [
+          "Anuncios oficiales sobre calendario, candidaturas, reglas o resultados del proceso electoral.",
+          "Decisiones de autoridades electorales o judiciales que modifiquen aspectos formales del proceso.",
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "elpais_america",
+          "source": "EL PAÍS",
+          "title": "Trump agita de nuevo el fantasma del fraude electoral y anuncia un informe sobre injerencia extranjera en las elecciones",
+          "description": "El presidente de EE UU, cuyo partido republicano sufrió una debacle en los comicios de medio mandato, dice que aún no se difundirá el documento",
+          "url": "https://elpais.com/internacional/2026-12-20/trump-anuncia-que-se-ha-presentado-un-informe-sobre-fraude-e-injerencia-extranjera-en-las-elecciones-de-noviembre.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/C4NUXPSMMVCT5EPKMFBMQ7SQRE.jpg?auth=cfd7f2620106d27621c437cacfee1ee38521d64e1185fbad190b890589e95cea",
+          "published_raw": "Sun, 20 Dec 2026 12:43:44 GMT",
+          "published_at": "2026-12-20T09:43:44-0300",
+          "country": "No identificado",
+          "region": "Internacional",
+          "language": "es",
+          "score_institutional": 1,
+          "score_elections": 2,
+          "score_international": 0,
+          "score_conflict": 0,
+          "score_policy": 0,
+          "score_ideology": 0,
+          "score_actor": 2,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 5,
+          "primary_topic": "Elecciones y opinión pública",
+          "secondary_topic": "Instituciones y gobierno",
+          "decision": "ACCEPT",
+          "filter_confidence": "high",
+          "cluster_id": "PML-EVENT-013"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "cluster_id": "PML-EVENT-009",
       "title": "Derrames de Los Bronces pueden ser sancionados por nueva ley de delitos económicos y ambientales",
       "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/derrames-de-los-bronces-pueden-ser-sancionados-por-nueva-ley-de-delitos/2026-12-19/170216.html",
       "representative_source": "Cooperativa",
@@ -43,12 +116,12 @@
         "country": "Chile"
       },
       "relevance": {
-        "score": 61.3,
+        "score": 59.3,
         "level": "MEDIA",
-        "editorial_utility": 61.3
+        "editorial_utility": 71.3
       },
       "selection": {
-        "reason": "PML 61.3",
+        "reason": "PML 59.3; aporta diversidad temática; aporta diversidad geográfica; nuevo tipo de evento",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -102,13 +175,13 @@
           "secondary_topic": "Relaciones internacionales",
           "decision": "ACCEPT",
           "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-008"
+          "cluster_id": "PML-EVENT-009"
         }
       ]
     },
     {
-      "position": 2,
-      "cluster_id": "PML-EVENT-022",
+      "position": 3,
+      "cluster_id": "PML-EVENT-021",
       "title": "México, Brasil y Canadá, un nuevo eje progresista frente a Donald Trump",
       "url": "https://elpais.com/america/2026-12-19/mexico-brasil-y-canada-un-nuevo-eje-progresista-frente-a-donald-trump.html",
       "representative_source": "EL PAÍS",
@@ -119,12 +192,12 @@
         "country": "No identificado / América Latina"
       },
       "relevance": {
-        "score": 55,
+        "score": 52.5,
         "level": "MEDIA",
-        "editorial_utility": 67
+        "editorial_utility": 64.5
       },
       "selection": {
-        "reason": "PML 55; fallback editorial controlado; aporta diversidad temática; aporta diversidad geográfica; nuevo tipo de evento",
+        "reason": "PML 52.5; fallback editorial controlado; aporta diversidad temática; aporta diversidad geográfica; nuevo tipo de evento",
         "tier": "FALLBACK",
         "strict_eligible": false,
         "selector": "PML Top Stories Selector v0.3"
@@ -180,105 +253,29 @@
           "secondary_topic": "Ideología y competencia política",
           "decision": "ACCEPT",
           "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-022"
-        }
-      ]
-    },
-    {
-      "position": 3,
-      "cluster_id": "PML-EVENT-012",
-      "title": "Los republicanos se rebelan contra Trump por la gestión sobre el ‘caso Epstein’ y el escándalo de Nvidia",
-      "url": "https://elpais.com/us/2026-12-19/los-republicanos-se-rebelan-contra-trump-por-la-gestion-sobre-el-caso-epstein-y-el-escandalo-de-nvidia.html",
-      "representative_source": "EL PAÍS",
-      "topic": "Instituciones y gobierno",
-      "event_type": "INSTITUTIONAL_CRISIS",
-      "geography": {
-        "group": "Estados Unidos",
-        "country": "No identificado / Internacional"
-      },
-      "relevance": {
-        "score": 51.8,
-        "level": "BAJA",
-        "editorial_utility": 54.8
-      },
-      "selection": {
-        "reason": "PML 51.8; aporta diversidad geográfica; nuevo tipo de evento",
-        "tier": "STRICT",
-        "strict_eligible": true,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "EL PAÍS"
-      },
-      "first_seen": "2026-12-19T01:30:00-0300",
-      "last_seen": "2026-12-19T01:30:00-0300",
-      "entities": [
-        "trump",
-        "congreso"
-      ],
-      "event_terms": [],
-      "analysis": {
-        "summary": "La debacle para los conservadores en las elecciones de medio mandato pasa factura al presidente y pone fin a la sumisión del Congreso",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / Internacional.",
-        "watch_next": [
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
-          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
-          null
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "elpais_america",
-          "source": "EL PAÍS",
-          "title": "Los republicanos se rebelan contra Trump por la gestión sobre el ‘caso Epstein’ y el escándalo de Nvidia",
-          "description": "La debacle para los conservadores en las elecciones de medio mandato pasa factura al presidente y pone fin a la sumisión del Congreso",
-          "url": "https://elpais.com/us/2026-12-19/los-republicanos-se-rebelan-contra-trump-por-la-gestion-sobre-el-caso-epstein-y-el-escandalo-de-nvidia.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/36AXYLPPNBOYRIDFJGEZ5VAEBM.jpg?auth=d8bb951b82492feb1d74d3147c2325cbb20c18a97393411bc134d7c9ca16a15c",
-          "published_raw": "Sat, 19 Dec 2026 04:30:00 GMT",
-          "published_at": "2026-12-19T01:30:00-0300",
-          "country": "No identificado",
-          "region": "Internacional",
-          "language": "es",
-          "score_institutional": 2,
-          "score_elections": 1,
-          "score_international": 0,
-          "score_conflict": 0,
-          "score_policy": 0,
-          "score_ideology": 1,
-          "score_actor": 1,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 5,
-          "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Elecciones y opinión pública",
-          "decision": "ACCEPT",
-          "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-012"
+          "cluster_id": "PML-EVENT-021"
         }
       ]
     },
     {
       "position": 4,
-      "cluster_id": "PML-EVENT-018",
-      "title": "El PP y Vox ultiman su primer reparto de poder con el control de las Cortes",
-      "url": "https://elpais.com/espana/2026-12-20/el-pp-y-vox-ultiman-su-primer-reparto-de-poder-con-el-control-de-las-cortes.html",
-      "representative_source": "EL PAÍS",
+      "cluster_id": "PML-EVENT-004",
+      "title": "José de Gregorio: \"Quiroz es el principal responsable del deterioro de la economía chilena este año\"",
+      "url": "https://www.cooperativa.cl/noticias/economia/crecimiento/jose-de-gregorio-quiroz-es-el-principal-responsable-del-deterioro-de/2026-12-20/090858.html",
+      "representative_source": "Cooperativa",
       "topic": "Instituciones y gobierno",
       "event_type": "GENERAL_POLITICAL_EVENT",
       "geography": {
-        "group": "No identificado",
-        "country": "No identificado / Internacional"
+        "group": "Chile",
+        "country": "Chile"
       },
       "relevance": {
-        "score": 55.3,
+        "score": 55.8,
         "level": "MEDIA",
-        "editorial_utility": 50.3
+        "editorial_utility": 50.8
       },
       "selection": {
-        "reason": "PML 55.3; fallback editorial controlado; diversidad relajada para completar el brief",
+        "reason": "PML 55.8; fallback editorial controlado",
         "tier": "FALLBACK",
         "strict_eligible": false,
         "selector": "PML Top Stories Selector v0.3"
@@ -286,18 +283,21 @@
       "coverage": {
         "article_count": 1,
         "source_count": 1,
-        "sources": "EL PAÍS"
+        "sources": "Cooperativa"
       },
-      "first_seen": "2026-12-20T01:30:01-0300",
-      "last_seen": "2026-12-20T01:30:01-0300",
+      "first_seen": "2026-12-20T09:08:58-0300",
+      "last_seen": "2026-12-20T09:08:58-0300",
       "entities": [
-        "congreso",
-        "senado"
+        "chile",
+        "iran"
       ],
-      "event_terms": [],
+      "event_terms": [
+        "crisis",
+        "guerra"
+      ],
       "analysis": {
-        "summary": "Los populares dan por hecho que cerrarán antes del miércoles el acuerdo para las mesas del Congreso y el Senado, mientras siguen abiertas las negociaciones en secreto sobre el programa y la composición del Gobierno",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / Internacional.",
+        "summary": "El expresidente del Banco Central José de Gregorio (2007-2011) afirmó que \" el ministro Quiroz es el principal responsable del deterioro de la economía chilena este año\" . Entrevistado por La Tercera , el exmilitante DC afirmó que el  Gobierno de José Antonio Kast \"es el responsable de la situación económica (de recesión) en la que estamos\" , pues \"no hay factores externos que permitan explicar el deterioro de la economía\": es una crisis \"bastante interna\", enfatizó.",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
         "watch_next": [
           "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
           "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
@@ -307,112 +307,108 @@
       },
       "articles": [
         {
-          "source_id": "elpais_america",
-          "source": "EL PAÍS",
-          "title": "El PP y Vox ultiman su primer reparto de poder con el control de las Cortes",
-          "description": "Los populares dan por hecho que cerrarán antes del miércoles el acuerdo para las mesas del Congreso y el Senado, mientras siguen abiertas las negociaciones en secreto sobre el programa y la composición del Gobierno",
-          "url": "https://elpais.com/espana/2026-12-20/el-pp-y-vox-ultiman-su-primer-reparto-de-poder-con-el-control-de-las-cortes.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/WIEQDC7R7JFMDFDXAOTZKZVJPI.jpg?auth=7c4e306e475fa502d6bea1af6c65afe98a88e0e85c8f78209b8188f4755460ca",
-          "published_raw": "Sun, 20 Dec 2026 04:30:01 GMT",
-          "published_at": "2026-12-20T01:30:01-0300",
-          "country": "No identificado",
-          "region": "Internacional",
+          "source_id": "cooperativa_politica",
+          "source": "Cooperativa",
+          "title": "José de Gregorio: \"Quiroz es el principal responsable del deterioro de la economía chilena este año\"",
+          "description": "El expresidente del Banco Central José de Gregorio (2007-2011) afirmó que \" el ministro Quiroz es el principal responsable del deterioro de la economía chilena este año\" . Entrevistado por La Tercera , el exmilitante DC afirmó que el  Gobierno de José Antonio Kast \"es el responsable de la situación económica (de recesión) en la que estamos\" , pues \"no hay factores externos que permitan explicar el deterioro de la economía\": es una crisis \"bastante interna\", enfatizó. \"Hay que explicar tres puntos menos de crecimiento\" \" Hace un año se estimaba que Chile iba a crecer 2,5 por ciento en 2026. Entra un Gobierno que, entre comillas, 'sabe cómo hacerlo', y hoy estamos con una caída del PIB de 0,5 por ciento . Hay que explicar tres puntos de menos crecimiento. Eso es inédito\" , explicó. Dijo además que \" Chile es de los 12 países que menos crece dentro del mundo emergente \", mientras el resto del mundo  \"sigue creciendo\"; \"todos los países siguen creciendo lo mismo\" que se proyectaba. \"Estamos hablando de 82 países emergentes y avanzados que, en promedio, están creciendo lo mismo, y hay una discusión en la economía internacional por esta resiliencia del mundo al shock petrolero (derivado de la guerra en Irán). Entonces, es impresionante : son tres puntos la caída en la proyección de PIB para Chile este año, mientras que para el mundo es cero, porque sigue igual\", detalló. El exdecano de la Facultad de Economía y Negocios de la Universidad de Chile señaló que la caída de la producción minera \"explica un punto\" menos del crecimiento esperado, y \"el efecto de El Niño 0,2 ó 0,3\", y \"con eso llegamos a 1,3 puntos, (pero) faltan (otros) 1,7\". \"Gestión económica deficiente\" Sobre las causas de esta crisis, indicó que \"hay muchas cosas que pasan, pero obviamente hubo un shock de confianza muy importante (...) gatillado en el bencinazo \", a lo que se suman \"problemas de gestión\". \"Obviamente el Gobierno tiene una responsabilidad bastante importante en el mal desempeño de la economía de este año. No cabe la menor duda. La gestión económica de este Gobierno ha sido deficiente , y (el ministro de Hacienda) como jefe del equipo económico, tiene la principal responsabilidad. (...) Pareciera no tener contrapesos, pero eso tiene como corolario que el ministro Quiroz es el principal responsable del deterioro de la economía chilena este año \", subrayó. A su juicio, \" el pecado original fue declarar que este país era un desastre , proponer una ley para 'reconstruirlo' y, cuando llegó el bencinazo, decir: 'Perdón señor, pero este país está tan mal, que no podemos hacer nada'. Ese relato obviamente le afecta mucho a la gente común y corriente\". Consultado por la opinión de  Joseph Ramos , quien dijo que el ministro Quiroz \"no está a la altura de lo que se necesita\" , De Gregorio contestó: \"En general, estoy de acuerdo con Joe Ramos. Es un economista muy lúcido\". \"Ha habido una mala gestión económica, pero probablemente, en general, buenas ideas y buenos proyectos\", matizó. Sin embargo, \"tampoco son iniciativas tremendas: la de reconstrucción es una rebaja de impuestos con algunas compensaciones, y la de MK4  (sobre mercado de capitales) no es donde está el corazón del problema del crecimiento chileno. No quiero decir que no ayudan, pero cuidado con sobredimensionarlas , porque genera mucha decepción cuando no tienen los impactos que uno esperaría\". \"Subestimación del problema\" del empleo El también  exministro de Economía, Minería y Energía de Ricardo Lagos  señaló que \"el tema de crecimiento de la economía es de primer orden\", porque \"una economía no puede vivir de subsidios al empleo, (sino que) tiene que ser capaz de generar empleo\". \" Si esta economía estuviera creciendo 2 o 3 por ciento, no estaríamos con el desempleo en 10 por ciento  (...) Ése es el centro del problema \", sostuvo. Al mismo tiempo, \" el hecho de que no se hayan adoptado medidas a tiempo\" para afrontar la crisis del desempleo por parte del Ejecutivo \"refleja una subestimación del problema , o la incapacidad de abordarlo debido a discrepancias internas en el equipo económico\". En esta línea, respecto al triunvirato compuesto -hasta esta semana- por Quiroz, Daniel Mas y Tomás Rau, dijo que \"nunca se había visto un equipo económico más disfuncional desde el retorno a la democracia\". Estimó que al renunciado Rau \"le faltó poder al interior del Gobierno\", y advirtió que si bien Diego Schalper, Ximena Rincón y Guillermo Ramírez \"son ministros que tienen mucho oficio político\"; su ingreso al Ejecutivo también entraña riesgos, ya que  \"cuando hay politización, se corre el riesgo de que se hagan políticas con poco sustento técnico, para salir del paso \". Fontaine \"puede ser un muy buen presidente\" del Banco Central Finalmente, De Gregorio  respaldó el nombre de Juan Andrés Fontaine como carta para presidir el Banco Central . \"Me parece un muy buen economista, (...) una persona que entiende mucho de banca central . Es también una persona pragmática, que escucha, tiene capacidad de liderazgo y, por lo tanto,  puede ser un muy buen presidente\" , dijo. Desdramatizó, de paso, su cercanía personal con Jorge Quiroz, pues \"la institucionalidad del Banco Central es muy fuerte\", incluye \"un Consejo y está muy claro en lo que es la autonomía\". ",
+          "url": "https://www.cooperativa.cl/noticias/economia/crecimiento/jose-de-gregorio-quiroz-es-el-principal-responsable-del-deterioro-de/2026-12-20/090858.html",
+          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261220/imag/foto_0000000220261220090858.png",
+          "published_raw": "Sun, 20 Dec 2026 09:08:58 -0300",
+          "published_at": "2026-12-20T09:08:58-0300",
+          "country": "Chile",
+          "region": "Chile",
           "language": "es",
-          "score_institutional": 3,
+          "score_institutional": 4,
           "score_elections": 0,
           "score_international": 0,
-          "score_conflict": 0,
-          "score_policy": 0,
+          "score_conflict": 1,
+          "score_policy": 4,
           "score_ideology": 0,
-          "score_actor": 0,
+          "score_actor": 2,
           "score_noise": 0,
           "score_accident": 0,
-          "political_evidence": 3,
+          "political_evidence": 11,
           "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": null,
+          "secondary_topic": "Economía y políticas públicas",
           "decision": "ACCEPT",
-          "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-018"
+          "filter_confidence": "high",
+          "cluster_id": "PML-EVENT-004"
         }
       ]
     },
     {
       "position": 5,
-      "cluster_id": "PML-EVENT-007",
-      "title": "Argentina cambia las reglas electorales para las presidenciales de 2027",
-      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261217-argentina-cambia-las-reglas-electorales-para-las-presidenciales-de-2027",
-      "representative_source": "France 24",
+      "cluster_id": "PML-EVENT-005",
+      "title": "Analista presagia mayores problemas si nuevo gabinete de Kast no implica \"un giro real a la centroderecha\"",
+      "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/analista-presagia-mayores-problemas-si-nuevo-gabinete-de-kast-no-implica/2026-12-19/143220.html",
+      "representative_source": "Cooperativa",
       "topic": "Instituciones y gobierno",
-      "event_type": "ELECTORAL_EVENT",
+      "event_type": "GENERAL_POLITICAL_EVENT",
       "geography": {
-        "group": "América Latina",
-        "country": "Argentina / América Latina"
+        "group": "Chile",
+        "country": "Chile"
       },
       "relevance": {
-        "score": 51,
+        "score": 50.5,
         "level": "BAJA",
-        "editorial_utility": 45
+        "editorial_utility": 44.5
       },
       "selection": {
-        "reason": "PML 51; diversidad relajada para completar el brief; nuevo tipo de evento",
-        "tier": "STRICT",
-        "strict_eligible": true,
+        "reason": "PML 50.5; fallback editorial controlado; diversidad relajada para completar el brief",
+        "tier": "FALLBACK",
+        "strict_eligible": false,
         "selector": "PML Top Stories Selector v0.3"
       },
       "coverage": {
         "article_count": 1,
         "source_count": 1,
-        "sources": "France 24"
+        "sources": "Cooperativa"
       },
-      "first_seen": "2026-12-17T07:35:40-0300",
-      "last_seen": "2026-12-17T07:35:40-0300",
+      "first_seen": "2026-12-19T14:32:20-0300",
+      "last_seen": "2026-12-19T14:32:20-0300",
       "entities": [
-        "argentina",
-        "congreso",
-        "milei"
+        "chile",
+        "iran"
       ],
-      "event_terms": [
-        "eleccion",
-        "oposicion"
-      ],
+      "event_terms": "crisis",
       "analysis": {
-        "summary": "El Congreso argentino aprobó una reforma electoral impulsada por Javier Milei que suspende las elecciones primarias de 2027, año en que el presidente podrá buscar la reelección. La norma también impide candidaturas nacionales a condenados por delitos dolosos con sentencia confirmada en segunda instancia y limita los debates presidenciales obligatorios al balotaje. La oposición acusa al Gobierno de modificar las reglas para obtener ventajas electorales.",
-        "why_it_matters": "Es relevante porque forma parte de un proceso electoral y puede afectar su calendario, reglas, candidaturas, alianzas o resultados oficiales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Argentina / América Latina.",
+        "summary": "La llegada del nuevo ministro del Trabajo y Previsión Social, Diego Schalper (RN) , ha generado especulaciones sobre la relación que tendrá con el resto del gabinete, especialmente debido a que desde ya se interpretó como un  contrapeso del ministro de Hacienda, Jorge Quiroz. Su antecesor, Tomás Rau, dejó el cargo por diferencias con Quiroz para tomar medidas para frenar la crisis laboral , que registra un 10% de desempleo.",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
         "watch_next": [
-          "Anuncios oficiales sobre calendario, candidaturas, reglas o resultados del proceso electoral.",
-          "Decisiones de autoridades electorales o judiciales que modifiquen aspectos formales del proceso.",
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
+          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
+          null
         ],
         "status": "ready"
       },
       "articles": [
         {
-          "source_id": "france24_latam",
-          "source": "France 24",
-          "title": "Argentina cambia las reglas electorales para las presidenciales de 2027",
-          "description": "El Congreso argentino aprobó una reforma electoral impulsada por Javier Milei que suspende las elecciones primarias de 2027, año en que el presidente podrá buscar la reelección. La norma también impide candidaturas nacionales a condenados por delitos dolosos con sentencia confirmada en segunda instancia y limita los debates presidenciales obligatorios al balotaje. La oposición acusa al Gobierno de modificar las reglas para obtener ventajas electorales.",
-          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261217-argentina-cambia-las-reglas-electorales-para-las-presidenciales-de-2027",
-          "image_url": "https://s.france24.com/media/display/0776eac2-d908-11f1-a50c-a575454bc579/w:1024/p:16x9/b575c900a5448da69dad056756c848c322e373c9.jpg",
-          "published_raw": "Thu, 17 Dec 2026 10:35:40 GMT",
-          "published_at": "2026-12-17T07:35:40-0300",
-          "country": "Argentina",
-          "region": "América Latina",
+          "source_id": "cooperativa_politica",
+          "source": "Cooperativa",
+          "title": "Analista presagia mayores problemas si nuevo gabinete de Kast no implica \"un giro real a la centroderecha\"",
+          "description": "La llegada del nuevo ministro del Trabajo y Previsión Social, Diego Schalper (RN) , ha generado especulaciones sobre la relación que tendrá con el resto del gabinete, especialmente debido a que desde ya se interpretó como un  contrapeso del ministro de Hacienda, Jorge Quiroz. Su antecesor, Tomás Rau, dejó el cargo por diferencias con Quiroz para tomar medidas para frenar la crisis laboral , que registra un 10% de desempleo. El exdiputado representa un cambio de perfil para la cartera, y llegó acompañado de un inmediato anuncio de 550 mil millones de pesos para afrontar estos problemas . En esta línea, el analista político Germán Silva , docente de la Universidad Andrés Bello, apuntó que \"acá va a haber un contrapeso importante a la figura de supraministro que, en la práctica, el propio Presidente Kast ha construido de Jorge Quiroz\". \"Schalper habló —y me imagino que son las condiciones que puso para entrar al Gobierno— de aumentar los subsidios al trabajo, una política en la cual Quiroz está completamente en contra \". Como ambos ministros tienen personalidades fuertes y expresan sus opiniones de esa manera en público, no es descabellado pensar \"que el Presidente Kast va a tener un problema de gobernabilidad evidente, salvo que quisiera hacer un giro real hacia la centroderecha \", apuntó Silva respecto al ajuste ministerial, que puso además a Ximena Rincón  (Demócratas) en Economía y a Guillermo Ramírez (UDI) en Energía. Economista: Deberá alinearse Schalper es uno de los impulsores de los subsidios a la contratación en R enovación Nacional y, previo a su nombramiento, había presentado una propuesta para triplicar los cupos vigentes del Plan Chile Despega, de 100 mil a 300 mil , considerando que registra cerca de 200 mil postulantes y unos 50 mil beneficios entregados. El economista Carlos Smith analizó la situación laboral y señaló que \"si uno es realista, el  desempleo no lo resuelve el Ministerio, lo resuelve el crecimiento . Con una economía que cae este año y tasas de interés al alza, los subsidios ayudan a amortiguar, pero no revierten la tendencia; ayudan a contener\". \"El Plan Chile Despega ya entregó 50 mil subsidios y el desempleo sigue en el 10 %. Mi expectativa es que el desempleo se mueva entre 9 y 9,5 % el próximo año . Para bajar de verdad, lo que necesitamos es que vuelva la inversió n. Y la gran prueba para Schalper, finalmente, va a ser alinearse con Hacienda , porque sin una coordinación los recursos anunciados pueden quedarse en el papel\", sostuvo. En tanto, la iniciativa que flexibiliza la aplicación de la jornada laboral de 40 horas y establece un estatuto para el turismo -aprobado en particular en la Comisión de Trabajo de la Cámara Baja- continuará su discusión en la Comisión de Economía antes de pasar a la Sala. Entre las principales modificaciones, contempla ampliar el período de cálculo de la jornada de 4 a 16 semanas para el conjunto de la economía, y hasta 52 para turismo y variados. \"Premura\" sin \"precipitación\" El ahora ministro del Trabajo sostuvo esta mañana su primera reunión con especialistas, con el objetivo de definir los lineamientos que debe tomar la cartera para revertir la crisis laboral que mantiene, en el trimestre de agosto-octubre, a más de un millón de personas sin trabajo, casi un 20% más que en el año pasado. El Presidente José Antonio Kast encargó a Schalper que presente este lunes la agenda laboral y social del Gobierno para enfrentar la crisis. En ella están incluidas medidas como 550 mil millones de pesos adicionales , que según el nuevo ministro, irán a un fondo para enfrentar la situación y se analizará su distribución, además de un bono de 50 mil pesos por niño para las familias más vulnerables, lo que aumentaría a 100 mil si el padre o madre llevan más de seis meses cesantes. A 24 horas de asumir, Schalper aseveró: \"Quiero decirle a las familias que están en su casa que somos conscientes de que tenemos una emergencia laboral y una emergencia de ingreso ; somos conscientes que muchas familias, incluso con trabajo, tienen dificultades de llegar a fin de mes\". \"Por lo mismo, estamos trabajando en hacer un buen diagnóstico, en llegar con buenas propuestas y en hacer que este fondo inicial de 550 millones que ha comprometido el Presidente se ejecute de la manera más eficiente posible. Quiero que hagamos esto bien, y hacerlo bien es hacerlo con premura, pero no con precipitación. Este ministro va a actuar con mucha premura, pero sin precipitación\", enfatizó. Asimismo, confirmó que los dos subsecretarios: Gustavo Rosende, del Trabajo, y Elisa Cabezón, de Previsión Social , seguirán en sus cargos.",
+          "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/analista-presagia-mayores-problemas-si-nuevo-gabinete-de-kast-no-implica/2026-12-19/143220.html",
+          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261219/imag/foto_0000001420261219143220.jpg",
+          "published_raw": "Sat, 19 Dec 2026 14:32:20 -0300",
+          "published_at": "2026-12-19T14:32:20-0300",
+          "country": "Chile",
+          "region": "Chile",
           "language": "es",
-          "score_institutional": 4,
-          "score_elections": 3,
+          "score_institutional": 6,
+          "score_elections": 0,
           "score_international": 0,
           "score_conflict": 0,
-          "score_policy": 0,
-          "score_ideology": 0,
+          "score_policy": 1,
+          "score_ideology": 1,
           "score_actor": 2,
           "score_noise": 0,
           "score_accident": 0,
-          "political_evidence": 9,
+          "political_evidence": 10,
           "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Elecciones y opinión pública",
+          "secondary_topic": "Economía y políticas públicas",
           "decision": "ACCEPT",
           "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-007"
+          "cluster_id": "PML-EVENT-005"
         }
       ]
     }
@@ -425,7 +421,7 @@
     "stories": [
       {
         "position": 1,
-        "cluster_id": "PML-EVENT-014",
+        "cluster_id": "PML-EVENT-015",
         "title": "Alcalde de Puerto Montt solicitará al Gobierno una \"Política Nacional de Tornados\"",
         "topic": "Economía y políticas públicas",
         "event_type": "GENERAL_POLITICAL_EVENT",
@@ -436,11 +432,11 @@
           "region": "Chile"
         },
         "relevance": {
-          "score": 51,
+          "score": 49,
           "level": "BAJA",
           "components": {
             "political_impact": 54,
-            "freshness": 80,
+            "freshness": 72,
             "source_count": 30,
             "geographic_scope": 40,
             "continuity": 28
@@ -480,7 +476,7 @@
             "secondary_topic": "Instituciones y gobierno",
             "decision": "ACCEPT",
             "filter_confidence": "medium",
-            "cluster_id": "PML-EVENT-014"
+            "cluster_id": "PML-EVENT-015"
           }
         ],
         "article_count": 1,
@@ -492,13 +488,13 @@
             "Elecciones y opinión pública",
             "Economía y políticas públicas"
           ],
-          "chile_utility": 73
+          "chile_utility": 71
         },
         "repeated_in_general_top5": false
       },
       {
         "position": 2,
-        "cluster_id": "PML-EVENT-009",
+        "cluster_id": "PML-EVENT-010",
         "title": "RN designó al exconstituyente Ruggero Cozzi como diputado en reemplazo de Schalper",
         "topic": "Instituciones y gobierno",
         "event_type": "GENERAL_POLITICAL_EVENT",
@@ -509,11 +505,11 @@
           "region": "Chile"
         },
         "relevance": {
-          "score": 50.5,
+          "score": 48.5,
           "level": "BAJA",
           "components": {
             "political_impact": 51,
-            "freshness": 80,
+            "freshness": 72,
             "source_count": 30,
             "geographic_scope": 40,
             "continuity": 32
@@ -553,7 +549,7 @@
             "secondary_topic": "Elecciones y opinión pública",
             "decision": "ACCEPT",
             "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-009"
+            "cluster_id": "PML-EVENT-010"
           }
         ],
         "article_count": 1,
@@ -564,28 +560,28 @@
             "Estado e instituciones",
             "Congreso y proceso legislativo"
           ],
-          "chile_utility": 71.5
+          "chile_utility": 69.5
         },
         "repeated_in_general_top5": false
       },
       {
         "position": 3,
-        "cluster_id": "PML-EVENT-013",
-        "title": "Senador Huenchumilla presentó su renuncia a la Democracia Cristiana",
+        "cluster_id": "PML-EVENT-009",
+        "title": "Derrames de Los Bronces pueden ser sancionados por nueva ley de delitos económicos y ambientales",
         "topic": "Instituciones y gobierno",
         "event_type": "INSTITUTIONAL_DECISION",
         "representative_source": "Cooperativa",
-        "url": "https://www.cooperativa.cl/noticias/pais/politica/democracia-cristiana/senador-huenchumilla-presento-su-renuncia-a-la-democracia-cristiana/2026-12-17/170954.html",
+        "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/derrames-de-los-bronces-pueden-ser-sancionados-por-nueva-ley-de-delitos/2026-12-19/170216.html",
         "geography": {
           "country": "Chile",
           "region": "Chile"
         },
         "relevance": {
-          "score": 45,
-          "level": "BAJA",
+          "score": 59.3,
+          "level": "MEDIA",
           "components": {
-            "political_impact": 79,
-            "freshness": 25,
+            "political_impact": 81,
+            "freshness": 80,
             "source_count": 30,
             "geographic_scope": 40,
             "continuity": 30
@@ -596,36 +592,36 @@
           "source_count": 1,
           "sources": "Cooperativa"
         },
-        "first_seen": "2026-12-17T17:09:54-0300",
-        "last_seen": "2026-12-17T17:09:54-0300",
+        "first_seen": "2026-12-19T17:02:16-0300",
+        "last_seen": "2026-12-19T17:02:16-0300",
         "articles": [
           {
             "source_id": "cooperativa_politica",
             "source": "Cooperativa",
-            "title": "Senador Huenchumilla presentó su renuncia a la Democracia Cristiana",
-            "description": "El senador Francisco Huenchumilla presentó su renuncia a la Democracia Cristiana (DC) , partido en el que militaba desde 1964, según confirmó a través de un comunicado. En el texto, el parlamentario sostuvo que \"ha sido un proceso de meses, de reflexión, de dudas, y sin duda doloroso para mí. Por ello tomé la decisión, meses atrás, de plantear esta situación directamente con la directiva nacional\". Aunque solicitó la reunión en septiembre, recién se concretó el 18 de noviembre en el Senado, instancia que -según detalló- fue \"privada, respetuosa, afectuosa, pero con total franqueza, donde planteé mi decisión de renunciar al partido\". \"Fue una reunión con sorpresa y dolorosa, por los largos vínculos que nos han unido a lo largo de los años. Se me pidió reflexionar y así lo hice por cerca de tres semanas\", precisó, lamentando que no se haya concretado una segunda reunión. Huenchumilla añadió que \"me voy en silencio. No seré yo quien levante su voz en contra de la DC. Agradezco a la Democracia Cristiana por todo lo que ella ha significado en mi vida, con cargos y responsabilidades en el Estado, a los cuales traté de servir honorablemente\". \"Hemos terminado sin horizontes, sin rumbo fijo, y que, la última división, no era un problema de fraternidad como se trató de presentar en su momento, sino que eran diferencias ideológicas , incubadas no se sabe desde cuando en que el burocratismo y el becerro de oro se introdujo entre nosotros , como que, los que se fueron, terminaron apoyando un gobierno de ultra derecha\", lamentó. El texto continúa indicando que \"en el otoño de mi vida, no busco nada, no tengo ansiedades ni pretensión alguna, solo estar en paz con mi conciencia y con mi espíritu dispuesto para la recta final, y mientras tanto seguir luchando\". DC lamentó renuncia y reconoció \"su invaluable aporte\" A través de una declaración pública, la DC lamentó \"profundamente la decisión del senador\" Huenchumilla y expresó \"reconocimiento y gratitud por su extensa trayectoria política y de servicio público\" . La colectividad recordó que \"en las distintas responsabilidades que asumió en nuestro partido, (el histórico militante) desarrolló una labor de excelencia, con un profundo compromiso con la democracia, la justicia social , el reconocimiento de los pueblos originarios y la defensa de los más pobres de nuestro país\". \"Sumada a su larga y destacada trayectoria, no podemos menos que reconocer su invaluable aporte en el ámbito de las ideas y del conocimiento legislativo , tanto en su gestión parlamentaria como en su vida militante, así como también su intachable vida política\", agrega la misiva. En su documento, la DC enfatizó que \"lamentamos y respetamos su decisión, la que nos duele y no compartimos, pero valoramos profundamente su contribución a la historia de la Democracia Cristiana. Le deseamos éxito en sus futuros desafíos y sabemos que en la búsqueda de la justicia y plena libertad volveremos a reencontrarnos\".",
-            "url": "https://www.cooperativa.cl/noticias/pais/politica/democracia-cristiana/senador-huenchumilla-presento-su-renuncia-a-la-democracia-cristiana/2026-12-17/170954.html",
-            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261217/imag/foto_0000000220261217170954.jpg",
-            "published_raw": "Thu, 17 Dec 2026 17:09:54 -0300",
-            "published_at": "2026-12-17T17:09:54-0300",
+            "title": "Derrames de Los Bronces pueden ser sancionados por nueva ley de delitos económicos y ambientales",
+            "description": "El senador Matías Walker (Demócratas) , autor de la nueva Ley de Delitos Económicos y Atentados contra el Medio Ambiente , señaló que los derrames de la minera Los Bronces podrían  ser sancionados con esta normativa - que se encuentra vigente desde este año- al contemplar castigos severos para actos que afectan el entorno y los ecosistemas. \"A propósito de la paralización de Los Bronces decretada por la Superintendencia del Medio Ambiente y autorizada por el Segundo Tribunal Ambiental, me han preguntado qué es lo que ocurre con nuestra Ley de Delitos Económicos y atentados contra el Medio Ambiente. Recordemos que esta ley que promovimos se publicó el año 2023 y está totalmente vigente\" , enfatizó el parlamentario por la Región de Coquimbo. El legislador explicó que este nuevo cuerpo legal \"sanciona los casos de afectación grave al medio ambiente cometidos por dolo o negligencia en el ejercicio de una actividad económica por parte de una empresa , como podría ser el caso de Los Bronces\". \"¿Qué significa esto? Que no solamente puede haber responsabilidades individuales sino que también responsabilidades de las personas jurídicas con un sistema de cumplimiento diferenciado de condenas y también comiso de ganancias ilegítimas que podría establecerse en este caso\", puntualizó. Walker también hizo hincapié en la necesidad de \"estar muy atentos a que se pudiera aplicar estas sanciones también por entrega de información falsa o incompleta de forma inexcusable a la Superintendencia de Medio Ambiente que también está sancionado por esta ley que promovimos\". Nuestra ley de delitos económicos y atentados contra el medio ambiente sanciona a las empresas que afecten el medio ambiente con dolo o negligencia, también la entrega de información manifiestamente falsa a la SMA. Hoy la prioridad es la emergencia, pero es relevante conocer cómo la nueva ley contempla la responsabilidad de las personas jurídicas, con sistema especial de determinación de penas, comiso de ganancias ilegítimas y aplicación de días multa. Por eso se les dio un año para actualizar sus modelos de prevención. — Matías Walker Prieto (@matiaswalkerp) December 19, 2026 Alerta sanitaria en la RM El Ministerio de Salud (Minsal) decretó alerta sanitaria para la Región Metropolitana tras registrarse durante la madrugada una nueva descarga de residuos mineros de Anglo American en el estero de San Francisco y el Río Mapocho. \"Desde el inicio de esta emergencia hemos mantenido un monitoreo permanente de la calidad del agua potable y una evaluación continua del riesgo asociado al consumo de frutas y hortalizas regadas con agua del Río Mapocho. Hasta ahora, los antecedentes disponibles nos habían permitido establecer que el riesgo para la salud de la población asociado al consumo de agua potable y de estos alimentos es bajo \", informó la subsecretaria de Salud Pública, Alejandra Pizarro. No obstante, la autoridad advirtió que este nuevo derrame \"genera un escenario de mayor incertidumbre respecto de la evolución de la contaminación y hace necesario reforzar nuestras capacidades de vigilancia, fiscalización y respuesta\". #AHORA | Seremi Salud RM informa que se decreta Alerta Sanitaria en la #RM para abordar emergencia provocada por Minera Los Bronces. https://t.co/lY5fSiHwzI — Seremi de Salud RM (@SeremiSaludRM) December 19, 2026 Aguas Andinas garantiza seguridad en el suministro Eugenio Rodríguez, director de clientes de Aguas Andinas , aseguró que el suministro de agua para las comunas de Las Condes, Lo Barnechea y Vitacura es seguro y sigue garantizado debido al cierre de seis plantas que captaban el recurso desde el Río Mapocho . \"Anoche fuimos informados de un nuevo episodio de descarga de material no neutralizado por minera Los Bronces al Río Mapocho, lo que ha hecho que la calidad del agua del río haya empeorado nuevamente. Queremos ser muy enfáticos en decirles a todos los vecinos de las comunas de Las Condes, Lo Barnechea y Vitacura que pueden seguir tomando el agua potable que llega a sus casas con total tranquilidad \", aseveró. El ejecutivo indicó que -desde el 25 de noviembre- la sanitaria ha abastecido \"a estas comunas en un 60% desde el río Maipo y en un 40% desde fuentes subterráneas , las que son totalmente seguras y cumplen con las exigencias de la norma chilena\". \"Seguiremos redoblando nuestros esfuerzos tanto humanos, operacionales como de infraestructura para mantener la continuidad y calidad del servicio como siempre ha sido, especialmente en estas fechas que vienen con las fiestas de fin de año\", concluyó. Queremos transmitir tranquilidad a la población: el suministro de agua potable en Las Condes, Lo Barnechea y Vitacura es 100% seguro. Como informa Eugenio Rodríguez, Director de Clientes de Aguas Andinas, mantenemos cerradas las seis plantas que captan agua desde el río Mapocho y continuamos abasteciendo a estos sectores mediante el río Maipo y fuentes subterráneas. Seguimos trabajando y monitoreando permanentemente para mantener un servicio seguro, continuo y de calidad — Aguas Andinas (@aguas_andinas) December 19, 2026",
+            "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/derrames-de-los-bronces-pueden-ser-sancionados-por-nueva-ley-de-delitos/2026-12-19/170216.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261219/imag/foto_0000000220261219170216.jpg",
+            "published_raw": "Sat, 19 Dec 2026 17:02:16 -0300",
+            "published_at": "2026-12-19T17:02:16-0300",
             "country": "Chile",
             "region": "Chile",
             "language": "es",
-            "score_institutional": 2,
+            "score_institutional": 4,
             "score_elections": 0,
-            "score_international": 0,
-            "score_conflict": 0,
-            "score_policy": 0,
-            "score_ideology": 1,
-            "score_actor": 2,
+            "score_international": 1,
+            "score_conflict": 1,
+            "score_policy": 1,
+            "score_ideology": 0,
+            "score_actor": 1,
             "score_noise": 0,
             "score_accident": 0,
-            "political_evidence": 5,
+            "political_evidence": 8,
             "primary_topic": "Instituciones y gobierno",
-            "secondary_topic": "Ideología y competencia política",
+            "secondary_topic": "Relaciones internacionales",
             "decision": "ACCEPT",
             "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-013"
+            "cluster_id": "PML-EVENT-009"
           }
         ],
         "article_count": 1,
@@ -636,29 +632,35 @@
             "Estado e instituciones",
             "Congreso y proceso legislativo"
           ],
-          "chile_utility": 67
+          "chile_utility": 71.3
         },
-        "repeated_in_general_top5": false
+        "repeated_in_general_top5": true
       }
     ]
   },
   "topics": [
     {
+      "topic": "Elecciones y opinión pública",
+      "event_count": 1,
+      "maximum_relevance": 66.3,
+      "leading_story": "Trump agita de nuevo el fantasma del fraude electoral y anuncia un informe sobre injerencia extranjera en las elecciones"
+    },
+    {
       "topic": "Instituciones y gobierno",
-      "event_count": 21,
-      "maximum_relevance": 61.3,
+      "event_count": 19,
+      "maximum_relevance": 59.3,
       "leading_story": "Derrames de Los Bronces pueden ser sancionados por nueva ley de delitos económicos y ambientales"
     },
     {
       "topic": "Relaciones internacionales",
       "event_count": 1,
-      "maximum_relevance": 55,
+      "maximum_relevance": 52.5,
       "leading_story": "México, Brasil y Canadá, un nuevo eje progresista frente a Donald Trump"
     },
     {
       "topic": "Economía y políticas públicas",
       "event_count": 1,
-      "maximum_relevance": 51,
+      "maximum_relevance": 49,
       "leading_story": "Alcalde de Puerto Montt solicitará al Gobierno una \"Política Nacional de Tornados\""
     },
     {
@@ -669,15 +671,11 @@
     }
   ],
   "changes_since_yesterday": {
-    "status": "available",
-    "data": {
-      "entered_top5": ["PML-EVENT-022", "PML-EVENT-012", "PML-EVENT-018"],
-      "exited_top5": ["PML-EVENT-023", "PML-EVENT-013", "PML-EVENT-021"],
-      "retained_top5": ["PML-EVENT-008", "PML-EVENT-007"]
-    }
+    "status": "not_available",
+    "data": []
   },
   "sources": {
-    "representative_sources": ["Cooperativa", "EL PAÍS", "France 24"],
+    "representative_sources": ["EL PAÍS", "Cooperativa", "France 24"],
     "source_count": 3
   },
   "system": {
