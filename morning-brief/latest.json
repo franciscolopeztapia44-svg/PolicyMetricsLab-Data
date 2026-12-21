@@ -4,9 +4,9 @@
     "version": "0.2.4",
     "status": "validated",
     "date": "2026-12-20",
-    "data_latest_timestamp": "2026-12-20T18:01:04-0300",
-    "data_age_hours": 0.3,
-    "generated_at": "2026-12-20T18:17:34-0300",
+    "data_latest_timestamp": "2026-12-20T23:09:06-0300",
+    "data_age_hours": 2.6,
+    "generated_at": "2026-12-21T01:45:23-0300",
     "timezone": "America/Santiago",
     "relevance_model": "PML Relevance Score v0.3.1",
     "selector_model": "PML Top Stories Selector v0.1",
@@ -16,23 +16,100 @@
   },
   "summary": {
     "headline": "Panorama Político Diario",
-    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 23 eventos políticos rankeados. El principal evento se concentra en Estados Unidos y pertenece al eje de Instituciones y gobierno.",
-    "diversity": "La selección cubre 1 temas, 3 áreas geográficas y 3 tipos de evento político.",
+    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 24 eventos políticos rankeados. El principal evento se concentra en América Latina y pertenece al eje de Relaciones internacionales.",
+    "diversity": "La selección cubre 2 temas, 3 áreas geográficas y 4 tipos de evento político.",
     "why_it_matters": null
   },
   "metrics": {
     "key_stories": 5,
-    "ranked_events": 23,
-    "topics": 1,
+    "ranked_events": 24,
+    "topics": 2,
     "geographies": 3,
     "representative_sources": 3,
-    "average_top5_relevance": 56,
-    "maximum_relevance": 61.9
+    "average_top5_relevance": 58,
+    "maximum_relevance": 67.1
   },
   "top_stories": [
     {
       "position": 1,
       "cluster_id": "PML-EVENT-013",
+      "title": "Ataques de Trump en el Caribe y el Pacífico: 73 bombardeos, más de 250 muertos y denuncias contra EE. UU.",
+      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261220-ataques-de-trump-en-el-caribe-y-el-pac%C3%ADfico-73-bombardeos-m%C3%A1s-de-250-muertos-y-denuncias-contra-ee-uu",
+      "representative_source": "France 24",
+      "topic": "Relaciones internacionales",
+      "event_type": "CONFLICT_ESCALATION",
+      "geography": {
+        "group": "América Latina",
+        "country": "Colombia / América Latina"
+      },
+      "relevance": {
+        "score": 67.1,
+        "level": "MEDIA-ALTA",
+        "editorial_utility": 67.1
+      },
+      "selection": {
+        "reason": "PML 67.1",
+        "tier": "STRICT",
+        "strict_eligible": true,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "France 24"
+      },
+      "first_seen": "2026-12-20T19:56:19-0300",
+      "last_seen": "2026-12-20T19:56:19-0300",
+      "entities": [
+        "trump",
+        "onu",
+        "colombia"
+      ],
+      "event_terms": [],
+      "analysis": {
+        "summary": "La campaña militar de Estados Unidos contra supuestas narcolanchas, conocida como Operación Lanza del Sur, suma más de 250 muertos en 73 bombardeos en el Caribe y el Pacífico desde septiembre de 2025. Washington rara vez identifica a las víctimas o presenta pruebas de que transportaran droga, mientras abogados militares, la ONU y familias de Colombia, Trinidad y Tobago y Ecuador cuestionan la legalidad de los ataques.",
+        "why_it_matters": "Es relevante por sus implicancias para la seguridad, la acción estatal, la diplomacia y las relaciones internacionales. En esta edición, PML la clasifica dentro de Relaciones internacionales y la sitúa en Colombia / América Latina.",
+        "watch_next": [
+          "Comunicados oficiales, decisiones diplomáticas y medidas anunciadas por los actores directamente involucrados.",
+          "Cambios verificables en la situación de seguridad o en la respuesta de organismos internacionales.",
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "france24_latam",
+          "source": "France 24",
+          "title": "Ataques de Trump en el Caribe y el Pacífico: 73 bombardeos, más de 250 muertos y denuncias contra EE. UU.",
+          "description": "La campaña militar de Estados Unidos contra supuestas narcolanchas, conocida como Operación Lanza del Sur, suma más de 250 muertos en 73 bombardeos en el Caribe y el Pacífico desde septiembre de 2025. Washington rara vez identifica a las víctimas o presenta pruebas de que transportaran droga, mientras abogados militares, la ONU y familias de Colombia, Trinidad y Tobago y Ecuador cuestionan la legalidad de los ataques.",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261220-ataques-de-trump-en-el-caribe-y-el-pac%C3%ADfico-73-bombardeos-m%C3%A1s-de-250-muertos-y-denuncias-contra-ee-uu",
+          "image_url": "https://s.france24.com/media/display/ea201896-edab-11f1-b981-f3f429403790/w:1024/p:16x9/8022f4d9c25790df3546e0183b8604386a4318d7.jpg",
+          "published_raw": "Sun, 20 Dec 2026 22:56:19 GMT",
+          "published_at": "2026-12-20T19:56:19-0300",
+          "country": "Colombia",
+          "region": "América Latina",
+          "language": "es",
+          "score_institutional": 0,
+          "score_elections": 1,
+          "score_international": 2,
+          "score_conflict": 1,
+          "score_policy": 0,
+          "score_ideology": 0,
+          "score_actor": 0,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 4,
+          "primary_topic": "Relaciones internacionales",
+          "secondary_topic": "Elecciones y opinión pública",
+          "decision": "ACCEPT",
+          "filter_confidence": "medium",
+          "cluster_id": "PML-EVENT-013"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "cluster_id": "PML-EVENT-014",
       "title": "Trump agita de nuevo el fantasma del fraude y anuncia un informe sobre injerencia extranjera en las elecciones",
       "url": "https://elpais.com/internacional/2026-12-20/trump-anuncia-que-se-ha-presentado-un-informe-sobre-fraude-e-injerencia-extranjera-en-las-elecciones-de-noviembre.html",
       "representative_source": "EL PAÍS",
@@ -43,12 +120,12 @@
         "country": "No identificado / Internacional"
       },
       "relevance": {
-        "score": 61.9,
+        "score": 59.9,
         "level": "MEDIA",
-        "editorial_utility": 61.9
+        "editorial_utility": 71.9
       },
       "selection": {
-        "reason": "PML 61.9",
+        "reason": "PML 59.9; aporta diversidad temática; aporta diversidad geográfica; nuevo tipo de evento",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -99,15 +176,15 @@
           "secondary_topic": "Elecciones y opinión pública",
           "decision": "ACCEPT",
           "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-013"
+          "cluster_id": "PML-EVENT-014"
         }
       ]
     },
     {
-      "position": 2,
-      "cluster_id": "PML-EVENT-011",
-      "title": "Alcaldes de la RM exigen paralización indefinida y revisión de permisos de Los Bronces",
-      "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/alcaldes-de-la-rm-exigen-paralizacion-indefinida-y-revision-de-permisos/2026-12-20/165141.html",
+      "position": 3,
+      "cluster_id": "PML-EVENT-012",
+      "title": "Longueira recurre de amparo por caso SQM: \"Suprema tendrá la oportunidad de corregir esta aberración\"",
+      "url": "https://www.cooperativa.cl/noticias/pais/judicial/casos-emblematicos/longueira-recurre-de-amparo-por-caso-sqm-suprema-tendra-la-oportunidad/2026-12-20/230906.html",
       "representative_source": "Cooperativa",
       "topic": "Instituciones y gobierno",
       "event_type": "GENERAL_POLITICAL_EVENT",
@@ -116,12 +193,12 @@
         "country": "Chile"
       },
       "relevance": {
-        "score": 55.3,
+        "score": 55.7,
         "level": "MEDIA",
-        "editorial_utility": 58.3
+        "editorial_utility": 58.7
       },
       "selection": {
-        "reason": "PML 55.3; fallback editorial controlado; aporta diversidad geográfica; nuevo tipo de evento",
+        "reason": "PML 55.7; fallback editorial controlado; aporta diversidad geográfica; nuevo tipo de evento",
         "tier": "FALLBACK",
         "strict_eligible": false,
         "selector": "PML Top Stories Selector v0.3"
@@ -131,15 +208,15 @@
         "source_count": 1,
         "sources": "Cooperativa"
       },
-      "first_seen": "2026-12-20T16:51:41-0300",
-      "last_seen": "2026-12-20T16:51:41-0300",
+      "first_seen": "2026-12-20T23:09:06-0300",
+      "last_seen": "2026-12-20T23:09:06-0300",
       "entities": [],
       "event_terms": [
-        "tribunal",
-        "crisis"
+        "judicial",
+        "tribunal"
       ],
       "analysis": {
-        "summary": "Un grupo transversal de 41 alcaldes y alcaldesas de la Región Metropolitana exigió este domingo que se mantenga la paralización de la faena Los Bronces , de Anglo American , debido a los riesgos de contaminación en los cauces de los ríos San Francisco, Mapocho y Maipo .",
+        "summary": "El exsenador y exministro Pablo Longueria anunció que presentará un recurso de amparo luego que la Corte de Apelaciones de Santiago resolviera invalidar la sentencia absolutoria del caso SQM y ordenara un nuevo juicio oral contra los ocho acusados. En una declaración pública, el histórico militante de la UDI informó que presentará la acción judicial, argumentando que la extensión del procedimiento y las condiciones en las que deberá enfrentar nuevamente el jucio afectan su…",
         "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
         "watch_next": [
           "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
@@ -152,35 +229,108 @@
         {
           "source_id": "cooperativa_politica",
           "source": "Cooperativa",
-          "title": "Alcaldes de la RM exigen paralización indefinida y revisión de permisos de Los Bronces",
-          "description": "Un grupo transversal de 41 alcaldes y alcaldesas de la Región Metropolitana exigió este domingo que se mantenga la paralización de la faena Los Bronces , de Anglo American , debido a los riesgos de contaminación en los cauces de los ríos San Francisco, Mapocho y Maipo . El pedido de las autoridades locales se da luego de que una falla durante la madrugada del sábado descargara cerca de 340 litros por segundo de solución de lixiviación con alta concentración de metales disueltos al estero San Francisco , afluente del río Mapocho, en Lo Barnechea. A la medida de paralización, se sumó también el llamado a una evaluación oficial de riesgo sanitario , transparencia total sobre los vertimientos , una mesa de monitoreo vinculante , un plan de reparación financiado por Anglo American y la revisión de los permisos ambientales vigentes de la operación minera. Los municipios también exigieron al Ministerio de Salud una evaluación oficial de riesgo sanitario y vigilancia especial para embarazadas, lactantes, niños y niñas de las comunas ribereñas. (FOTO: ATON) En una declaración pública conjunta, los jefes comunales reconocieron las acciones institucionales desplegadas hasta la fecha -como la formulación de cargos de la Superintendencia del Medio Ambiente (SMA), la paralización de 10 días autorizada por el Segundo Tribunal Ambiental , los sumarios sanitarios de la Seremi de Salud y la coordinación del Gobierno de Santiago-, pero enfatizaron que la crisis requiere medidas de mayor alcance . Según señalaron en el documento, \" la repetición de los vertimientos demuestra que las medidas adoptadas hasta ahora no han sido suficientes \", razón por la cual realizaron una serie de exigencias dirigidas a los organismos del Estado y a la compañía. Paralización indefinida, transparencia y revisión de permisos El primer bloque de exigencias apunta al control operacional de Los Bronces , a la entrega de datos técnicos y a las autorizaciones que rigen la faena minera. En relación con el cese de actividades decretado este domingo, los municipios exigieron \"que la paralización autorizada por el Segundo Tribunal Ambiental se mantenga , más allá de los 10 días iniciales, hasta que existan garantías técnicas verificables de que no habrá nuevas descargas \". A la par, solicitaron revisar el marco regulatorio bajo el cual opera el yacimiento. En ese punto, demandaron \" la revisión de los permisos ambientales vigentes de Los Bronces , incluida su Resolución de Calificación Ambiental , a la luz de lo ocurrido \". Asimismo, solicitaron transparencia total sobre lo vertido desde el 25 de noviembre, una mesa de monitoreo vinculante y la revisión de la Resolución de Calificación Ambiental de Los Bronces. (FOTO: ATON) En materia de acceso a la información, los 41 firmantes pidieron transparencia total y permanente sobre lo ocurrido desde el inicio de la emergencia. Según establece la declaración: \"Que Anglo American y los organismos del Estado mantengan pública y actualizada la información contenida en la formulación de cargos de la SMA sobre el número de descargas ocurridas desde el 25 de noviembre , sus fechas, duración, volúmenes y la composición química completa de las soluciones vertidas, incluidos todos los metales y sustancias presentes, e informen de inmediato cualquier nueva descarga \". Exigencias sanitarias, monitoreo vinculante y plan de reparación Los alcaldes y alcaldesas también demandaron \"que el Ministerio de Salud entregue una evaluación de riesgo sanitario para cada vía de exposición (riego y consumo de hortalizas, pozos, norias y agua potable rural, y uso recreativo del río) y establezca vigilancia especial para embarazadas, lactantes, niños y niñas de las comunas ribereñas\". Además, reclamaron incidencia directa en el seguimiento técnico de la calidad del agua mediante \" una mesa de monitoreo vinculante con los municipios afectados , con acceso directo a las mediciones diarias de calidad del agua que realiza Aguas Andinas y a la información técnica , y participación en las decisiones sobre la cuenca\". Respecto de la remediación del ecosistema afectado -protegido desde enero de este año como humedal urbano desde Lo Barnechea hasta Padre Hurtado-, exigieron \" un plan de reparación financiado íntegramente por la empresa , que recupere el río y el humedal y evite que los costos de esta emergencia recaigan sobre los usuarios del agua potable o sobre los agricultores\". La preocupación por el avance de los trabajos En tanto, si bien valoraron que la SMA hiciera pública la composición química y alcance de lo vertido en su formulación de cargos del 17 de diciembre, advirtieron sobre la falta de información respecto del último episodio y de sus efectos sanitarios . \"Nos inquieta especialmente lo que aún falta: del vertimiento de hoy todavía no se conocen con certeza su término , el volumen total vertido ni su extensión , y a casi un mes del primer vertimiento no existe una evaluación oficial sobre sus posibles efectos en la salud de las personas\", puntualizaron en el documento. Los 41 alcaldes demandaron a la empresa un plan de reparación financiado por ella para que \"evite que los costos de esta emergencia recaigan sobre los usuarios del agua potable o sobre los agricultores\". (FOTO: ATON) \"Sin embargo, el Mapocho y sus canales también riegan cultivos y hortalizas en las comunas rurales de la cuenca , abastecen norias, pozos poco profundos y servicios sanitarios rurales en las riberas. Las familias tienen derecho a saber con certeza a qué riesgos están expuestas y qué deben hacer para protegerse \", añadieron. Las seis exigencias fueron suscritas por 41 alcaldes y alcaldesas de la Región Metropolitana: Luis Astudillo, Jaime Bellolio A., Paulina Bobadilla, Carol Bown, Italo Bravo, Claudio Castro, Miguel Concha, Rodrigo Contreras, Rodrigo Cornejo, Karina Delfino, Mario Desbordes, Manuel Devia, Jaime Escudero, Eduardo Espinoza, Paula Gárate, Agustín Iglesias, Fares Jadue Leiva, Cristóbal Labra, Zandra Maulen, Jessica Mualim, Felipe Muñoz H., Felipe Muñoz Vallejos, Juan Pablo Olave, Joel Olmos, Jonathan Opazo, José Manuel Palacios, Claudia Pizarro, Javiera Reyes, Maximiliano Ríos, Sebastián Rosas, Sebastián Sichel, Mauro Tamayo Rozas, Matías Toledo, Gustavo Toro, Isabel Valenzuela, Tomás Vodanovic, Christopher White Bahamondes, Johny Yáñez, Manuel Zúñiga, Catalina San Martín y Felipe Alessandri. Diputado de Republicanos anuncia comisión investigadora En paralelo al pronunciamiento de los jefes comunales, el diputado Cristián Araya (Republicanos) anunció \" una denuncia ante el Ministerio Público para que se establezcan las eventuales responsabilidades penales de quienes provocaron este desastre ambiental y sanitario\". Asimismo, informó que, \"como bancada del Partido Republicano, hemos decidido impulsar la constitución de una comisión especial investigadora para esclarecer las causas y responsabilidades detrás de esta crisis \". Sobre los objetivos de dicha comisión, el diputado detalló que se revisará el otorgamiento y control de los permisos otorgados a la compañía minera . El diputado Cristián Araya (Partido Republicano) anunció una denuncia ante el Ministerio Público y el impulso de una comisión especial investigadora afirmando. (FOTO: ATON) Por último, Araya indicó que \"kas medidas anunciadas por Anglo American son claramente insuficientes frente a la magnitud de esta crisis. Aquí no bastan las explicaciones técnicas ni las promesas de reducir las descargas \". \"Exigimos que se ponga término inmediato a los vertimientos contaminantes, que se repare el daño ambiental y que se sancione con todo el rigor de la ley a quienes resulten responsables. Aquí no puede haber impunidad empresarial ni política . La salud de las personas no puede estar subordinada a ningún interés económico \", puntualizó el parlamentario.",
-          "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/alcaldes-de-la-rm-exigen-paralizacion-indefinida-y-revision-de-permisos/2026-12-20/165141.html",
-          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261220/imag/foto_0000000620261220165141.png",
-          "published_raw": "Sun, 20 Dec 2026 16:51:41 -0300",
-          "published_at": "2026-12-20T16:51:41-0300",
+          "title": "Longueira recurre de amparo por caso SQM: \"Suprema tendrá la oportunidad de corregir esta aberración\"",
+          "description": "El exsenador y exministro Pablo Longueria anunció que presentará un recurso de amparo luego que la Corte de Apelaciones de Santiago resolviera invalidar la sentencia absolutoria del caso SQM y ordenara un nuevo juicio oral contra los ocho acusados. En una declaración pública, el histórico militante de la UDI informó que presentará la acción judicial, argumentando que la extensión del procedimiento y las condiciones en las que deberá enfrentar nuevamente el jucio afectan su derecho a defensa. \" Quiero decir con toda claridad, tengo la absoluta convicción de no ser objeto de la legítima persecución penal a través de la cual se sancionan los delitos \", sostuvo. Ver esta publicación en Instagram Una publicación compartida por Pablo Longueira Montes (@pablo_longueira) La resolución del tribunal de alzada se produjo tras acoger los recursos de nulidad interpuestos por el Consejo de Defensa del Estado (CDE) y el Servicio de Impuestos Internos (SII), organismos que impugnaron la sentencia que había absuelto a los acusados. La Corte identificó deficiencias en la valoración de las pruebas y en los argumentos utilizados por el tribunal oral para justificar las absoluciones, particularmente respecto de la duración del procedimiento. Asimismo, cuestionó la insuficiente fundamentación para descartar determinados elementos probatorios vinculados a las acusaciones por delitos tributarios, cohecho y soborno. En esa línea, el tribunal de alzada ordenó repetir el juicio ante un tribunal no inhabilitado , sin emitir un pronunciamiento sobre la responsabilidad penal de los involucrados. [Lea también]   Caso SQM: Corte anuló y ordenó repetir juicio que absolvió a Longueira, ME-O y Contesse El exministro manifestó su preocupación por el tiempo que podría extenderse la causa: \"Que después de 12 años se me imponga la obligación de volver a soportar un nuevo juicio, para tener que llegar probablemente a un total de 15 años enfrentando el poder del Ministerio Público, es la mejor demostración de que estamos frente a la decisión de un Poder del Estado en que algunos de sus integrantes han decidido, de por sí y ante sí, que debo ser sancionado, sin posibilidad real de defensa \". Asimismo, cuestionó las diligencias realizadas por la Fiscalía durante la investigación, aludiendo a allanamientos \"innecesarios\", la exposición mediática y las consecuencias que el proceso habría tenido en su entorno familiar. En cuanto a las dificultades para ejercer su defensa, argumentó que 24 testigos han fallecido durante la tramitación de la causa. Además, expresó dudas respecto de la posibilidad obtener una sentencia absolutoria: \" ¿Qué jueces van a atreverse a declararme nuevamente inocente? Sólo un iluso podría pensar que ello es posible \". \"Por todo lo anterior es que he decidido solicitar a mis abogados que presenten un recurso de amparo, la acción judicial más antigua de la civilización occidental para defender a las personas del abuso del poder de Estado\", señaló. Longueira concluyó que \" la Corte Suprema tendrá la oportunidad de corregir esta aberración, de restablecer el principio más básico: que los juicios son para hacer justicia y no para constituirse en la máxima injusticia \".",
+          "url": "https://www.cooperativa.cl/noticias/pais/judicial/casos-emblematicos/longueira-recurre-de-amparo-por-caso-sqm-suprema-tendra-la-oportunidad/2026-12-20/230906.html",
+          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261220/imag/foto_0000001420261220230906.jpg",
+          "published_raw": "Sun, 20 Dec 2026 23:09:06 -0300",
+          "published_at": "2026-12-20T23:09:06-0300",
           "country": "Chile",
           "region": "Chile",
           "language": "es",
-          "score_institutional": 5,
+          "score_institutional": 3,
           "score_elections": 0,
           "score_international": 0,
           "score_conflict": 0,
           "score_policy": 1,
           "score_ideology": 0,
-          "score_actor": 2,
-          "score_noise": 1,
+          "score_actor": 0,
+          "score_noise": 0,
           "score_accident": 0,
-          "political_evidence": 7,
+          "political_evidence": 4,
           "primary_topic": "Instituciones y gobierno",
           "secondary_topic": "Economía y políticas públicas",
           "decision": "ACCEPT",
-          "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-011"
+          "filter_confidence": "medium",
+          "cluster_id": "PML-EVENT-012"
         }
       ]
     },
     {
-      "position": 3,
+      "position": 4,
+      "cluster_id": "PML-EVENT-018",
+      "title": "El Gobierno indulta este lunes al ex fiscal general del Estado",
+      "url": "https://elpais.com/espana/2026-12-20/el-gobierno-indulta-este-lunes-al-ex-fiscal-general-del-estado.html",
+      "representative_source": "EL PAÍS",
+      "topic": "Instituciones y gobierno",
+      "event_type": "GENERAL_POLITICAL_EVENT",
+      "geography": {
+        "group": "No identificado",
+        "country": "No identificado / Internacional"
+      },
+      "relevance": {
+        "score": 54.8,
+        "level": "MEDIA",
+        "editorial_utility": 49.8
+      },
+      "selection": {
+        "reason": "PML 54.8; fallback editorial controlado; diversidad relajada para completar el brief",
+        "tier": "FALLBACK",
+        "strict_eligible": false,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "EL PAÍS"
+      },
+      "first_seen": "2026-12-20T18:05:47-0300",
+      "last_seen": "2026-12-20T18:05:47-0300",
+      "entities": [],
+      "event_terms": [],
+      "analysis": {
+        "summary": "La medida de gracia para Álvaro García Ortiz se aprobará en el último Consejo de Ministros del año. El PP, indignado: “La condescendencia de Sánchez con el delito es enfermiza”",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / Internacional.",
+        "watch_next": [
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
+          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
+          null
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "elpais_america",
+          "source": "EL PAÍS",
+          "title": "El Gobierno indulta este lunes al ex fiscal general del Estado",
+          "description": "La medida de gracia para Álvaro García Ortiz se aprobará en el último Consejo de Ministros del año. El PP, indignado: “La condescendencia de Sánchez con el delito es enfermiza”",
+          "url": "https://elpais.com/espana/2026-12-20/el-gobierno-indulta-este-lunes-al-ex-fiscal-general-del-estado.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/WQQV6X57ZRHQJM6E4RVCKXADAI.jpg?auth=e19ddbdc1fabacf43eb9d5734e7994c58632e0bf4b0d50ef04e2df809b1c463f",
+          "published_raw": "Sun, 20 Dec 2026 21:05:47 GMT",
+          "published_at": "2026-12-20T18:05:47-0300",
+          "country": "No identificado",
+          "region": "Internacional",
+          "language": "es",
+          "score_institutional": 2,
+          "score_elections": 0,
+          "score_international": 0,
+          "score_conflict": 0,
+          "score_policy": 0,
+          "score_ideology": 0,
+          "score_actor": 1,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 3,
+          "primary_topic": "Instituciones y gobierno",
+          "secondary_topic": null,
+          "decision": "ACCEPT",
+          "filter_confidence": "medium",
+          "cluster_id": "PML-EVENT-018"
+        }
+      ]
+    },
+    {
+      "position": 5,
       "cluster_id": "PML-EVENT-008",
       "title": "Derrames de Los Bronces pueden ser sancionados por nueva ley de delitos económicos y ambientales",
       "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/derrames-de-los-bronces-pueden-ser-sancionados-por-nueva-ley-de-delitos/2026-12-19/170216.html",
@@ -192,12 +342,12 @@
         "country": "Chile"
       },
       "relevance": {
-        "score": 54.8,
+        "score": 52.3,
         "level": "MEDIA",
-        "editorial_utility": 50.8
+        "editorial_utility": 46.3
       },
       "selection": {
-        "reason": "PML 54.8; diversidad relajada para completar el brief; nuevo tipo de evento",
+        "reason": "PML 52.3; diversidad relajada para completar el brief; nuevo tipo de evento",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -254,165 +404,6 @@
           "cluster_id": "PML-EVENT-008"
         }
       ]
-    },
-    {
-      "position": 4,
-      "cluster_id": "PML-EVENT-018",
-      "title": "El 'fenómeno Lula': el líder progresista de 81 años que sigue despertando pasiones enfrentadas",
-      "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261220-el-fen%C3%B3meno-lula-el-l%C3%ADder-progresista-de-81-a%C3%B1os-que-sigue-despertando-pasiones-enfrentadas",
-      "representative_source": "France 24",
-      "topic": "Instituciones y gobierno",
-      "event_type": "GENERAL_POLITICAL_EVENT",
-      "geography": {
-        "group": "América Latina",
-        "country": "Brasil / América Latina"
-      },
-      "relevance": {
-        "score": 55.2,
-        "level": "MEDIA",
-        "editorial_utility": 48.2
-      },
-      "selection": {
-        "reason": "PML 55.2; fallback editorial controlado; diversidad relajada para completar el brief; aporta diversidad geográfica",
-        "tier": "FALLBACK",
-        "strict_eligible": false,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "France 24"
-      },
-      "first_seen": "2026-12-20T18:01:04-0300",
-      "last_seen": "2026-12-20T18:01:04-0300",
-      "entities": [
-        "lula",
-        "trump",
-        "brasil"
-      ],
-      "event_terms": [
-        "soberania",
-        "oposicion"
-      ],
-      "analysis": {
-        "summary": "De la confrontación con Donald Trump a una investidura que se espera multitudinaria: el presidente brasileño, reelegido en octubre pasado, ha hecho de la defensa de la soberanía nacional y de la lucha contra la desigualdad las dos grandes banderas de su mandato. No obstante, en un Brasil polarizado, la figura de este veterano político de 81 años genera también rechazo y cuestionamientos, en especial entre la oposición bolsonarista.",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Brasil / América Latina.",
-        "watch_next": [
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
-          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
-          null
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "france24_latam",
-          "source": "France 24",
-          "title": "El 'fenómeno Lula': el líder progresista de 81 años que sigue despertando pasiones enfrentadas",
-          "description": "De la confrontación con Donald Trump a una investidura que se espera multitudinaria: el presidente brasileño, reelegido en octubre pasado, ha hecho de la defensa de la soberanía nacional y de la lucha contra la desigualdad las dos grandes banderas de su mandato. No obstante, en un Brasil polarizado, la figura de este veterano político de 81 años genera también rechazo y cuestionamientos, en especial entre la oposición bolsonarista.",
-          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261220-el-fen%C3%B3meno-lula-el-l%C3%ADder-progresista-de-81-a%C3%B1os-que-sigue-despertando-pasiones-enfrentadas",
-          "image_url": "https://s.france24.com/media/display/c780f964-d874-11f1-b6cb-d18c5759e759/w:1024/p:16x9/6b50922dd33905a14360b50b0afa2e654afd868d.jpg",
-          "published_raw": "Sun, 20 Dec 2026 21:01:04 GMT",
-          "published_at": "2026-12-20T18:01:04-0300",
-          "country": "Brasil",
-          "region": "América Latina",
-          "language": "es",
-          "score_institutional": 1,
-          "score_elections": 0,
-          "score_international": 0,
-          "score_conflict": 0,
-          "score_policy": 0,
-          "score_ideology": 0,
-          "score_actor": 2,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 3,
-          "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": null,
-          "decision": "ACCEPT",
-          "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-018"
-        }
-      ]
-    },
-    {
-      "position": 5,
-      "cluster_id": "PML-EVENT-003",
-      "title": "José de Gregorio: \"Quiroz es el principal responsable del deterioro de la economía chilena este año\"",
-      "url": "https://www.cooperativa.cl/noticias/economia/crecimiento/jose-de-gregorio-quiroz-es-el-principal-responsable-del-deterioro-de/2026-12-20/090858.html",
-      "representative_source": "Cooperativa",
-      "topic": "Instituciones y gobierno",
-      "event_type": "GENERAL_POLITICAL_EVENT",
-      "geography": {
-        "group": "Chile",
-        "country": "Chile"
-      },
-      "relevance": {
-        "score": 52.8,
-        "level": "MEDIA",
-        "editorial_utility": 42.8
-      },
-      "selection": {
-        "reason": "PML 52.8; fallback editorial controlado; diversidad relajada para completar el brief",
-        "tier": "FALLBACK",
-        "strict_eligible": false,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "Cooperativa"
-      },
-      "first_seen": "2026-12-20T09:08:58-0300",
-      "last_seen": "2026-12-20T09:08:58-0300",
-      "entities": [
-        "chile",
-        "iran"
-      ],
-      "event_terms": [
-        "crisis",
-        "guerra"
-      ],
-      "analysis": {
-        "summary": "El expresidente del Banco Central José de Gregorio (2007-2011) afirmó que \" el ministro Quiroz es el principal responsable del deterioro de la economía chilena este año\" . Entrevistado por La Tercera , el exmilitante DC afirmó que el  Gobierno de José Antonio Kast \"es el responsable de la situación económica (de recesión) en la que estamos\" , pues \"no hay factores externos que permitan explicar el deterioro de la economía\": es una crisis \"bastante interna\", enfatizó.",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
-        "watch_next": [
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
-          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
-          null
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "cooperativa_politica",
-          "source": "Cooperativa",
-          "title": "José de Gregorio: \"Quiroz es el principal responsable del deterioro de la economía chilena este año\"",
-          "description": "El expresidente del Banco Central José de Gregorio (2007-2011) afirmó que \" el ministro Quiroz es el principal responsable del deterioro de la economía chilena este año\" . Entrevistado por La Tercera , el exmilitante DC afirmó que el  Gobierno de José Antonio Kast \"es el responsable de la situación económica (de recesión) en la que estamos\" , pues \"no hay factores externos que permitan explicar el deterioro de la economía\": es una crisis \"bastante interna\", enfatizó. \"Hay que explicar tres puntos menos de crecimiento\" \" Hace un año se estimaba que Chile iba a crecer 2,5 por ciento en 2026. Entra un Gobierno que, entre comillas, 'sabe cómo hacerlo', y hoy estamos con una caída del PIB de 0,5 por ciento . Hay que explicar tres puntos de menos crecimiento. Eso es inédito\" , explicó. Dijo además que \" Chile es de los 12 países que menos crece dentro del mundo emergente \", mientras el resto del mundo  \"sigue creciendo\"; \"todos los países siguen creciendo lo mismo\" que se proyectaba. \"Estamos hablando de 82 países emergentes y avanzados que, en promedio, están creciendo lo mismo, y hay una discusión en la economía internacional por esta resiliencia del mundo al shock petrolero (derivado de la guerra en Irán). Entonces, es impresionante : son tres puntos la caída en la proyección de PIB para Chile este año, mientras que para el mundo es cero, porque sigue igual\", detalló. El exdecano de la Facultad de Economía y Negocios de la Universidad de Chile señaló que la caída de la producción minera \"explica un punto\" menos del crecimiento esperado, y \"el efecto de El Niño 0,2 ó 0,3\", y \"con eso llegamos a 1,3 puntos, (pero) faltan (otros) 1,7\". \"Gestión económica deficiente\" Sobre las causas de esta crisis, indicó que \"hay muchas cosas que pasan, pero obviamente hubo un shock de confianza muy importante (...) gatillado en el bencinazo \", a lo que se suman \"problemas de gestión\". \"Obviamente el Gobierno tiene una responsabilidad bastante importante en el mal desempeño de la economía de este año. No cabe la menor duda. La gestión económica de este Gobierno ha sido deficiente , y (el ministro de Hacienda) como jefe del equipo económico, tiene la principal responsabilidad. (...) Pareciera no tener contrapesos, pero eso tiene como corolario que el ministro Quiroz es el principal responsable del deterioro de la economía chilena este año \", subrayó. A su juicio, \" el pecado original fue declarar que este país era un desastre , proponer una ley para 'reconstruirlo' y, cuando llegó el bencinazo, decir: 'Perdón señor, pero este país está tan mal, que no podemos hacer nada'. Ese relato obviamente le afecta mucho a la gente común y corriente\". Consultado por la opinión de  Joseph Ramos , quien dijo que el ministro Quiroz \"no está a la altura de lo que se necesita\" , De Gregorio contestó: \"En general, estoy de acuerdo con Joe Ramos. Es un economista muy lúcido\". \"Ha habido una mala gestión económica, pero probablemente, en general, buenas ideas y buenos proyectos\", matizó. Sin embargo, \"tampoco son iniciativas tremendas: la de reconstrucción es una rebaja de impuestos con algunas compensaciones, y la de MK4  (sobre mercado de capitales) no es donde está el corazón del problema del crecimiento chileno. No quiero decir que no ayudan, pero cuidado con sobredimensionarlas , porque genera mucha decepción cuando no tienen los impactos que uno esperaría\". \"Subestimación del problema\" del empleo El también  exministro de Economía, Minería y Energía de Ricardo Lagos  señaló que \"el tema de crecimiento de la economía es de primer orden\", porque \"una economía no puede vivir de subsidios al empleo, (sino que) tiene que ser capaz de generar empleo\". \" Si esta economía estuviera creciendo 2 o 3 por ciento, no estaríamos con el desempleo en 10 por ciento  (...) Ése es el centro del problema \", sostuvo. Al mismo tiempo, \" el hecho de que no se hayan adoptado medidas a tiempo\" para afrontar la crisis del desempleo por parte del Ejecutivo \"refleja una subestimación del problema , o la incapacidad de abordarlo debido a discrepancias internas en el equipo económico\". En esta línea, respecto al triunvirato compuesto -hasta esta semana- por Quiroz, Daniel Mas y Tomás Rau, dijo que \"nunca se había visto un equipo económico más disfuncional desde el retorno a la democracia\". Estimó que al renunciado Rau \"le faltó poder al interior del Gobierno\", y advirtió que si bien Diego Schalper, Ximena Rincón y Guillermo Ramírez \"son ministros que tienen mucho oficio político\"; su ingreso al Ejecutivo también entraña riesgos, ya que  \"cuando hay politización, se corre el riesgo de que se hagan políticas con poco sustento técnico, para salir del paso \". Fontaine \"puede ser un muy buen presidente\" del Banco Central Finalmente, De Gregorio  respaldó el nombre de Juan Andrés Fontaine como carta para presidir el Banco Central . \"Me parece un muy buen economista, (...) una persona que entiende mucho de banca central . Es también una persona pragmática, que escucha, tiene capacidad de liderazgo y, por lo tanto,  puede ser un muy buen presidente\" , dijo. Desdramatizó, de paso, su cercanía personal con Jorge Quiroz, pues \"la institucionalidad del Banco Central es muy fuerte\", incluye \"un Consejo y está muy claro en lo que es la autonomía\". ",
-          "url": "https://www.cooperativa.cl/noticias/economia/crecimiento/jose-de-gregorio-quiroz-es-el-principal-responsable-del-deterioro-de/2026-12-20/090858.html",
-          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261220/imag/foto_0000000220261220090858.png",
-          "published_raw": "Sun, 20 Dec 2026 09:08:58 -0300",
-          "published_at": "2026-12-20T09:08:58-0300",
-          "country": "Chile",
-          "region": "Chile",
-          "language": "es",
-          "score_institutional": 4,
-          "score_elections": 0,
-          "score_international": 0,
-          "score_conflict": 1,
-          "score_policy": 4,
-          "score_ideology": 0,
-          "score_actor": 2,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 11,
-          "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Economía y políticas públicas",
-          "decision": "ACCEPT",
-          "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-003"
-        }
-      ]
     }
   ],
   "chile_brief": {
@@ -423,22 +414,160 @@
     "stories": [
       {
         "position": 1,
-        "cluster_id": "PML-EVENT-009",
-        "title": "RN designó al exconstituyente Ruggero Cozzi como diputado en reemplazo de Schalper",
+        "cluster_id": "PML-EVENT-011",
+        "title": "Rincón le rayó la cancha a Quiroz: \"Mi jefe es el Presidente\"",
         "topic": "Instituciones y gobierno",
         "event_type": "GENERAL_POLITICAL_EVENT",
         "representative_source": "Cooperativa",
-        "url": "https://www.cooperativa.cl/noticias/pais/politica/renovacion-nacional/rn-designo-al-exconstituyente-ruggero-cozzi-como-diputado-en-reemplazo/2026-12-19/131003.html",
+        "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/rincon-le-rayo-la-cancha-a-quiroz-mi-jefe-es-el-presidente/2026-12-20/191108.html",
         "geography": {
           "country": "Chile",
           "region": "Chile"
         },
         "relevance": {
-          "score": 46,
-          "level": "BAJA",
+          "score": 54.8,
+          "level": "MEDIA",
+          "components": {
+            "political_impact": 54,
+            "freshness": 95,
+            "source_count": 30,
+            "geographic_scope": 40,
+            "continuity": 28
+          }
+        },
+        "coverage": {
+          "article_count": 1,
+          "source_count": 1,
+          "sources": "Cooperativa"
+        },
+        "first_seen": "2026-12-20T19:11:08-0300",
+        "last_seen": "2026-12-20T19:11:08-0300",
+        "articles": [
+          {
+            "source_id": "cooperativa_politica",
+            "source": "Cooperativa",
+            "title": "Rincón le rayó la cancha a Quiroz: \"Mi jefe es el Presidente\"",
+            "description": "La nueva ministra de Economía , Ximena Rincón , marcó distancia respecto de eventuales jerarquías dentro del equipo económico del Gobierno y descartó cualquier relación de subordinación frente al titular de Hacienda , Jorge Quiroz . En conversación con La Tercera , tras dejar la cartera de Energía en el último ajuste ministerial del Presidente José Antonio Kast, la autoridad apostó por una gestión horizontal basada en la cooperación entre compañeros . \" No corresponde que entre colegas nos subordinemos \", afirmó la secretaria de Estado, que explicó que ambos se conocen desde su paso por el Senado y que, pese a haber tenido visiones distintas en ciertas materias, han logrado sacar adelante los temas mediante el trabajo conjunto . Al asumir como nueva ministra de Economía, Ximena Rincón descartó quedar supeditada al titular de Hacienda, Jorge Quiroz, y defendió una conducción basada en la cooperación entre pares. (FOTO: ATON) \"Aquí hay un equipo de trabajo y los equipos de trabajo son como los de fútbol, ¿Quién es el capitán del equipo? Pero no hay subordinación , hay cooperación , porque si no , no se puede ganar \", puntualizó Rincón. Asimismo, recalcó que el liderazgo único del Ejecutivo recae en el Mandatario Kast y definió al jefe de la billetera fiscal como un aliado en los desafíos actuales: \" Mi jefe es el Presidente y mi compañero de trabajo en esta tarea y cruzada es el ministro Quiroz , y él lo sabe . Cuenta conmigo y yo cuento con él \". Respecto de los cuestionamientos sobre la concentración de poder en Hacienda, la ministra restó excepcionalidad al rol de su par, asegurando que dicha gravitación es propia del cargo y que la clave radica en cómo se construyen los vínculos internos . \"Mi jefe es el presidente y mi compañero de trabajo en esta tarea y cruzada es el ministro Quiroz, y él lo sabe. Cuenta conmigo y yo cuento con él\", dijo Rincón. (FOTO: ATON) \" Todos los ministros de Hacienda tienen poder . Y tiene que ser así . Yo fui ministra de Energía, vimos temas con el ministro y fuimos capaces de resolverlos, no siempre teniendo la misma mirada . Entonces, no creo que sea este el ministro de Hacienda poderoso. Todos lo son. Si mal que mal es quien resuelve la Hacienda pública \", enfatizó la otrora senadora. Finalmente, aclaró que esto \"depende de cómo te relacionas tú con el otro\", y que \"en estos nueve meses no he tenido problemas con ninguno de mis colegas. Con ninguno, y no siempre hemos estado en la misma posición \".",
+            "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/rincon-le-rayo-la-cancha-a-quiroz-mi-jefe-es-el-presidente/2026-12-20/191108.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261220/imag/foto_0000001520261220191108.jpg",
+            "published_raw": "Sun, 20 Dec 2026 19:11:08 -0300",
+            "published_at": "2026-12-20T19:11:08-0300",
+            "country": "Chile",
+            "region": "Chile",
+            "language": "es",
+            "score_institutional": 4,
+            "score_elections": 0,
+            "score_international": 0,
+            "score_conflict": 0,
+            "score_policy": 0,
+            "score_ideology": 0,
+            "score_actor": 3,
+            "score_noise": 1,
+            "score_accident": 0,
+            "political_evidence": 6,
+            "primary_topic": "Instituciones y gobierno",
+            "secondary_topic": null,
+            "decision": "ACCEPT",
+            "filter_confidence": "high",
+            "cluster_id": "PML-EVENT-011"
+          }
+        ],
+        "article_count": 1,
+        "unique_sources": 1,
+        "political_science_fit": {
+          "bonus": 9,
+          "labels": "Estado e instituciones",
+          "chile_utility": 63.8
+        },
+        "repeated_in_general_top5": false
+      },
+      {
+        "position": 2,
+        "cluster_id": "PML-EVENT-007",
+        "title": "Alcaldes de la RM exigen paralización indefinida y revisión de permisos de Los Bronces",
+        "topic": "Instituciones y gobierno",
+        "event_type": "GENERAL_POLITICAL_EVENT",
+        "representative_source": "Cooperativa",
+        "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/alcaldes-de-la-rm-exigen-paralizacion-indefinida-y-revision-de-permisos/2026-12-20/165141.html",
+        "geography": {
+          "country": "Chile",
+          "region": "Chile"
+        },
+        "relevance": {
+          "score": 52.3,
+          "level": "MEDIA",
           "components": {
             "political_impact": 51,
-            "freshness": 62,
+            "freshness": 88,
+            "source_count": 30,
+            "geographic_scope": 40,
+            "continuity": 30
+          }
+        },
+        "coverage": {
+          "article_count": 1,
+          "source_count": 1,
+          "sources": "Cooperativa"
+        },
+        "first_seen": "2026-12-20T16:51:41-0300",
+        "last_seen": "2026-12-20T16:51:41-0300",
+        "articles": [
+          {
+            "source_id": "cooperativa_politica",
+            "source": "Cooperativa",
+            "title": "Alcaldes de la RM exigen paralización indefinida y revisión de permisos de Los Bronces",
+            "description": "Un grupo transversal de 41 alcaldes y alcaldesas de la Región Metropolitana exigió este domingo que se mantenga la paralización de la faena Los Bronces , de Anglo American , debido a los riesgos de contaminación en los cauces de los ríos San Francisco, Mapocho y Maipo . El pedido de las autoridades locales se da luego de que una falla durante la madrugada del sábado descargara cerca de 340 litros por segundo de solución de lixiviación con alta concentración de metales disueltos al estero San Francisco , afluente del río Mapocho, en Lo Barnechea. A la medida de paralización, se sumó también el llamado a una evaluación oficial de riesgo sanitario , transparencia total sobre los vertimientos , una mesa de monitoreo vinculante , un plan de reparación financiado por Anglo American y la revisión de los permisos ambientales vigentes de la operación minera. Los municipios también exigieron al Ministerio de Salud una evaluación oficial de riesgo sanitario y vigilancia especial para embarazadas, lactantes, niños y niñas de las comunas ribereñas. (FOTO: ATON) En una declaración pública conjunta, los jefes comunales reconocieron las acciones institucionales desplegadas hasta la fecha -como la formulación de cargos de la Superintendencia del Medio Ambiente (SMA), la paralización de 10 días autorizada por el Segundo Tribunal Ambiental , los sumarios sanitarios de la Seremi de Salud y la coordinación del Gobierno de Santiago-, pero enfatizaron que la crisis requiere medidas de mayor alcance . Según señalaron en el documento, \" la repetición de los vertimientos demuestra que las medidas adoptadas hasta ahora no han sido suficientes \", razón por la cual realizaron una serie de exigencias dirigidas a los organismos del Estado y a la compañía. Paralización indefinida, transparencia y revisión de permisos El primer bloque de exigencias apunta al control operacional de Los Bronces , a la entrega de datos técnicos y a las autorizaciones que rigen la faena minera. En relación con el cese de actividades decretado este domingo, los municipios exigieron \"que la paralización autorizada por el Segundo Tribunal Ambiental se mantenga , más allá de los 10 días iniciales, hasta que existan garantías técnicas verificables de que no habrá nuevas descargas \". A la par, solicitaron revisar el marco regulatorio bajo el cual opera el yacimiento. En ese punto, demandaron \" la revisión de los permisos ambientales vigentes de Los Bronces , incluida su Resolución de Calificación Ambiental , a la luz de lo ocurrido \". Asimismo, solicitaron transparencia total sobre lo vertido desde el 25 de noviembre, una mesa de monitoreo vinculante y la revisión de la Resolución de Calificación Ambiental de Los Bronces. (FOTO: ATON) En materia de acceso a la información, los 41 firmantes pidieron transparencia total y permanente sobre lo ocurrido desde el inicio de la emergencia. Según establece la declaración: \"Que Anglo American y los organismos del Estado mantengan pública y actualizada la información contenida en la formulación de cargos de la SMA sobre el número de descargas ocurridas desde el 25 de noviembre , sus fechas, duración, volúmenes y la composición química completa de las soluciones vertidas, incluidos todos los metales y sustancias presentes, e informen de inmediato cualquier nueva descarga \". Exigencias sanitarias, monitoreo vinculante y plan de reparación Los alcaldes y alcaldesas también demandaron \"que el Ministerio de Salud entregue una evaluación de riesgo sanitario para cada vía de exposición (riego y consumo de hortalizas, pozos, norias y agua potable rural, y uso recreativo del río) y establezca vigilancia especial para embarazadas, lactantes, niños y niñas de las comunas ribereñas\". Además, reclamaron incidencia directa en el seguimiento técnico de la calidad del agua mediante \" una mesa de monitoreo vinculante con los municipios afectados , con acceso directo a las mediciones diarias de calidad del agua que realiza Aguas Andinas y a la información técnica , y participación en las decisiones sobre la cuenca\". Respecto de la remediación del ecosistema afectado -protegido desde enero de este año como humedal urbano desde Lo Barnechea hasta Padre Hurtado-, exigieron \" un plan de reparación financiado íntegramente por la empresa , que recupere el río y el humedal y evite que los costos de esta emergencia recaigan sobre los usuarios del agua potable o sobre los agricultores\". La preocupación por el avance de los trabajos En tanto, si bien valoraron que la SMA hiciera pública la composición química y alcance de lo vertido en su formulación de cargos del 17 de diciembre, advirtieron sobre la falta de información respecto del último episodio y de sus efectos sanitarios . \"Nos inquieta especialmente lo que aún falta: del vertimiento de hoy todavía no se conocen con certeza su término , el volumen total vertido ni su extensión , y a casi un mes del primer vertimiento no existe una evaluación oficial sobre sus posibles efectos en la salud de las personas\", puntualizaron en el documento. Los 41 alcaldes demandaron a la empresa un plan de reparación financiado por ella para que \"evite que los costos de esta emergencia recaigan sobre los usuarios del agua potable o sobre los agricultores\". (FOTO: ATON) \"Sin embargo, el Mapocho y sus canales también riegan cultivos y hortalizas en las comunas rurales de la cuenca , abastecen norias, pozos poco profundos y servicios sanitarios rurales en las riberas. Las familias tienen derecho a saber con certeza a qué riesgos están expuestas y qué deben hacer para protegerse \", añadieron. Las seis exigencias fueron suscritas por 41 alcaldes y alcaldesas de la Región Metropolitana: Luis Astudillo, Jaime Bellolio A., Paulina Bobadilla, Carol Bown, Italo Bravo, Claudio Castro, Miguel Concha, Rodrigo Contreras, Rodrigo Cornejo, Karina Delfino, Mario Desbordes, Manuel Devia, Jaime Escudero, Eduardo Espinoza, Paula Gárate, Agustín Iglesias, Fares Jadue Leiva, Cristóbal Labra, Zandra Maulen, Jessica Mualim, Felipe Muñoz H., Felipe Muñoz Vallejos, Juan Pablo Olave, Joel Olmos, Jonathan Opazo, José Manuel Palacios, Claudia Pizarro, Javiera Reyes, Maximiliano Ríos, Sebastián Rosas, Sebastián Sichel, Mauro Tamayo Rozas, Matías Toledo, Gustavo Toro, Isabel Valenzuela, Tomás Vodanovic, Christopher White Bahamondes, Johny Yáñez, Manuel Zúñiga, Catalina San Martín y Felipe Alessandri. El alcalde de Maipú, Tomás Vodanovic, complementó que \"es muy importante poder cuantificar cuántos son los daños y ver medidas de reparación por todo el daño ambiental y que también se ha generado para los agricultores de muchas de nuestras comunas\". \" Este es un problema que excede con creces las tres comunas aledañas a Los Bronces , sino que afecta a todas las comunas que tenemos acceso a la ribera del río, tanto por el daño ambiental como también por el perjuicio que esto puede provocar en los agricultores de nuestras comunas\", sostuvo. Diputado de Republicanos anuncia comisión investigadora En paralelo al pronunciamiento de los jefes comunales, el diputado Cristián Araya (Republicanos) anunció \" una denuncia ante el Ministerio Público para que se establezcan las eventuales responsabilidades penales de quienes provocaron este desastre ambiental y sanitario\". Asimismo, informó que, \"como bancada del Partido Republicano, hemos decidido impulsar la constitución de una comisión especial investigadora para esclarecer las causas y responsabilidades detrás de esta crisis \". Sobre los objetivos de dicha comisión, el diputado detalló que se revisará el otorgamiento y control de los permisos otorgados a la compañía minera . El diputado Cristián Araya (Partido Republicano) anunció una denuncia ante el Ministerio Público y el impulso de una comisión especial investigadora afirmando. (FOTO: ATON) Por último, Araya indicó que \"las medidas anunciadas por Anglo American son claramente insuficientes frente a la magnitud de esta crisis. Aquí no bastan las explicaciones técnicas ni las promesas de reducir las descargas \". \"Exigimos que se ponga término inmediato a los vertimientos contaminantes, que se repare el daño ambiental y que se sancione con todo el rigor de la ley a quienes resulten responsables. Aquí no puede haber impunidad empresarial ni política . La salud de las personas no puede estar subordinada a ningún interés económico \", puntualizó el parlamentario.",
+            "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/alcaldes-de-la-rm-exigen-paralizacion-indefinida-y-revision-de-permisos/2026-12-20/165141.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261220/imag/foto_0000000620261220165141.png",
+            "published_raw": "Sun, 20 Dec 2026 16:51:41 -0300",
+            "published_at": "2026-12-20T16:51:41-0300",
+            "country": "Chile",
+            "region": "Chile",
+            "language": "es",
+            "score_institutional": 5,
+            "score_elections": 0,
+            "score_international": 0,
+            "score_conflict": 0,
+            "score_policy": 1,
+            "score_ideology": 0,
+            "score_actor": 3,
+            "score_noise": 1,
+            "score_accident": 0,
+            "political_evidence": 8,
+            "primary_topic": "Instituciones y gobierno",
+            "secondary_topic": "Economía y políticas públicas",
+            "decision": "ACCEPT",
+            "filter_confidence": "high",
+            "cluster_id": "PML-EVENT-007"
+          }
+        ],
+        "article_count": 1,
+        "unique_sources": 1,
+        "political_science_fit": {
+          "bonus": 9,
+          "labels": "Estado e instituciones",
+          "chile_utility": 61.3
+        },
+        "repeated_in_general_top5": false
+      },
+      {
+        "position": 3,
+        "cluster_id": "PML-EVENT-003",
+        "title": "José de Gregorio: \"Quiroz es el principal responsable del deterioro de la economía chilena este año\"",
+        "topic": "Instituciones y gobierno",
+        "event_type": "GENERAL_POLITICAL_EVENT",
+        "representative_source": "Cooperativa",
+        "url": "https://www.cooperativa.cl/noticias/economia/crecimiento/jose-de-gregorio-quiroz-es-el-principal-responsable-del-deterioro-de/2026-12-20/090858.html",
+        "geography": {
+          "country": "Chile",
+          "region": "Chile"
+        },
+        "relevance": {
+          "score": 50.8,
+          "level": "BAJA",
+          "components": {
+            "political_impact": 52,
+            "freshness": 80,
             "source_count": 30,
             "geographic_scope": 40,
             "continuity": 32
@@ -449,108 +578,36 @@
           "source_count": 1,
           "sources": "Cooperativa"
         },
-        "first_seen": "2026-12-19T13:10:03-0300",
-        "last_seen": "2026-12-19T13:10:03-0300",
+        "first_seen": "2026-12-20T09:08:58-0300",
+        "last_seen": "2026-12-20T09:08:58-0300",
         "articles": [
           {
             "source_id": "cooperativa_politica",
             "source": "Cooperativa",
-            "title": "RN designó al exconstituyente Ruggero Cozzi como diputado en reemplazo de Schalper",
-            "description": "La directiva nacional de Renovación Nacional (RN) nominó al abogado Ruggero Cozzi para ocupar el cargo de diputado -por el Distrito 11- que dejó Diego Schalper tras su nombramiento como ministro del Trabajo y Previsión Social . La colectividad anunció la decisión este sábado a través de un comunicado público, en el que destacó que el jurista de la Pontificia Universidad Católica \"cuenta con un magíster en Derecho de la Universidad de Turín, Italia\" y se ha \"desempeñado como abogado litigante en el sector privado, especializándose en materias de recursos naturales y regulación\" . Cozzi inició su trayectoria política como presidente del Centro de Alumnos de Derecho de la UC, en 2021 fue electo convencional constituyente en representación del Distrito 6 de la Región de Valparaíso y participó activamente en la campaña del Rechazo en 2022 . También fue integrante de la anterior directiva nacional de RN, encabezada por Rodrigo Galilea, y actualmente forma parte del directorio del Instituto Libertad. \"Como directiva nacional, tenemos la convicción de que su sólida formación profesional, experiencia política, vocación de servicio público y compromiso con los principios de RN le permitirán asumir con responsabilidad este importante desafío, honrando la representación parlamentaria de nuestro partido y trabajando al servicio de las personas del país\", concluye la misiva. Ver esta publicación en Instagram Una publicación compartida por Renovacion Nacional (@rnchile)",
-            "url": "https://www.cooperativa.cl/noticias/pais/politica/renovacion-nacional/rn-designo-al-exconstituyente-ruggero-cozzi-como-diputado-en-reemplazo/2026-12-19/131003.html",
-            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261219/imag/foto_0000000220261219131003.jpg",
-            "published_raw": "Sat, 19 Dec 2026 13:10:03 -0300",
-            "published_at": "2026-12-19T13:10:03-0300",
+            "title": "José de Gregorio: \"Quiroz es el principal responsable del deterioro de la economía chilena este año\"",
+            "description": "El expresidente del Banco Central José de Gregorio (2007-2011) afirmó que \" el ministro Quiroz es el principal responsable del deterioro de la economía chilena este año\" . Entrevistado por La Tercera , el exmilitante DC afirmó que el  Gobierno de José Antonio Kast \"es el responsable de la situación económica (de recesión) en la que estamos\" , pues \"no hay factores externos que permitan explicar el deterioro de la economía\": es una crisis \"bastante interna\", enfatizó. \"Hay que explicar tres puntos menos de crecimiento\" \" Hace un año se estimaba que Chile iba a crecer 2,5 por ciento en 2026. Entra un Gobierno que, entre comillas, 'sabe cómo hacerlo', y hoy estamos con una caída del PIB de 0,5 por ciento . Hay que explicar tres puntos de menos crecimiento. Eso es inédito\" , explicó. Dijo además que \" Chile es de los 12 países que menos crece dentro del mundo emergente \", mientras el resto del mundo  \"sigue creciendo\"; \"todos los países siguen creciendo lo mismo\" que se proyectaba. \"Estamos hablando de 82 países emergentes y avanzados que, en promedio, están creciendo lo mismo, y hay una discusión en la economía internacional por esta resiliencia del mundo al shock petrolero (derivado de la guerra en Irán). Entonces, es impresionante : son tres puntos la caída en la proyección de PIB para Chile este año, mientras que para el mundo es cero, porque sigue igual\", detalló. El exdecano de la Facultad de Economía y Negocios de la Universidad de Chile señaló que la caída de la producción minera \"explica un punto\" menos del crecimiento esperado, y \"el efecto de El Niño 0,2 ó 0,3\", y \"con eso llegamos a 1,3 puntos, (pero) faltan (otros) 1,7\". \"Gestión económica deficiente\" Sobre las causas de esta crisis, indicó que \"hay muchas cosas que pasan, pero obviamente hubo un shock de confianza muy importante (...) gatillado en el bencinazo \", a lo que se suman \"problemas de gestión\". \"Obviamente el Gobierno tiene una responsabilidad bastante importante en el mal desempeño de la economía de este año. No cabe la menor duda. La gestión económica de este Gobierno ha sido deficiente , y (el ministro de Hacienda) como jefe del equipo económico, tiene la principal responsabilidad. (...) Pareciera no tener contrapesos, pero eso tiene como corolario que el ministro Quiroz es el principal responsable del deterioro de la economía chilena este año \", subrayó. A su juicio, \" el pecado original fue declarar que este país era un desastre , proponer una ley para 'reconstruirlo' y, cuando llegó el bencinazo, decir: 'Perdón señor, pero este país está tan mal, que no podemos hacer nada'. Ese relato obviamente le afecta mucho a la gente común y corriente\". Consultado por la opinión de  Joseph Ramos , quien dijo que el ministro Quiroz \"no está a la altura de lo que se necesita\" , De Gregorio contestó: \"En general, estoy de acuerdo con Joe Ramos. Es un economista muy lúcido\". \"Ha habido una mala gestión económica, pero probablemente, en general, buenas ideas y buenos proyectos\", matizó. Sin embargo, \"tampoco son iniciativas tremendas: la de reconstrucción es una rebaja de impuestos con algunas compensaciones, y la de MK4  (sobre mercado de capitales) no es donde está el corazón del problema del crecimiento chileno. No quiero decir que no ayudan, pero cuidado con sobredimensionarlas , porque genera mucha decepción cuando no tienen los impactos que uno esperaría\". \"Subestimación del problema\" del empleo El también  exministro de Economía, Minería y Energía de Ricardo Lagos  señaló que \"el tema de crecimiento de la economía es de primer orden\", porque \"una economía no puede vivir de subsidios al empleo, (sino que) tiene que ser capaz de generar empleo\". \" Si esta economía estuviera creciendo 2 o 3 por ciento, no estaríamos con el desempleo en 10 por ciento  (...) Ése es el centro del problema \", sostuvo. Al mismo tiempo, \" el hecho de que no se hayan adoptado medidas a tiempo\" para afrontar la crisis del desempleo por parte del Ejecutivo \"refleja una subestimación del problema , o la incapacidad de abordarlo debido a discrepancias internas en el equipo económico\". En esta línea, respecto al triunvirato compuesto -hasta esta semana- por Quiroz, Daniel Mas y Tomás Rau, dijo que \"nunca se había visto un equipo económico más disfuncional desde el retorno a la democracia\". Estimó que al renunciado Rau \"le faltó poder al interior del Gobierno\", y advirtió que si bien Diego Schalper, Ximena Rincón y Guillermo Ramírez \"son ministros que tienen mucho oficio político\"; su ingreso al Ejecutivo también entraña riesgos, ya que  \"cuando hay politización, se corre el riesgo de que se hagan políticas con poco sustento técnico, para salir del paso \". Fontaine \"puede ser un muy buen presidente\" del Banco Central Finalmente, De Gregorio  respaldó el nombre de Juan Andrés Fontaine como carta para presidir el Banco Central . \"Me parece un muy buen economista, (...) una persona que entiende mucho de banca central . Es también una persona pragmática, que escucha, tiene capacidad de liderazgo y, por lo tanto,  puede ser un muy buen presidente\" , dijo. Desdramatizó, de paso, su cercanía personal con Jorge Quiroz, pues \"la institucionalidad del Banco Central es muy fuerte\", incluye \"un Consejo y está muy claro en lo que es la autonomía\". ",
+            "url": "https://www.cooperativa.cl/noticias/economia/crecimiento/jose-de-gregorio-quiroz-es-el-principal-responsable-del-deterioro-de/2026-12-20/090858.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261220/imag/foto_0000000220261220090858.png",
+            "published_raw": "Sun, 20 Dec 2026 09:08:58 -0300",
+            "published_at": "2026-12-20T09:08:58-0300",
             "country": "Chile",
             "region": "Chile",
             "language": "es",
-            "score_institutional": 3,
-            "score_elections": 1,
-            "score_international": 0,
-            "score_conflict": 0,
-            "score_policy": 0,
-            "score_ideology": 0,
-            "score_actor": 4,
-            "score_noise": 0,
-            "score_accident": 0,
-            "political_evidence": 8,
-            "primary_topic": "Instituciones y gobierno",
-            "secondary_topic": "Elecciones y opinión pública",
-            "decision": "ACCEPT",
-            "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-009"
-          }
-        ],
-        "article_count": 1,
-        "unique_sources": 1,
-        "political_science_fit": {
-          "bonus": 21,
-          "labels": [
-            "Estado e instituciones",
-            "Congreso y proceso legislativo"
-          ],
-          "chile_utility": 67
-        },
-        "repeated_in_general_top5": false
-      },
-      {
-        "position": 2,
-        "cluster_id": "PML-EVENT-004",
-        "title": "Analista presagia mayores problemas si nuevo gabinete de Kast no implica \"un giro real a la centroderecha\"",
-        "topic": "Instituciones y gobierno",
-        "event_type": "GENERAL_POLITICAL_EVENT",
-        "representative_source": "Cooperativa",
-        "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/analista-presagia-mayores-problemas-si-nuevo-gabinete-de-kast-no-implica/2026-12-19/143220.html",
-        "geography": {
-          "country": "Chile",
-          "region": "Chile"
-        },
-        "relevance": {
-          "score": 48,
-          "level": "BAJA",
-          "components": {
-            "political_impact": 51,
-            "freshness": 62,
-            "source_count": 30,
-            "geographic_scope": 55,
-            "continuity": 30
-          }
-        },
-        "coverage": {
-          "article_count": 1,
-          "source_count": 1,
-          "sources": "Cooperativa"
-        },
-        "first_seen": "2026-12-19T14:32:20-0300",
-        "last_seen": "2026-12-19T14:32:20-0300",
-        "articles": [
-          {
-            "source_id": "cooperativa_politica",
-            "source": "Cooperativa",
-            "title": "Analista presagia mayores problemas si nuevo gabinete de Kast no implica \"un giro real a la centroderecha\"",
-            "description": "La llegada del nuevo ministro del Trabajo y Previsión Social, Diego Schalper (RN) , ha generado especulaciones sobre la relación que tendrá con el resto del gabinete, especialmente debido a que desde ya se interpretó como un  contrapeso del ministro de Hacienda, Jorge Quiroz. Su antecesor, Tomás Rau, dejó el cargo por diferencias con Quiroz para tomar medidas para frenar la crisis laboral , que registra un 10% de desempleo. El exdiputado representa un cambio de perfil para la cartera, y llegó acompañado de un inmediato anuncio de 550 mil millones de pesos para afrontar estos problemas . En esta línea, el analista político Germán Silva , docente de la Universidad Andrés Bello, apuntó que \"acá va a haber un contrapeso importante a la figura de supraministro que, en la práctica, el propio Presidente Kast ha construido de Jorge Quiroz\". \"Schalper habló —y me imagino que son las condiciones que puso para entrar al Gobierno— de aumentar los subsidios al trabajo, una política en la cual Quiroz está completamente en contra \". Como ambos ministros tienen personalidades fuertes y expresan sus opiniones de esa manera en público, no es descabellado pensar \"que el Presidente Kast va a tener un problema de gobernabilidad evidente, salvo que quisiera hacer un giro real hacia la centroderecha \", apuntó Silva respecto al ajuste ministerial, que puso además a Ximena Rincón  (Demócratas) en Economía y a Guillermo Ramírez (UDI) en Energía. Economista: Deberá alinearse Schalper es uno de los impulsores de los subsidios a la contratación en R enovación Nacional y, previo a su nombramiento, había presentado una propuesta para triplicar los cupos vigentes del Plan Chile Despega, de 100 mil a 300 mil , considerando que registra cerca de 200 mil postulantes y unos 50 mil beneficios entregados. El economista Carlos Smith analizó la situación laboral y señaló que \"si uno es realista, el  desempleo no lo resuelve el Ministerio, lo resuelve el crecimiento . Con una economía que cae este año y tasas de interés al alza, los subsidios ayudan a amortiguar, pero no revierten la tendencia; ayudan a contener\". \"El Plan Chile Despega ya entregó 50 mil subsidios y el desempleo sigue en el 10 %. Mi expectativa es que el desempleo se mueva entre 9 y 9,5 % el próximo año . Para bajar de verdad, lo que necesitamos es que vuelva la inversió n. Y la gran prueba para Schalper, finalmente, va a ser alinearse con Hacienda , porque sin una coordinación los recursos anunciados pueden quedarse en el papel\", sostuvo. En tanto, la iniciativa que flexibiliza la aplicación de la jornada laboral de 40 horas y establece un estatuto para el turismo -aprobado en particular en la Comisión de Trabajo de la Cámara Baja- continuará su discusión en la Comisión de Economía antes de pasar a la Sala. Entre las principales modificaciones, contempla ampliar el período de cálculo de la jornada de 4 a 16 semanas para el conjunto de la economía, y hasta 52 para turismo y variados. \"Premura\" sin \"precipitación\" El ahora ministro del Trabajo sostuvo esta mañana su primera reunión con especialistas, con el objetivo de definir los lineamientos que debe tomar la cartera para revertir la crisis laboral que mantiene, en el trimestre de agosto-octubre, a más de un millón de personas sin trabajo, casi un 20% más que en el año pasado. El Presidente José Antonio Kast encargó a Schalper que presente este lunes la agenda laboral y social del Gobierno para enfrentar la crisis. En ella están incluidas medidas como 550 mil millones de pesos adicionales , que según el nuevo ministro, irán a un fondo para enfrentar la situación y se analizará su distribución, además de un bono de 50 mil pesos por niño para las familias más vulnerables, lo que aumentaría a 100 mil si el padre o madre llevan más de seis meses cesantes. A 24 horas de asumir, Schalper aseveró: \"Quiero decirle a las familias que están en su casa que somos conscientes de que tenemos una emergencia laboral y una emergencia de ingreso ; somos conscientes que muchas familias, incluso con trabajo, tienen dificultades de llegar a fin de mes\". \"Por lo mismo, estamos trabajando en hacer un buen diagnóstico, en llegar con buenas propuestas y en hacer que este fondo inicial de 550 millones que ha comprometido el Presidente se ejecute de la manera más eficiente posible. Quiero que hagamos esto bien, y hacerlo bien es hacerlo con premura, pero no con precipitación. Este ministro va a actuar con mucha premura, pero sin precipitación\", enfatizó. Asimismo, confirmó que los dos subsecretarios: Gustavo Rosende, del Trabajo, y Elisa Cabezón, de Previsión Social , seguirán en sus cargos.",
-            "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/analista-presagia-mayores-problemas-si-nuevo-gabinete-de-kast-no-implica/2026-12-19/143220.html",
-            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261219/imag/foto_0000001420261219143220.jpg",
-            "published_raw": "Sat, 19 Dec 2026 14:32:20 -0300",
-            "published_at": "2026-12-19T14:32:20-0300",
-            "country": "Chile",
-            "region": "Chile",
-            "language": "es",
-            "score_institutional": 6,
+            "score_institutional": 4,
             "score_elections": 0,
             "score_international": 0,
-            "score_conflict": 0,
-            "score_policy": 1,
-            "score_ideology": 1,
+            "score_conflict": 1,
+            "score_policy": 4,
+            "score_ideology": 0,
             "score_actor": 2,
             "score_noise": 0,
             "score_accident": 0,
-            "political_evidence": 10,
+            "political_evidence": 11,
             "primary_topic": "Instituciones y gobierno",
             "secondary_topic": "Economía y políticas públicas",
             "decision": "ACCEPT",
             "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-004"
+            "cluster_id": "PML-EVENT-003"
           }
         ],
         "article_count": 1,
@@ -558,101 +615,29 @@
         "political_science_fit": {
           "bonus": 9,
           "labels": "Estado e instituciones",
-          "chile_utility": 57
+          "chile_utility": 59.8
         },
         "repeated_in_general_top5": false
-      },
-      {
-        "position": 3,
-        "cluster_id": "PML-EVENT-008",
-        "title": "Derrames de Los Bronces pueden ser sancionados por nueva ley de delitos económicos y ambientales",
-        "topic": "Instituciones y gobierno",
-        "event_type": "INSTITUTIONAL_DECISION",
-        "representative_source": "Cooperativa",
-        "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/derrames-de-los-bronces-pueden-ser-sancionados-por-nueva-ley-de-delitos/2026-12-19/170216.html",
-        "geography": {
-          "country": "Chile",
-          "region": "Chile"
-        },
-        "relevance": {
-          "score": 54.8,
-          "level": "MEDIA",
-          "components": {
-            "political_impact": 81,
-            "freshness": 62,
-            "source_count": 30,
-            "geographic_scope": 40,
-            "continuity": 30
-          }
-        },
-        "coverage": {
-          "article_count": 1,
-          "source_count": 1,
-          "sources": "Cooperativa"
-        },
-        "first_seen": "2026-12-19T17:02:16-0300",
-        "last_seen": "2026-12-19T17:02:16-0300",
-        "articles": [
-          {
-            "source_id": "cooperativa_politica",
-            "source": "Cooperativa",
-            "title": "Derrames de Los Bronces pueden ser sancionados por nueva ley de delitos económicos y ambientales",
-            "description": "El senador Matías Walker (Demócratas) , autor de la nueva Ley de Delitos Económicos y Atentados contra el Medio Ambiente , señaló que los derrames de la minera Los Bronces podrían  ser sancionados con esta normativa - que se encuentra vigente desde este año- al contemplar castigos severos para actos que afectan el entorno y los ecosistemas. \"A propósito de la paralización de Los Bronces decretada por la Superintendencia del Medio Ambiente y autorizada por el Segundo Tribunal Ambiental, me han preguntado qué es lo que ocurre con nuestra Ley de Delitos Económicos y atentados contra el Medio Ambiente. Recordemos que esta ley que promovimos se publicó el año 2023 y está totalmente vigente\" , enfatizó el parlamentario por la Región de Coquimbo. El legislador explicó que este nuevo cuerpo legal \"sanciona los casos de afectación grave al medio ambiente cometidos por dolo o negligencia en el ejercicio de una actividad económica por parte de una empresa , como podría ser el caso de Los Bronces\". \"¿Qué significa esto? Que no solamente puede haber responsabilidades individuales sino que también responsabilidades de las personas jurídicas con un sistema de cumplimiento diferenciado de condenas y también comiso de ganancias ilegítimas que podría establecerse en este caso\", puntualizó. Walker también hizo hincapié en la necesidad de \"estar muy atentos a que se pudiera aplicar estas sanciones también por entrega de información falsa o incompleta de forma inexcusable a la Superintendencia de Medio Ambiente que también está sancionado por esta ley que promovimos\". Nuestra ley de delitos económicos y atentados contra el medio ambiente sanciona a las empresas que afecten el medio ambiente con dolo o negligencia, también la entrega de información manifiestamente falsa a la SMA. Hoy la prioridad es la emergencia, pero es relevante conocer cómo la nueva ley contempla la responsabilidad de las personas jurídicas, con sistema especial de determinación de penas, comiso de ganancias ilegítimas y aplicación de días multa. Por eso se les dio un año para actualizar sus modelos de prevención. — Matías Walker Prieto (@matiaswalkerp) December 19, 2026 Alerta sanitaria en la RM El Ministerio de Salud (Minsal) decretó alerta sanitaria para la Región Metropolitana tras registrarse durante la madrugada una nueva descarga de residuos mineros de Anglo American en el estero de San Francisco y el Río Mapocho. \"Desde el inicio de esta emergencia hemos mantenido un monitoreo permanente de la calidad del agua potable y una evaluación continua del riesgo asociado al consumo de frutas y hortalizas regadas con agua del Río Mapocho. Hasta ahora, los antecedentes disponibles nos habían permitido establecer que el riesgo para la salud de la población asociado al consumo de agua potable y de estos alimentos es bajo \", informó la subsecretaria de Salud Pública, Alejandra Pizarro. No obstante, la autoridad advirtió que este nuevo derrame \"genera un escenario de mayor incertidumbre respecto de la evolución de la contaminación y hace necesario reforzar nuestras capacidades de vigilancia, fiscalización y respuesta\". #AHORA | Seremi Salud RM informa que se decreta Alerta Sanitaria en la #RM para abordar emergencia provocada por Minera Los Bronces. https://t.co/lY5fSiHwzI — Seremi de Salud RM (@SeremiSaludRM) December 19, 2026 Aguas Andinas garantiza seguridad en el suministro Eugenio Rodríguez, director de clientes de Aguas Andinas , aseguró que el suministro de agua para las comunas de Las Condes, Lo Barnechea y Vitacura es seguro y sigue garantizado debido al cierre de seis plantas que captaban el recurso desde el Río Mapocho . \"Anoche fuimos informados de un nuevo episodio de descarga de material no neutralizado por minera Los Bronces al Río Mapocho, lo que ha hecho que la calidad del agua del río haya empeorado nuevamente. Queremos ser muy enfáticos en decirles a todos los vecinos de las comunas de Las Condes, Lo Barnechea y Vitacura que pueden seguir tomando el agua potable que llega a sus casas con total tranquilidad \", aseveró. El ejecutivo indicó que -desde el 25 de noviembre- la sanitaria ha abastecido \"a estas comunas en un 60% desde el río Maipo y en un 40% desde fuentes subterráneas , las que son totalmente seguras y cumplen con las exigencias de la norma chilena\". \"Seguiremos redoblando nuestros esfuerzos tanto humanos, operacionales como de infraestructura para mantener la continuidad y calidad del servicio como siempre ha sido, especialmente en estas fechas que vienen con las fiestas de fin de año\", concluyó. Queremos transmitir tranquilidad a la población: el suministro de agua potable en Las Condes, Lo Barnechea y Vitacura es 100% seguro. Como informa Eugenio Rodríguez, Director de Clientes de Aguas Andinas, mantenemos cerradas las seis plantas que captan agua desde el río Mapocho y continuamos abasteciendo a estos sectores mediante el río Maipo y fuentes subterráneas. Seguimos trabajando y monitoreando permanentemente para mantener un servicio seguro, continuo y de calidad — Aguas Andinas (@aguas_andinas) December 19, 2026",
-            "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/derrames-de-los-bronces-pueden-ser-sancionados-por-nueva-ley-de-delitos/2026-12-19/170216.html",
-            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261219/imag/foto_0000000220261219170216.jpg",
-            "published_raw": "Sat, 19 Dec 2026 17:02:16 -0300",
-            "published_at": "2026-12-19T17:02:16-0300",
-            "country": "Chile",
-            "region": "Chile",
-            "language": "es",
-            "score_institutional": 4,
-            "score_elections": 0,
-            "score_international": 1,
-            "score_conflict": 1,
-            "score_policy": 1,
-            "score_ideology": 0,
-            "score_actor": 1,
-            "score_noise": 0,
-            "score_accident": 0,
-            "political_evidence": 8,
-            "primary_topic": "Instituciones y gobierno",
-            "secondary_topic": "Relaciones internacionales",
-            "decision": "ACCEPT",
-            "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-008"
-          }
-        ],
-        "article_count": 1,
-        "unique_sources": 1,
-        "political_science_fit": {
-          "bonus": 22,
-          "labels": [
-            "Estado e instituciones",
-            "Congreso y proceso legislativo"
-          ],
-          "chile_utility": 66.8
-        },
-        "repeated_in_general_top5": true
       }
     ]
   },
   "topics": [
     {
-      "topic": "Instituciones y gobierno",
-      "event_count": 20,
-      "maximum_relevance": 61.9,
-      "leading_story": "Trump agita de nuevo el fantasma del fraude y anuncia un informe sobre injerencia extranjera en las elecciones"
+      "topic": "Relaciones internacionales",
+      "event_count": 2,
+      "maximum_relevance": 67.1,
+      "leading_story": "Ataques de Trump en el Caribe y el Pacífico: 73 bombardeos, más de 250 muertos y denuncias contra EE. UU."
     },
     {
-      "topic": "Relaciones internacionales",
-      "event_count": 1,
-      "maximum_relevance": 50,
-      "leading_story": "México, Brasil y Canadá, un nuevo eje progresista frente a Donald Trump"
+      "topic": "Instituciones y gobierno",
+      "event_count": 20,
+      "maximum_relevance": 59.9,
+      "leading_story": "Trump agita de nuevo el fantasma del fraude y anuncia un informe sobre injerencia extranjera en las elecciones"
     },
     {
       "topic": "Economía y políticas públicas",
       "event_count": 1,
-      "maximum_relevance": 44,
+      "maximum_relevance": 41,
       "leading_story": "Alcalde de Puerto Montt solicitará al Gobierno una \"Política Nacional de Tornados\""
     },
     {
@@ -667,7 +652,7 @@
     "data": []
   },
   "sources": {
-    "representative_sources": ["EL PAÍS", "Cooperativa", "France 24"],
+    "representative_sources": ["France 24", "EL PAÍS", "Cooperativa"],
     "source_count": 3
   },
   "system": {
