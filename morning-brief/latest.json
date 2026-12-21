@@ -3,10 +3,10 @@
     "product": "PML Morning Brief",
     "version": "0.2.4",
     "status": "validated",
-    "date": "2026-12-20",
-    "data_latest_timestamp": "2026-12-20T23:09:06-0300",
-    "data_age_hours": 2.6,
-    "generated_at": "2026-12-21T01:45:23-0300",
+    "date": "2026-12-21",
+    "data_latest_timestamp": "2026-12-21T09:14:29-0300",
+    "data_age_hours": 2.4,
+    "generated_at": "2026-12-21T11:38:23-0300",
     "timezone": "America/Santiago",
     "relevance_model": "PML Relevance Score v0.3.1",
     "selector_model": "PML Top Stories Selector v0.1",
@@ -16,23 +16,99 @@
   },
   "summary": {
     "headline": "Panorama Político Diario",
-    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 24 eventos políticos rankeados. El principal evento se concentra en América Latina y pertenece al eje de Relaciones internacionales.",
+    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 26 eventos políticos rankeados. El principal evento se concentra en Chile y pertenece al eje de Instituciones y gobierno.",
     "diversity": "La selección cubre 2 temas, 3 áreas geográficas y 4 tipos de evento político.",
     "why_it_matters": null
   },
   "metrics": {
     "key_stories": 5,
-    "ranked_events": 24,
+    "ranked_events": 26,
     "topics": 2,
     "geographies": 3,
     "representative_sources": 3,
-    "average_top5_relevance": 58,
-    "maximum_relevance": 67.1
+    "average_top5_relevance": 59.5,
+    "maximum_relevance": 65.4
   },
   "top_stories": [
     {
       "position": 1,
-      "cluster_id": "PML-EVENT-013",
+      "cluster_id": "PML-EVENT-012",
+      "title": "Kast desilusiona hasta a la derecha chilena con una crisis de desempleo que golpea su popularidad",
+      "url": "https://elpais.com/chile/2026-12-21/kast-desilusiona-hasta-a-la-derecha-chilena-con-una-crisis-de-desempleo-que-golpea-su-popularidad.html",
+      "representative_source": "EL PAÍS",
+      "topic": "Instituciones y gobierno",
+      "event_type": "INSTITUTIONAL_CRISIS",
+      "geography": {
+        "group": "Chile",
+        "country": "Chile"
+      },
+      "relevance": {
+        "score": 65.4,
+        "level": "MEDIA-ALTA",
+        "editorial_utility": 65.4
+      },
+      "selection": {
+        "reason": "PML 65.4",
+        "tier": "STRICT",
+        "strict_eligible": true,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "EL PAÍS"
+      },
+      "first_seen": "2026-12-21T06:30:00-0300",
+      "last_seen": "2026-12-21T06:30:00-0300",
+      "entities": "chile",
+      "event_terms": [
+        "crisis",
+        "eleccion"
+      ],
+      "analysis": {
+        "summary": "A un año de su elección, el presidente de Chile realiza a cuentagotas cambios en su Gabinete, tras las presiones oficialistas por un cambio de rumbo",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
+        "watch_next": [
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
+          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
+          null
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "elpais_america",
+          "source": "EL PAÍS",
+          "title": "Kast desilusiona hasta a la derecha chilena con una crisis de desempleo que golpea su popularidad",
+          "description": "A un año de su elección, el presidente de Chile realiza a cuentagotas cambios en su Gabinete, tras las presiones oficialistas por un cambio de rumbo",
+          "url": "https://elpais.com/chile/2026-12-21/kast-desilusiona-hasta-a-la-derecha-chilena-con-una-crisis-de-desempleo-que-golpea-su-popularidad.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/3S6WRY43YFFMJG67TDNACCOCLQ.jpg?auth=3ce2c79619b82224fd7bfa557692ad527909a7bc7b1d45a3287480915251e50f",
+          "published_raw": "Mon, 21 Dec 2026 09:30:00 GMT",
+          "published_at": "2026-12-21T06:30:00-0300",
+          "country": "Chile",
+          "region": "Chile",
+          "language": "es",
+          "score_institutional": 2,
+          "score_elections": 1,
+          "score_international": 0,
+          "score_conflict": 0,
+          "score_policy": 1,
+          "score_ideology": 1,
+          "score_actor": 1,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 6,
+          "primary_topic": "Instituciones y gobierno",
+          "secondary_topic": "Elecciones y opinión pública",
+          "decision": "ACCEPT",
+          "filter_confidence": "high",
+          "cluster_id": "PML-EVENT-012"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "cluster_id": "PML-EVENT-015",
       "title": "Ataques de Trump en el Caribe y el Pacífico: 73 bombardeos, más de 250 muertos y denuncias contra EE. UU.",
       "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261220-ataques-de-trump-en-el-caribe-y-el-pac%C3%ADfico-73-bombardeos-m%C3%A1s-de-250-muertos-y-denuncias-contra-ee-uu",
       "representative_source": "France 24",
@@ -43,12 +119,12 @@
         "country": "Colombia / América Latina"
       },
       "relevance": {
-        "score": 67.1,
+        "score": 63.4,
         "level": "MEDIA-ALTA",
-        "editorial_utility": 67.1
+        "editorial_utility": 75.4
       },
       "selection": {
-        "reason": "PML 67.1",
+        "reason": "PML 63.4; aporta diversidad temática; aporta diversidad geográfica; nuevo tipo de evento",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -103,13 +179,13 @@
           "secondary_topic": "Elecciones y opinión pública",
           "decision": "ACCEPT",
           "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-013"
+          "cluster_id": "PML-EVENT-015"
         }
       ]
     },
     {
-      "position": 2,
-      "cluster_id": "PML-EVENT-014",
+      "position": 3,
+      "cluster_id": "PML-EVENT-016",
       "title": "Trump agita de nuevo el fantasma del fraude y anuncia un informe sobre injerencia extranjera en las elecciones",
       "url": "https://elpais.com/internacional/2026-12-20/trump-anuncia-que-se-ha-presentado-un-informe-sobre-fraude-e-injerencia-extranjera-en-las-elecciones-de-noviembre.html",
       "representative_source": "EL PAÍS",
@@ -120,12 +196,12 @@
         "country": "No identificado / Internacional"
       },
       "relevance": {
-        "score": 59.9,
+        "score": 57.9,
         "level": "MEDIA",
-        "editorial_utility": 71.9
+        "editorial_utility": 60.9
       },
       "selection": {
-        "reason": "PML 59.9; aporta diversidad temática; aporta diversidad geográfica; nuevo tipo de evento",
+        "reason": "PML 57.9; aporta diversidad geográfica; nuevo tipo de evento",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -176,13 +252,92 @@
           "secondary_topic": "Elecciones y opinión pública",
           "decision": "ACCEPT",
           "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-014"
+          "cluster_id": "PML-EVENT-016"
         }
       ]
     },
     {
-      "position": 3,
-      "cluster_id": "PML-EVENT-012",
+      "position": 4,
+      "cluster_id": "PML-EVENT-003",
+      "title": "Diputado Moreno: Incomoda que Chile Vamos tenga seis ministros y el Partido Republicano solo dos",
+      "url": "https://www.cooperativa.cl/noticias/pais/politica/partido-republicano/diputado-moreno-incomoda-que-chile-vamos-tenga-seis-ministros-y-el/2026-12-21/091429.html",
+      "representative_source": "Cooperativa",
+      "topic": "Instituciones y gobierno",
+      "event_type": "GENERAL_POLITICAL_EVENT",
+      "geography": {
+        "group": "Chile",
+        "country": "Chile"
+      },
+      "relevance": {
+        "score": 58.2,
+        "level": "MEDIA",
+        "editorial_utility": 54.2
+      },
+      "selection": {
+        "reason": "PML 58.2; diversidad relajada para completar el brief; nuevo tipo de evento",
+        "tier": "STRICT",
+        "strict_eligible": true,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "Cooperativa"
+      },
+      "first_seen": "2026-12-21T09:14:29-0300",
+      "last_seen": "2026-12-21T09:14:29-0300",
+      "entities": [
+        "chile",
+        "congreso"
+      ],
+      "event_terms": [
+        "crisis",
+        "sanciones"
+      ],
+      "analysis": {
+        "summary": "El diputado Benjamín Moreno, jefe de bancada del Partido Republicano , admitió este lunes que \"incomoda\" que Chile Vamos cuente actualmente con seis ministros dentro del Gabinete y que los republicanos tengan solo a dos representantes. En conversación con El Diario de Cooperativa, el legislador abordó los dichos del Presidente José Antonio Kast , quien reconoció que los recientes nombramientos de Diego Schalper (RN) y Guillermo Ramírez (UDI) para liderar las carteras de…",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
+        "watch_next": [
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
+          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
+          null
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "cooperativa_politica",
+          "source": "Cooperativa",
+          "title": "Diputado Moreno: Incomoda que Chile Vamos tenga seis ministros y el Partido Republicano solo dos",
+          "description": "El diputado Benjamín Moreno, jefe de bancada del Partido Republicano , admitió este lunes que \"incomoda\" que Chile Vamos cuente actualmente con seis ministros dentro del Gabinete y que los republicanos tengan solo a dos representantes. En conversación con El Diario de Cooperativa, el legislador abordó los dichos del Presidente José Antonio Kast , quien reconoció que los recientes nombramientos de Diego Schalper (RN) y Guillermo Ramírez (UDI) para liderar las carteras de Trabajo y Energía incomodaban a la colectividad que ayudó a fundar. \"Naturalmente que al interior (de republicanos) tú tienes personas que están a favor, que son neutras, o que están en contra de estos nombramientos. Pero tú tienes un historial de varios roces en esta materia , donde yo también los he tenido, pero creo que la incomodidad principal es llamar a incomodarse para poder sacar adelante un Gobierno\", puntualizó el parlamentario. [Lea también]   El cambio de gabinete con que Kast \"amarra a Chile Vamos y calla a Schalper\" En ese sentido, Moreno señaló que \"evidentemente cuando en un cambio de Gabinete tú dices: 'hoy día Chile Vamos tiene seis ministros y Republicanos tiene dos', esa foto claramente incomoda un poquitito al interior de las filas , eso no es una sorpresa\". \"Incomoda que en Chile Vamos sean seis ministros y en el Partido Republicano sean dos . ¿Eso genera un poco de ruido al interior? Sí, genera un poco de ruido . ¿Es eso condición suficiente para que nosotros pidamos que hay que hacer un cambio de Gabinete? Yo creo que no \", enfatizó. El jefe de la bancada republicana hizo hincapié en que los nombramientos ministeriales son una \"atribución presidencial, yo soy muy respetuoso de eso,   (ya que) es el Presidente quien ve toda la cancha y quien puede ponderar todos los factores\". Asimismo, el diputado valoró los atributos de los ministros recientemente designados por Kast: \"Tú requieres alguien que le dé un cariz político a esta cartera (Trabajo) , mucho más comunicacional, y ahí claramente el ministro Schalper calza con eso, lo mismo que ocurre con el ingreso de Guillermo Ramírez (a Energía)\". \"Yo vengo pidiendo hace bastante tiempo que personas como Diego Schalper entren al Gabinete .  Él tiene habilidades, cualidades, así también como Guillermo Ramírez : empuje, conoce el Congreso, que eran ciertas características que nosotros necesitamos ahora dentro del Gobierno\", resaltó. Contaminación del Mapocho \"hasta ahora se ha podido manejar bien\" En el plano medioambiental, Moreno respondió a las críticas del gobernador metropolitano, Claudio Orrego, quien en Cooperativa acusó inacción del Ejecutivo frente a la crisis de contaminación en el Río Mapocho . \" Yo al gobernador Orrego no le he escuchado nunca nada positivo del Gobierno o de los republicanos, en lo personal; no me sorprende tampoco . ¿Quiere decir que tenga o no tenga razón? No lo sé\", respondió. No obstante, cuestionó el viralizado episodio ocurrido en un punto de prensa donde autoridades -entre ellas el ministro de Minería, Louis De Grange y la ministra de Medio Ambitente, Francisca Toledo- guardaron silencio durante cerca de 20 segundos tras una pregunta. \"La imagen que se viralizó evidentemente que habla mal de quien debiese haber tomado la batuta en las emergencias . Si a ti te dejan como encargado de una emergencia, yo lo primero que hago es buscar todo tipo de información y estar más preparado\", sostuvo. Moreno calificó la escena como un \"lapsus\" comunicacional que no invalida el despliegue de fiscalizaciones y sanciones: \"A mí me preocupa una cosa, que hasta ahora se ha podido manejar bien, que es el agua potable dentro de la Región Metropolitana : no ha sufrido consecuencias, el agua se puede tomar, está bien hasta ahora, eso es todo lo que informan las autoridades\", aseveró.",
+          "url": "https://www.cooperativa.cl/noticias/pais/politica/partido-republicano/diputado-moreno-incomoda-que-chile-vamos-tenga-seis-ministros-y-el/2026-12-21/091429.html",
+          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261221/imag/foto_0000000220261221091429.jpg",
+          "published_raw": "Mon, 21 Dec 2026 09:14:29 -0300",
+          "published_at": "2026-12-21T09:14:29-0300",
+          "country": "Chile",
+          "region": "Chile",
+          "language": "es",
+          "score_institutional": 6,
+          "score_elections": 0,
+          "score_international": 1,
+          "score_conflict": 0,
+          "score_policy": 0,
+          "score_ideology": 0,
+          "score_actor": 5,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 12,
+          "primary_topic": "Instituciones y gobierno",
+          "secondary_topic": "Relaciones internacionales",
+          "decision": "ACCEPT",
+          "filter_confidence": "high",
+          "cluster_id": "PML-EVENT-003"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "cluster_id": "PML-EVENT-014",
       "title": "Longueira recurre de amparo por caso SQM: \"Suprema tendrá la oportunidad de corregir esta aberración\"",
       "url": "https://www.cooperativa.cl/noticias/pais/judicial/casos-emblematicos/longueira-recurre-de-amparo-por-caso-sqm-suprema-tendra-la-oportunidad/2026-12-20/230906.html",
       "representative_source": "Cooperativa",
@@ -193,12 +348,12 @@
         "country": "Chile"
       },
       "relevance": {
-        "score": 55.7,
+        "score": 52.7,
         "level": "MEDIA",
-        "editorial_utility": 58.7
+        "editorial_utility": 45.7
       },
       "selection": {
-        "reason": "PML 55.7; fallback editorial controlado; aporta diversidad geográfica; nuevo tipo de evento",
+        "reason": "PML 52.7; fallback editorial controlado; diversidad relajada para completar el brief",
         "tier": "FALLBACK",
         "strict_eligible": false,
         "selector": "PML Top Stories Selector v0.3"
@@ -252,156 +407,7 @@
           "secondary_topic": "Economía y políticas públicas",
           "decision": "ACCEPT",
           "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-012"
-        }
-      ]
-    },
-    {
-      "position": 4,
-      "cluster_id": "PML-EVENT-018",
-      "title": "El Gobierno indulta este lunes al ex fiscal general del Estado",
-      "url": "https://elpais.com/espana/2026-12-20/el-gobierno-indulta-este-lunes-al-ex-fiscal-general-del-estado.html",
-      "representative_source": "EL PAÍS",
-      "topic": "Instituciones y gobierno",
-      "event_type": "GENERAL_POLITICAL_EVENT",
-      "geography": {
-        "group": "No identificado",
-        "country": "No identificado / Internacional"
-      },
-      "relevance": {
-        "score": 54.8,
-        "level": "MEDIA",
-        "editorial_utility": 49.8
-      },
-      "selection": {
-        "reason": "PML 54.8; fallback editorial controlado; diversidad relajada para completar el brief",
-        "tier": "FALLBACK",
-        "strict_eligible": false,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "EL PAÍS"
-      },
-      "first_seen": "2026-12-20T18:05:47-0300",
-      "last_seen": "2026-12-20T18:05:47-0300",
-      "entities": [],
-      "event_terms": [],
-      "analysis": {
-        "summary": "La medida de gracia para Álvaro García Ortiz se aprobará en el último Consejo de Ministros del año. El PP, indignado: “La condescendencia de Sánchez con el delito es enfermiza”",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / Internacional.",
-        "watch_next": [
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
-          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
-          null
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "elpais_america",
-          "source": "EL PAÍS",
-          "title": "El Gobierno indulta este lunes al ex fiscal general del Estado",
-          "description": "La medida de gracia para Álvaro García Ortiz se aprobará en el último Consejo de Ministros del año. El PP, indignado: “La condescendencia de Sánchez con el delito es enfermiza”",
-          "url": "https://elpais.com/espana/2026-12-20/el-gobierno-indulta-este-lunes-al-ex-fiscal-general-del-estado.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/WQQV6X57ZRHQJM6E4RVCKXADAI.jpg?auth=e19ddbdc1fabacf43eb9d5734e7994c58632e0bf4b0d50ef04e2df809b1c463f",
-          "published_raw": "Sun, 20 Dec 2026 21:05:47 GMT",
-          "published_at": "2026-12-20T18:05:47-0300",
-          "country": "No identificado",
-          "region": "Internacional",
-          "language": "es",
-          "score_institutional": 2,
-          "score_elections": 0,
-          "score_international": 0,
-          "score_conflict": 0,
-          "score_policy": 0,
-          "score_ideology": 0,
-          "score_actor": 1,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 3,
-          "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": null,
-          "decision": "ACCEPT",
-          "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-018"
-        }
-      ]
-    },
-    {
-      "position": 5,
-      "cluster_id": "PML-EVENT-008",
-      "title": "Derrames de Los Bronces pueden ser sancionados por nueva ley de delitos económicos y ambientales",
-      "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/derrames-de-los-bronces-pueden-ser-sancionados-por-nueva-ley-de-delitos/2026-12-19/170216.html",
-      "representative_source": "Cooperativa",
-      "topic": "Instituciones y gobierno",
-      "event_type": "INSTITUTIONAL_DECISION",
-      "geography": {
-        "group": "Chile",
-        "country": "Chile"
-      },
-      "relevance": {
-        "score": 52.3,
-        "level": "MEDIA",
-        "editorial_utility": 46.3
-      },
-      "selection": {
-        "reason": "PML 52.3; diversidad relajada para completar el brief; nuevo tipo de evento",
-        "tier": "STRICT",
-        "strict_eligible": true,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "Cooperativa"
-      },
-      "first_seen": "2026-12-19T17:02:16-0300",
-      "last_seen": "2026-12-19T17:02:16-0300",
-      "entities": [],
-      "event_terms": [
-        "tribunal",
-        "sanciones"
-      ],
-      "analysis": {
-        "summary": "El senador Matías Walker (Demócratas) , autor de la nueva Ley de Delitos Económicos y Atentados contra el Medio Ambiente , señaló que los derrames de la minera Los Bronces podrían  ser sancionados con esta normativa - que se encuentra vigente desde este año- al contemplar castigos severos para actos que afectan el entorno y los ecosistemas.",
-        "why_it_matters": "Es relevante porque involucra una decisión institucional que puede modificar reglas, prioridades o el desarrollo de la agenda pública. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
-        "watch_next": [
-          "Las siguientes etapas formales de la decisión y su implementación por las instituciones involucradas.",
-          "Nuevas resoluciones, actos administrativos o pronunciamientos oficiales vinculados al proceso.",
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "cooperativa_politica",
-          "source": "Cooperativa",
-          "title": "Derrames de Los Bronces pueden ser sancionados por nueva ley de delitos económicos y ambientales",
-          "description": "El senador Matías Walker (Demócratas) , autor de la nueva Ley de Delitos Económicos y Atentados contra el Medio Ambiente , señaló que los derrames de la minera Los Bronces podrían  ser sancionados con esta normativa - que se encuentra vigente desde este año- al contemplar castigos severos para actos que afectan el entorno y los ecosistemas. \"A propósito de la paralización de Los Bronces decretada por la Superintendencia del Medio Ambiente y autorizada por el Segundo Tribunal Ambiental, me han preguntado qué es lo que ocurre con nuestra Ley de Delitos Económicos y atentados contra el Medio Ambiente. Recordemos que esta ley que promovimos se publicó el año 2023 y está totalmente vigente\" , enfatizó el parlamentario por la Región de Coquimbo. El legislador explicó que este nuevo cuerpo legal \"sanciona los casos de afectación grave al medio ambiente cometidos por dolo o negligencia en el ejercicio de una actividad económica por parte de una empresa , como podría ser el caso de Los Bronces\". \"¿Qué significa esto? Que no solamente puede haber responsabilidades individuales sino que también responsabilidades de las personas jurídicas con un sistema de cumplimiento diferenciado de condenas y también comiso de ganancias ilegítimas que podría establecerse en este caso\", puntualizó. Walker también hizo hincapié en la necesidad de \"estar muy atentos a que se pudiera aplicar estas sanciones también por entrega de información falsa o incompleta de forma inexcusable a la Superintendencia de Medio Ambiente que también está sancionado por esta ley que promovimos\". Nuestra ley de delitos económicos y atentados contra el medio ambiente sanciona a las empresas que afecten el medio ambiente con dolo o negligencia, también la entrega de información manifiestamente falsa a la SMA. Hoy la prioridad es la emergencia, pero es relevante conocer cómo la nueva ley contempla la responsabilidad de las personas jurídicas, con sistema especial de determinación de penas, comiso de ganancias ilegítimas y aplicación de días multa. Por eso se les dio un año para actualizar sus modelos de prevención. — Matías Walker Prieto (@matiaswalkerp) December 19, 2026 Alerta sanitaria en la RM El Ministerio de Salud (Minsal) decretó alerta sanitaria para la Región Metropolitana tras registrarse durante la madrugada una nueva descarga de residuos mineros de Anglo American en el estero de San Francisco y el Río Mapocho. \"Desde el inicio de esta emergencia hemos mantenido un monitoreo permanente de la calidad del agua potable y una evaluación continua del riesgo asociado al consumo de frutas y hortalizas regadas con agua del Río Mapocho. Hasta ahora, los antecedentes disponibles nos habían permitido establecer que el riesgo para la salud de la población asociado al consumo de agua potable y de estos alimentos es bajo \", informó la subsecretaria de Salud Pública, Alejandra Pizarro. No obstante, la autoridad advirtió que este nuevo derrame \"genera un escenario de mayor incertidumbre respecto de la evolución de la contaminación y hace necesario reforzar nuestras capacidades de vigilancia, fiscalización y respuesta\". #AHORA | Seremi Salud RM informa que se decreta Alerta Sanitaria en la #RM para abordar emergencia provocada por Minera Los Bronces. https://t.co/lY5fSiHwzI — Seremi de Salud RM (@SeremiSaludRM) December 19, 2026 Aguas Andinas garantiza seguridad en el suministro Eugenio Rodríguez, director de clientes de Aguas Andinas , aseguró que el suministro de agua para las comunas de Las Condes, Lo Barnechea y Vitacura es seguro y sigue garantizado debido al cierre de seis plantas que captaban el recurso desde el Río Mapocho . \"Anoche fuimos informados de un nuevo episodio de descarga de material no neutralizado por minera Los Bronces al Río Mapocho, lo que ha hecho que la calidad del agua del río haya empeorado nuevamente. Queremos ser muy enfáticos en decirles a todos los vecinos de las comunas de Las Condes, Lo Barnechea y Vitacura que pueden seguir tomando el agua potable que llega a sus casas con total tranquilidad \", aseveró. El ejecutivo indicó que -desde el 25 de noviembre- la sanitaria ha abastecido \"a estas comunas en un 60% desde el río Maipo y en un 40% desde fuentes subterráneas , las que son totalmente seguras y cumplen con las exigencias de la norma chilena\". \"Seguiremos redoblando nuestros esfuerzos tanto humanos, operacionales como de infraestructura para mantener la continuidad y calidad del servicio como siempre ha sido, especialmente en estas fechas que vienen con las fiestas de fin de año\", concluyó. Queremos transmitir tranquilidad a la población: el suministro de agua potable en Las Condes, Lo Barnechea y Vitacura es 100% seguro. Como informa Eugenio Rodríguez, Director de Clientes de Aguas Andinas, mantenemos cerradas las seis plantas que captan agua desde el río Mapocho y continuamos abasteciendo a estos sectores mediante el río Maipo y fuentes subterráneas. Seguimos trabajando y monitoreando permanentemente para mantener un servicio seguro, continuo y de calidad — Aguas Andinas (@aguas_andinas) December 19, 2026",
-          "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/derrames-de-los-bronces-pueden-ser-sancionados-por-nueva-ley-de-delitos/2026-12-19/170216.html",
-          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261219/imag/foto_0000000220261219170216.jpg",
-          "published_raw": "Sat, 19 Dec 2026 17:02:16 -0300",
-          "published_at": "2026-12-19T17:02:16-0300",
-          "country": "Chile",
-          "region": "Chile",
-          "language": "es",
-          "score_institutional": 4,
-          "score_elections": 0,
-          "score_international": 1,
-          "score_conflict": 1,
-          "score_policy": 1,
-          "score_ideology": 0,
-          "score_actor": 1,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 8,
-          "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Relaciones internacionales",
-          "decision": "ACCEPT",
-          "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-008"
+          "cluster_id": "PML-EVENT-014"
         }
       ]
     }
@@ -414,7 +420,79 @@
     "stories": [
       {
         "position": 1,
-        "cluster_id": "PML-EVENT-011",
+        "cluster_id": "PML-EVENT-009",
+        "title": "Derrames de Los Bronces pueden ser sancionados por nueva ley de delitos económicos y ambientales",
+        "topic": "Instituciones y gobierno",
+        "event_type": "INSTITUTIONAL_DECISION",
+        "representative_source": "Cooperativa",
+        "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/derrames-de-los-bronces-pueden-ser-sancionados-por-nueva-ley-de-delitos/2026-12-19/170216.html",
+        "geography": {
+          "country": "Chile",
+          "region": "Chile"
+        },
+        "relevance": {
+          "score": 49.3,
+          "level": "BAJA",
+          "components": {
+            "political_impact": 81,
+            "freshness": 40,
+            "source_count": 30,
+            "geographic_scope": 40,
+            "continuity": 30
+          }
+        },
+        "coverage": {
+          "article_count": 1,
+          "source_count": 1,
+          "sources": "Cooperativa"
+        },
+        "first_seen": "2026-12-19T17:02:16-0300",
+        "last_seen": "2026-12-19T17:02:16-0300",
+        "articles": [
+          {
+            "source_id": "cooperativa_politica",
+            "source": "Cooperativa",
+            "title": "Derrames de Los Bronces pueden ser sancionados por nueva ley de delitos económicos y ambientales",
+            "description": "El senador Matías Walker (Demócratas) , autor de la nueva Ley de Delitos Económicos y Atentados contra el Medio Ambiente , señaló que los derrames de la minera Los Bronces podrían  ser sancionados con esta normativa - que se encuentra vigente desde este año- al contemplar castigos severos para actos que afectan el entorno y los ecosistemas. \"A propósito de la paralización de Los Bronces decretada por la Superintendencia del Medio Ambiente y autorizada por el Segundo Tribunal Ambiental, me han preguntado qué es lo que ocurre con nuestra Ley de Delitos Económicos y atentados contra el Medio Ambiente. Recordemos que esta ley que promovimos se publicó el año 2023 y está totalmente vigente\" , enfatizó el parlamentario por la Región de Coquimbo. El legislador explicó que este nuevo cuerpo legal \"sanciona los casos de afectación grave al medio ambiente cometidos por dolo o negligencia en el ejercicio de una actividad económica por parte de una empresa , como podría ser el caso de Los Bronces\". \"¿Qué significa esto? Que no solamente puede haber responsabilidades individuales sino que también responsabilidades de las personas jurídicas con un sistema de cumplimiento diferenciado de condenas y también comiso de ganancias ilegítimas que podría establecerse en este caso\", puntualizó. Walker también hizo hincapié en la necesidad de \"estar muy atentos a que se pudiera aplicar estas sanciones también por entrega de información falsa o incompleta de forma inexcusable a la Superintendencia de Medio Ambiente que también está sancionado por esta ley que promovimos\". Nuestra ley de delitos económicos y atentados contra el medio ambiente sanciona a las empresas que afecten el medio ambiente con dolo o negligencia, también la entrega de información manifiestamente falsa a la SMA. Hoy la prioridad es la emergencia, pero es relevante conocer cómo la nueva ley contempla la responsabilidad de las personas jurídicas, con sistema especial de determinación de penas, comiso de ganancias ilegítimas y aplicación de días multa. Por eso se les dio un año para actualizar sus modelos de prevención. — Matías Walker Prieto (@matiaswalkerp) December 19, 2026 Alerta sanitaria en la RM El Ministerio de Salud (Minsal) decretó alerta sanitaria para la Región Metropolitana tras registrarse durante la madrugada una nueva descarga de residuos mineros de Anglo American en el estero de San Francisco y el Río Mapocho. \"Desde el inicio de esta emergencia hemos mantenido un monitoreo permanente de la calidad del agua potable y una evaluación continua del riesgo asociado al consumo de frutas y hortalizas regadas con agua del Río Mapocho. Hasta ahora, los antecedentes disponibles nos habían permitido establecer que el riesgo para la salud de la población asociado al consumo de agua potable y de estos alimentos es bajo \", informó la subsecretaria de Salud Pública, Alejandra Pizarro. No obstante, la autoridad advirtió que este nuevo derrame \"genera un escenario de mayor incertidumbre respecto de la evolución de la contaminación y hace necesario reforzar nuestras capacidades de vigilancia, fiscalización y respuesta\". #AHORA | Seremi Salud RM informa que se decreta Alerta Sanitaria en la #RM para abordar emergencia provocada por Minera Los Bronces. https://t.co/lY5fSiHwzI — Seremi de Salud RM (@SeremiSaludRM) December 19, 2026 Aguas Andinas garantiza seguridad en el suministro Eugenio Rodríguez, director de clientes de Aguas Andinas , aseguró que el suministro de agua para las comunas de Las Condes, Lo Barnechea y Vitacura es seguro y sigue garantizado debido al cierre de seis plantas que captaban el recurso desde el Río Mapocho . \"Anoche fuimos informados de un nuevo episodio de descarga de material no neutralizado por minera Los Bronces al Río Mapocho, lo que ha hecho que la calidad del agua del río haya empeorado nuevamente. Queremos ser muy enfáticos en decirles a todos los vecinos de las comunas de Las Condes, Lo Barnechea y Vitacura que pueden seguir tomando el agua potable que llega a sus casas con total tranquilidad \", aseveró. El ejecutivo indicó que -desde el 25 de noviembre- la sanitaria ha abastecido \"a estas comunas en un 60% desde el río Maipo y en un 40% desde fuentes subterráneas , las que son totalmente seguras y cumplen con las exigencias de la norma chilena\". \"Seguiremos redoblando nuestros esfuerzos tanto humanos, operacionales como de infraestructura para mantener la continuidad y calidad del servicio como siempre ha sido, especialmente en estas fechas que vienen con las fiestas de fin de año\", concluyó. Queremos transmitir tranquilidad a la población: el suministro de agua potable en Las Condes, Lo Barnechea y Vitacura es 100% seguro. Como informa Eugenio Rodríguez, Director de Clientes de Aguas Andinas, mantenemos cerradas las seis plantas que captan agua desde el río Mapocho y continuamos abasteciendo a estos sectores mediante el río Maipo y fuentes subterráneas. Seguimos trabajando y monitoreando permanentemente para mantener un servicio seguro, continuo y de calidad — Aguas Andinas (@aguas_andinas) December 19, 2026",
+            "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/derrames-de-los-bronces-pueden-ser-sancionados-por-nueva-ley-de-delitos/2026-12-19/170216.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261219/imag/foto_0000000220261219170216.jpg",
+            "published_raw": "Sat, 19 Dec 2026 17:02:16 -0300",
+            "published_at": "2026-12-19T17:02:16-0300",
+            "country": "Chile",
+            "region": "Chile",
+            "language": "es",
+            "score_institutional": 4,
+            "score_elections": 0,
+            "score_international": 1,
+            "score_conflict": 1,
+            "score_policy": 1,
+            "score_ideology": 0,
+            "score_actor": 1,
+            "score_noise": 0,
+            "score_accident": 0,
+            "political_evidence": 8,
+            "primary_topic": "Instituciones y gobierno",
+            "secondary_topic": "Relaciones internacionales",
+            "decision": "ACCEPT",
+            "filter_confidence": "high",
+            "cluster_id": "PML-EVENT-009"
+          }
+        ],
+        "article_count": 1,
+        "unique_sources": 1,
+        "political_science_fit": {
+          "bonus": 22,
+          "labels": [
+            "Estado e instituciones",
+            "Congreso y proceso legislativo"
+          ],
+          "chile_utility": 71.3
+        },
+        "repeated_in_general_top5": false
+      },
+      {
+        "position": 2,
+        "cluster_id": "PML-EVENT-013",
         "title": "Rincón le rayó la cancha a Quiroz: \"Mi jefe es el Presidente\"",
         "topic": "Instituciones y gobierno",
         "event_type": "GENERAL_POLITICAL_EVENT",
@@ -425,11 +503,11 @@
           "region": "Chile"
         },
         "relevance": {
-          "score": 54.8,
-          "level": "MEDIA",
+          "score": 51,
+          "level": "BAJA",
           "components": {
             "political_impact": 54,
-            "freshness": 95,
+            "freshness": 80,
             "source_count": 30,
             "geographic_scope": 40,
             "continuity": 28
@@ -469,7 +547,7 @@
             "secondary_topic": null,
             "decision": "ACCEPT",
             "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-011"
+            "cluster_id": "PML-EVENT-013"
           }
         ],
         "article_count": 1,
@@ -477,13 +555,13 @@
         "political_science_fit": {
           "bonus": 9,
           "labels": "Estado e instituciones",
-          "chile_utility": 63.8
+          "chile_utility": 60
         },
         "repeated_in_general_top5": false
       },
       {
-        "position": 2,
-        "cluster_id": "PML-EVENT-007",
+        "position": 3,
+        "cluster_id": "PML-EVENT-008",
         "title": "Alcaldes de la RM exigen paralización indefinida y revisión de permisos de Los Bronces",
         "topic": "Instituciones y gobierno",
         "event_type": "GENERAL_POLITICAL_EVENT",
@@ -494,11 +572,11 @@
           "region": "Chile"
         },
         "relevance": {
-          "score": 52.3,
-          "level": "MEDIA",
+          "score": 50.3,
+          "level": "BAJA",
           "components": {
             "political_impact": 51,
-            "freshness": 88,
+            "freshness": 80,
             "source_count": 30,
             "geographic_scope": 40,
             "continuity": 30
@@ -538,7 +616,7 @@
             "secondary_topic": "Economía y políticas públicas",
             "decision": "ACCEPT",
             "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-007"
+            "cluster_id": "PML-EVENT-008"
           }
         ],
         "article_count": 1,
@@ -546,76 +624,7 @@
         "political_science_fit": {
           "bonus": 9,
           "labels": "Estado e instituciones",
-          "chile_utility": 61.3
-        },
-        "repeated_in_general_top5": false
-      },
-      {
-        "position": 3,
-        "cluster_id": "PML-EVENT-003",
-        "title": "José de Gregorio: \"Quiroz es el principal responsable del deterioro de la economía chilena este año\"",
-        "topic": "Instituciones y gobierno",
-        "event_type": "GENERAL_POLITICAL_EVENT",
-        "representative_source": "Cooperativa",
-        "url": "https://www.cooperativa.cl/noticias/economia/crecimiento/jose-de-gregorio-quiroz-es-el-principal-responsable-del-deterioro-de/2026-12-20/090858.html",
-        "geography": {
-          "country": "Chile",
-          "region": "Chile"
-        },
-        "relevance": {
-          "score": 50.8,
-          "level": "BAJA",
-          "components": {
-            "political_impact": 52,
-            "freshness": 80,
-            "source_count": 30,
-            "geographic_scope": 40,
-            "continuity": 32
-          }
-        },
-        "coverage": {
-          "article_count": 1,
-          "source_count": 1,
-          "sources": "Cooperativa"
-        },
-        "first_seen": "2026-12-20T09:08:58-0300",
-        "last_seen": "2026-12-20T09:08:58-0300",
-        "articles": [
-          {
-            "source_id": "cooperativa_politica",
-            "source": "Cooperativa",
-            "title": "José de Gregorio: \"Quiroz es el principal responsable del deterioro de la economía chilena este año\"",
-            "description": "El expresidente del Banco Central José de Gregorio (2007-2011) afirmó que \" el ministro Quiroz es el principal responsable del deterioro de la economía chilena este año\" . Entrevistado por La Tercera , el exmilitante DC afirmó que el  Gobierno de José Antonio Kast \"es el responsable de la situación económica (de recesión) en la que estamos\" , pues \"no hay factores externos que permitan explicar el deterioro de la economía\": es una crisis \"bastante interna\", enfatizó. \"Hay que explicar tres puntos menos de crecimiento\" \" Hace un año se estimaba que Chile iba a crecer 2,5 por ciento en 2026. Entra un Gobierno que, entre comillas, 'sabe cómo hacerlo', y hoy estamos con una caída del PIB de 0,5 por ciento . Hay que explicar tres puntos de menos crecimiento. Eso es inédito\" , explicó. Dijo además que \" Chile es de los 12 países que menos crece dentro del mundo emergente \", mientras el resto del mundo  \"sigue creciendo\"; \"todos los países siguen creciendo lo mismo\" que se proyectaba. \"Estamos hablando de 82 países emergentes y avanzados que, en promedio, están creciendo lo mismo, y hay una discusión en la economía internacional por esta resiliencia del mundo al shock petrolero (derivado de la guerra en Irán). Entonces, es impresionante : son tres puntos la caída en la proyección de PIB para Chile este año, mientras que para el mundo es cero, porque sigue igual\", detalló. El exdecano de la Facultad de Economía y Negocios de la Universidad de Chile señaló que la caída de la producción minera \"explica un punto\" menos del crecimiento esperado, y \"el efecto de El Niño 0,2 ó 0,3\", y \"con eso llegamos a 1,3 puntos, (pero) faltan (otros) 1,7\". \"Gestión económica deficiente\" Sobre las causas de esta crisis, indicó que \"hay muchas cosas que pasan, pero obviamente hubo un shock de confianza muy importante (...) gatillado en el bencinazo \", a lo que se suman \"problemas de gestión\". \"Obviamente el Gobierno tiene una responsabilidad bastante importante en el mal desempeño de la economía de este año. No cabe la menor duda. La gestión económica de este Gobierno ha sido deficiente , y (el ministro de Hacienda) como jefe del equipo económico, tiene la principal responsabilidad. (...) Pareciera no tener contrapesos, pero eso tiene como corolario que el ministro Quiroz es el principal responsable del deterioro de la economía chilena este año \", subrayó. A su juicio, \" el pecado original fue declarar que este país era un desastre , proponer una ley para 'reconstruirlo' y, cuando llegó el bencinazo, decir: 'Perdón señor, pero este país está tan mal, que no podemos hacer nada'. Ese relato obviamente le afecta mucho a la gente común y corriente\". Consultado por la opinión de  Joseph Ramos , quien dijo que el ministro Quiroz \"no está a la altura de lo que se necesita\" , De Gregorio contestó: \"En general, estoy de acuerdo con Joe Ramos. Es un economista muy lúcido\". \"Ha habido una mala gestión económica, pero probablemente, en general, buenas ideas y buenos proyectos\", matizó. Sin embargo, \"tampoco son iniciativas tremendas: la de reconstrucción es una rebaja de impuestos con algunas compensaciones, y la de MK4  (sobre mercado de capitales) no es donde está el corazón del problema del crecimiento chileno. No quiero decir que no ayudan, pero cuidado con sobredimensionarlas , porque genera mucha decepción cuando no tienen los impactos que uno esperaría\". \"Subestimación del problema\" del empleo El también  exministro de Economía, Minería y Energía de Ricardo Lagos  señaló que \"el tema de crecimiento de la economía es de primer orden\", porque \"una economía no puede vivir de subsidios al empleo, (sino que) tiene que ser capaz de generar empleo\". \" Si esta economía estuviera creciendo 2 o 3 por ciento, no estaríamos con el desempleo en 10 por ciento  (...) Ése es el centro del problema \", sostuvo. Al mismo tiempo, \" el hecho de que no se hayan adoptado medidas a tiempo\" para afrontar la crisis del desempleo por parte del Ejecutivo \"refleja una subestimación del problema , o la incapacidad de abordarlo debido a discrepancias internas en el equipo económico\". En esta línea, respecto al triunvirato compuesto -hasta esta semana- por Quiroz, Daniel Mas y Tomás Rau, dijo que \"nunca se había visto un equipo económico más disfuncional desde el retorno a la democracia\". Estimó que al renunciado Rau \"le faltó poder al interior del Gobierno\", y advirtió que si bien Diego Schalper, Ximena Rincón y Guillermo Ramírez \"son ministros que tienen mucho oficio político\"; su ingreso al Ejecutivo también entraña riesgos, ya que  \"cuando hay politización, se corre el riesgo de que se hagan políticas con poco sustento técnico, para salir del paso \". Fontaine \"puede ser un muy buen presidente\" del Banco Central Finalmente, De Gregorio  respaldó el nombre de Juan Andrés Fontaine como carta para presidir el Banco Central . \"Me parece un muy buen economista, (...) una persona que entiende mucho de banca central . Es también una persona pragmática, que escucha, tiene capacidad de liderazgo y, por lo tanto,  puede ser un muy buen presidente\" , dijo. Desdramatizó, de paso, su cercanía personal con Jorge Quiroz, pues \"la institucionalidad del Banco Central es muy fuerte\", incluye \"un Consejo y está muy claro en lo que es la autonomía\". ",
-            "url": "https://www.cooperativa.cl/noticias/economia/crecimiento/jose-de-gregorio-quiroz-es-el-principal-responsable-del-deterioro-de/2026-12-20/090858.html",
-            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261220/imag/foto_0000000220261220090858.png",
-            "published_raw": "Sun, 20 Dec 2026 09:08:58 -0300",
-            "published_at": "2026-12-20T09:08:58-0300",
-            "country": "Chile",
-            "region": "Chile",
-            "language": "es",
-            "score_institutional": 4,
-            "score_elections": 0,
-            "score_international": 0,
-            "score_conflict": 1,
-            "score_policy": 4,
-            "score_ideology": 0,
-            "score_actor": 2,
-            "score_noise": 0,
-            "score_accident": 0,
-            "political_evidence": 11,
-            "primary_topic": "Instituciones y gobierno",
-            "secondary_topic": "Economía y políticas públicas",
-            "decision": "ACCEPT",
-            "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-003"
-          }
-        ],
-        "article_count": 1,
-        "unique_sources": 1,
-        "political_science_fit": {
-          "bonus": 9,
-          "labels": "Estado e instituciones",
-          "chile_utility": 59.8
+          "chile_utility": 59.3
         },
         "repeated_in_general_top5": false
       }
@@ -623,16 +632,16 @@
   },
   "topics": [
     {
-      "topic": "Relaciones internacionales",
-      "event_count": 2,
-      "maximum_relevance": 67.1,
-      "leading_story": "Ataques de Trump en el Caribe y el Pacífico: 73 bombardeos, más de 250 muertos y denuncias contra EE. UU."
+      "topic": "Instituciones y gobierno",
+      "event_count": 22,
+      "maximum_relevance": 65.4,
+      "leading_story": "Kast desilusiona hasta a la derecha chilena con una crisis de desempleo que golpea su popularidad"
     },
     {
-      "topic": "Instituciones y gobierno",
-      "event_count": 20,
-      "maximum_relevance": 59.9,
-      "leading_story": "Trump agita de nuevo el fantasma del fraude y anuncia un informe sobre injerencia extranjera en las elecciones"
+      "topic": "Relaciones internacionales",
+      "event_count": 2,
+      "maximum_relevance": 63.4,
+      "leading_story": "Ataques de Trump en el Caribe y el Pacífico: 73 bombardeos, más de 250 muertos y denuncias contra EE. UU."
     },
     {
       "topic": "Economía y políticas públicas",
@@ -648,11 +657,15 @@
     }
   ],
   "changes_since_yesterday": {
-    "status": "not_available",
-    "data": []
+    "status": "available",
+    "data": {
+      "entered_top5": ["PML-EVENT-015", "PML-EVENT-016", "PML-EVENT-003"],
+      "exited_top5": ["PML-EVENT-013", "PML-EVENT-018", "PML-EVENT-008"],
+      "retained_top5": ["PML-EVENT-012", "PML-EVENT-014"]
+    }
   },
   "sources": {
-    "representative_sources": ["France 24", "EL PAÍS", "Cooperativa"],
+    "representative_sources": ["EL PAÍS", "France 24", "Cooperativa"],
     "source_count": 3
   },
   "system": {
