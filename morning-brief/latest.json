@@ -4,9 +4,9 @@
     "version": "0.2.4",
     "status": "validated",
     "date": "2026-12-21",
-    "data_latest_timestamp": "2026-12-21T09:14:29-0300",
-    "data_age_hours": 2.4,
-    "generated_at": "2026-12-21T11:38:23-0300",
+    "data_latest_timestamp": "2026-12-21T17:18:20-0300",
+    "data_age_hours": 2.1,
+    "generated_at": "2026-12-21T19:26:41-0300",
     "timezone": "America/Santiago",
     "relevance_model": "PML Relevance Score v0.3.1",
     "selector_model": "PML Top Stories Selector v0.1",
@@ -16,39 +16,39 @@
   },
   "summary": {
     "headline": "Panorama Político Diario",
-    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 26 eventos políticos rankeados. El principal evento se concentra en Chile y pertenece al eje de Instituciones y gobierno.",
+    "overview": "El Morning Brief de hoy selecciona 5 acontecimientos entre 27 eventos políticos rankeados. El principal evento se concentra en Chile y pertenece al eje de Instituciones y gobierno.",
     "diversity": "La selección cubre 2 temas, 3 áreas geográficas y 4 tipos de evento político.",
     "why_it_matters": null
   },
   "metrics": {
     "key_stories": 5,
-    "ranked_events": 26,
+    "ranked_events": 27,
     "topics": 2,
     "geographies": 3,
     "representative_sources": 3,
-    "average_top5_relevance": 59.5,
-    "maximum_relevance": 65.4
+    "average_top5_relevance": 62.4,
+    "maximum_relevance": 71.9
   },
   "top_stories": [
     {
       "position": 1,
-      "cluster_id": "PML-EVENT-012",
-      "title": "Kast desilusiona hasta a la derecha chilena con una crisis de desempleo que golpea su popularidad",
-      "url": "https://elpais.com/chile/2026-12-21/kast-desilusiona-hasta-a-la-derecha-chilena-con-una-crisis-de-desempleo-que-golpea-su-popularidad.html",
-      "representative_source": "EL PAÍS",
+      "cluster_id": "PML-EVENT-001",
+      "title": "Senado rehabilita reforma que amplía hasta 180 días la detención para la expulsión de migrantes",
+      "url": "https://www.cooperativa.cl/noticias/pais/politica/agenda-legislativa/senado-rehabilita-reforma-que-amplia-hasta-180-dias-la-detencion-para-la/2026-12-21/145348.html",
+      "representative_source": "Cooperativa",
       "topic": "Instituciones y gobierno",
-      "event_type": "INSTITUTIONAL_CRISIS",
+      "event_type": "INSTITUTIONAL_DECISION",
       "geography": {
         "group": "Chile",
         "country": "Chile"
       },
       "relevance": {
-        "score": 65.4,
+        "score": 71.9,
         "level": "MEDIA-ALTA",
-        "editorial_utility": 65.4
+        "editorial_utility": 71.9
       },
       "selection": {
-        "reason": "PML 65.4",
+        "reason": "PML 71.9",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -56,53 +56,54 @@
       "coverage": {
         "article_count": 1,
         "source_count": 1,
-        "sources": "EL PAÍS"
+        "sources": "Cooperativa"
       },
-      "first_seen": "2026-12-21T06:30:00-0300",
-      "last_seen": "2026-12-21T06:30:00-0300",
-      "entities": "chile",
-      "event_terms": [
-        "crisis",
-        "eleccion"
+      "first_seen": "2026-12-21T14:53:48-0300",
+      "last_seen": "2026-12-21T14:53:48-0300",
+      "entities": [
+        "senado",
+        "chile",
+        "alemania"
       ],
+      "event_terms": "judicial",
       "analysis": {
-        "summary": "A un año de su elección, el presidente de Chile realiza a cuentagotas cambios en su Gabinete, tras las presiones oficialistas por un cambio de rumbo",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
+        "summary": "La sala del Senado aprobó rehabilitar el trámite legislativo de la reforma constitucional impulsada por el gobierno del Presidente José Antonio Kast para extender el período de detención con fines de expulsión administrativa de migrantes . La iniciativa obtuvo un 80% de apoyo, tras reunir 40 votos a favor , seis en contra y tres abstenciones .",
+        "why_it_matters": "Es relevante porque involucra una decisión institucional que puede modificar reglas, prioridades o el desarrollo de la agenda pública. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
         "watch_next": [
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
-          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
-          null
+          "Las siguientes etapas formales de la decisión y su implementación por las instituciones involucradas.",
+          "Nuevas resoluciones, actos administrativos o pronunciamientos oficiales vinculados al proceso.",
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
         ],
         "status": "ready"
       },
       "articles": [
         {
-          "source_id": "elpais_america",
-          "source": "EL PAÍS",
-          "title": "Kast desilusiona hasta a la derecha chilena con una crisis de desempleo que golpea su popularidad",
-          "description": "A un año de su elección, el presidente de Chile realiza a cuentagotas cambios en su Gabinete, tras las presiones oficialistas por un cambio de rumbo",
-          "url": "https://elpais.com/chile/2026-12-21/kast-desilusiona-hasta-a-la-derecha-chilena-con-una-crisis-de-desempleo-que-golpea-su-popularidad.html",
-          "image_url": "https://imagenes.elpais.com/resizer/v2/3S6WRY43YFFMJG67TDNACCOCLQ.jpg?auth=3ce2c79619b82224fd7bfa557692ad527909a7bc7b1d45a3287480915251e50f",
-          "published_raw": "Mon, 21 Dec 2026 09:30:00 GMT",
-          "published_at": "2026-12-21T06:30:00-0300",
+          "source_id": "cooperativa_politica",
+          "source": "Cooperativa",
+          "title": "Senado rehabilita reforma que amplía hasta 180 días la detención para la expulsión de migrantes",
+          "description": "La sala del Senado aprobó rehabilitar el trámite legislativo de la reforma constitucional impulsada por el gobierno del Presidente José Antonio Kast para extender el período de detención con fines de expulsión administrativa de migrantes . La iniciativa obtuvo un 80% de apoyo, tras reunir 40 votos a favor , seis en contra y tres abstenciones . Pese a una discusión previa sobre si el quórum necesario correspondía a cuatro séptimos (57%) o a tres quintos (60%), el proyecto logró sortear la votación en la Cámara Alta . Con este resultado, la propuesta regresará a la Cámara de Diputadas y Diputados para reiniciar su primer trámite, instancia en la que solo requerirá un tercio de los votos para confirmar la decisión adoptada por el Senado . De dos días a un máximo de 180 días Hasta el 2023 regía exclusivamente la norma general de la Constitución, que fijaba un plazo máximo de dos días para mantener detenidas a las personas. Posteriormente, una reforma amplió dicho límite a cinco días para efectos de expulsión administrativa de inmigrantes . Menos de cuatro años después de esa modificación, el Ejecutivo considera que el margen actual resulta insuficiente y promueve una nueva reforma constitucional para ampliar el período hasta por 180 días , o bien establecer un plazo de 60 días renovables en dos oportunidades con autorización judicial . En defensa de la propuesta, el ministro de Seguridad, Martín Arrau, sostuvo que \"el estándar que tenemos en Chile de retención para materializar una expulsión es sumamente bajo y cuesta arriba\". (FOTO: ATON) Al defender la iniciativa y compararla con la legislación internacional, el ministro de Seguridad , Martín Arrau , explicó que \"las normas de países que siempre observamos en la Unión Europea: en Alemania podemos llegar a 18 meses de retención ; en Italia , 180 días ; en España , 60 días ; en Francia , 90 días , y así suma y sigue \". \"Es decir, el estándar que tenemos en Chile de retención para materializar una expulsión es sumamente bajo y cuesta arriba \", puntualizó el secretario de Estado. Críticas a maniobras judiciales en cortes Desde el oficialismo también respaldaron la necesidad de ampliar el período de retención para concretar las medidas de expulsión . En esa línea, el senador Andrés Longton (RN) cuestionó los recursos judiciales presentados por extranjeros con orden de salida de Chile , advirtiendo que \"los migrantes irregulares están eligiendo a dedo las cortes que les están dando el favor de quedarse en nuestro país con órdenes de no innovar \". \"Un ejemplo es Valparaíso. Tenemos recursos de gente que está en Magallanes y los viene a poner acá en la Región de Valparaíso porque saben que les va a ir bien . Y eso los deja en un limbo, porque si les permite reconsiderar, esas personas después van a quedar igualmente regulares en nuestro país\", advirtió el parlamentario. \"Yo lo que pido es que se ocupe el recurso de reclamación que tiene la ley de migración y que se cumpla con la ley para que se permita expulsar a migrantes irregulares \", puntualizó. El Senado aprobó rehabilitar la tramitación de la reforma constitucional que amplía el plazo de detención para la expulsión administrativa de migrantes. (FOTO: ATON) Tensión política y respaldo a Vlado Mirosevic La tramitación del proyecto estuvo precedida por una ofensiva del Gobierno -encabezada desde el Presidente Kast- en contra del senador Vlado Mirosevic (Liberal) , a quien acusaron de supuestamente bloquear la agenda de seguridad . En la votación de la sala, sin embargo, Mirosevic figuró entre los 40 parlamentarios que respaldaron la rehabilitación del proyect o. Frente a las críticas del Ejecutivo, la senadora socialista Danisa Astudillo comentó que \"durante esta semana hemos escuchado que la agenda de seguridad estaría paralizada por culpa del senador Vlado Mirosevic. El vocero de Gobierno llegó al extremo de decir que mientras él presida la Comisión de Constitución, los migrantes ilegales pueden dormir en paz \". \" Estamos en esta instancia porque al Gobierno le faltó un voto en la Cámara de Diputados . Además, fueron los comités del Senado quienes pidieron revisar el quórum 20 días antes que el senador Mirosevic asumiera esa comisión. Por eso, cuando el Gobierno lo responsabiliza de paralizar su agenda, falta a la verdad. Y quiero expresarle públicamente mi respaldo \", enfatizó la parlamentaria.",
+          "url": "https://www.cooperativa.cl/noticias/pais/politica/agenda-legislativa/senado-rehabilita-reforma-que-amplia-hasta-180-dias-la-detencion-para-la/2026-12-21/145348.html",
+          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261221/imag/foto_0000000520261221145348.png",
+          "published_raw": "Mon, 21 Dec 2026 14:53:48 -0300",
+          "published_at": "2026-12-21T14:53:48-0300",
           "country": "Chile",
           "region": "Chile",
           "language": "es",
-          "score_institutional": 2,
+          "score_institutional": 9,
           "score_elections": 1,
-          "score_international": 0,
-          "score_conflict": 0,
-          "score_policy": 1,
-          "score_ideology": 1,
-          "score_actor": 1,
+          "score_international": 1,
+          "score_conflict": 1,
+          "score_policy": 0,
+          "score_ideology": 2,
+          "score_actor": 5,
           "score_noise": 0,
           "score_accident": 0,
-          "political_evidence": 6,
+          "political_evidence": 19,
           "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Elecciones y opinión pública",
+          "secondary_topic": "Ideología y competencia política",
           "decision": "ACCEPT",
           "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-012"
+          "cluster_id": "PML-EVENT-001"
         }
       ]
     },
@@ -119,12 +120,12 @@
         "country": "Colombia / América Latina"
       },
       "relevance": {
-        "score": 63.4,
-        "level": "MEDIA-ALTA",
-        "editorial_utility": 75.4
+        "score": 61.4,
+        "level": "MEDIA",
+        "editorial_utility": 73.4
       },
       "selection": {
-        "reason": "PML 63.4; aporta diversidad temática; aporta diversidad geográfica; nuevo tipo de evento",
+        "reason": "PML 61.4; aporta diversidad temática; aporta diversidad geográfica; nuevo tipo de evento",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -185,6 +186,158 @@
     },
     {
       "position": 3,
+      "cluster_id": "PML-EVENT-012",
+      "title": "Kast desilusiona hasta a la derecha chilena con una crisis de desempleo que golpea su popularidad",
+      "url": "https://elpais.com/chile/2026-12-21/kast-desilusiona-hasta-a-la-derecha-chilena-con-una-crisis-de-desempleo-que-golpea-su-popularidad.html",
+      "representative_source": "EL PAÍS",
+      "topic": "Instituciones y gobierno",
+      "event_type": "INSTITUTIONAL_CRISIS",
+      "geography": {
+        "group": "Chile",
+        "country": "Chile"
+      },
+      "relevance": {
+        "score": 62.4,
+        "level": "MEDIA-ALTA",
+        "editorial_utility": 60.4
+      },
+      "selection": {
+        "reason": "PML 62.4; nuevo tipo de evento",
+        "tier": "STRICT",
+        "strict_eligible": true,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "EL PAÍS"
+      },
+      "first_seen": "2026-12-21T06:30:00-0300",
+      "last_seen": "2026-12-21T06:30:00-0300",
+      "entities": "chile",
+      "event_terms": [
+        "crisis",
+        "eleccion"
+      ],
+      "analysis": {
+        "summary": "A un año de su elección, el presidente de Chile realiza a cuentagotas cambios en su Gabinete, tras las presiones oficialistas por un cambio de rumbo",
+        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
+        "watch_next": [
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
+          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
+          null
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "elpais_america",
+          "source": "EL PAÍS",
+          "title": "Kast desilusiona hasta a la derecha chilena con una crisis de desempleo que golpea su popularidad",
+          "description": "A un año de su elección, el presidente de Chile realiza a cuentagotas cambios en su Gabinete, tras las presiones oficialistas por un cambio de rumbo",
+          "url": "https://elpais.com/chile/2026-12-21/kast-desilusiona-hasta-a-la-derecha-chilena-con-una-crisis-de-desempleo-que-golpea-su-popularidad.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/3S6WRY43YFFMJG67TDNACCOCLQ.jpg?auth=3ce2c79619b82224fd7bfa557692ad527909a7bc7b1d45a3287480915251e50f",
+          "published_raw": "Mon, 21 Dec 2026 09:30:00 GMT",
+          "published_at": "2026-12-21T06:30:00-0300",
+          "country": "Chile",
+          "region": "Chile",
+          "language": "es",
+          "score_institutional": 2,
+          "score_elections": 1,
+          "score_international": 0,
+          "score_conflict": 0,
+          "score_policy": 1,
+          "score_ideology": 1,
+          "score_actor": 1,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 6,
+          "primary_topic": "Instituciones y gobierno",
+          "secondary_topic": "Elecciones y opinión pública",
+          "decision": "ACCEPT",
+          "filter_confidence": "high",
+          "cluster_id": "PML-EVENT-012"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "cluster_id": "PML-EVENT-021",
+      "title": "El Senado de EE UU bloquea por primera vez en 65 años la ley anual con las políticas de defensa",
+      "url": "https://elpais.com/us/2026-12-21/el-senado-de-ee-uu-bloquea-por-primera-vez-en-65-anos-la-ley-anual-con-las-politicas-de-defensa.html",
+      "representative_source": "EL PAÍS",
+      "topic": "Instituciones y gobierno",
+      "event_type": "INSTITUTIONAL_DECISION",
+      "geography": {
+        "group": "Chile",
+        "country": "No identificado / Internacional"
+      },
+      "relevance": {
+        "score": 63.4,
+        "level": "MEDIA-ALTA",
+        "editorial_utility": 58.4
+      },
+      "selection": {
+        "reason": "PML 63.4; diversidad relajada para completar el brief",
+        "tier": "STRICT",
+        "strict_eligible": true,
+        "selector": "PML Top Stories Selector v0.3"
+      },
+      "coverage": {
+        "article_count": 1,
+        "source_count": 1,
+        "sources": "EL PAÍS"
+      },
+      "first_seen": "2026-12-21T12:37:34-0300",
+      "last_seen": "2026-12-21T12:37:34-0300",
+      "entities": [
+        "senado",
+        "ucrania"
+      ],
+      "event_terms": [],
+      "analysis": {
+        "summary": "El proyecto incluye un presupuesto de 1,15 billones para el Pentágono, aumentos salariales para los soldados y ayuda a Ucrania, entre otras medidas",
+        "why_it_matters": "Es relevante porque involucra una decisión institucional que puede modificar reglas, prioridades o el desarrollo de la agenda pública. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en No identificado / Internacional.",
+        "watch_next": [
+          "Las siguientes etapas formales de la decisión y su implementación por las instituciones involucradas.",
+          "Nuevas resoluciones, actos administrativos o pronunciamientos oficiales vinculados al proceso.",
+          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento."
+        ],
+        "status": "ready"
+      },
+      "articles": [
+        {
+          "source_id": "elpais_america",
+          "source": "EL PAÍS",
+          "title": "El Senado de EE UU bloquea por primera vez en 65 años la ley anual con las políticas de defensa",
+          "description": "El proyecto incluye un presupuesto de 1,15 billones para el Pentágono, aumentos salariales para los soldados y ayuda a Ucrania, entre otras medidas",
+          "url": "https://elpais.com/us/2026-12-21/el-senado-de-ee-uu-bloquea-por-primera-vez-en-65-anos-la-ley-anual-con-las-politicas-de-defensa.html",
+          "image_url": "https://imagenes.elpais.com/resizer/v2/DZ2C6YB2GZNEBEVIP5H3CKRLDY.jpg?auth=cd214e30c08c6df8f8e6b45e869268b50b7924718a3feeca1d0cb2ca2b221e6d",
+          "published_raw": "Mon, 21 Dec 2026 15:37:34 GMT",
+          "published_at": "2026-12-21T12:37:34-0300",
+          "country": "No identificado",
+          "region": "Internacional",
+          "language": "es",
+          "score_institutional": 2,
+          "score_elections": 0,
+          "score_international": 0,
+          "score_conflict": 0,
+          "score_policy": 1,
+          "score_ideology": 0,
+          "score_actor": 0,
+          "score_noise": 0,
+          "score_accident": 0,
+          "political_evidence": 3,
+          "primary_topic": "Instituciones y gobierno",
+          "secondary_topic": "Economía y políticas públicas",
+          "decision": "ACCEPT",
+          "filter_confidence": "medium",
+          "cluster_id": "PML-EVENT-021"
+        }
+      ]
+    },
+    {
+      "position": 5,
       "cluster_id": "PML-EVENT-016",
       "title": "Trump agita de nuevo el fantasma del fraude y anuncia un informe sobre injerencia extranjera en las elecciones",
       "url": "https://elpais.com/internacional/2026-12-20/trump-anuncia-que-se-ha-presentado-un-informe-sobre-fraude-e-injerencia-extranjera-en-las-elecciones-de-noviembre.html",
@@ -196,12 +349,12 @@
         "country": "No identificado / Internacional"
       },
       "relevance": {
-        "score": 57.9,
+        "score": 52.9,
         "level": "MEDIA",
-        "editorial_utility": 60.9
+        "editorial_utility": 46.9
       },
       "selection": {
-        "reason": "PML 57.9; aporta diversidad geográfica; nuevo tipo de evento",
+        "reason": "PML 52.9; diversidad relajada para completar el brief; aporta diversidad geográfica; nuevo tipo de evento",
         "tier": "STRICT",
         "strict_eligible": true,
         "selector": "PML Top Stories Selector v0.3"
@@ -255,161 +408,6 @@
           "cluster_id": "PML-EVENT-016"
         }
       ]
-    },
-    {
-      "position": 4,
-      "cluster_id": "PML-EVENT-003",
-      "title": "Diputado Moreno: Incomoda que Chile Vamos tenga seis ministros y el Partido Republicano solo dos",
-      "url": "https://www.cooperativa.cl/noticias/pais/politica/partido-republicano/diputado-moreno-incomoda-que-chile-vamos-tenga-seis-ministros-y-el/2026-12-21/091429.html",
-      "representative_source": "Cooperativa",
-      "topic": "Instituciones y gobierno",
-      "event_type": "GENERAL_POLITICAL_EVENT",
-      "geography": {
-        "group": "Chile",
-        "country": "Chile"
-      },
-      "relevance": {
-        "score": 58.2,
-        "level": "MEDIA",
-        "editorial_utility": 54.2
-      },
-      "selection": {
-        "reason": "PML 58.2; diversidad relajada para completar el brief; nuevo tipo de evento",
-        "tier": "STRICT",
-        "strict_eligible": true,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "Cooperativa"
-      },
-      "first_seen": "2026-12-21T09:14:29-0300",
-      "last_seen": "2026-12-21T09:14:29-0300",
-      "entities": [
-        "chile",
-        "congreso"
-      ],
-      "event_terms": [
-        "crisis",
-        "sanciones"
-      ],
-      "analysis": {
-        "summary": "El diputado Benjamín Moreno, jefe de bancada del Partido Republicano , admitió este lunes que \"incomoda\" que Chile Vamos cuente actualmente con seis ministros dentro del Gabinete y que los republicanos tengan solo a dos representantes. En conversación con El Diario de Cooperativa, el legislador abordó los dichos del Presidente José Antonio Kast , quien reconoció que los recientes nombramientos de Diego Schalper (RN) y Guillermo Ramírez (UDI) para liderar las carteras de…",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
-        "watch_next": [
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
-          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
-          null
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "cooperativa_politica",
-          "source": "Cooperativa",
-          "title": "Diputado Moreno: Incomoda que Chile Vamos tenga seis ministros y el Partido Republicano solo dos",
-          "description": "El diputado Benjamín Moreno, jefe de bancada del Partido Republicano , admitió este lunes que \"incomoda\" que Chile Vamos cuente actualmente con seis ministros dentro del Gabinete y que los republicanos tengan solo a dos representantes. En conversación con El Diario de Cooperativa, el legislador abordó los dichos del Presidente José Antonio Kast , quien reconoció que los recientes nombramientos de Diego Schalper (RN) y Guillermo Ramírez (UDI) para liderar las carteras de Trabajo y Energía incomodaban a la colectividad que ayudó a fundar. \"Naturalmente que al interior (de republicanos) tú tienes personas que están a favor, que son neutras, o que están en contra de estos nombramientos. Pero tú tienes un historial de varios roces en esta materia , donde yo también los he tenido, pero creo que la incomodidad principal es llamar a incomodarse para poder sacar adelante un Gobierno\", puntualizó el parlamentario. [Lea también]   El cambio de gabinete con que Kast \"amarra a Chile Vamos y calla a Schalper\" En ese sentido, Moreno señaló que \"evidentemente cuando en un cambio de Gabinete tú dices: 'hoy día Chile Vamos tiene seis ministros y Republicanos tiene dos', esa foto claramente incomoda un poquitito al interior de las filas , eso no es una sorpresa\". \"Incomoda que en Chile Vamos sean seis ministros y en el Partido Republicano sean dos . ¿Eso genera un poco de ruido al interior? Sí, genera un poco de ruido . ¿Es eso condición suficiente para que nosotros pidamos que hay que hacer un cambio de Gabinete? Yo creo que no \", enfatizó. El jefe de la bancada republicana hizo hincapié en que los nombramientos ministeriales son una \"atribución presidencial, yo soy muy respetuoso de eso,   (ya que) es el Presidente quien ve toda la cancha y quien puede ponderar todos los factores\". Asimismo, el diputado valoró los atributos de los ministros recientemente designados por Kast: \"Tú requieres alguien que le dé un cariz político a esta cartera (Trabajo) , mucho más comunicacional, y ahí claramente el ministro Schalper calza con eso, lo mismo que ocurre con el ingreso de Guillermo Ramírez (a Energía)\". \"Yo vengo pidiendo hace bastante tiempo que personas como Diego Schalper entren al Gabinete .  Él tiene habilidades, cualidades, así también como Guillermo Ramírez : empuje, conoce el Congreso, que eran ciertas características que nosotros necesitamos ahora dentro del Gobierno\", resaltó. Contaminación del Mapocho \"hasta ahora se ha podido manejar bien\" En el plano medioambiental, Moreno respondió a las críticas del gobernador metropolitano, Claudio Orrego, quien en Cooperativa acusó inacción del Ejecutivo frente a la crisis de contaminación en el Río Mapocho . \" Yo al gobernador Orrego no le he escuchado nunca nada positivo del Gobierno o de los republicanos, en lo personal; no me sorprende tampoco . ¿Quiere decir que tenga o no tenga razón? No lo sé\", respondió. No obstante, cuestionó el viralizado episodio ocurrido en un punto de prensa donde autoridades -entre ellas el ministro de Minería, Louis De Grange y la ministra de Medio Ambitente, Francisca Toledo- guardaron silencio durante cerca de 20 segundos tras una pregunta. \"La imagen que se viralizó evidentemente que habla mal de quien debiese haber tomado la batuta en las emergencias . Si a ti te dejan como encargado de una emergencia, yo lo primero que hago es buscar todo tipo de información y estar más preparado\", sostuvo. Moreno calificó la escena como un \"lapsus\" comunicacional que no invalida el despliegue de fiscalizaciones y sanciones: \"A mí me preocupa una cosa, que hasta ahora se ha podido manejar bien, que es el agua potable dentro de la Región Metropolitana : no ha sufrido consecuencias, el agua se puede tomar, está bien hasta ahora, eso es todo lo que informan las autoridades\", aseveró.",
-          "url": "https://www.cooperativa.cl/noticias/pais/politica/partido-republicano/diputado-moreno-incomoda-que-chile-vamos-tenga-seis-ministros-y-el/2026-12-21/091429.html",
-          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261221/imag/foto_0000000220261221091429.jpg",
-          "published_raw": "Mon, 21 Dec 2026 09:14:29 -0300",
-          "published_at": "2026-12-21T09:14:29-0300",
-          "country": "Chile",
-          "region": "Chile",
-          "language": "es",
-          "score_institutional": 6,
-          "score_elections": 0,
-          "score_international": 1,
-          "score_conflict": 0,
-          "score_policy": 0,
-          "score_ideology": 0,
-          "score_actor": 5,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 12,
-          "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Relaciones internacionales",
-          "decision": "ACCEPT",
-          "filter_confidence": "high",
-          "cluster_id": "PML-EVENT-003"
-        }
-      ]
-    },
-    {
-      "position": 5,
-      "cluster_id": "PML-EVENT-014",
-      "title": "Longueira recurre de amparo por caso SQM: \"Suprema tendrá la oportunidad de corregir esta aberración\"",
-      "url": "https://www.cooperativa.cl/noticias/pais/judicial/casos-emblematicos/longueira-recurre-de-amparo-por-caso-sqm-suprema-tendra-la-oportunidad/2026-12-20/230906.html",
-      "representative_source": "Cooperativa",
-      "topic": "Instituciones y gobierno",
-      "event_type": "GENERAL_POLITICAL_EVENT",
-      "geography": {
-        "group": "Chile",
-        "country": "Chile"
-      },
-      "relevance": {
-        "score": 52.7,
-        "level": "MEDIA",
-        "editorial_utility": 45.7
-      },
-      "selection": {
-        "reason": "PML 52.7; fallback editorial controlado; diversidad relajada para completar el brief",
-        "tier": "FALLBACK",
-        "strict_eligible": false,
-        "selector": "PML Top Stories Selector v0.3"
-      },
-      "coverage": {
-        "article_count": 1,
-        "source_count": 1,
-        "sources": "Cooperativa"
-      },
-      "first_seen": "2026-12-20T23:09:06-0300",
-      "last_seen": "2026-12-20T23:09:06-0300",
-      "entities": [],
-      "event_terms": [
-        "judicial",
-        "tribunal"
-      ],
-      "analysis": {
-        "summary": "El exsenador y exministro Pablo Longueria anunció que presentará un recurso de amparo luego que la Corte de Apelaciones de Santiago resolviera invalidar la sentencia absolutoria del caso SQM y ordenara un nuevo juicio oral contra los ocho acusados. En una declaración pública, el histórico militante de la UDI informó que presentará la acción judicial, argumentando que la extensión del procedimiento y las condiciones en las que deberá enfrentar nuevamente el jucio afectan su…",
-        "why_it_matters": "Es relevante porque forma parte de la agenda política y puede generar nuevas decisiones, declaraciones o respuestas institucionales. En esta edición, PML la clasifica dentro de Instituciones y gobierno y la sitúa en Chile.",
-        "watch_next": [
-          "Nuevas decisiones o declaraciones oficiales directamente relacionadas con el acontecimiento.",
-          "Información adicional de fuentes independientes que confirme, precise o amplíe los hechos disponibles.",
-          null
-        ],
-        "status": "ready"
-      },
-      "articles": [
-        {
-          "source_id": "cooperativa_politica",
-          "source": "Cooperativa",
-          "title": "Longueira recurre de amparo por caso SQM: \"Suprema tendrá la oportunidad de corregir esta aberración\"",
-          "description": "El exsenador y exministro Pablo Longueria anunció que presentará un recurso de amparo luego que la Corte de Apelaciones de Santiago resolviera invalidar la sentencia absolutoria del caso SQM y ordenara un nuevo juicio oral contra los ocho acusados. En una declaración pública, el histórico militante de la UDI informó que presentará la acción judicial, argumentando que la extensión del procedimiento y las condiciones en las que deberá enfrentar nuevamente el jucio afectan su derecho a defensa. \" Quiero decir con toda claridad, tengo la absoluta convicción de no ser objeto de la legítima persecución penal a través de la cual se sancionan los delitos \", sostuvo. Ver esta publicación en Instagram Una publicación compartida por Pablo Longueira Montes (@pablo_longueira) La resolución del tribunal de alzada se produjo tras acoger los recursos de nulidad interpuestos por el Consejo de Defensa del Estado (CDE) y el Servicio de Impuestos Internos (SII), organismos que impugnaron la sentencia que había absuelto a los acusados. La Corte identificó deficiencias en la valoración de las pruebas y en los argumentos utilizados por el tribunal oral para justificar las absoluciones, particularmente respecto de la duración del procedimiento. Asimismo, cuestionó la insuficiente fundamentación para descartar determinados elementos probatorios vinculados a las acusaciones por delitos tributarios, cohecho y soborno. En esa línea, el tribunal de alzada ordenó repetir el juicio ante un tribunal no inhabilitado , sin emitir un pronunciamiento sobre la responsabilidad penal de los involucrados. [Lea también]   Caso SQM: Corte anuló y ordenó repetir juicio que absolvió a Longueira, ME-O y Contesse El exministro manifestó su preocupación por el tiempo que podría extenderse la causa: \"Que después de 12 años se me imponga la obligación de volver a soportar un nuevo juicio, para tener que llegar probablemente a un total de 15 años enfrentando el poder del Ministerio Público, es la mejor demostración de que estamos frente a la decisión de un Poder del Estado en que algunos de sus integrantes han decidido, de por sí y ante sí, que debo ser sancionado, sin posibilidad real de defensa \". Asimismo, cuestionó las diligencias realizadas por la Fiscalía durante la investigación, aludiendo a allanamientos \"innecesarios\", la exposición mediática y las consecuencias que el proceso habría tenido en su entorno familiar. En cuanto a las dificultades para ejercer su defensa, argumentó que 24 testigos han fallecido durante la tramitación de la causa. Además, expresó dudas respecto de la posibilidad obtener una sentencia absolutoria: \" ¿Qué jueces van a atreverse a declararme nuevamente inocente? Sólo un iluso podría pensar que ello es posible \". \"Por todo lo anterior es que he decidido solicitar a mis abogados que presenten un recurso de amparo, la acción judicial más antigua de la civilización occidental para defender a las personas del abuso del poder de Estado\", señaló. Longueira concluyó que \" la Corte Suprema tendrá la oportunidad de corregir esta aberración, de restablecer el principio más básico: que los juicios son para hacer justicia y no para constituirse en la máxima injusticia \".",
-          "url": "https://www.cooperativa.cl/noticias/pais/judicial/casos-emblematicos/longueira-recurre-de-amparo-por-caso-sqm-suprema-tendra-la-oportunidad/2026-12-20/230906.html",
-          "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261220/imag/foto_0000001420261220230906.jpg",
-          "published_raw": "Sun, 20 Dec 2026 23:09:06 -0300",
-          "published_at": "2026-12-20T23:09:06-0300",
-          "country": "Chile",
-          "region": "Chile",
-          "language": "es",
-          "score_institutional": 3,
-          "score_elections": 0,
-          "score_international": 0,
-          "score_conflict": 0,
-          "score_policy": 1,
-          "score_ideology": 0,
-          "score_actor": 0,
-          "score_noise": 0,
-          "score_accident": 0,
-          "political_evidence": 4,
-          "primary_topic": "Instituciones y gobierno",
-          "secondary_topic": "Economía y políticas públicas",
-          "decision": "ACCEPT",
-          "filter_confidence": "medium",
-          "cluster_id": "PML-EVENT-014"
-        }
-      ]
     }
   ],
   "chile_brief": {
@@ -420,6 +418,151 @@
     "stories": [
       {
         "position": 1,
+        "cluster_id": "PML-EVENT-004",
+        "title": "Diputado Moreno: Incomoda que Chile Vamos tenga seis ministros y el Partido Republicano solo dos",
+        "topic": "Instituciones y gobierno",
+        "event_type": "GENERAL_POLITICAL_EVENT",
+        "representative_source": "Cooperativa",
+        "url": "https://www.cooperativa.cl/noticias/pais/politica/partido-republicano/diputado-moreno-incomoda-que-chile-vamos-tenga-seis-ministros-y-el/2026-12-21/091429.html",
+        "geography": {
+          "country": "Chile",
+          "region": "Chile"
+        },
+        "relevance": {
+          "score": 55.2,
+          "level": "MEDIA",
+          "components": {
+            "political_impact": 52,
+            "freshness": 88,
+            "source_count": 30,
+            "geographic_scope": 55,
+            "continuity": 34
+          }
+        },
+        "coverage": {
+          "article_count": 1,
+          "source_count": 1,
+          "sources": "Cooperativa"
+        },
+        "first_seen": "2026-12-21T09:14:29-0300",
+        "last_seen": "2026-12-21T09:14:29-0300",
+        "articles": [
+          {
+            "source_id": "cooperativa_politica",
+            "source": "Cooperativa",
+            "title": "Diputado Moreno: Incomoda que Chile Vamos tenga seis ministros y el Partido Republicano solo dos",
+            "description": "El diputado Benjamín Moreno, jefe de bancada del Partido Republicano , admitió este lunes que \"incomoda\" que Chile Vamos cuente actualmente con seis ministros dentro del Gabinete y que los republicanos tengan solo a dos representantes. En conversación con El Diario de Cooperativa, el legislador abordó los dichos del Presidente José Antonio Kast , quien reconoció que los recientes nombramientos de Diego Schalper (RN) y Guillermo Ramírez (UDI) para liderar las carteras de Trabajo y Energía incomodaban a la colectividad que ayudó a fundar. \"Naturalmente que al interior (de republicanos) tú tienes personas que están a favor, que son neutras, o que están en contra de estos nombramientos. Pero tú tienes un historial de varios roces en esta materia , donde yo también los he tenido, pero creo que la incomodidad principal es llamar a incomodarse para poder sacar adelante un Gobierno\", puntualizó el parlamentario. [Lea también]   El cambio de gabinete con que Kast \"amarra a Chile Vamos y calla a Schalper\" En ese sentido, Moreno señaló que \"evidentemente cuando en un cambio de Gabinete tú dices: 'hoy día Chile Vamos tiene seis ministros y Republicanos tiene dos', esa foto claramente incomoda un poquitito al interior de las filas , eso no es una sorpresa\". \"Incomoda que en Chile Vamos sean seis ministros y en el Partido Republicano sean dos . ¿Eso genera un poco de ruido al interior? Sí, genera un poco de ruido . ¿Es eso condición suficiente para que nosotros pidamos que hay que hacer un cambio de Gabinete? Yo creo que no \", enfatizó. El jefe de la bancada republicana hizo hincapié en que los nombramientos ministeriales son una \"atribución presidencial, yo soy muy respetuoso de eso,   (ya que) es el Presidente quien ve toda la cancha y quien puede ponderar todos los factores\". Asimismo, el diputado valoró los atributos de los ministros recientemente designados por Kast: \"Tú requieres alguien que le dé un cariz político a esta cartera (Trabajo) , mucho más comunicacional, y ahí claramente el ministro Schalper calza con eso, lo mismo que ocurre con el ingreso de Guillermo Ramírez (a Energía)\". \"Yo vengo pidiendo hace bastante tiempo que personas como Diego Schalper entren al Gabinete .  Él tiene habilidades, cualidades, así también como Guillermo Ramírez : empuje, conoce el Congreso, que eran ciertas características que nosotros necesitamos ahora dentro del Gobierno\", resaltó. Contaminación del Mapocho \"hasta ahora se ha podido manejar bien\" En el plano medioambiental, Moreno respondió a las críticas del gobernador metropolitano, Claudio Orrego, quien en Cooperativa acusó inacción del Ejecutivo frente a la crisis de contaminación en el Río Mapocho . \" Yo al gobernador Orrego no le he escuchado nunca nada positivo del Gobierno o de los republicanos, en lo personal; no me sorprende tampoco . ¿Quiere decir que tenga o no tenga razón? No lo sé\", respondió. No obstante, cuestionó el viralizado episodio ocurrido en un punto de prensa donde autoridades -entre ellas el ministro de Minería, Louis De Grange y la ministra de Medio Ambitente, Francisca Toledo- guardaron silencio durante cerca de 20 segundos tras una pregunta. \"La imagen que se viralizó evidentemente que habla mal de quien debiese haber tomado la batuta en las emergencias . Si a ti te dejan como encargado de una emergencia, yo lo primero que hago es buscar todo tipo de información y estar más preparado\", sostuvo. Moreno calificó la escena como un \"lapsus\" comunicacional que no invalida el despliegue de fiscalizaciones y sanciones: \"A mí me preocupa una cosa, que hasta ahora se ha podido manejar bien, que es el agua potable dentro de la Región Metropolitana : no ha sufrido consecuencias, el agua se puede tomar, está bien hasta ahora, eso es todo lo que informan las autoridades\", aseveró.",
+            "url": "https://www.cooperativa.cl/noticias/pais/politica/partido-republicano/diputado-moreno-incomoda-que-chile-vamos-tenga-seis-ministros-y-el/2026-12-21/091429.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261221/imag/foto_0000000220261221091429.jpg",
+            "published_raw": "Mon, 21 Dec 2026 09:14:29 -0300",
+            "published_at": "2026-12-21T09:14:29-0300",
+            "country": "Chile",
+            "region": "Chile",
+            "language": "es",
+            "score_institutional": 6,
+            "score_elections": 0,
+            "score_international": 1,
+            "score_conflict": 0,
+            "score_policy": 0,
+            "score_ideology": 0,
+            "score_actor": 5,
+            "score_noise": 0,
+            "score_accident": 0,
+            "political_evidence": 12,
+            "primary_topic": "Instituciones y gobierno",
+            "secondary_topic": "Relaciones internacionales",
+            "decision": "ACCEPT",
+            "filter_confidence": "high",
+            "cluster_id": "PML-EVENT-004"
+          }
+        ],
+        "article_count": 1,
+        "unique_sources": 1,
+        "political_science_fit": {
+          "bonus": 22,
+          "labels": [
+            "Estado e instituciones",
+            "Congreso y proceso legislativo",
+            "Elecciones y opinión pública"
+          ],
+          "chile_utility": 77.2
+        },
+        "repeated_in_general_top5": false
+      },
+      {
+        "position": 2,
+        "cluster_id": "PML-EVENT-003",
+        "title": "Derrame: Senado citó a ministros y Fiscalía para abordar eventuales delitos ambientales",
+        "topic": "Instituciones y gobierno",
+        "event_type": "GENERAL_POLITICAL_EVENT",
+        "representative_source": "Cooperativa",
+        "url": "https://www.cooperativa.cl/noticias/pais/politica/senado/derrame-senado-cito-a-ministros-y-fiscalia-para-abordar-eventuales/2026-12-21/123912.html",
+        "geography": {
+          "country": "Chile",
+          "region": "Chile"
+        },
+        "relevance": {
+          "score": 55.2,
+          "level": "MEDIA",
+          "components": {
+            "political_impact": 55,
+            "freshness": 95,
+            "source_count": 30,
+            "geographic_scope": 40,
+            "continuity": 30
+          }
+        },
+        "coverage": {
+          "article_count": 1,
+          "source_count": 1,
+          "sources": "Cooperativa"
+        },
+        "first_seen": "2026-12-21T12:39:12-0300",
+        "last_seen": "2026-12-21T12:39:12-0300",
+        "articles": [
+          {
+            "source_id": "cooperativa_politica",
+            "source": "Cooperativa",
+            "title": "Derrame: Senado citó a ministros y Fiscalía para abordar eventuales delitos ambientales",
+            "description": "La crisis por la contaminación generada por la minera Los Bronces abrió un intenso debate político en el Senado, que anunció sesiones espirales para mañana martes a las que citó a varios ministros del Gabinete, el Ministerio Público y el Consejo de Defensa del Estado (CDE) para abordar el alcance de la emergencia y la eventual comisión de delitos ambientales. Durante el inicio de la sesión especial de este lunes,  senadores solicitaron un pronunciamiento formal de la Cámara Alta respecto del incidente,  exigieron la presentación de una denuncia ante el Ministerio Público y una compensación económica. Asimismo, se levantaron críticas por la reducción del Presupuesto destinado a las labores de fiscalización. Para este martes a mediodía estaba programada por ley una sesión especial del Senado con la ministra de Medio Ambiente, Francisca Toledo , con el fin de rendir cuenta sobre las acciones ante el cambio climático. Mañana martes la ministra de Medioambiente, Francisca Toledo, debe rendir cuenta ante el Senado sobre el reporte de acción nacional ante el cambio climático. Hoy de manera transversal parlamentarios expresan su indignación ante la contaminación provocada por minera Los bronces. — Jorge Espinoza Cuellar (@espinozacuellar) December 21, 2026 Sin embargo, se confirmó que dicha instancia reducirá su duración para dar paso a una nueva sesión especial enfocada exclusivamente en la contingencia por la contaminación de la minera Los Bronces. A esta segunda convocatoria fueron citados la ministra Toledo y el superintendente de Medio Ambiente , además de los titulares de las carteras de Minería , Agricultura, Obras Públicas y Salud . En paralelo, la Comisión de Medio Ambiente de la Cámara Alta citó a diversos actores para las 10:30 horas de este martes, con el propósito de abordar el caso desde la perspectiva de la eventual comisión de delitos ambientales . Para dicha instancia fueron convocados el CDE, el Fiscal Nacional, Ángel Valencia, y representantes de la Brigada de Delitos Ambientales de la PDI. El diputado Daniel Manouchehri (PS) dijo que \"no puede ser gratuito en nuestro país contaminar el agua de los chilenos y creemos que aquí no bastan las multas, los responsables deben pagar con el máximo rigor de la ley, y además hemos impulsado una comisión investigadora. La responsabilidad es del gobierno en la fiscalización\". Por su parte, Lorena Pizarro (PC) sostuvo que \"es una catástrofe ambiental que no conocemos toda la verdad, porque no hay claridad desde Anglo American de la magnitud de todo esto\".",
+            "url": "https://www.cooperativa.cl/noticias/pais/politica/senado/derrame-senado-cito-a-ministros-y-fiscalia-para-abordar-eventuales/2026-12-21/123912.html",
+            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261221/imag/foto_0000000220261221123912.jpg",
+            "published_raw": "Mon, 21 Dec 2026 12:39:12 -0300",
+            "published_at": "2026-12-21T12:39:12-0300",
+            "country": "Chile",
+            "region": "Chile",
+            "language": "es",
+            "score_institutional": 8,
+            "score_elections": 0,
+            "score_international": 0,
+            "score_conflict": 0,
+            "score_policy": 2,
+            "score_ideology": 0,
+            "score_actor": 3,
+            "score_noise": 0,
+            "score_accident": 0,
+            "political_evidence": 13,
+            "primary_topic": "Instituciones y gobierno",
+            "secondary_topic": "Economía y políticas públicas",
+            "decision": "ACCEPT",
+            "filter_confidence": "high",
+            "cluster_id": "PML-EVENT-003"
+          }
+        ],
+        "article_count": 1,
+        "unique_sources": 1,
+        "political_science_fit": {
+          "bonus": 21,
+          "labels": [
+            "Estado e instituciones",
+            "Congreso y proceso legislativo"
+          ],
+          "chile_utility": 76.2
+        },
+        "repeated_in_general_top5": false
+      },
+      {
+        "position": 3,
         "cluster_id": "PML-EVENT-009",
         "title": "Derrames de Los Bronces pueden ser sancionados por nueva ley de delitos económicos y ambientales",
         "topic": "Instituciones y gobierno",
@@ -431,11 +574,11 @@
           "region": "Chile"
         },
         "relevance": {
-          "score": 49.3,
+          "score": 45.5,
           "level": "BAJA",
           "components": {
             "political_impact": 81,
-            "freshness": 40,
+            "freshness": 25,
             "source_count": 30,
             "geographic_scope": 40,
             "continuity": 30
@@ -486,145 +629,7 @@
             "Estado e instituciones",
             "Congreso y proceso legislativo"
           ],
-          "chile_utility": 71.3
-        },
-        "repeated_in_general_top5": false
-      },
-      {
-        "position": 2,
-        "cluster_id": "PML-EVENT-013",
-        "title": "Rincón le rayó la cancha a Quiroz: \"Mi jefe es el Presidente\"",
-        "topic": "Instituciones y gobierno",
-        "event_type": "GENERAL_POLITICAL_EVENT",
-        "representative_source": "Cooperativa",
-        "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/rincon-le-rayo-la-cancha-a-quiroz-mi-jefe-es-el-presidente/2026-12-20/191108.html",
-        "geography": {
-          "country": "Chile",
-          "region": "Chile"
-        },
-        "relevance": {
-          "score": 51,
-          "level": "BAJA",
-          "components": {
-            "political_impact": 54,
-            "freshness": 80,
-            "source_count": 30,
-            "geographic_scope": 40,
-            "continuity": 28
-          }
-        },
-        "coverage": {
-          "article_count": 1,
-          "source_count": 1,
-          "sources": "Cooperativa"
-        },
-        "first_seen": "2026-12-20T19:11:08-0300",
-        "last_seen": "2026-12-20T19:11:08-0300",
-        "articles": [
-          {
-            "source_id": "cooperativa_politica",
-            "source": "Cooperativa",
-            "title": "Rincón le rayó la cancha a Quiroz: \"Mi jefe es el Presidente\"",
-            "description": "La nueva ministra de Economía , Ximena Rincón , marcó distancia respecto de eventuales jerarquías dentro del equipo económico del Gobierno y descartó cualquier relación de subordinación frente al titular de Hacienda , Jorge Quiroz . En conversación con La Tercera , tras dejar la cartera de Energía en el último ajuste ministerial del Presidente José Antonio Kast, la autoridad apostó por una gestión horizontal basada en la cooperación entre compañeros . \" No corresponde que entre colegas nos subordinemos \", afirmó la secretaria de Estado, que explicó que ambos se conocen desde su paso por el Senado y que, pese a haber tenido visiones distintas en ciertas materias, han logrado sacar adelante los temas mediante el trabajo conjunto . Al asumir como nueva ministra de Economía, Ximena Rincón descartó quedar supeditada al titular de Hacienda, Jorge Quiroz, y defendió una conducción basada en la cooperación entre pares. (FOTO: ATON) \"Aquí hay un equipo de trabajo y los equipos de trabajo son como los de fútbol, ¿Quién es el capitán del equipo? Pero no hay subordinación , hay cooperación , porque si no , no se puede ganar \", puntualizó Rincón. Asimismo, recalcó que el liderazgo único del Ejecutivo recae en el Mandatario Kast y definió al jefe de la billetera fiscal como un aliado en los desafíos actuales: \" Mi jefe es el Presidente y mi compañero de trabajo en esta tarea y cruzada es el ministro Quiroz , y él lo sabe . Cuenta conmigo y yo cuento con él \". Respecto de los cuestionamientos sobre la concentración de poder en Hacienda, la ministra restó excepcionalidad al rol de su par, asegurando que dicha gravitación es propia del cargo y que la clave radica en cómo se construyen los vínculos internos . \"Mi jefe es el presidente y mi compañero de trabajo en esta tarea y cruzada es el ministro Quiroz, y él lo sabe. Cuenta conmigo y yo cuento con él\", dijo Rincón. (FOTO: ATON) \" Todos los ministros de Hacienda tienen poder . Y tiene que ser así . Yo fui ministra de Energía, vimos temas con el ministro y fuimos capaces de resolverlos, no siempre teniendo la misma mirada . Entonces, no creo que sea este el ministro de Hacienda poderoso. Todos lo son. Si mal que mal es quien resuelve la Hacienda pública \", enfatizó la otrora senadora. Finalmente, aclaró que esto \"depende de cómo te relacionas tú con el otro\", y que \"en estos nueve meses no he tenido problemas con ninguno de mis colegas. Con ninguno, y no siempre hemos estado en la misma posición \".",
-            "url": "https://www.cooperativa.cl/noticias/pais/gobierno/gabinete/rincon-le-rayo-la-cancha-a-quiroz-mi-jefe-es-el-presidente/2026-12-20/191108.html",
-            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261220/imag/foto_0000001520261220191108.jpg",
-            "published_raw": "Sun, 20 Dec 2026 19:11:08 -0300",
-            "published_at": "2026-12-20T19:11:08-0300",
-            "country": "Chile",
-            "region": "Chile",
-            "language": "es",
-            "score_institutional": 4,
-            "score_elections": 0,
-            "score_international": 0,
-            "score_conflict": 0,
-            "score_policy": 0,
-            "score_ideology": 0,
-            "score_actor": 3,
-            "score_noise": 1,
-            "score_accident": 0,
-            "political_evidence": 6,
-            "primary_topic": "Instituciones y gobierno",
-            "secondary_topic": null,
-            "decision": "ACCEPT",
-            "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-013"
-          }
-        ],
-        "article_count": 1,
-        "unique_sources": 1,
-        "political_science_fit": {
-          "bonus": 9,
-          "labels": "Estado e instituciones",
-          "chile_utility": 60
-        },
-        "repeated_in_general_top5": false
-      },
-      {
-        "position": 3,
-        "cluster_id": "PML-EVENT-008",
-        "title": "Alcaldes de la RM exigen paralización indefinida y revisión de permisos de Los Bronces",
-        "topic": "Instituciones y gobierno",
-        "event_type": "GENERAL_POLITICAL_EVENT",
-        "representative_source": "Cooperativa",
-        "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/alcaldes-de-la-rm-exigen-paralizacion-indefinida-y-revision-de-permisos/2026-12-20/165141.html",
-        "geography": {
-          "country": "Chile",
-          "region": "Chile"
-        },
-        "relevance": {
-          "score": 50.3,
-          "level": "BAJA",
-          "components": {
-            "political_impact": 51,
-            "freshness": 80,
-            "source_count": 30,
-            "geographic_scope": 40,
-            "continuity": 30
-          }
-        },
-        "coverage": {
-          "article_count": 1,
-          "source_count": 1,
-          "sources": "Cooperativa"
-        },
-        "first_seen": "2026-12-20T16:51:41-0300",
-        "last_seen": "2026-12-20T16:51:41-0300",
-        "articles": [
-          {
-            "source_id": "cooperativa_politica",
-            "source": "Cooperativa",
-            "title": "Alcaldes de la RM exigen paralización indefinida y revisión de permisos de Los Bronces",
-            "description": "Un grupo transversal de 41 alcaldes y alcaldesas de la Región Metropolitana exigió este domingo que se mantenga la paralización de la faena Los Bronces , de Anglo American , debido a los riesgos de contaminación en los cauces de los ríos San Francisco, Mapocho y Maipo . El pedido de las autoridades locales se da luego de que una falla durante la madrugada del sábado descargara cerca de 340 litros por segundo de solución de lixiviación con alta concentración de metales disueltos al estero San Francisco , afluente del río Mapocho, en Lo Barnechea. A la medida de paralización, se sumó también el llamado a una evaluación oficial de riesgo sanitario , transparencia total sobre los vertimientos , una mesa de monitoreo vinculante , un plan de reparación financiado por Anglo American y la revisión de los permisos ambientales vigentes de la operación minera. Los municipios también exigieron al Ministerio de Salud una evaluación oficial de riesgo sanitario y vigilancia especial para embarazadas, lactantes, niños y niñas de las comunas ribereñas. (FOTO: ATON) En una declaración pública conjunta, los jefes comunales reconocieron las acciones institucionales desplegadas hasta la fecha -como la formulación de cargos de la Superintendencia del Medio Ambiente (SMA), la paralización de 10 días autorizada por el Segundo Tribunal Ambiental , los sumarios sanitarios de la Seremi de Salud y la coordinación del Gobierno de Santiago-, pero enfatizaron que la crisis requiere medidas de mayor alcance . Según señalaron en el documento, \" la repetición de los vertimientos demuestra que las medidas adoptadas hasta ahora no han sido suficientes \", razón por la cual realizaron una serie de exigencias dirigidas a los organismos del Estado y a la compañía. Paralización indefinida, transparencia y revisión de permisos El primer bloque de exigencias apunta al control operacional de Los Bronces , a la entrega de datos técnicos y a las autorizaciones que rigen la faena minera. En relación con el cese de actividades decretado este domingo, los municipios exigieron \"que la paralización autorizada por el Segundo Tribunal Ambiental se mantenga , más allá de los 10 días iniciales, hasta que existan garantías técnicas verificables de que no habrá nuevas descargas \". A la par, solicitaron revisar el marco regulatorio bajo el cual opera el yacimiento. En ese punto, demandaron \" la revisión de los permisos ambientales vigentes de Los Bronces , incluida su Resolución de Calificación Ambiental , a la luz de lo ocurrido \". Asimismo, solicitaron transparencia total sobre lo vertido desde el 25 de noviembre, una mesa de monitoreo vinculante y la revisión de la Resolución de Calificación Ambiental de Los Bronces. (FOTO: ATON) En materia de acceso a la información, los 41 firmantes pidieron transparencia total y permanente sobre lo ocurrido desde el inicio de la emergencia. Según establece la declaración: \"Que Anglo American y los organismos del Estado mantengan pública y actualizada la información contenida en la formulación de cargos de la SMA sobre el número de descargas ocurridas desde el 25 de noviembre , sus fechas, duración, volúmenes y la composición química completa de las soluciones vertidas, incluidos todos los metales y sustancias presentes, e informen de inmediato cualquier nueva descarga \". Exigencias sanitarias, monitoreo vinculante y plan de reparación Los alcaldes y alcaldesas también demandaron \"que el Ministerio de Salud entregue una evaluación de riesgo sanitario para cada vía de exposición (riego y consumo de hortalizas, pozos, norias y agua potable rural, y uso recreativo del río) y establezca vigilancia especial para embarazadas, lactantes, niños y niñas de las comunas ribereñas\". Además, reclamaron incidencia directa en el seguimiento técnico de la calidad del agua mediante \" una mesa de monitoreo vinculante con los municipios afectados , con acceso directo a las mediciones diarias de calidad del agua que realiza Aguas Andinas y a la información técnica , y participación en las decisiones sobre la cuenca\". Respecto de la remediación del ecosistema afectado -protegido desde enero de este año como humedal urbano desde Lo Barnechea hasta Padre Hurtado-, exigieron \" un plan de reparación financiado íntegramente por la empresa , que recupere el río y el humedal y evite que los costos de esta emergencia recaigan sobre los usuarios del agua potable o sobre los agricultores\". La preocupación por el avance de los trabajos En tanto, si bien valoraron que la SMA hiciera pública la composición química y alcance de lo vertido en su formulación de cargos del 17 de diciembre, advirtieron sobre la falta de información respecto del último episodio y de sus efectos sanitarios . \"Nos inquieta especialmente lo que aún falta: del vertimiento de hoy todavía no se conocen con certeza su término , el volumen total vertido ni su extensión , y a casi un mes del primer vertimiento no existe una evaluación oficial sobre sus posibles efectos en la salud de las personas\", puntualizaron en el documento. Los 41 alcaldes demandaron a la empresa un plan de reparación financiado por ella para que \"evite que los costos de esta emergencia recaigan sobre los usuarios del agua potable o sobre los agricultores\". (FOTO: ATON) \"Sin embargo, el Mapocho y sus canales también riegan cultivos y hortalizas en las comunas rurales de la cuenca , abastecen norias, pozos poco profundos y servicios sanitarios rurales en las riberas. Las familias tienen derecho a saber con certeza a qué riesgos están expuestas y qué deben hacer para protegerse \", añadieron. Las seis exigencias fueron suscritas por 41 alcaldes y alcaldesas de la Región Metropolitana: Luis Astudillo, Jaime Bellolio A., Paulina Bobadilla, Carol Bown, Italo Bravo, Claudio Castro, Miguel Concha, Rodrigo Contreras, Rodrigo Cornejo, Karina Delfino, Mario Desbordes, Manuel Devia, Jaime Escudero, Eduardo Espinoza, Paula Gárate, Agustín Iglesias, Fares Jadue Leiva, Cristóbal Labra, Zandra Maulen, Jessica Mualim, Felipe Muñoz H., Felipe Muñoz Vallejos, Juan Pablo Olave, Joel Olmos, Jonathan Opazo, José Manuel Palacios, Claudia Pizarro, Javiera Reyes, Maximiliano Ríos, Sebastián Rosas, Sebastián Sichel, Mauro Tamayo Rozas, Matías Toledo, Gustavo Toro, Isabel Valenzuela, Tomás Vodanovic, Christopher White Bahamondes, Johny Yáñez, Manuel Zúñiga, Catalina San Martín y Felipe Alessandri. El alcalde de Maipú, Tomás Vodanovic, complementó que \"es muy importante poder cuantificar cuántos son los daños y ver medidas de reparación por todo el daño ambiental y que también se ha generado para los agricultores de muchas de nuestras comunas\". \" Este es un problema que excede con creces las tres comunas aledañas a Los Bronces , sino que afecta a todas las comunas que tenemos acceso a la ribera del río, tanto por el daño ambiental como también por el perjuicio que esto puede provocar en los agricultores de nuestras comunas\", sostuvo. Diputado de Republicanos anuncia comisión investigadora En paralelo al pronunciamiento de los jefes comunales, el diputado Cristián Araya (Republicanos) anunció \" una denuncia ante el Ministerio Público para que se establezcan las eventuales responsabilidades penales de quienes provocaron este desastre ambiental y sanitario\". Asimismo, informó que, \"como bancada del Partido Republicano, hemos decidido impulsar la constitución de una comisión especial investigadora para esclarecer las causas y responsabilidades detrás de esta crisis \". Sobre los objetivos de dicha comisión, el diputado detalló que se revisará el otorgamiento y control de los permisos otorgados a la compañía minera . El diputado Cristián Araya (Partido Republicano) anunció una denuncia ante el Ministerio Público y el impulso de una comisión especial investigadora afirmando. (FOTO: ATON) Por último, Araya indicó que \"las medidas anunciadas por Anglo American son claramente insuficientes frente a la magnitud de esta crisis. Aquí no bastan las explicaciones técnicas ni las promesas de reducir las descargas \". \"Exigimos que se ponga término inmediato a los vertimientos contaminantes, que se repare el daño ambiental y que se sancione con todo el rigor de la ley a quienes resulten responsables. Aquí no puede haber impunidad empresarial ni política . La salud de las personas no puede estar subordinada a ningún interés económico \", puntualizó el parlamentario.",
-            "url": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/alcaldes-de-la-rm-exigen-paralizacion-indefinida-y-revision-de-permisos/2026-12-20/165141.html",
-            "image_url": "https://www.cooperativa.cl/noticias/site/artic/20261220/imag/foto_0000000620261220165141.png",
-            "published_raw": "Sun, 20 Dec 2026 16:51:41 -0300",
-            "published_at": "2026-12-20T16:51:41-0300",
-            "country": "Chile",
-            "region": "Chile",
-            "language": "es",
-            "score_institutional": 5,
-            "score_elections": 0,
-            "score_international": 0,
-            "score_conflict": 0,
-            "score_policy": 1,
-            "score_ideology": 0,
-            "score_actor": 3,
-            "score_noise": 1,
-            "score_accident": 0,
-            "political_evidence": 8,
-            "primary_topic": "Instituciones y gobierno",
-            "secondary_topic": "Economía y políticas públicas",
-            "decision": "ACCEPT",
-            "filter_confidence": "high",
-            "cluster_id": "PML-EVENT-008"
-          }
-        ],
-        "article_count": 1,
-        "unique_sources": 1,
-        "political_science_fit": {
-          "bonus": 9,
-          "labels": "Estado e instituciones",
-          "chile_utility": 59.3
+          "chile_utility": 67.5
         },
         "repeated_in_general_top5": false
       }
@@ -633,20 +638,20 @@
   "topics": [
     {
       "topic": "Instituciones y gobierno",
-      "event_count": 22,
-      "maximum_relevance": 65.4,
-      "leading_story": "Kast desilusiona hasta a la derecha chilena con una crisis de desempleo que golpea su popularidad"
+      "event_count": 23,
+      "maximum_relevance": 71.9,
+      "leading_story": "Senado rehabilita reforma que amplía hasta 180 días la detención para la expulsión de migrantes"
     },
     {
       "topic": "Relaciones internacionales",
       "event_count": 2,
-      "maximum_relevance": 63.4,
+      "maximum_relevance": 61.4,
       "leading_story": "Ataques de Trump en el Caribe y el Pacífico: 73 bombardeos, más de 250 muertos y denuncias contra EE. UU."
     },
     {
       "topic": "Economía y políticas públicas",
       "event_count": 1,
-      "maximum_relevance": 41,
+      "maximum_relevance": 37.2,
       "leading_story": "Alcalde de Puerto Montt solicitará al Gobierno una \"Política Nacional de Tornados\""
     },
     {
@@ -657,15 +662,11 @@
     }
   ],
   "changes_since_yesterday": {
-    "status": "available",
-    "data": {
-      "entered_top5": ["PML-EVENT-015", "PML-EVENT-016", "PML-EVENT-003"],
-      "exited_top5": ["PML-EVENT-013", "PML-EVENT-018", "PML-EVENT-008"],
-      "retained_top5": ["PML-EVENT-012", "PML-EVENT-014"]
-    }
+    "status": "not_available",
+    "data": []
   },
   "sources": {
-    "representative_sources": ["EL PAÍS", "France 24", "Cooperativa"],
+    "representative_sources": ["Cooperativa", "EL PAÍS", "France 24"],
     "source_count": 3
   },
   "system": {
